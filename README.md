@@ -109,6 +109,8 @@ New decisions go in a new `data/screening/*.tsv` file (`id`, `title`, `decision`
 
 ## Known gaps
 
+- **No accessibility or HCI venues** (ASSETS, CHI, HCI International, ICCHP, …): see [Venues not included](#venues-not-included).
+
 - **Semantic Scholar links are missing for 421 papers.** This release ran `link.py --ids-only`; the title lookups
   need an API key. Most of these are Sign-Lang@LREC (257), ACL Anthology (56) and SLTAT (56).
 - **OpenReview-only papers** were not reached, because OpenReview now shows an anti-bot check: ICLR 2017, and ICLR
@@ -123,8 +125,13 @@ New decisions go in a new `data/screening/*.tsv` file (`id`, `title`, `decision`
 
 ## Venues not included
 
-Sign language papers also appear in large numbers at venues outside this scope. Counts of DBLP titles that match
-the search pattern (`data/out_of_scope_venues.json`):
+This list covers NLP, computer vision and machine learning venues only. **Accessibility and HCI venues are not
+covered**, though they publish many sign language papers. These include ASSETS, CHI, HCI International, ICCHP and
+Universal Access in the Information Society. Some signal processing, speech, gesture and general-purpose journal
+venues are also left out. Studies built on this list therefore under-represent work on sign language technology for
+and with deaf users: user studies, interaction design and accessibility evaluations.
+
+Counts of DBLP titles that match the search pattern (`data/out_of_scope_venues.json`):
 
 | Venue | Papers |
 |---|---:|
