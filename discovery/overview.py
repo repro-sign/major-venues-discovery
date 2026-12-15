@@ -52,7 +52,7 @@ button{{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-
 #bars button{{display:grid;grid-template-columns:minmax(0,10em) 1fr 3em;gap:10px;align-items:center;width:100%;padding:3px 6px;border-radius:4px}}
 #bars button:hover,#bars button.on{{background:var(--soft)}}.n{{font-size:14px}}.t i{{display:block;height:10px;background:var(--bar);border-radius:0 4px 4px 0}}.c{{text-align:right;font-variant-numeric:tabular-nums}}
 .btn,select,input{{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:7px 10px}}
-.bar{{margin-top:24px;position:sticky;top:0;background:var(--bg);display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);z-index:1}}#q{{flex:1 1 260px;min-width:0}}#v{{max-width:20em}}
+.bar{{margin-top:24px;position:sticky;top:0;background:var(--bg);display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);z-index:1}}#q{{flex:1 1 260px;min-width:0}}#v{{max-width:20em}}#num{{margin-left:auto}}
 table{{border-collapse:collapse;width:100%;table-layout:fixed}}th{{text-align:left;font-size:13px;color:var(--mut);font-weight:500;padding:10px 12px 6px 0}}
 td{{vertical-align:top;padding:12px 12px 12px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}}.y{{font-variant-numeric:tabular-nums}}
 .au,.ln{{color:var(--mut);font-size:13px;margin-top:2px}}.v{{font-size:14px}}.vn{{color:var(--mut);font-size:12px;margin-top:2px}}
