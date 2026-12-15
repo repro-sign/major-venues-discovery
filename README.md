@@ -5,7 +5,7 @@ venues, with metadata, Semantic Scholar links and PDF links.
 
 **Main result: [`data/papers.json`](data/papers.json)**: 1,463 papers, one JSON object each.
 Browsable overview with venue, track, year and text filters: [`overview.html`](overview.html)
-([open in a browser](https://html-preview.github.io/?url=https://github.com/repro-sign/major-venues-discovery/blob/main/overview.html), or download it).
+([open it here](https://repro-sign.github.io/major-venues-discovery/overview.html)).
 
 Semantic Scholar is used only to help find papers and to add links. It is not a source of venues: a paper is
 listed only if it appeared at one of the venues below.
