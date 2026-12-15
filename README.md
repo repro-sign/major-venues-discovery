@@ -4,6 +4,8 @@ A list of sign language processing papers published at a fixed set of NLP, compu
 venues, with metadata, Semantic Scholar links and PDF links.
 
 **Main result: [`data/papers.json`](data/papers.json)**: 1,464 papers, one JSON object each.
+Browsable overview with venue, track, year and text filters: [`overview.html`](overview.html)
+([open in a browser](https://html-preview.github.io/?url=https://github.com/repro-sign/major-venues-discovery/blob/main/overview.html), or download it).
 
 Semantic Scholar is used only to help find papers and to add links. It is not a source of venues: a paper is
 listed only if it appeared at one of the venues below.
@@ -102,6 +104,7 @@ for s in acl_anthology cvf ecva bmvc neurips pmlr iclr_tmlr_colm aaai_ijcai slrt
   python3 discovery/$s.py
 done
 python3 discovery/merge.py
+python3 discovery/overview.py              # after link.py
 S2_API_KEY=... python3 discovery/link.py   # or --ids-only without a key
 ```
 
