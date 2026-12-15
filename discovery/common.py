@@ -47,10 +47,15 @@ def record(*, source, title, year, venue, url, authors=(), abstract="", pdf_url=
                 matched=matches(title, abstract), all_volume=all_volume, ids=ids or {})
 
 
+def cache_file(url, data=None):
+    """Where get() keeps the answer for this request."""
+    return CACHE / hashlib.sha1(url.encode() + (json.dumps(data).encode() if data is not None else b"")).hexdigest()
+
+
 def get(url, *, data=None, headers=None, delay=0.5, tries=8, binary=False):
     """Cached GET (or POST when data is given). Raises after the last try, so gaps are never silent."""
+    f = cache_file(url, data)
     body = json.dumps(data).encode() if data is not None else None
-    f = CACHE / hashlib.sha1(url.encode() + (body or b"")).hexdigest()
     if f.exists():
         raw = f.read_bytes()
     else:

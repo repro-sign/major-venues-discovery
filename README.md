@@ -62,9 +62,9 @@ series across hosts (SLTAT, Sign-Lang@LREC, SLRTP, AT4SSL, WSLP, MSLR).
 | `venue`, `track`, `venue_name` | conference, journal or workshop (see above); `main`, `workshop`, `workshop-nonarchival`, `findings`, `journal`, `datasets`, `student`, `demo`, `industry`; and the full proceedings or volume name |
 | `in_acl_anthology` | true when the paper is in the ACL Anthology |
 | `series` | sign language workshop series, or empty |
-| `url`, `pdf_url` | the official page, and a PDF: official, else arXiv, else Semantic Scholar's open-access PDF (1,292 papers have one) |
-| `doi`, `arxiv_id`, `openreview_id`, `ids` | identifiers (`ids` holds ACL Anthology, DBLP and Semantic Scholar ids) |
-| `semantic_scholar` | `{id, url, open_access_pdf}`, for 1,043 papers |
+| `url`, `pdf_url` | the official page, and a PDF: official, else arXiv, else Semantic Scholar's open-access PDF (1,300 papers have one) |
+| `doi`, `arxiv_id`, `openreview_id`, `ids` | identifiers (`ids` holds ACL Anthology, DBLP and Semantic Scholar ids, and nothing else) |
+| `semantic_scholar` | `{id, url, open_access_pdf}`, for 1,300 papers |
 | `sources` | the harvesters that found the paper |
 | `matched` | the search terms that matched (`title:` = matched in the title only) |
 | `all_volume` | true when the whole volume is a sign language workshop |
@@ -112,7 +112,7 @@ for s in acl_anthology cvf ecva bmvc neurips pmlr iclr_tmlr_colm aaai_ijcai slrt
   python3 discovery/$s.py
 done
 python3 discovery/merge.py
-S2_API_KEY=... python3 discovery/link.py   # or --ids-only without a key
+python3 discovery/link.py       # key from SEMANTIC_SCHOLAR_KEY or .env; --ids-only without a key
 python3 discovery/overview.py
 ```
 
@@ -124,8 +124,8 @@ New decisions go in a new `data/screening/*.tsv` file (`id`, `title`, `decision`
 
 - **No accessibility or HCI venues** (ASSETS, CHI, HCI International, ICCHP, …): see [Venues not included](#venues-not-included).
 
-- **Semantic Scholar links are missing for 420 papers.** This release ran `link.py --ids-only`; the title lookups
-  need an API key. Most of these are Sign-Lang@LREC (258), other ACL Anthology venues (55) and SLTAT (56).
+- **163 papers have no Semantic Scholar link**: neither their identifiers nor a title search found them. Most are Sign-Lang@LREC (107), SLTAT (29) and CVPR (20); many older workshop papers are not in Semantic Scholar.
+  Links found by title (a match of at least 92% similarity) were not checked one by one.
 - **OpenReview-only papers** were not reached, because OpenReview now shows an anti-bot check: ICLR 2017, and ICLR
   and COLM workshops. DBLP covers the ICLR 2017 titles.
 - **ECCV 2026** is not on ECVA yet; its papers come from DBLP and Semantic Scholar.

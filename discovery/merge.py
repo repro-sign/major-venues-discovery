@@ -85,7 +85,7 @@ def combine(rs):
     pick = lambda f: next((r[f] for r in rs if r[f]), "")
     ids = {}
     for r in reversed(rs):
-        ids.update({k: v for k, v in r["ids"].items() if v})
+        ids.update({k: v for k, v in r["ids"].items() if v and k in ("acl", "dblp", "s2")})  # harvesters also keep notes there
     # Venue, year and track come from the most official source, so an index cannot relabel a workshop paper as main.
     p = dict(title=top["title"], authors=next((r["authors"] for r in rs if r["authors"]), []), year=top["year"], venue=top["venue"],
              track=top["track"], venue_name=top["venue_name"] or pick("venue_name"), url=top["url"], pdf_url=pick("pdf_url"),

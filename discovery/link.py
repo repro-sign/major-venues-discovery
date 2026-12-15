@@ -1,12 +1,16 @@
 """Adds Semantic Scholar links and PDF links to data/candidates.json, then writes data/papers.json (the included papers).
 Lookup order: Semantic Scholar id already known, then DOI / arXiv / ACL id in one batch call, then exact title match."""
-import difflib, json, os, sys, urllib.error, urllib.parse
-from common import ROOT, get, title_key
+import difflib, json, os, re, sys, time, urllib.error, urllib.parse
+from common import CACHE, ROOT, cache_file, get, title_key
 
 API = "https://api.semanticscholar.org/graph/v1/paper/"
 FIELDS = "paperId,url,title,year,externalIds,openAccessPdf"
-# Keyless access shares a small rate limit with everyone; with a free key (env S2_API_KEY) it is about 1 request a second.
-KEY = {"x-api-key": os.environ["S2_API_KEY"]} if os.environ.get("S2_API_KEY") else {}
+# Keyless access shares a small rate limit with everyone; with a free key it is about 1 request a second.
+# The key: env SEMANTIC_SCHOLAR_KEY, or a line SEMANTIC_SCHOLAR_KEY="..." in .env (gitignored).
+ENV = ROOT / ".env"
+if "SEMANTIC_SCHOLAR_KEY" not in os.environ and ENV.exists():
+    os.environ.update(re.findall(r'^\s*(SEMANTIC_SCHOLAR_KEY)\s*=\s*["\']?([^"\'\s]+)', ENV.read_text(), re.M))
+KEY = {"x-api-key": os.environ["SEMANTIC_SCHOLAR_KEY"]} if os.environ.get("SEMANTIC_SCHOLAR_KEY") else {}
 # --ids-only skips the slow one-request-per-paper title lookups; papers found that way are added on a later full run.
 IDS_ONLY = "--ids-only" in sys.argv
 
@@ -26,12 +30,19 @@ def batch(ids):
 
 
 def by_title(title):
+    url = API + "search/match?" + urllib.parse.urlencode({"query": title, "fields": FIELDS})
+    delay = 1 if KEY else 3
     try:
-        d = json.loads(get(API + "search/match?" + urllib.parse.urlencode({"query": title, "fields": FIELDS}), headers=KEY, delay=1 if KEY else 3, tries=40))
+        d = json.loads(get(url, headers=KEY, delay=delay, tries=40))
     except urllib.error.HTTPError as e:
-        if e.code == 404:  # no match
-            return None
-        raise
+        if e.code != 404:
+            raise
+        # 404 = no match. get() caches only answers, so record it here, and keep the pause get() skips on errors
+        # (without it the next request comes at once and draws a 429 and a long backoff).
+        CACHE.mkdir(exist_ok=True)
+        cache_file(url).write_text('{"data": []}')
+        time.sleep(delay)
+        return None
     hit = (d.get("data") or [None])[0]
     return hit if hit and same_title(hit["title"], title) else None
 

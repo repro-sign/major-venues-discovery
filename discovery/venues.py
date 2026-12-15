@@ -1,27 +1,12 @@
 """Which venues are in scope, and how DBLP keys and free-text venue names map to them."""
 import re
 
-# label: (DBLP key prefixes, regex on free-text venue names)
+# label: DBLP key prefixes. Written venue names (from Semantic Scholar) are matched by S2_NAMES below.
 VENUES = {
-    "CVPR": (["conf/cvpr/"], r"computer vision and pattern recognition(?! workshop)|^CVPR"),
-    "ICCV": (["conf/iccv/"], r"(?<!asian )(?<!european )(?<!winter )international conference on computer vision(?! theory| and graphics| systems)|^ICCV\b"),
-    "ECCV": (["conf/eccv/"], r"european conference on computer vision|^ECCV"),
-    "WACV": (["conf/wacv/"], r"winter conference on applications of computer vision|workshop on applications of computer vision|^WACV"),
-    "ACCV": (["conf/accv/"], r"asian conference on computer vision|^ACCV"),
-    "BMVC": (["conf/bmvc/"], r"british machine vision conference|^BMVC"),
-    "FG": (["conf/fgr/"], r"automatic face (?:and|&) gesture recognition|^FG\b"),
-    "NeurIPS": (["conf/nips/"], r"neural information processing systems|^(?:NeurIPS|NIPS)\b"),
-    "ICML": (["conf/icml/"], r"^(?:proceedings of the )?(?:\S+ )?international conference on machine learning(?!.*(?:and|,))|^ICML\b"),
-    "ICLR": (["conf/iclr/"], r"learning representations|^ICLR\b"),
-    "AISTATS": (["conf/aistats/"], r"artificial intelligence and statistics|^AISTATS"),
-    "COLM": (["conf/colm/"], r"conference on language modeling|^COLM\b"),
-    "AAAI": (["conf/aaai/"], r"AAAI conference on artificial intelligence|^AAAI\b"),
-    "IJCAI": (["conf/ijcai/"], r"international joint conferences? on artificial intelligence|^IJCAI"),
-    "ACM MM": (["conf/mm/"], r"^(?:proceedings of the .*)?ACM (?:international conference on )?multimedia$|ACM international conference on multimedia(?! retrieval| asia)"),
-    "TPAMI": (["journals/pami/"], r"pattern analysis and machine intelligence|^TPAMI"),
-    "IJCV": (["journals/ijcv/"], r"international journal of computer vision"),
-    "TMLR": (["journals/tmlr/"], r"transactions on machine learning research|^Trans\. Mach\. Learn\. Res"),
-    "JMLR": (["journals/jmlr/"], r"journal of machine learning research|^J\. Mach\. Learn\. Res"),
+    "CVPR": ["conf/cvpr/"], "ICCV": ["conf/iccv/"], "ECCV": ["conf/eccv/"], "WACV": ["conf/wacv/"], "ACCV": ["conf/accv/"],
+    "BMVC": ["conf/bmvc/"], "FG": ["conf/fgr/"], "NeurIPS": ["conf/nips/"], "ICML": ["conf/icml/"], "ICLR": ["conf/iclr/"],
+    "AISTATS": ["conf/aistats/"], "COLM": ["conf/colm/"], "AAAI": ["conf/aaai/"], "IJCAI": ["conf/ijcai/"], "ACM MM": ["conf/mm/"],
+    "TPAMI": ["journals/pami/"], "IJCV": ["journals/ijcv/"], "TMLR": ["journals/tmlr/"], "JMLR": ["journals/jmlr/"],
 }
 JOURNALS = {"TPAMI", "IJCV", "TMLR", "JMLR"}
 # Venues whose papers go into data/papers.json; each paper keeps its venue label, so any subset can be filtered later.
@@ -32,17 +17,21 @@ JOURNALS = {"TPAMI", "IJCV", "TMLR", "JMLR"}
 IN_SCOPE = {"SLRTP", "Sign-Lang@LREC", "SLTAT", *VENUES}
 
 
-def label(name, dblp_key="", journal=""):
-    """(venue, track) or None when out of scope. ACL papers come from the Anthology itself."""
-    for v, (prefixes, rx) in VENUES.items():
-        if dblp_key and not dblp_key.startswith("journals/corr") :
-            if not dblp_key.startswith(tuple(prefixes)):
-                continue
-        elif not any(re.search(rx, s, re.I) for s in (name, journal) if s):
-            continue
-        ws = re.search(r"workshop(?! on applications of computer vision)", name, re.I)
-        return v, "journal" if v in JOURNALS else "workshop" if ws else "main"
-    return None
+def label(name, dblp_key):
+    """(venue, track) of a DBLP record, or None when out of scope. name is its booktitle or journal."""
+    v = next((v for v, prefixes in VENUES.items() if dblp_key.startswith(tuple(prefixes))), None)
+    # DBLP files ICLR 2013-2016 under arXiv keys (journals/corr/...) with booktitle "ICLR"; no other in-scope venue is filed so.
+    if dblp_key.startswith("journals/corr/") and re.match(r"ICLR\b", name):
+        v = "ICLR"
+    if not v:
+        return None
+    return v, "journal" if v in JOURNALS else "workshop" if re.search(r"workshop(?! on applications of computer vision)", name, re.I) else "main"
+
+
+assert label("ICLR (Workshop Poster)", "journals/corr/BuchacaRMD13") == ("ICLR", "workshop")
+assert label("CoRR", "journals/corr/abs-2007-12402") is None
+assert label("WACV Workshops", "conf/wacv/X21") == ("WACV", "workshop") and label("WACV", "conf/wacv/X21") == ("WACV", "main")
+assert label("IEEE Trans. Pattern Anal. Mach. Intell.", "journals/pami/X07") == ("TPAMI", "journal")
 
 
 # Semantic Scholar venue strings, matched in full: its loose names put "International Conference on Computer Vision,
