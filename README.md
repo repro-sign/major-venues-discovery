@@ -104,8 +104,8 @@ for s in acl_anthology cvf ecva bmvc neurips pmlr iclr_tmlr_colm aaai_ijcai slrt
   python3 discovery/$s.py
 done
 python3 discovery/merge.py
-python3 discovery/overview.py              # after link.py
 S2_API_KEY=... python3 discovery/link.py   # or --ids-only without a key
+python3 discovery/overview.py
 ```
 
 New decisions go in a new `data/screening/*.tsv` file (`id`, `title`, `decision`, `reason`); later files win.
