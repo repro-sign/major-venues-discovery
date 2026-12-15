@@ -116,6 +116,8 @@ S2_API_KEY=... python3 discovery/link.py   # or --ids-only without a key
 python3 discovery/overview.py
 ```
 
+`python3 tests/test_merge.py` checks which records the merge joins into one paper; run it after changing `merge.py`.
+
 New decisions go in a new `data/screening/*.tsv` file (`id`, `title`, `decision`, `reason`); later files win.
 
 ## Known gaps
