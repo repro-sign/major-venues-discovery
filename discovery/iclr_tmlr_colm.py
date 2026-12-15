@@ -3,7 +3,7 @@ ICLR: proceedings.iclr.cc (2024+), the iclr.cc virtual-site JSON of accepted ora
 the iclr.cc schedule (2018-2019) and the iclr.cc archive pages (2013-2016). TMLR: jmlr.org/tmlr/papers.
 COLM: colmweb.org accepted-papers pages and the colm.cc virtual-site JSON. Title AND abstract match where the
 listing has abstracts, otherwise title match; candidates' own pages are fetched for abstracts when they exist."""
-import ast, json, re
+import ast, json, re, urllib.error
 from urllib.parse import urljoin
 from common import clean, get, matches, record, save, title_key
 
@@ -26,7 +26,9 @@ def virtual_json(site, venue, year):
     """{title key: entry} of accepted orals/posters in the official virtual-site JSON, or {} when there is none."""
     try:
         res = json.loads(get(f"https://{site}/static/virtual/data/{venue.lower()}-{year}-orals-posters.json"))["results"]
-    except Exception as e:  # 404 for years without a virtual site
+    except urllib.error.HTTPError as e:  # 404 for years without a virtual site; any other failure stops the run
+        if e.code != 404:
+            raise
         print(f"{venue} {year}: no virtual-site JSON ({e})")
         return {}
     out = {}
@@ -166,7 +168,9 @@ for y in range(2024, 2030):
     try:
         html_list = {title_key(clean(t)): (u, clean(t), clean(a)) for u, t, a in re.findall(
             r'<a href="(https://openreview\.net/forum\?id=[^"]+)">(.*?)</a>\s*<br/>\s*<em>(.*?)</em>', get(page), re.S)} if y < 2026 else {}
-    except Exception:
+    except urllib.error.HTTPError as e:  # 404: no accepted-papers page that year
+        if e.code != 404:
+            raise
         html_list = {}
     if not vj and not html_list:
         break

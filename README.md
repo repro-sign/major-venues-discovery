@@ -3,7 +3,7 @@
 A list of sign language processing papers published at a fixed set of NLP, computer vision and machine learning
 venues, with metadata, Semantic Scholar links and PDF links.
 
-**Main result: [`data/papers.json`](data/papers.json)**: 1,464 papers, one JSON object each.
+**Main result: [`data/papers.json`](data/papers.json)**: 1,463 papers, one JSON object each.
 Browsable overview with venue, track, year and text filters: [`overview.html`](overview.html)
 ([open in a browser](https://html-preview.github.io/?url=https://github.com/repro-sign/major-venues-discovery/blob/main/overview.html), or download it).
 
@@ -12,38 +12,45 @@ listed only if it appeared at one of the venues below.
 
 ## Venues in scope
 
-Every paper carries a `venue` label (one of the 22 below), a `track` and a `year`, so the list can be filtered.
+Every paper carries a `venue`, a `track` and a `year`, so the list can be filtered.
+
+**ACL Anthology.** Everything in the [ACL Anthology](https://aclanthology.org) is in scope: 619 papers from
+74 venues. Each paper is labelled with its own conference, journal or workshop, taken from the Anthology's venue
+metadata (for example ACL, EMNLP with `track: "findings"`, LREC, LREC-COLING, WSLP, AT4SSL, CL with `track: "journal"`).
+`in_acl_anthology: true` and `ids.acl` keep the fact that a paper is in the Anthology. Largest venues: Sign-Lang@LREC 165, LREC 89, ACL 49, WSLP 35, EMNLP 31, JEP/TALN/RECITAL 19, SLTAT 19, MTSummit 18, LREC-COLING 18, SLPAT 12, EAMT 11, NAACL 11, WMT 11, AT4SSL 10, TAL 10, PACLIC 7.
+Old workshops that have no venue of their own in the Anthology are labelled with their title.
+
+**Other venues** (844 papers outside the Anthology; Sign-Lang@LREC and SLTAT counts include their Anthology editions):
 
 | `venue` | What it covers | Papers | Years |
 |---|---|---:|---|
-| ACL Anthology | everything in the [ACL Anthology](https://aclanthology.org): ACL, EMNLP, NAACL, EACL, COLING, LREC, TACL, workshops, … (incl. sign-lang@LREC 2020+, AT4SSL, WSLP, SLTAT 2022) | 619 | 1975–2026 |
-| Sign-Lang@LREC | LREC workshops on the Representation and Processing of Sign Languages, 2004–2018 (from [sign-lang.uni-hamburg.de](https://www.sign-lang.uni-hamburg.de/lrec/)); later editions are in the ACL Anthology | 257 | 2004–2018 |
-| SLTAT | Sign Language Translation and Avatar Technology workshops, wherever they were held | 106 | 2011–2025 |
+| Sign-Lang@LREC | LREC workshops on the Representation and Processing of Sign Languages: 2004–2018 from [sign-lang.uni-hamburg.de](https://www.sign-lang.uni-hamburg.de/lrec/), 2020 on from the ACL Anthology | 422 | 2004–2026 |
+| SLTAT | Sign Language Translation and Avatar Technology workshops, wherever they were held (2022 from the ACL Anthology) | 125 | 2011–2025 |
 | CVPR | incl. workshops | 105 | 1996–2026 |
 | FG | IEEE Automatic Face and Gesture Recognition | 77 | 1996–2026 |
 | ICCV | incl. workshops | 61 | 1995–2025 |
 | ECCV | incl. workshops | 44 | 2004–2026 |
 | ACM MM | ACM Multimedia | 31 | 2002–2026 |
-| BMVC | | 28 | 1995–2026 |
+| BMVC |  | 28 | 1995–2026 |
 | SLRTP | Sign Language Recognition, Translation & Production workshops (ECCV 2020, ECCV 2022, CVPR 2025) | 24 | 2020–2025 |
-| AAAI | | 22 | 2018–2026 |
-| TPAMI | journal | 16 | 1998–2026 |
+| AAAI |  | 22 | 2018–2026 |
+| TPAMI | journal | 15 | 1998–2026 |
 | WACV | incl. workshops | 15 | 2005–2026 |
 | NeurIPS | incl. Datasets & Benchmarks | 14 | 2020–2025 |
-| ACCV | | 12 | 1998–2026 |
-| IJCAI | | 12 | 2007–2026 |
+| ACCV |  | 12 | 1998–2026 |
+| IJCAI |  | 12 | 2007–2026 |
 | IJCV | journal | 9 | 2011–2026 |
-| ICLR | | 6 | 2023–2026 |
+| ICLR |  | 6 | 2023–2026 |
 | JMLR | journal | 3 | 2012–2013 |
-| COLM | | 1 | 2026 |
+| COLM |  | 1 | 2026 |
 | TMLR | journal | 1 | 2026 |
 | ICML | incl. workshops in PMLR | 1 | 2024 |
-| AISTATS | | 0 | |
+| AISTATS |  | 0 |  |
 
-A workshop held at a conference is labelled with that conference (`venue: "CVPR"`, `track: "workshop"`), except
-for the three sign language workshop series SLRTP, SLTAT and Sign-Lang@LREC, which have their own label. The
-`series` field names a sign language workshop series across hosts (SLTAT, Sign-Lang@LREC, SLRTP, AT4SSL, WSLP,
-MSLR), so that, for example, SLTAT 2022 in the ACL Anthology can be found with the other SLTAT editions.
+Outside the Anthology, a workshop held at a conference is labelled with that conference (`venue: "CVPR"`,
+`track: "workshop"`), except for the three sign language workshop series SLRTP, SLTAT and Sign-Lang@LREC, which have
+their own label wherever they were held, in or outside the Anthology. The `series` field names a sign language workshop
+series across hosts (SLTAT, Sign-Lang@LREC, SLRTP, AT4SSL, WSLP, MSLR).
 
 ## Fields
 
@@ -52,7 +59,8 @@ MSLR), so that, for example, SLTAT 2022 in the ACL Anthology can be found with t
 | `id` | stable id: `acl:…`, `doi:…`, `dblp:…`, `arxiv:…`, `s2:…`, or `title:<venue>:<year>:<title>` |
 | `title`, `authors`, `abstract` | `abstract` is empty for 360 papers, mostly older workshop papers |
 | `year` | year of publication (integer) |
-| `venue`, `track`, `venue_name` | label from the table above; `main`, `workshop`, `workshop-nonarchival`, `findings`, `journal`, `datasets`, `student`, `demo`; and the full proceedings or volume name |
+| `venue`, `track`, `venue_name` | conference, journal or workshop (see above); `main`, `workshop`, `workshop-nonarchival`, `findings`, `journal`, `datasets`, `student`, `demo`, `industry`; and the full proceedings or volume name |
+| `in_acl_anthology` | true when the paper is in the ACL Anthology |
 | `series` | sign language workshop series, or empty |
 | `url`, `pdf_url` | the official page, and a PDF: official, else arXiv, else Semantic Scholar's open-access PDF (1,292 papers have one) |
 | `doi`, `arxiv_id`, `openreview_id`, `ids` | identifiers (`ids` holds ACL Anthology, DBLP and Semantic Scholar ids) |
@@ -63,7 +71,7 @@ MSLR), so that, for example, SLTAT 2022 in the ACL Anthology can be found with t
 | `screening` | `{decision, reason}` |
 
 Other files:
-- `data/candidates.json`: all 1,862 candidates, including the 398 excluded ones with the reason.
+- `data/candidates.json`: all 1,861 candidates, including the 398 excluded ones with the reason.
 - `data/coverage.json`: every volume or year that was scanned, how many papers it listed and how many matched, with
   notes on what could not be reached.
 - `data/out_of_scope_venues.json`: other venues with many sign language papers (from DBLP), not included.
@@ -114,8 +122,8 @@ New decisions go in a new `data/screening/*.tsv` file (`id`, `title`, `decision`
 
 - **No accessibility or HCI venues** (ASSETS, CHI, HCI International, ICCHP, …): see [Venues not included](#venues-not-included).
 
-- **Semantic Scholar links are missing for 421 papers.** This release ran `link.py --ids-only`; the title lookups
-  need an API key. Most of these are Sign-Lang@LREC (257), ACL Anthology (56) and SLTAT (56).
+- **Semantic Scholar links are missing for 420 papers.** This release ran `link.py --ids-only`; the title lookups
+  need an API key. Most of these are Sign-Lang@LREC (258), other ACL Anthology venues (55) and SLTAT (56).
 - **OpenReview-only papers** were not reached, because OpenReview now shows an anti-bot check: ICLR 2017, and ICLR
   and COLM workshops. DBLP covers the ICLR 2017 titles.
 - **ECCV 2026** is not on ECVA yet; its papers come from DBLP and Semantic Scholar.

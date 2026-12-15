@@ -63,7 +63,9 @@ def group(records):
         return i
     # Hard identifiers of each group: two groups that disagree on one are different papers, whatever their titles.
     # (Not the Semantic Scholar id: Semantic Scholar has duplicate entries for some papers.)
-    hard = [{k[0]: k[1] for k in keys(r) if k[0] in ("doi", "acl", "dblp", "arxiv")} for r in records]
+    # Nor a DOI from Semantic Scholar, which is sometimes wrong (TPAMI 2007: 10.1109/tpami.2007.15 for .250597).
+    hard = [{k[0]: k[1] for k in keys(r) if k[0] in ("acl", "dblp", "arxiv") or k[0] == "doi" and r["source"] != "semantic_scholar"}
+            for r in records]
     first = {}
     for i, r in enumerate(records):
         for k in keys(r):
@@ -92,7 +94,9 @@ def combine(rs):
     p["matched"] = matches(p["title"], p["abstract"])
     p["series"] = next((n for n, rx in SERIES.items() if re.search(rx, p["venue"] + " " + p["venue_name"], re.I)), "")
     # SLRTP is a workshop at ECCV/CVPR/ICCV, so it counts whichever harvester found it.
-    p["in_scope"] = p["venue"] in IN_SCOPE or any("SLRTP" in r["venue_name"] or r["source"] == "slrtp" for r in rs)
+    p["in_acl_anthology"] = "acl" in ids
+    # Everything in the ACL Anthology is in scope; SLRTP is a workshop at ECCV/CVPR/ICCV, whichever harvester found it.
+    p["in_scope"] = p["in_acl_anthology"] or p["venue"] in IN_SCOPE or any("SLRTP" in r["venue_name"] or r["source"] == "slrtp" for r in rs)
     p["id"] = ("acl:" + ids["acl"] if "acl" in ids else "doi:" + p["doi"] if p["doi"] else "dblp:" + ids["dblp"] if "dblp" in ids
                else "arxiv:" + p["arxiv_id"] if p["arxiv_id"] else "s2:" + ids["s2"] if "s2" in ids
                else f"title:{p['venue']}:{p['year']}:{title_key(p['title'])[:80]}")

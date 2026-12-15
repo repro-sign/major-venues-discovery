@@ -56,7 +56,8 @@ def main():
             x = hit.get("externalIds") or {}
             p["semantic_scholar"] = dict(id=hit["paperId"], url=hit["url"], open_access_pdf=(hit.get("openAccessPdf") or {}).get("url") or "")
             p["arxiv_id"] = p["arxiv_id"] or x.get("ArXiv", "")
-            p["doi"] = p["doi"] or (x.get("DOI") or "").lower()
+            doi = (x.get("DOI") or "").lower()
+            p["doi"] = p["doi"] or ("" if doi.startswith("10.48550/") else doi)  # an arXiv DOI names the preprint
         if not p["pdf_url"]:
             p["pdf_url"] = f"https://arxiv.org/pdf/{p['arxiv_id']}" if p["arxiv_id"] else (p["semantic_scholar"] or {}).get("open_access_pdf", "")
         if n % 200 == 0:

@@ -28,7 +28,8 @@ JOURNALS = {"TPAMI", "IJCV", "TMLR", "JMLR"}
 # "Sign-Lang@LREC" is the 2004-2018 LREC sign language workshop series (later editions are in the ACL Anthology).
 # "SLTAT" is the Sign Language Translation and Avatar Technology workshop wherever it was held (ICASSP, ACM IVA, HCI
 # International); its 2022 edition is in the ACL Anthology. Anything else a harvester finds stays in data/candidates.json only.
-IN_SCOPE = {"ACL Anthology", "SLRTP", "Sign-Lang@LREC", "SLTAT", *VENUES}
+# Every venue in the ACL Anthology is in scope as well (merge.py: in_acl_anthology).
+IN_SCOPE = {"SLRTP", "Sign-Lang@LREC", "SLTAT", *VENUES}
 
 
 def label(name, dblp_key="", journal=""):
