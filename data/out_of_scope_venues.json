@@ -1,0 +1,362 @@
+[
+ {
+  "dblp": "conf/hci",
+  "papers": 163,
+  "name": "HCI (8)",
+  "years": "1993-2026"
+ },
+ {
+  "dblp": "conf/assets",
+  "papers": 156,
+  "name": "ASSETS",
+  "years": "1994-2025"
+ },
+ {
+  "dblp": "journals/access",
+  "papers": 138,
+  "name": "IEEE Access",
+  "years": "2018-2026"
+ },
+ {
+  "dblp": "conf/chi",
+  "papers": 124,
+  "name": "CHI",
+  "years": "1987-2026"
+ },
+ {
+  "dblp": "journals/mta",
+  "papers": 96,
+  "name": "Multim. Tools Appl.",
+  "years": "2011-2026"
+ },
+ {
+  "dblp": "conf/icchp",
+  "papers": 93,
+  "name": "ICCHP (2)",
+  "years": "1994-2026"
+ },
+ {
+  "dblp": "journals/sensors",
+  "papers": 78,
+  "name": "Sensors",
+  "years": "2012-2024"
+ },
+ {
+  "dblp": "conf/sign-lang",
+  "papers": 76,
+  "name": "sign-lang@LREC",
+  "years": "2024-2026"
+ },
+ {
+  "dblp": "conf/lrec",
+  "papers": 74,
+  "name": "LREC",
+  "years": "2002-2026"
+ },
+ {
+  "dblp": "conf/icassp",
+  "papers": 71,
+  "name": "ICASSP",
+  "years": "1976-2025"
+ },
+ {
+  "dblp": "journals/uais",
+  "papers": 67,
+  "name": "Univers. Access Inf. Soc.",
+  "years": "2008-2027"
+ },
+ {
+  "dblp": "conf/gw",
+  "papers": 50,
+  "name": "Gesture Workshop",
+  "years": "1996-2011"
+ },
+ {
+  "dblp": "conf/interspeech",
+  "papers": 50,
+  "name": "INTERSPEECH",
+  "years": "1987-2026"
+ },
+ {
+  "dblp": "conf/acl",
+  "papers": 46,
+  "name": "ACL (1)",
+  "years": "2001-2026"
+ },
+ {
+  "dblp": "conf/cogsci",
+  "papers": 45,
+  "name": "CogSci",
+  "years": "2011-2025"
+ },
+ {
+  "dblp": "journals/nca",
+  "papers": 41,
+  "name": "Neural Comput. Appl.",
+  "years": "2013-2026"
+ },
+ {
+  "dblp": "conf/icccnt",
+  "papers": 38,
+  "name": "ICCCNT",
+  "years": "2018-2024"
+ },
+ {
+  "dblp": "conf/iva",
+  "papers": 38,
+  "name": "IVA (Adjunct)",
+  "years": "2009-2025"
+ },
+ {
+  "dblp": "journals/eswa",
+  "papers": 38,
+  "name": "Expert Syst. Appl.",
+  "years": "2007-2027"
+ },
+ {
+  "dblp": "conf/icpr",
+  "papers": 35,
+  "name": "ICPR",
+  "years": "1994-2026"
+ },
+ {
+  "dblp": "conf/siu",
+  "papers": 31,
+  "name": "SIU",
+  "years": "2013-2024"
+ },
+ {
+  "dblp": "conf/icta",
+  "papers": 29,
+  "name": "ICTA",
+  "years": "2009-2025"
+ },
+ {
+  "dblp": "conf/smc",
+  "papers": 29,
+  "name": "SMC",
+  "years": "1989-2025"
+ },
+ {
+  "dblp": "conf/emnlp",
+  "papers": 29,
+  "name": "EMNLP (Findings)",
+  "years": "2022-2026"
+ },
+ {
+  "dblp": "journals/ijon",
+  "papers": 29,
+  "name": "Neurocomputing",
+  "years": "2007-2027"
+ },
+ {
+  "dblp": "conf/icip",
+  "papers": 28,
+  "name": "ICIP",
+  "years": "1995-2025"
+ },
+ {
+  "dblp": "journals/neuroimage",
+  "papers": 27,
+  "name": "NeuroImage",
+  "years": "2002-2024"
+ },
+ {
+  "dblp": "conf/ijcnn",
+  "papers": 26,
+  "name": "IJCNN",
+  "years": "2006-2026"
+ },
+ {
+  "dblp": "journals/tits",
+  "papers": 26,
+  "name": "IEEE Trans. Intell. Transp. Syst.",
+  "years": "2009-2026"
+ },
+ {
+  "dblp": "journals/taccess",
+  "papers": 25,
+  "name": "ACM Trans. Access. Comput.",
+  "years": "2008-2026"
+ },
+ {
+  "dblp": "journals/sncs",
+  "papers": 24,
+  "name": "SN Comput. Sci.",
+  "years": "2021-2026"
+ },
+ {
+  "dblp": "conf/icmi",
+  "papers": 23,
+  "name": "ICMI",
+  "years": "2000-2025"
+ },
+ {
+  "dblp": "conf/ihc",
+  "papers": 23,
+  "name": "IHC",
+  "years": "2006-2024"
+ },
+ {
+  "dblp": "journals/pr",
+  "papers": 23,
+  "name": "Pattern Recognit.",
+  "years": "1971-2027"
+ },
+ {
+  "dblp": "journals/tmm",
+  "papers": 23,
+  "name": "IEEE Trans. Multim.",
+  "years": "2014-2026"
+ },
+ {
+  "dblp": "conf/w4a",
+  "papers": 21,
+  "name": "W4A",
+  "years": "2009-2026"
+ },
+ {
+  "dblp": "conf/coling",
+  "papers": 21,
+  "name": "LREC/COLING",
+  "years": "2020-2025"
+ },
+ {
+  "dblp": "journals/rcs",
+  "papers": 19,
+  "name": "Res. Comput. Sci.",
+  "years": "2012-2026"
+ },
+ {
+  "dblp": "journals/talip",
+  "papers": 19,
+  "name": "ACM Trans. Asian Low Resour. Lang. Inf. Process.",
+  "years": "2007-2026"
+ },
+ {
+  "dblp": "conf/petra",
+  "papers": 18,
+  "name": "PETRA",
+  "years": "2008-2023"
+ },
+ {
+  "dblp": "conf/ro-man",
+  "papers": 18,
+  "name": "RO-MAN",
+  "years": "2009-2026"
+ },
+ {
+  "dblp": "conf/iccvw",
+  "papers": 18,
+  "name": "ICCV Workshops",
+  "years": "2009-2023"
+ },
+ {
+  "dblp": "journals/prl",
+  "papers": 18,
+  "name": "Pattern Recognit. Lett.",
+  "years": "2009-2026"
+ },
+ {
+  "dblp": "conf/icalt",
+  "papers": 17,
+  "name": "ICALT",
+  "years": "2003-2025"
+ },
+ {
+  "dblp": "conf/taln",
+  "papers": 17,
+  "name": "JEP-TALN-RECITAL",
+  "years": "2002-2024"
+ },
+ {
+  "dblp": "journals/cviu",
+  "papers": 17,
+  "name": "Comput. Vis. Image Underst.",
+  "years": "2000-2026"
+ },
+ {
+  "dblp": "journals/sivp",
+  "papers": 17,
+  "name": "Signal Image Video Process.",
+  "years": "2022-2026"
+ },
+ {
+  "dblp": "conf/webmedia",
+  "papers": 16,
+  "name": "WebMedia",
+  "years": "2011-2026"
+ },
+ {
+  "dblp": "conf/ivs",
+  "papers": 16,
+  "name": "Intelligent Vehicles Symposium",
+  "years": "2010-2026"
+ },
+ {
+  "dblp": "journals/llc",
+  "papers": 16,
+  "name": "Lang. Linguistics Compass",
+  "years": "2009-2026"
+ },
+ {
+  "dblp": "conf/mtsummit",
+  "papers": 15,
+  "name": "AT4SSL@MTSummit",
+  "years": "2005-2023"
+ },
+ {
+  "dblp": "conf/icmcs",
+  "papers": 15,
+  "name": "ICME",
+  "years": "1995-2026"
+ },
+ {
+  "dblp": "conf/vr",
+  "papers": 14,
+  "name": "VR Workshops",
+  "years": "1993-2026"
+ },
+ {
+  "dblp": "conf/apsipa",
+  "papers": 14,
+  "name": "APSIPA",
+  "years": "2016-2025"
+ },
+ {
+  "dblp": "conf/acmidc",
+  "papers": 14,
+  "name": "IDC",
+  "years": "2005-2025"
+ },
+ {
+  "dblp": "journals/cee",
+  "papers": 14,
+  "name": "Comput. Electr. Eng.",
+  "years": "2012-2026"
+ },
+ {
+  "dblp": "journals/peerj-cs",
+  "papers": 14,
+  "name": "PeerJ Comput. Sci.",
+  "years": "2021-2026"
+ },
+ {
+  "dblp": "journals/sigaccess",
+  "papers": 14,
+  "name": "ACM SIGACCESS Access. Comput.",
+  "years": "2005-2020"
+ },
+ {
+  "dblp": "conf/avsp",
+  "papers": 13,
+  "name": "AVSP",
+  "years": "1997-2019"
+ },
+ {
+  "dblp": "conf/siggraph",
+  "papers": 13,
+  "name": "SIGGRAPH Educators Program",
+  "years": "1983-2022"
+ }
+]

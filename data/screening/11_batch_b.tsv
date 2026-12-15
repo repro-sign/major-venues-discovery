@@ -1,0 +1,192 @@
+id	title	decision	reason
+doi:10.1109/cvpr.2005.442	Digital Sign System for Indoor Wayfinding for the Visually Impaired	exclude	digital signage for wayfinding, visually impaired
+doi:10.1109/cvpr.2005.526	Sign Classification using Local and Meta-Features	exclude	scene/environment sign recognition for visually impaired (checked abstract)
+doi:10.1109/cvpr.2005.547	Unsupervised Modeling of Signs Embedded in Continuous Sentences	include	continuous sign language: unsupervised sign modeling in sentences
+doi:10.1109/cvpr.2006.51	Aligning ASL for Statistical Translation Using a Discriminative Word Model	include	ASL to English statistical translation alignment
+doi:10.1109/cvpr.2008.4587826	Vital sign estimation from passive thermal video	exclude	vital sign estimation
+doi:10.1109/cvprw.2010.5543789	Automatic seamless video mosaic from webcams using LSF techniques	exclude	LSF = other technique, video mosaic
+doi:10.1109/cvprw.2010.5544602	Extraction of the superficial facial vasculature, vital signs waveforms and rates using thermal imaging	exclude	vital signs from thermal imaging
+doi:10.1109/cvprw.2010.5543761	FPGA-based robust ellipse estimation for circular road sign detection	exclude	road sign detection
+doi:10.1109/cvprw.2010.5543888	Generative modeling of spatio-temporal traffic sign trajectories	exclude	traffic sign trajectories
+doi:10.1109/cvpr.2010.5540011	Sign ambiguity resolution for phase demodulation in interferometry with application to prelens tear film analysis	exclude	sign ambiguity in phase demodulation
+doi:10.1109/cvpr.2011.5995718	Exploiting phonological constraints for handshape inference in ASL video	include	ASL handshape inference with phonological constraints
+doi:10.1109/cvprw.2013.49	Automatic Signer Diarization - The Mover Is the Signer Approach	include	signer diarization in sign language video
+doi:10.1109/cvpr.2014.248	Sign Spotting Using Hierarchical Sequential Patterns with Temporal Intervals	include	sign spotting in sign language video
+doi:10.1109/cvpr.2016.232	Traffic-Sign Detection and Classification in the Wild	exclude	traffic sign detection
+doi:10.1109/cvpr.2017.364	Re-Sign: Re-Aligned End-to-End Sequence Modelling with Deep Recurrent CNN-HMMs	include	continuous sign language recognition (Re-Sign, CNN-HMM)
+doi:10.1109/cvprw.2018.00174	SparsePPG: Towards Driver Monitoring Using Camera-Based Vital Signs Estimation in Near-Infrared	exclude	vital signs estimation
+doi:10.1109/cvprw50498.2020.00518	Glaucoma Precognition: Recognizing Preclinical Visual Functional Signs of Glaucoma	exclude	signs of glaucoma
+doi:10.1109/cvprw50498.2020.00157	In Search of Life: Learning from Synthetic Data to Detect Vital Signs in Videos	exclude	vital signs detection
+doi:10.1109/cvpr42600.2020.00264	SAL: Sign Agnostic Learning of Shapes From Raw Data	exclude	sign-agnostic shape learning
+doi:10.1109/cvprw50498.2020.00331	The Role of 'Sign' and 'Direction' of Gradient on the Performance of CNN	exclude	gradient sign in CNN training
+doi:10.1109/cvpr46437.2021.01012	Sign-Agnostic Implicit Learning of Surface Self-Similarities for Shape Modeling and Reconstruction From Raw Point Clouds	exclude	sign-agnostic implicit surface learning
+doi:10.1109/cvprw53098.2021.00238	SPACESeg: Automated Detection of Bed Junction Morphologies Indicating Signs of Life in Ediacaran Period	exclude	signs of life, fossil morphology
+doi:10.1109/cvprw53098.2021.00132	Talking With Signs: A Simple Method To Detect Nouns and Numbers in a Non-Annotated Signs Language Corpus	include	noun/number detection in a sign language corpus
+doi:10.1109/cvprw59228.2023.00632	Deep Learning-Enabled Sleep Staging From Vital Signs and Activity Measured Using a Near-Infrared Video Camera	exclude	vital signs for sleep staging
+doi:10.1109/cvprw59228.2023.00337	Online LiDAR-to-Vehicle Alignment Using Lane Markings and Traffic Signs	exclude	traffic signs for LiDAR alignment
+doi:10.1109/cvprw59228.2023.00648	Optimizing Camera Exposure Control Settings for Remote Vital Sign Measurements in Low-Light Environments	exclude	remote vital sign measurement
+doi:10.1109/cvpr52729.2023.01230	Reconstructing Signing Avatars from Video Using Linguistic Priors	include	3D signing avatar reconstruction from sign language video
+doi:10.1109/cvpr52733.2024.01279	SignGraph: A Sign Sequence is Worth Graphs of Nodes	include	SignGraph: continuous sign language recognition
+dblp:conf/cvpr/MohajerAnsariSF25	Attention-Aware Temporal Adversarial Shadows on Traffic Sign Sequences	exclude	adversarial attacks on traffic signs
+doi:10.1109/cvpr52734.2025.00640	Driving by the Rules: A Benchmark for Integrating Traffic Sign Regulations into Vectorized HD Map	exclude	traffic sign regulations in HD maps
+dblp:conf/cvpr/BenjaminAYN25	FedSECA: Sign Election and Coordinate-wise Aggregation of Gradients for Byzantine Tolerant Federated Learning	exclude	gradient sign election, federated learning
+doi:10.1109/cvpr52734.2025.01690	Pioneering 4-Bit FP Quantization for Diffusion Models: Mixup-Sign Quantization and Timestep-Aware Fine-Tuning	exclude	mixup-sign quantization
+dblp:conf/cvpr/KhanCEP25	Traffic Sign Recognition Under Visual Perturbations: Shadows, Light Patches, and Simulated Obstructions	exclude	traffic sign recognition
+dblp:conf/cvpr/LiLHW26	DGS: Dual Gradient and Semantic-Shift Guided Low-Rank Adaptation for Class Incremental Learning	exclude	DGS = other acronym, class-incremental learning
+dblp:conf/cvpr/TaoDHT26	The Power of Decaying Steps: Enhancing Attack Stability and Transferability for Sign-based Optimizers	exclude	sign-based optimizers
+doi:10.1007/3-540-57956-7_55	A robust method for road sign detection and recognition	exclude	road sign detection
+doi:10.1007/978-3-642-35749-7_27	A System for Large Vocabulary Sign Search	include	checked record: no abstract available; authors Wang, Stefan, Moradi, Athitsos, Neidle, Kamangar (ASL Lexicon Video Dataset group), ECCV 2010 workshop volume; ASL sign lookup
+doi:10.1007/978-3-642-35749-7_25	Invited Talk: Coupling Deformable Models and Learning Methods for Nonverbal Behavior Analysis: Applications to Deception, Multi-cultural Studies and ASL	include	invited talk at sign language workshop; ASL tracking and grammatical expressions one of main applications (checked abstract)
+doi:10.1007/978-3-319-10590-1_19	Read My Lips: Continuous Signer Independent Weakly Supervised Viseme Recognition	exclude	lip reading / viseme recognition
+doi:10.1007/978-3-319-46604-0_30	End-to-End Interpretation of the French Street Name Signs Dataset	exclude	street name signs
+doi:10.1007/978-3-030-01267-0_39	Using LIP to Gloss Over Faces in Single-Stage Face Detection Networks	exclude	face detection attack, gloss = other meaning
+doi:10.1007/978-3-030-58555-6_17	Boosting Decision-based Black-box Adversarial Attacks with Random Sign Flip	exclude	random sign flip adversarial attack
+doi:10.1007/978-3-030-58592-1_5	The Mapillary Traffic Sign Dataset for Detection and Classification on a Global Scale	exclude	traffic sign dataset
+doi:10.1007/978-3-031-72751-1_19	Enhancing Optimization Robustness in 1-bit Neural Networks through Stochastic Sign Descent	exclude	stochastic sign descent, BNNs
+doi:10.1007/978-3-032-37174-4_15	PHOSA: Photorealistic 3D Sign Avatar Modeling and Benchmark	include	photorealistic 3D sign language avatars and benchmark
+doi:10.1007/978-3-032-37624-4_3	SiGMA: Sign-Guided Merging and Adaptation for Multimodal Continual Instruction Tuning	exclude	sign-guided model merging
+doi:10.1109/afgr.1996.557274	Hand sign recognition from intensity image sequences with complex backgrounds	include	recognition of 28 ASL/Signed English hand signs (checked abstract)
+doi:10.1109/afgr.2004.1301588	3-D Hand Trajectory Recognition for Signing Exact English	include	Signing Exact English recognition from hand trajectories
+doi:10.1109/afgr.2004.1301592	Deciphering Gestures with Layered Meanings and Signer Adaptation	include	sign language recognition with layered meanings and signer adaptation
+doi:10.1109/fgr.2006.101	Sign Recognition using Depth Image Streams	include	Japanese Sign Language recognition from depth streams (checked abstract)
+doi:10.1109/afgr.2008.4813347	Acceptability ratings by humans and automatic gesture recognition for variations in sign productions	include	sign language production variations, acceptability vs recognition
+doi:10.1109/afgr.2008.4813450	Learning to recognize a sign from a single example	include	one-shot sign language sign classifier (checked abstract)
+doi:10.1109/fg.2013.6553781	Recognizing eyebrow and periodic head gestures using CRFs for non-manual grammatical marker detection in ASL	include	ASL non-manual grammatical marker detection
+doi:10.1109/fg.2017.41	Multi-Task Convolutional Neural Network for Patient Detection and Skin Segmentation in Continuous Non-Contact Vital Sign Monitoring	exclude	vital sign monitoring
+doi:10.1109/fg.2017.43	Non-Contact Vital Sign Monitoring in the Clinic	exclude	vital sign monitoring
+doi:10.1109/fg52635.2021.9667037	Looking for the Signs: Identifying Isolated Sign Instances in Continuous Video Footage	include	isolated sign spotting in continuous sign language video
+doi:10.1109/fg57933.2023.10042719	Automatic Assessment of Infant Face and Upper-Body Symmetry as Early Signs of Torticollis	exclude	early signs of torticollis
+doi:10.1109/fg57933.2023.10042759	Signing Avatars - Multimodal Challenges for Text-to-sign Generation	include	signing avatars, text-to-sign generation
+doi:10.1109/fg57933.2023.10042711	SignNet: Single Channel Sign Generation using Metric Embedded Learning	include	sign language production (SignNet)
+doi:10.1109/fg61629.2025.11099255	Hands-On: Segmenting Individual Signs from Continuous Sequences	include	sign segmentation in continuous sign language
+doi:10.1109/iccv.1995.466879	Learning-Based Hand Sign Recognition Using SHOSLIF-M	include	recognition of 28 ASL hand signs, SHOSLIF-M (checked abstract)
+doi:10.1109/iccv.1998.710744	ASL Recognition Based on a Coupling Between HMMs and 3D Motion Analysis	include	ASL recognition with HMMs and 3D motion
+doi:10.1109/iccv.1998.710783	Signfinder: Using Color to Detect, Localize and Identify Informational Signs	exclude	informational signs detection
+doi:10.1109/iccv.2001.937708	Control of Home Appliances Using Face and Hand Sign Recognition	exclude	hand gestures for home appliance control, not sign language (checked abstract)
+doi:10.1109/iccv48922.2021.00644	SA-ConvONet: Sign-Agnostic Optimization of Convolutional Occupancy Networks	exclude	sign-agnostic occupancy networks
+doi:10.1109/iccv48922.2021.00942	SIGN: Spatial-information Incorporated Generative Network for Generalized Zero-shot Semantic Segmentation	exclude	SIGN = generative segmentation network
+doi:10.1109/iccvw69036.2025.00058	Mapillary Vistas Validation for Fine-Grained Traffic Signs: A Benchmark Revealing Vision-Language Model Limitations	exclude	traffic signs benchmark
+doi:10.1109/iccvw69036.2025.00630	Seeing the Signs: A Survey of Edge-Deployable OCR Models for Billboard Visibility Analysis	exclude	billboard OCR
+doi:10.1109/iccv51701.2025.02117	SignRep: Enhancing Self-Supervised Sign Representations	include	self-supervised sign language representations
+doi:10.1109/iccv51701.2025.02201	SSVQ: Unleashing the Potential of Vector Quantization with Sign-Splitting	exclude	sign-splitting vector quantization
+dblp:conf/iclr/BernsteinWAA18	Compression by the signs: distributed learning is a two-way street	exclude	signSGD gradient compression
+dblp:conf/iclr/LiuCCH19	signSGD via Zeroth-Order Oracle	exclude	signSGD
+dblp:conf/iclr/BernsteinZAA19	signSGD with Majority Vote is Communication Efficient and Fault Tolerant	exclude	signSGD
+dblp:conf/iclr/Al-DujailiO20	Sign Bits Are All You Need for Black-Box Attacks	exclude	sign-based black-box attack
+dblp:conf/iclr/ChengSCC0H20	Sign-OPT: A Query-Efficient Hard-label Adversarial Attack	exclude	Sign-OPT adversarial attack
+dblp:conf/iclr/AtzmonL21	SALD: Sign Agnostic Learning with Derivatives	exclude	sign-agnostic shape learning
+dblp:conf/iclr/KosterGR22	Signing the Supermask: Keep, Hide, Invert	exclude	weight signs in supermasks
+dblp:conf/iclr/XueR23	Accuracy of white box and black box adversarial attacks on a sign activation 01 loss neural network ensemble	exclude	sign activation loss network
+dblp:conf/iclr/KunstnerCL023	Noise Is Not the Main Factor Behind the Gap Between Sgd and Adam on Transformers, But Sign Descent Might Be	exclude	sign descent optimization
+dblp:conf/iclr/LimRZSSMJ23	Sign and Basis Invariant Networks for Spectral Graph Representation Learning	exclude	sign-invariant spectral graph networks
+dblp:conf/iclr/GadhikarB24	Masks, Signs, And Learning Rate Rewinding	exclude	weight signs in pruning
+title:ICLR:2025:endowingvisualreprogrammingwithadversarialrobustness	Endowing Visual Reprogramming with Adversarial Robustness	exclude	visual reprogramming; traffic sign task
+dblp:conf/iclr/OhBL25	Find A Winning Sign: Sign Is All We Need to Win the Lottery	exclude	weight signs, lottery ticket
+dblp:conf/iclr/LiHHZSZC25	On the Optimization and Generalization of Two-layer Transformers with Sign Gradient Descent	exclude	sign gradient descent
+dblp:conf/iclr/MikulinskyAGJCA25	ProtoSnap: Prototype Alignment For Cuneiform Signs	exclude	cuneiform signs
+dblp:conf/iclr/SungJL26	A Scalable Inter-edge Correlation Modeling in CopulaGNN for Link Sign Prediction	exclude	link sign prediction
+dblp:conf/iclr/ZhouP26	Arbitrary-Order Block SignSGD for Memory-Efficient LLM Fine-Tuning	exclude	SignSGD
+dblp:conf/iclr/ZolkowskiNMZL26	Early Signs of Steganographic Capabilities in Frontier LLMs	exclude	signs of steganography in LLMs
+dblp:conf/iclr/RinaldiPSLCPC26	Gradient-Sign Masking for Task Vector Transport Across Pre-Trained Models	exclude	gradient-sign masking
+dblp:conf/iclr/YangDCZC26	LSA: Layer-wise Sparsity Allocation for Large Language Model Pruning Based on Minimal Linear Reconstruction Error	exclude	LSA = layer-wise sparsity allocation
+dblp:conf/iclr/KimSY26	Scaling Laws of SignSGD in Linear Regression: When Does It Outperform SGD?	exclude	signSGD
+dblp:conf/iclr/MedyakovSMZEPB26	Sign-SGD via Parameter-Free Optimization	exclude	Sign-SGD
+dblp:conf/iclr/AmselPMG26	The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm	exclude	matrix sign function
+dblp:conf/iclr/GuoD26	VSF: Simple, Efficient, and Effective Negative Guidance in Few-Step Image Generation Models By Value Sign Flip	exclude	value sign flip guidance
+dblp:conf/icml/BallesH18	Dissecting Adam: The Sign, Magnitude and Variance of Stochastic Gradients	exclude	gradient sign in Adam
+dblp:conf/icml/KangP18	Improving Sign Random Projections With Additional Information	exclude	sign random projections
+title:ICML:2018:signsgdcompressedoptimisationfornonconvexproblems	signSGD: Compressed Optimisation for Non-Convex Problems	exclude	signSGD
+dblp:conf/icml/KarimireddyRSJ19	Error Feedback Fixes SignSGD and other Gradient Compression Schemes	exclude	signSGD
+dblp:conf/icml/WeinsteinR20	Online Control of the False Coverage Rate and False Sign Rate	exclude	false sign rate statistics
+dblp:conf/icml/SafaryanR21	Stochastic Sign Descent Methods: New Algorithms and Better Theory	exclude	sign descent
+dblp:conf/icml/JangHY24	Rethinking DP-SGD in Discrete Domain: Exploring Logistic Distribution in the Realm of signSGD	exclude	signSGD privacy
+dblp:conf/icml/OhL24	Sign Gradient Descent-based Neuronal Dynamics: ANN-to-SNN Conversion Beyond ReLU Network	exclude	sign gradient descent SNN
+dblp:conf/icml/LiangKSXP024	Sign is Not a Remedy: Multiset-to-Multiset Message Passing for Learning on Heterophilic Graphs	exclude	signed message passing GNNs
+dblp:conf/icml/LeeZK24	Sign Rank Limitations for Inner Product Graph Decoders	exclude	sign rank of graph decoders
+dblp:conf/icml/ParkL24	SignSGD with Federated Defense: Harnessing Adversarial Attacks through Gradient Sign Decoding	exclude	SignSGD federated defense
+title:ICML:2024:thengt200datasetgeometricmultiviewisolatedsignrecognition	The NGT200 Dataset: Geometric Multi-View Isolated Sign Recognition	include	NGT200 multi-view isolated sign recognition dataset
+dblp:conf/icml/XiaoMAP25	Exact risk curves of signSGD in High-Dimensions: quantifying preconditioning and noise-compression effects	exclude	signSGD
+dblp:conf/icml/KimHC25	NegMerge: Sign-Consensual Weight Merging for Machine Unlearning	exclude	sign-consensual weight merging
+title:ICML:2026:adaptivebatchsizesusingnoneuclideangradientnoisescalesforstochasticsignandspectr	Adaptive Batch Sizes Using Non-Euclidean Gradient Noise Scales for Stochastic Sign and Spectral Descent	exclude	sign descent batch sizes
+title:ICML:2026:basbridgingadamandsignsgdformemoryefficientllmtraining	BAS: Bridging Adam and SignSGD for Memory-Efficient LLM Training	exclude	SignSGD optimizer
+title:ICML:2026:dgsnetdistillationguidedgradientsurgeryforclipfinetuninginaigeneratedimagedetect	DGS-Net: Distillation-Guided Gradient Surgery for CLIP Fine-Tuning in AI-Generated Image Detection	exclude	DGS = other acronym, image detection
+title:ICML:2026:metricphasefieldsdecouplingdistanceandsignforthinstructurereconstructionfromunor	Metric—Phase Fields: Decoupling Distance and Sign for Thin-Structure Reconstruction from Unoriented Point Clouds	exclude	signed distance fields
+title:ICML:2026:signlockinrandomlyinitializedweightsignspersistandbottlenecksubbitmodelcompressi	Sign Lock-In: Randomly Initialized Weight Signs Persist and Bottleneck Sub-Bit Model Compression	exclude	weight sign bits compression
+title:ICML:2026:softsignsmoothsigninyouroptimizerforbetterparameterheterogeneityhandling	Softsign: Smooth Sign in Your Optimizer For Better Parameter Heterogeneity Handling	exclude	smooth sign optimizer
+title:ICML:2026:thesignestimatorpreferencemodelingforllmalignmentunderheterogeneity	The Sign Estimator: Preference Modeling for LLM Alignment under Heterogeneity	exclude	sign estimator, LLM alignment
+dblp:conf/ijcai/RenooijPG01	Context-specific Sign-propagation in Qualitative Probabilistic Networks	exclude	sign propagation in probabilistic networks
+dblp:conf/ijcai/LinakerJ01	Mobile Robot Learning of Delayed Response Tasks through Event Extraction: A Solution to the Road Sign Problem and Beyond	exclude	road sign problem in robot learning
+dblp:conf/ijcai/BanerjeeP03	Extended Gloss Overlaps as a Measure of Semantic Relatedness	exclude	WordNet gloss overlaps
+doi:10.5591/978-1-57735-516-8/ijcai11-151	Refutation in Dummett Logic Using a Sign to Express the Truth at the Next Possible World	exclude	logic sign operator
+doi:10.1007/978-3-319-55970-4_6	From Knowledge to Sign Management: A Co-design Methodology for Biodiversity and Music Enhancement	exclude	sign management, biodiversity/music
+doi:10.24963/ijcai.2019/106	Connectionist Temporal Modeling of Video and Language: a Joint Model for Translation and Sign Labeling	include	sign language translation and gloss labeling (CTM)
+doi:10.24963/ijcai.2019/625	Exploiting the Sign of the Advantage Function to Learn Deterministic Policies in Continuous Domains	exclude	sign of advantage function RL
+doi:10.24963/ijcai.2020/636	The Behavioral Sign of Account Theft: Realizing Online Payment Fraud Alert	exclude	behavioral sign of account theft
+dblp:conf/ijcai/Lei0W24	Bridge to Non-Barrier Communication: Gloss-Prompted Fine-Grained Cued Speech Gesture Generation with Diffusion Model	exclude	Cued Speech gesture generation, not sign language
+dblp:conf/ijcai/LingamoorthyMKG24	Drug Overdose Vital-Signs Evaluator Using Machine Learning	exclude	vital signs
+doi:10.24963/ijcai.2025/354	STLSP: Integrating Structure and Text with Large Language Models for Link Sign Prediction of Networks	exclude	link sign prediction
+doi:10.1007/s11263-011-0480-9	Upper Body Detection and Tracking in Extended Signing Sequences	include	upper body tracking in signing (sign language) video
+doi:10.1007/s11263-016-0955-9	A Practical and Highly Optimized Convolutional Neural Network for Classifying Traffic Signs in Real-Time	exclude	traffic sign classification
+doi:10.1007/s11263-023-01912-9	SignParser: An End-to-End Framework for Traffic Sign Understanding	exclude	traffic sign understanding
+dblp:conf/nips/TamS08	Correlated Bigram LSA for Unsupervised Language Model Adaptation	exclude	LSA = latent semantic analysis
+dblp:conf/nips/0001SH13	Sign Cauchy Projections and Chi-Square Kernel	exclude	sign Cauchy projections
+dblp:conf/nips/ZhouLLY19	Deconstructing Lottery Tickets: Zeros, Signs, and the Supermask	exclude	weight signs, lottery tickets
+dblp:conf/nips/SohnHCM20	Election Coding for Distributed Learning: Protecting SignSGD against Byzantine Attacks	exclude	SignSGD
+dblp:conf/nips/ChenNHLKCA20	Just Pick a Sign: Optimizing Deep Multitask Models with Gradient Sign Dropout	exclude	gradient sign dropout
+dblp:conf/nips/LeeW21	Beyond the Signs: Nonparametric Tensor Completion via Sign Series	exclude	sign series tensor completion
+dblp:conf/nips/OuhammaMP21	Online Sign Identification: Minimization of the Number of Errors in Thresholding Bandits	exclude	sign identification in bandits
+dblp:conf/nips/LiLYLXN21	S$^3$: Sign-Sparse-Shift Reparametrization for Effective Training of Low-bit Shift Networks	exclude	sign-sparse-shift reparametrization
+doi:10.52202/068431-2331	HSDF: Hybrid Sign and Distance Field for Modeling Surfaces with Arbitrary Topologies	exclude	sign and distance field surfaces
+doi:10.52202/068431-0723	Robustness to Unbounded Smoothness of Generalized SignSGD	exclude	SignSGD
+doi:10.52202/068431-1294	SignRFF: Sign Random Fourier Features	exclude	sign random Fourier features
+doi:10.52202/075280-2799	Dis-inhibitory neuronal circuits can control the sign of synaptic plasticity	exclude	sign of synaptic plasticity
+doi:10.52202/075280-0723	Expressive Sign Equivariant Networks for Spectral Geometric Learning	exclude	sign equivariant networks
+doi:10.52202/075280-0500	Laplacian Canonization: A Minimalist Approach to Sign and Basis Invariant Spectral Embedding	exclude	sign invariant spectral embedding
+doi:10.52202/075280-0565	Smooth Flipping Probability for Differential Private Sign Random Projection Methods	exclude	sign random projection DP
+doi:10.52202/079017-0615	Beyond Slow Signs in High-fidelity Model Extraction	exclude	weight signs, model extraction
+doi:10.52202/079017-1068	Efficient Sign-Based Optimization: Accelerating Convergence via Variance Reduction	exclude	sign-based optimization
+doi:10.52202/079017-3591	Matching the Statistical Query Lower Bound for $k$-Sparse Parity Problems with Sign Stochastic Gradient Descent	exclude	sign SGD for parity
+doi:10.52202/085713-5522	Curl Descent : Non-Gradient Learning Dynamics with Sign-Diverse Plasticity	exclude	sign-diverse plasticity
+doi:10.52202/085713-1562	DGS-LRM: Real-Time Deformable 3D Gaussian Reconstruction From Monocular Videos	exclude	DGS = deformable Gaussian splats
+doi:10.52202/085713-3803	H3D-DGS: Exploring Heterogeneous 3D Motion Representation for Deformable 3D Gaussian Splatting	exclude	DGS = deformable Gaussian splatting
+doi:10.52202/085713-4653	MixSignGraph: A Sign Sequence is Worth Mixed Graphs of Nodes	include	MixSignGraph: sign language recognition/translation backbone
+doi:10.52202/085713-4835	Scaling Laws for Gradient Descent and Sign Descent for Linear Bigram Models under Zipf’s Law	exclude	sign descent scaling laws
+doi:10.52202/085713-3932	Sign-In to the Lottery: Reparameterizing Sparse Training	exclude	weight signs sparse training
+doi:10.52202/085713-3286	SignFlow Bipartite Subgraph Network For Large-Scale Graph Link Sign Prediction	exclude	link sign prediction
+doi:10.52202/085713-3303	The Fluorescent Veil: A Stealthy and Effective Physical Adversarial Patch Against Traffic Sign Recognition	exclude	traffic sign recognition attack
+title:PMLR-other:2016:signrankversusvcdimension	Sign rank versus VC dimension	exclude	sign rank of matrices
+title:PMLR-other:2017:asaslalgorithmselectionwithautosklearn	AS-ASL: Algorithm Selection with Auto-sklearn	exclude	ASL = algorithm selection library
+title:PMLR-other:2018:recognizingcuneiformsignsusinggraphbasedmethods	Recognizing Cuneiform Signs Using Graph Based Methods	exclude	cuneiform signs
+title:PMLR-other:2021:grammarinterpretationsandlearningtslonline	Grammar Interpretations and Learning TSL Online	exclude	TSL = tier-based strictly local languages
+title:PMLR-other:2022:improvingsignrandomprojectionviacountsketch	Improving sign-random-projection via count sketch	exclude	sign random projection
+title:PMLR-other:2022:metaanalysisofindividualizedtreatmentrulesviasigncoherency	Meta-analysis of individualized treatment rules via sign-coherency	exclude	sign-coherency in treatment rules
+title:PMLR-other:2024:aretimeseriesfoundationmodelsreadyforvitalsignforecastinginhealthcare	Are Time Series Foundation Models Ready for Vital Sign Forecasting in Healthcare?	exclude	vital sign forecasting
+title:PMLR-other:2024:trafficsigndetectionalgorithmbasedonimprovedyolov5	Trafﬁc Sign Detection Algorithm Based on Improved YOLOv5	exclude	traffic sign detection
+title:PMLR-other:2025:amirrordescentperspectiveofsmoothedsigndescent	A Mirror Descent Perspective of Smoothed Sign Descent	exclude	smoothed sign descent
+title:PMLR-other:2025:animprovedyolov11algorithmfortrafficsigndetection	An Improved YOLOv11 Algorithm For Traffic Sign Detection	exclude	traffic sign detection
+title:PMLR-other:2025:beliefbayesiansignentropyregularizationforlimeframework	BELIEF - Bayesian Sign Entropy Regularization for LIME Framework	exclude	sign entropy in LIME
+title:PMLR-other:2025:roadsigndetectioninextremeweatherconditions	Road Sign Detection in Extreme Weather Conditions	exclude	road sign detection
+title:PMLR-other:2026:signidentifiabilityofcausaleffectsinstationarystochasticdynamicalsystems	Sign Identifiability of Causal Effects in Stationary Stochastic Dynamical Systems	exclude	sign identifiability of causal effects
+dblp:journals/tmlr/NahassWRKHPSPTYR25	Targeted Unlearning Using Perturbed Sign Gradient Methods With Applications On Medical Images	exclude	sign gradient unlearning
+dblp:journals/tmlr/ZegerP26	Deep Neural Nets in Low Dimensions with Sign Activations are Convex Lasso Models	exclude	sign activations in neural nets
+dblp:journals/tmlr/GalilKE26	Maximal Brain Damage Without Data or Optimization: Disrupting Neural Networks via Sign-Bit Flips	exclude	sign-bit flips in neural nets
+title:TMLR:2026:mitigatingrewardhackinginreinforcementlearningfromhumanfeedbackviaadvantagesignr	Mitigating Reward Hacking in Reinforcement Learning from Human Feedback via Advantage Sign Robustness	exclude	advantage sign in RLHF
+doi:10.1109/34.192467	Image Representation by Sign Information	exclude	image sign information
+doi:10.1109/34.722615	Sign of Gaussian Curvature From Curve Orientation in Photometric Space	exclude	sign of Gaussian curvature
+doi:10.1109/34.784311	A Learning-Based Prediction-and-Verification Segmentation Scheme for Hand Sign Image Sequence	include	hand segmentation for ASL sign sequences (checked abstract)
+doi:10.1109/tpami.2004.1265864	Error-Tolerant Sign Retrieval Using Visual Features and Maximum A Posteriori Estimation	include	Taiwanese Sign Language sign retrieval (checked abstract)
+doi:10.1109/tpami.2007.250597	Joint Optimization of Word Alignment and Epenthesis Generation for Chinese to Taiwanese Sign Synthesis	include	Chinese to Taiwanese Sign Language synthesis
+doi:10.1109/tpami.2007.70726	Hole Filling of a 3D Model by Flipping Signs of a Signed Distance Field in Adaptive Resolution	exclude	signed distance field hole filling
+doi:10.1109/tpami.2022.3181472	SIGN: Statistical Inference Graphs Based on Probabilistic Network Activity Interpretation	exclude	SIGN = statistical inference graphs
+doi:10.1109/tpami.2022.3212615	SiMaN: Sign-to-Magnitude Network Binarization	exclude	sign-to-magnitude binarization
+doi:10.1109/acv.2002.1182151	Automatic Detection of Signs with Affine Transformation	exclude	text/scene sign detection, OCR (checked abstract)
+doi:10.1109/acvmot.2005.6	A Hierarchical Approach to Sign Recognition	exclude	environment sign recognition for visually impaired (checked abstract)
+doi:10.1109/wacv.2007.59	Threshold-based 3D Tumor Segmentation using Level Set (TSL)	exclude	TSL = threshold-based segmentation
+doi:10.1109/wacv.2009.5403030	Angle vertex and bisector geometric model for triangular road sign detection	exclude	road sign detection
+doi:10.1109/wacv.2009.5403121	Multi-view traffic sign detection, recognition, and 3D localisation	exclude	traffic sign detection
+doi:10.1109/wacv.2012.6163006	Robust detection, classification and positioning of traffic signs from street-level panoramic images for inventory purposes	exclude	traffic signs
+doi:10.1109/wacv.2013.6475009	Robust classification system with reliability prediction for semi-automatic traffic-sign inventory systems	exclude	traffic sign inventory
+doi:10.1109/wacvw54805.2022.00070	On Salience-Sensitive Sign Classification in Autonomous Vehicle Path Planning: Experimental Explorations with a Novel Dataset	exclude	traffic sign classification for AVs
+doi:10.1109/wacv57701.2024.00387	Natural Light Can Also be Dangerous: Traffic Sign Misinterpretation Under Adversarial Natural Light Attacks	exclude	traffic sign adversarial attack
+doi:10.1109/wacvw65960.2025.00152	SIGN-GAIL: Rewarding Online Signature Generation for Digital Imitation	exclude	online signature generation
+doi:10.1109/wacv61042.2026.00430	Spec-Gloss Surfels and Normal-Diffuse Priors for Relightable Glossy Objects	exclude	glossy surface rendering

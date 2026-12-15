@@ -1,0 +1,191 @@
+id	title	decision	reason
+dblp:conf/aaai/Michaud98	Tutorial Response Generation in a Writing Tool for Deaf Learners of English	exclude	checked abstract: written-English tutoring for deaf ASL users; sign language not central
+dblp:conf/aaai/ShakeelCLRF18	Automatic Sign Detection with Application to an Assistive Robot	exclude	checked abstract: exit sign detection for assistive robot
+doi:10.1609/aaai.v32i1.12323	Co-Domain Embedding Using Deep Quadruplet Networks for Unseen Traffic Sign Recognition	exclude	traffic/road sign task
+doi:10.1609/aaai.v33i01.33014205	Sign-Full Random Projections	exclude	mathematical sign of numbers/edges
+doi:10.1609/aaai.v35i18.18008	Mobile-based Clock Drawing Test for Detecting Early Signs of Dementia	exclude	signs of a condition (health/behaviour), not sign language
+doi:10.1609/aaai.v36i11.21726	SWWS: A Smart Wildlife Warning Sign System	exclude	traffic/road sign task
+doi:10.1609/aaai.v36i11.21457	Transcribing Natural Languages for the Deaf via Neural Editing Programs	include	text-to-sign-gloss translation (natural language to gloss for deaf)
+doi:10.1609/aaai.v38i7.28535	CSL: Class-Agnostic Structure-Constrained Learning for Segmentation Including the Unseen	exclude	CSL as other acronym (segmentation / lyric-to-melody)
+doi:10.1609/aaai.v38i18.30028	Effectiveness of Constant Stepsize in Markovian LSA and Statistical Inference	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+doi:10.1609/aaai.v38i6.28441	G2P-DDM: Generating Sign Pose Sequence from Gloss Sequence with Discrete Diffusion Model	include	sign pose generation from gloss sequences (SLP)
+doi:10.1609/aaai.v38i17.29927	Quantum Interference Model for Semantic Biases of Glosses in Word Sense Disambiguation	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+doi:10.1609/aaai.v38i14.29454	z-SignFedAvg: A Unified Stochastic Sign-Based Compression for Federated Learning	exclude	mathematical sign of numbers/edges
+doi:10.1609/aaai.v39i22.34523	CSL-L2M: Controllable Song-Level Lyric-to-Melody Generation Based on Conditional Transformer with Fine-Grained Lyric and Musical Controls	exclude	CSL as other acronym (segmentation / lyric-to-melody)
+doi:10.1609/aaai.v39i2.32230	Dr. Tongue: Sign-Oriented Multi-label Detection for Remote Tongue Diagnosis	exclude	tongue diagnosis signs
+doi:10.1609/aaai.v39i28.35149	Optimizing Vital Sign Monitoring in Resource-Constrained Maternal Care: An RL-Based Restless Bandit Approach	exclude	vital signs
+doi:10.1609/aaai.v39i11.33316	Self-Explainable Graph Transformer for Link Sign Prediction	exclude	mathematical sign of numbers/edges
+doi:10.1609/aaai.v40i7.37475	Angular Gradient Sign Method: Uncovering Vulnerabilities in Hyperbolic Networks	exclude	mathematical sign of numbers/edges
+doi:10.1609/aaai.v40i43.40994	High-Order Error Bounds for Markovian LSA with Richardson-Romberg Extrapolation	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+doi:10.1609/aaai.v40i18.38547	Sign-Aware Multimodal Graph Recommendation	exclude	mathematical sign of numbers/edges
+doi:10.1609/aaai.v40i48.42307	SIGN: Schema Induced Games for Naming (Student Abstract)	exclude	SIGN acronym, naming games
+doi:10.1007/3-540-63930-6_104	Determination of Sign of Gaussian Curvature of Surface Having General Reflectance Property	exclude	sign of surface curvature
+doi:10.1007/3-540-63930-6_102	Sign of Surface Curvature from Shading Images Using Neural Network	exclude	sign of surface curvature
+doi:10.1007/978-3-540-76386-4_15	Road Sign Detection Using Eigen Color	exclude	traffic/road sign task
+doi:10.1007/978-3-540-76390-1_4	Sign Recognition Using Constrained Optimization	include	checked abstract: two-hand overlapping sign recognition in sign languages (depth)
+doi:10.1007/978-3-642-12297-2_7	Real-Time Object Detection with Adaptive Background Model and Margined Sign Correlation	exclude	mathematical sign of numbers/edges
+doi:10.1007/978-3-642-22819-3_21	Improvement of a Traffic Sign Detector by Retrospective Gathering of Training Samples from In-Vehicle Camera Image Sequences	exclude	traffic/road sign task
+doi:10.1007/978-3-319-54187-7_19	Sign-Correlation Partition Based on Global Supervised Descent Method for Face Alignment	exclude	mathematical sign of numbers/edges
+doi:10.1007/978-3-030-69756-3_6	BdSL36: A Dataset for Bangladeshi Sign Letters Recognition	include	Bangladeshi Sign Language letter recognition dataset
+doi:10.1007/978-3-030-69544-6_18	Watch, Read and Lookup: Learning to Spot Signs from Multiple Supervisors	include	sign spotting in BSL video with multiple supervisors
+doi:10.1007/978-3-031-27066-6_24	Evaluating and Bench-Marking Object Detection Models for Traffic Sign and Traffic Light Datasets	exclude	traffic/road sign task
+acl:T75-2020	Bad-Mouthing Frames	exclude	bad-mouthing frames, not sign language mouthing
+acl:J81-3006	Program of the 1981 ACL/LSA Sessions	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:J81-3007	Program of the 1981 ACL/LSA Sessions	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:E91-1048	Lexical Transfer based on bilingual signs: Towards interaction during transfer	exclude	linguistic sign (Saussurean/HPSG), not sign language
+acl:C94-2155	A Classification Method for Japanese Signs Using Manual Motion Descriptions	include	Japanese Sign Language sign classification from manual motion descriptions
+acl:C94-1021	Interlanguage Signs and Lexical Transfer Errors	exclude	linguistic sign (Saussurean/HPSG), not sign language
+acl:W93-0401	Topological frames in sign-based grammars	exclude	linguistic sign (Saussurean/HPSG), not sign language
+acl:1995.tmi-1.5	A Sign-Based Approach to the Translation of Temporal Expressions	exclude	linguistic sign (Saussurean/HPSG), not sign language
+acl:C96-1081	A Sign Expansion Approach to Dynamic, Multi-Purpose Lexicons	exclude	linguistic sign (Saussurean/HPSG), not sign language
+acl:C96-2160	Computing Phrasal-signs in HPSG prior to Parsing	exclude	linguistic sign (Saussurean/HPSG), not sign language
+acl:J97-4009	Book Reviews: Type Logical Grammar: Categorial Logic of Signs Glyn V. Morrill (Polytechnic University of Catalonia)	exclude	linguistic sign (Saussurean/HPSG), not sign language
+acl:W03-0319	An LSA Implementation Against Parallel Texts in French and English	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:W03-0208	Automatic Evaluation of Students’ Answers using Syntactically Enhanced LSA	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:W03-0207	Pasteur’s Quadrant: Computational Linguistics, LSA, and Education	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:W03-0415	Using LSA and Noun Coordination Information to Improve the Recall and Precision of Automatic Hyponymy Extraction	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:W04-0853	A gloss-centered algorithm for disambiguation	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:N04-4025	Automated Team Discourse Annotation and Performance Prediction Using LSA	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:L04-1054	Automatic Generation of Glosses in the OntoLearn System	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:W04-1705	Indexing Student Essays Paragraphs Using LSA Over an Integrated Ontological Space	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:W04-0804	Senseval-3 task: Word Sense Disambiguation of WordNet glosses	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:W04-0823	The TALP systems for disambiguating WordNet glosses	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:H05-1001	Improving LSA-based Summarization with Anaphora Resolution	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:2005.jeptalnrecital-recitalcourt.2	Recherche d’information en langue arabe : influence des paramètres linguistiques et de pondération en LSA	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:N06-2020	Evaluation of Utility of LSA for Word Sense Discrimination	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:P06-2037	Low-Cost Enrichment of Spanish WordNet with Automatically Translated Glosses: Combining General and Specialized Models	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2006.amta-papers.18	Machine Translation for Languages Lacking Bitext via Multilingual Gloss Transduction	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:E06-1027	Mining WordNet for a Fuzzy Sentiment: Sentiment Tag Extraction from WordNet Glosses	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:L06-1341	Semantic Tag Extraction from WordNet Glosses	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:P06-2102	Unsupervised Induction of Modern Standard Arabic Verb Classes Using Syntactic Frames and LSA	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:P07-1066	Bilingual-LSA Based LM Adaptation for Spoken Language Translation	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:I08-1073	Gloss-Based Semantic Similarity Metrics for Predominant Sense Acquisition	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:I08-1053	Translating Compounds by Learning Component Gloss Translation Models via Multiple Languages	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:E09-1068	Using Cycles and Quasi-Cycles to Disambiguate Dictionary Glosses	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:N10-1088	Extracting Glosses to Disambiguate Word Senses	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:S12-1070	Duluth : Measuring Degrees of Relational Similarity with the Gloss Vector Measure of Semantic Relatedness	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:O13-3004	Back to the Basic: Exploring Base Concepts from the Wordnet Glosses	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:W13-5406	From Glosses to Qualia: Qualia Extraction from Senso Comune	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:C14-1025	High Performance Word Sense Alignment by Joint Modeling of Sense Distance and Gloss Similarity	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:L14-1671	Multilingual eXtended WordNet Knowledge Base: Semantic Parsing and Translation of Glosses	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2014.clicit-1.38	Some issues on Italian to LIS automatic translation. The case of train announcements.	include	Italian to LIS (Italian Sign Language) translation, train announcements
+acl:W15-0103	From Adjective Glosses to Attribute Concepts: Learning Different Aspects That an Adjective Can Describe	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:U15-1009	How few is too few? Determining the minimum acceptable number of LSA dimensions to visualise text cohesion with Lex	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:P15-2003	Improving Distributed Representation of Word Sense via WordNet Gloss Composition and Context Clustering	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:N15-1058	Multiview LSA: Representation Learning via Generalized CCA	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:N15-1034	Sign constraints on feature weights improve a joint model of word segmentation and phonology	exclude	mathematical sign of numbers/edges
+acl:W15-4712	Translating Italian to LIS in the Rail Stations	include	Italian to LIS (Italian Sign Language) translation in rail stations
+acl:L16-1269	A Large-Scale Multilingual Disambiguation of Glosses	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:S16-1207	Duluth at SemEval 2016 Task 14: Extending Gloss Overlaps to Enrich Semantic Taxonomies	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:S16-2004	High-Fidelity Lexical Axiom Construction from Verb Glosses	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:W17-7206	Identifying Polysemous Words and Inferring Sense Glosses in a Semantic Network	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:P17-1155	Sarcasm SIGN: Interpreting Sarcasm with Sentiment Based Monolingual Machine Translation	exclude	SIGN system name, sarcasm interpretation
+acl:L18-1591	Analyzing the Quality of Counseling Conversations: the Tell-Tale Signs of High-quality Counseling	exclude	signs of a condition (health/behaviour), not sign language
+acl:P18-1125	Conversations Gone Awry: Detecting Early Signs of Conversational Failure	exclude	signs of a condition (health/behaviour), not sign language
+acl:W18-3001	Corpus Specificity in LSA and Word2vec: The Role of Out-of-Domain Documents	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:W18-1813	Improving Low Resource Machine Translation using Morphological Glosses (Non-archival Extended Abstract)	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:P18-1230	Incorporating Glosses into Neural Word Sense Disambiguation	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:D18-1170	Leveraging Gloss Knowledge in Neural Word Sense Disambiguation by Hierarchical Co-Attention	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:S18-1081	LIS at SemEval-2018 Task 2: Mixing Word Embeddings and Bag of Features for Multilingual Emoji Prediction	exclude	LIS team/system name, not sign language
+acl:L18-1096	Tel(s)-Telle(s)-Signs: Highly Accurate Automatic Crosslingual Hypernym Discovery	exclude	linguistic sign (Saussurean/HPSG), not sign language
+acl:2018.jeptalnrecital-court.11	Word2Vec vs LSA pour la détection des erreurs orthographiques produisant un dérèglement sémantique en arabe (Word2Vec vs LSA for detecting semantic errors in Arabic language)	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:W19-6910	A Character-Level LSTM Network Model for Tokenizing the Old Irish text of the Würzburg Glosses on the Pauline Epistles	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:W19-0121	C-Command Dependencies as TSL String Constraints	exclude	TSL = tier-based strictly local grammars
+acl:W19-0127	Case assignment in TSL syntax: a case study	exclude	TSL = tier-based strictly local grammars
+acl:2019.gwc-1.48	Completing the Princeton Annotated Gloss Corpus Project	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:D19-1355	GlossBERT: BERT for Word Sense Disambiguation with Gloss Knowledge	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:W19-2516	Sign Clustering and Topic Extraction in Proto-Elamite	exclude	signs of ancient scripts
+acl:W19-7101	WordNet Gloss Translation for Under-resourced Languages using Multilingual Neural Machine Translation	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2020.findings-emnlp.4	Adapting BERT for Word Sense Disambiguation with Gloss Selection Objective and Example Sentences	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2020.scil-1.42	Automating Gloss Generation in Interlinear Glossed Text	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2020.trac-1.23	Detecting Early Signs of Cyberbullying in Social Media	exclude	signs of a condition (health/behaviour), not sign language
+acl:2020.emnlp-main.585	Generationary or “How We Went beyond Word Sense Inventories and Learned to Gloss”	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2020.mwe-1.9	Invited Talk: Generationary or: “How We Went beyond Sense Inventories and Learned to Gloss”	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2020.acl-main.95	Moving Down the Long Tail of Word Sense Disambiguation with Gloss Informed Bi-encoders	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2020.lrec-1.750	Searching Brazilian Twitter for Signs of Mental Health Issues	exclude	signs of a condition (health/behaviour), not sign language
+acl:2020.peoples-1.8	Social Media Unrest Prediction during the COVID-19 Pandemic: Neural Implicit Motive Pattern Recognition as Psychometric Signs of Severe Crises	exclude	signs of a condition (health/behaviour), not sign language
+acl:2021.ranlp-1.5	ArabGlossBERT: Fine-Tuning BERT on Context-Gloss Pairs for WSD	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2021.findings-acl.173	Enhancing Metaphor Detection by Gloss-based Interpretations	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2022.ltedi-1.27	BERT 4EVER@LT-EDI-ACL2022-Detecting signs of Depression from Social Media:Detecting Depression in Social Media using Prompt-Learning and Word-Emotion Cluster	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.lt4hala-1.12	Contextual Unsupervised Clustering of Signs for Ancient Writing Systems	exclude	signs of ancient scripts
+acl:2022.ltedi-1.45	DepressionOne@LT-EDI-ACL2022: Using Machine Learning with SMOTE and Random UnderSampling to Detect Signs of Depression on Social Media Text.	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.ltedi-1.53	DLRG@LT-EDI-ACL2022:Detecting signs of Depression from Social Media using XGBoost Method	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.ltedi-1.41	FilipN@LT-EDI-ACL2022-Detecting signs of Depression from Social Media: Examining the use of summarization methods as data augmentation for text classification	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.ltedi-1.51	Findings of the Shared Task on Detecting Signs of Depression from Social Media	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.lchange-1.22	GlossReader at LSCDiscovery: Train to Select a Proper Gloss in English – Discover Lexical Semantic Change in Spanish	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2022.ltedi-1.56	IDIAP Submission@LT-EDI-ACL2022: Detecting Signs of Depression from Social Media Text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.findings-naacl.68	Improving Contextual Representation with Gloss Regularized Pre-training	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2022.ltedi-1.38	KADO@LT-EDI-ACL2022: BERT-based Ensembles for Detecting Signs of Depression from Social Media Text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.ltedi-1.35	KUCST@LT-EDI-ACL2022: Detecting Signs of Depression from Social Media Text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.ltedi-1.47	MUCS@Text-LT-EDI@ACL 2022: Detecting Sign of Depression from Social Media Text using Supervised Learning Approach	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.ltedi-1.15	NYCU_TWD@LT-EDI-ACL2022: Ensemble Models with VADER and Contrastive Learning for Detecting Signs of Depression from Social Media	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.ltedi-1.40	OPI@LT-EDI-ACL2022: Detecting Signs of Depression from Social Media Text using RoBERTa Pre-trained Language Models	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.ltedi-1.50	SSN@LT-EDI-ACL2022: Transfer Learning using BERT for Detecting Signs of Depression from Social Media Texts	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.ltedi-1.44	SSN_MLRG1@LT-EDI-ACL2022: Multi-Class Classification using BERT models for Detecting Depression Signs from Social Media Text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2022.semeval-1.16	UAlberta at SemEval 2022 Task 2: Leveraging Glosses and Translations for Multilingual Idiomaticity Detection	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2022.ltedi-1.17	UMUTeam@LT-EDI-ACL2022: Detecting Signs of Depression from text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.scil-1.2	A TSL Analysis of Japanese Case	exclude	TSL = tier-based strictly local grammars
+acl:2023.nodalida-1.49	Automatic Closed Captioning for Estonian Live Broadcasts	exclude	speech-recognition captioning for hard-of-hearing; no sign language
+acl:2023.contents-1.5	Automatic Student Answer Assessment using LSA	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:2023.gwc-1.31	Context-Gloss Augmentation for Improving Arabic Target Sense Verification	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2023.acl-long.853	DisorBERT: A Double Domain Adaptation Model for Detecting Signs of Mental Disorders in Social Media	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.ltedi-1.26	IJS@LT-EDI : Ensemble Approaches to Detect Signs of Depression from Social Media Text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.fieldmatters-1.6	Improving Low-resource RRG Parsing with Structured Gloss Embeddings	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2023.ltedi-1.40	Interns@LT-EDI : Detecting Signs of Depression from Social Media Text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.clicit-1.33	Introducing Deep Learning with Data Augmentation and Corpus Construction for LIS	include	checked abstract: LIS (Italian Sign Language) recognition models and TGLIS-227 dataset
+acl:2023.ltedi-1.46	KEC_AI_NLP_DEP @ LT-EDI : Detecting Signs of Depression From Social Media Texts	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.jeptalnrecital-deft.5	LIS@DEFT’23 : les LLMs peuvent-ils répondre à des QCM ? (a) oui; (b) non; (c) je ne sais pas.	exclude	LIS team/system name, not sign language
+acl:2023.clinicalnlp-1.29	Method for Designing Semantic Annotation of Sepsis Signs in Clinical Text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.ltedi-1.45	MUCS@LT-EDI2023: Detecting Signs of Depression in Social Media Text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.rocling-1.14	Multimodal Speech Training for the Hard of Hearing in Mandarine	exclude	speech training for hard of hearing; no sign language
+acl:2023.ltedi-1.16	NLP_CHRISTINE@LT-EDI-2023: RoBERTa & DeBERTa Fine-tuning for Detecting Signs of Depression from Social Media Text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.ltedi-1.4	Overview of the shared task on Detecting Signs of Depression from Social Media Text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.gwc-1.30	Semantic Parsing and Sense Tagging the Princeton WordNet Gloss Corpus	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2023.ltedi-1.19	SIS@LT-EDI-2023: Detecting Signs of Depression from Social Media Text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.ltedi-1.20	TEAM BIAS BUSTERS@LT-EDI-2023: Detecting Signs of Depression with Generative Pretrained Transformers	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.ltedi-1.14	Team-KEC@LT-EDI: Detecting Signs of Depression from Social Media Text	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.ltedi-1.36	TechSSN4@LT-EDI-2023: Depression Sign Detection in Social Media Postings using DistilBERT Model	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.ltedi-1.37	The Mavericks@LT-EDI-2023: Detection of signs of Depression from social Media Texts using Navie Bayse approach	exclude	signs of a condition (health/behaviour), not sign language
+acl:2023.udfestbr-1.10	Universal Dependencies and Language Contact Annotation: Experience from Warao refugees signs in Brazil	exclude	checked abstract: UD treebank of written signs/posters by Warao refugees
+acl:2023.arabicnlp-1.40	UWB at Arabic Reverse Dictionary shared task: Computing the meaning of a gloss	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2023.paclic-1.68	Vec2Gloss: definition modeling leveraging contextualized vectors with Wordnet gloss	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2023.acl-long.88	Vision Meets Definitions: Unsupervised Visual Word Sense Disambiguation Incorporating Gloss Information	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2024.findings-emnlp.337	Can we teach language models to gloss endangered languages?	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2024.lrec-main.754	Identifying Fine-grained Depression Signs in Social Media Posts	exclude	signs of a condition (health/behaviour), not sign language
+acl:2024.mwe-1.22	Sign of the Times: Evaluating the use of Large Language Models for Idiomaticity Detection	exclude	idiom detection, "sign of the times"
+acl:2025.vlsp-1.53	A low-cost low-energy approach to VQA on traffic signs problems	exclude	traffic/road sign task
+acl:2025.gwc-1.5	Expanding WordNet Based on Glosses: Methodology and Applications	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2025.gwc-1.25	Extracting WordNet links from dictionary glosses - Latvian Wordnet example	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2025.arabicnlp-main.31	Learning Word Embeddings from Glosses: A Multi-Loss Framework for Arabic Reverse Dictionary Tasks	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2025.vlsp-1.52	LexiSignVQA: A Unified Training-free Multi-stage Approach to Multimodal Legal Question Answering on Traffic Sign Rules	exclude	traffic/road sign task
+acl:2025.arabicnlp-sharedtasks.51	LIS at BAREC Shared Task 2025: Multi-Scale Curriculum Learning for Arabic Sentence-Level Readability Assessment Using Pre-trained Language Models	exclude	LIS team/system name, not sign language
+acl:2025.vlsp-1.50	Metamorphic at VLSP 2025: SIGMA – A Multimodal Agent System for Legal QA on Vietnamese Traffic Signs	exclude	traffic/road sign task
+acl:2025.vlsp-1.49	Reading the Signs: A Graph-Based System for Multimodal Information Retrieval on Vietnamese Traffic Law	exclude	traffic/road sign task
+acl:2025.findings-ijcnlp.61	Signs of Struggle: Spotting Cognitive Distortions across Language and Register	exclude	signs of a condition (health/behaviour), not sign language
+acl:2025.konvens-1.1	Surprisal in Action: A Comparative Study of LDA and LSA for Keyword Extraction	exclude	LSA = latent semantic analysis / linear stochastic approximation / Linguistic Society of America
+acl:2025.mol-1.2	The Typology of TSL Case Assignment	exclude	TSL = tier-based strictly local grammars
+acl:2025.law-1.9	UD-KSL Treebank v1.3: A semi-automated framework for aligning XPOS-extracted units with UPOS tags	exclude	KSL = Korean as second language treebank
+acl:2025.vlsp-1.48	VLSP 2025 MLQA-TSR Challenge: Vietnamese Multimodal Legal Question Answering on Traffic Sign Regulation	exclude	traffic/road sign task
+acl:2025.findings-acl.198	“My life is miserable, have to sign 500 autographs everyday”: Exposing Humblebragging, the Brags in Disguise	exclude	humblebragging detection
+acl:2026.acl-long.1794	G-IdiomAlign: A Gloss-Pivoted Benchmark for Cross-Lingual Idiom Alignment	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2026.findings-emnlp.720	GeoMesh: Workload-Balanced and Sign-Compressed Geo-Distributed LLM Training	exclude	mathematical sign of numbers/edges
+acl:2026.lrec-1.709	GlossMATE: Multi-Agent Translator Explanations for Glosses	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2026.sigul-1.19	Interlinear Glosses as a Multilingual Pivot for Machine Translation: An Updated Study on Turkish with Restricted Resources	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+acl:2026.mathnlp-main.21	Numbers Through Signs: How LLMs Connect Counts, Number Words, and Numerals	exclude	number signs/numerals in LLMs
+acl:2026.nlp4pi-1.31	Reading Between the Signs: Predicting Future Suicidal Ideation from Adolescent Social Media Texts	exclude	signs of a condition (health/behaviour), not sign language
+acl:2026.findings-acl.923	SAGE: Sign-Adaptive Gradient for Memory-Efficient LLM Optimization	exclude	mathematical sign of numbers/edges
+acl:2026.nlp4dh-1.28	Statistical Structure in Indus Sign Sequences	exclude	signs of ancient scripts
+acl:2026.mwe-1.23	tiberiucarp at MWE-2026 AdMIRe 2: GLIMMER-Gloss-based Image Multiword Meaning Expression Ranker	exclude	WordNet/dictionary or interlinear glosses, not sign glosses
+doi:10.1145/641007.641137	Video telephony for the deaf: analysis and development of an optimised video compression product	include	checked abstract: video codec optimised for sign language users, eye tracking of signers
+doi:10.1145/1027527.1027724	Incremental detection of text on road signs from video with application to a driving assistant system	exclude	traffic/road sign task
+doi:10.1145/3474085.3475362	Learning to Understand Traffic Signs	exclude	traffic/road sign task
+dblp:conf/aistats/FalherCGV17	On the Troll-Trust Model for Edge Sign Prediction in Social Networks	exclude	mathematical sign of numbers/edges
+dblp:conf/aistats/CompagnoniIPL25	Unbiased and Sign Compression in Distributed Learning: Comparing Noise Resilience via SDEs	exclude	mathematical sign of numbers/edges
+doi:10.5244/c.21.24	Towards Real-Time Traffic Sign Recognition by Class-Specific Discriminative Features	exclude	traffic/road sign task
+doi:10.5244/c.31.168	Efficent Traffic-Sign Recognition with Scale-aware CNN	exclude	traffic/road sign task
+dblp:conf/bmvc/DickinsonC25	Advancing Utility Pole and Sign Detection Through Deep Learning	exclude	utility pole and sign detection
+doi:10.1109/cvpr.1996.517058	Hand segmentation using learning-based prediction and verification for hand sign recognition	include	checked abstract: hand segmentation for ASL hand sign recognition
+doi:10.1109/cvpr.1997.609361	Photometric Computation of the Sign of Gaussian Curvature Using a Curve-Orientation Invariant	exclude	sign of surface curvature
+doi:10.1109/cvpr.2001.990662	A Model-Based Road Sign Identification System	exclude	traffic/road sign task
+doi:10.1109/cvpr.2003.1211428	A Road Sign Recognition System Based on Dynamic Visual Model	exclude	traffic/road sign task
+doi:10.1109/cvpr.2005.417	Automatic Sign Detection and Recognition in Natural Scenes	exclude	text sign detection in natural scenes

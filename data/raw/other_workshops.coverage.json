@@ -1,0 +1,182 @@
+[
+ {
+  "venue": "CVPR",
+  "year": 2021,
+  "track": "workshop",
+  "listed": 9,
+  "matched": 9,
+  "url": "https://openaccess.thecvf.com/CVPR2021_workshops/ChaLearn",
+  "note": "programme https://chalearnlap.cvc.uab.cat/workshop/42/program/ has 9 paper talks; all in CVF"
+ },
+ {
+  "venue": "ECCV",
+  "year": 2022,
+  "track": "workshop",
+  "listed": 4,
+  "matched": 4,
+  "url": "https://chalearnlap.cvc.uab.cat/workshop/50/program/",
+  "note": "challenge report, 2 winner papers and 1 workshop paper from the programme; 4 matched to Springer LNCS (ECCV 2022 Workshops) via Crossref"
+ },
+ {
+  "venue": "ICCV",
+  "year": 2025,
+  "track": "workshop",
+  "listed": 20,
+  "matched": 20,
+  "url": "https://openaccess.thecvf.com/ICCV2025_workshops/MSLR",
+  "note": "SignEval challenge report and entries included"
+ },
+ {
+  "venue": "CVPR",
+  "year": 2026,
+  "track": "workshop",
+  "listed": 19,
+  "matched": 19,
+  "url": "https://openaccess.thecvf.com/CVPR2026_workshops/MSLR",
+  "note": "SignEval challenge report and entries included"
+ },
+ {
+  "venue": "CVPR",
+  "year": 2026,
+  "track": "workshop",
+  "listed": 2,
+  "matched": 2,
+  "url": "https://openaccess.thecvf.com/CVPR2026_workshops/GenSign",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2026,
+  "track": "workshop-nonarchival",
+  "listed": 8,
+  "matched": 8,
+  "url": "https://genai4sl.github.io/",
+  "note": "non-proceedings track, listed on the workshop site; titles only, a few with a site PDF; includes two general gesture/motion papers (HandX, DyaDiT)"
+ },
+ {
+  "venue": "SLTAT",
+  "year": 2023,
+  "track": "workshop",
+  "listed": 24,
+  "matched": 24,
+  "url": "https://sltat.cs.depaul.edu/2023/programDetails.html",
+  "note": "20 matched to IEEE ICASSPW 2023 via Crossref; no abstracts or PDFs on the site"
+ },
+ {
+  "venue": "SLTAT",
+  "year": 2025,
+  "track": "workshop",
+  "listed": 30,
+  "matched": 30,
+  "url": "https://sltat2025.github.io/SLTAT2025-SessionsDetail.html",
+  "note": "titles, authors and ACM DOIs from the session table; dl.acm.org not fetched, so no abstracts"
+ },
+ {
+  "venue": "SLTAT",
+  "year": 2017,
+  "track": "workshop-nonarchival",
+  "listed": 6,
+  "matched": 6,
+  "url": "https://sltat.cs.depaul.edu/sltat_2017.htm",
+  "note": "presentation list; authors not split from affiliations on the page, left empty"
+ },
+ {
+  "venue": "SLTAT",
+  "year": 2011,
+  "track": "workshop",
+  "listed": null,
+  "matched": null,
+  "url": "https://web.archive.org/web/20111019053512/http://embots.dfki.de/SLTAT11-Berlin/",
+  "note": "1st SLTAT, Berlin, Jan 2011: abstracts and slides were on program.html, which web.archive.org never captured (CDX for embots.dfki.de/SLTAT11-Berlin/* has only index, showreel, css, a photo)"
+ },
+ {
+  "venue": "SLTAT",
+  "year": 2011,
+  "track": "workshop",
+  "listed": 13,
+  "matched": 13,
+  "url": "http://vhg.cmp.uea.ac.uk/demo/SLTAT2011Dundee/",
+  "note": "live accepted-papers page of the official proceedings host; archived list https://web.archive.org/web/20131119021614/http://embots.dfki.de:80/SLTAT/acceptedPapers.html has 13 titles, 10 of them found here"
+ },
+ {
+  "venue": "SLTAT",
+  "year": 2013,
+  "track": "workshop-nonarchival",
+  "listed": 13,
+  "matched": 13,
+  "url": "https://sltat.cs.depaul.edu/program.html",
+  "note": "presentations only (orals and posters); slide PDFs not used as pdf_url"
+ },
+ {
+  "venue": "SLTAT",
+  "year": 2015,
+  "track": "workshop",
+  "listed": 7,
+  "matched": 7,
+  "url": "https://web.archive.org/web/20240517220246id_/https://perso.limsi.fr/filhol/misc/SLTAT2015-programme.pdf",
+  "note": "system presentations, each with an extended abstract in the booklet (not split out, so abstract and pdf_url are empty); title of the Greek GSL system loses a dash from the PDF text"
+ },
+ {
+  "venue": "SLTAT",
+  "year": 2019,
+  "track": "workshop-nonarchival",
+  "listed": 13,
+  "matched": 13,
+  "url": "https://web.archive.org/web/20210624220015/https://www.sign-lang.uni-hamburg.de/dgs-korpus/index.php/SLTAT.html",
+  "note": "presentations and posters from the schedule; the live page is gone (404)"
+ },
+ {
+  "venue": "SLTAT",
+  "year": 2022,
+  "track": "workshop",
+  "listed": null,
+  "matched": null,
+  "url": "https://sltat.cs.depaul.edu/",
+  "note": "at LREC 2022; in the ACL Anthology (2022.sltat-1), covered there"
+ },
+ {
+  "venue": "ICCV",
+  "year": 2017,
+  "track": "workshop",
+  "listed": null,
+  "matched": null,
+  "url": "https://openaccess.thecvf.com/ICCV2017_workshops/menu",
+  "note": "Assistive Computer Vision and Robotics (ACVR): general assistive workshop, not substantially on sign language; its CVF volume is keyword-screened by cvf.py"
+ },
+ {
+  "venue": "ICCV",
+  "year": 2019,
+  "track": "workshop",
+  "listed": null,
+  "matched": null,
+  "url": "https://openaccess.thecvf.com/ICCV2019_workshops/menu",
+  "note": "Assistive Computer Vision and Robotics (ACVR): general assistive workshop, not substantially on sign language; its CVF volume is keyword-screened by cvf.py"
+ },
+ {
+  "venue": "ICCV",
+  "year": 2021,
+  "track": "workshop",
+  "listed": null,
+  "matched": null,
+  "url": "https://openaccess.thecvf.com/ICCV2021_workshops/menu",
+  "note": "Assistive Computer Vision and Robotics (ACVR): general assistive workshop, not substantially on sign language; its CVF volume is keyword-screened by cvf.py"
+ },
+ {
+  "venue": "ICCV",
+  "year": 2023,
+  "track": "workshop",
+  "listed": null,
+  "matched": null,
+  "url": "https://openaccess.thecvf.com/ICCV2023_workshops/menu",
+  "note": "Assistive Computer Vision and Robotics (ACVR): general assistive workshop, not substantially on sign language; its CVF volume is keyword-screened by cvf.py"
+ },
+ {
+  "venue": "ICCV",
+  "year": 2025,
+  "track": "workshop",
+  "listed": null,
+  "matched": null,
+  "url": "https://openaccess.thecvf.com/ICCV2025_workshops/menu",
+  "note": "Assistive Computer Vision and Robotics (ACVR): general assistive workshop, not substantially on sign language; its CVF volume is keyword-screened by cvf.py"
+ }
+]

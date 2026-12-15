@@ -1,0 +1,263 @@
+[
+ {
+  "venue": "ICLR",
+  "year": 2020,
+  "track": "main",
+  "listed": 687,
+  "matched": 2,
+  "url": "https://iclr.cc/static/virtual/data/iclr-2020-orals-posters.json",
+  "note": "union of proceedings.iclr.cc listing (0 titles) and iclr.cc virtual-site JSON of accepted orals/posters (687 unique, 687 with abstract), 0 in both (JSON-only entries include journal-track presentations and titles spelled differently); title+abstract match where the JSON has the abstract, else title"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2021,
+  "track": "main",
+  "listed": 860,
+  "matched": 1,
+  "url": "https://iclr.cc/static/virtual/data/iclr-2021-orals-posters.json",
+  "note": "union of proceedings.iclr.cc listing (0 titles) and iclr.cc virtual-site JSON of accepted orals/posters (860 unique, 860 with abstract), 0 in both (JSON-only entries include journal-track presentations and titles spelled differently); title+abstract match where the JSON has the abstract, else title"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2022,
+  "track": "main",
+  "listed": 1095,
+  "matched": 1,
+  "url": "https://iclr.cc/static/virtual/data/iclr-2022-orals-posters.json",
+  "note": "union of proceedings.iclr.cc listing (0 titles) and iclr.cc virtual-site JSON of accepted orals/posters (1095 unique, 1095 with abstract), 0 in both (JSON-only entries include journal-track presentations and titles spelled differently); title+abstract match where the JSON has the abstract, else title"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2023,
+  "track": "main",
+  "listed": 1584,
+  "matched": 3,
+  "url": "https://iclr.cc/static/virtual/data/iclr-2023-orals-posters.json",
+  "note": "union of proceedings.iclr.cc listing (0 titles) and iclr.cc virtual-site JSON of accepted orals/posters (1584 unique, 1584 with abstract), 0 in both (JSON-only entries include journal-track presentations and titles spelled differently); title+abstract match where the JSON has the abstract, else title"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2024,
+  "track": "main",
+  "listed": 2296,
+  "matched": 2,
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2024",
+  "note": "union of proceedings.iclr.cc listing (2260 titles) and iclr.cc virtual-site JSON of accepted orals/posters (2296 unique, 2275 with abstract), 2260 in both (JSON-only entries include journal-track presentations and titles spelled differently); title+abstract match where the JSON has the abstract, else title"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2025,
+  "track": "main",
+  "listed": 3830,
+  "matched": 6,
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2025",
+  "note": "union of proceedings.iclr.cc listing (3703 titles) and iclr.cc virtual-site JSON of accepted orals/posters (3830 unique, 3830 with abstract), 3703 in both (JSON-only entries include journal-track presentations and titles spelled differently); title+abstract match where the JSON has the abstract, else title"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2026,
+  "track": "main",
+  "listed": 5468,
+  "matched": 11,
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2026",
+  "note": "union of proceedings.iclr.cc listing (5351 titles) and iclr.cc virtual-site JSON of accepted orals/posters (5468 unique, 0 with abstract), 5351 in both (JSON-only entries include journal-track presentations and titles spelled differently); title+abstract match where the JSON has the abstract, else title"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2018,
+  "track": "main",
+  "listed": 317,
+  "matched": 0,
+  "url": "https://iclr.cc/Conferences/2018/Schedule",
+  "note": "iclr.cc schedule, unique poster/oral titles; title match; accepted were 337 (main), listing may lack withdrawn/no-show papers"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2018,
+  "track": "workshop",
+  "listed": 196,
+  "matched": 1,
+  "url": "https://iclr.cc/Conferences/2018/Schedule",
+  "note": "iclr.cc schedule, unique poster/oral titles; title match"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2019,
+  "track": "main",
+  "listed": 485,
+  "matched": 2,
+  "url": "https://iclr.cc/Conferences/2019/Schedule",
+  "note": "iclr.cc schedule, unique poster/oral titles; title match; 500 accepted, a few may be missing from the schedule"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2013,
+  "track": "main",
+  "listed": null,
+  "matched": 0,
+  "url": "https://iclr.cc/archive/2013/conference-proceedings.html",
+  "note": "archive page without paper links: text lines scanned, paper count unknown; DBLP covers"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2013,
+  "track": "workshop",
+  "listed": null,
+  "matched": 0,
+  "url": "https://iclr.cc/archive/2013/workshop-proceedings.html",
+  "note": "archive page without paper links: text lines scanned, paper count unknown; DBLP covers"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2014,
+  "track": "main",
+  "listed": 35,
+  "matched": 0,
+  "url": "https://iclr.cc/archive/2014/conference-proceedings/",
+  "note": "iclr.cc archive page, linked titles; title match"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2014,
+  "track": "workshop",
+  "listed": 36,
+  "matched": 0,
+  "url": "https://iclr.cc/archive/2014/workshop-proceedings/",
+  "note": "iclr.cc archive page, linked titles; title match"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2015,
+  "track": "main",
+  "listed": 31,
+  "matched": 0,
+  "url": "https://iclr.cc/archive/www/doku.php%3Fid=iclr2015:accepted-main.html",
+  "note": "iclr.cc archive page, linked titles; title match"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2015,
+  "track": "workshop",
+  "listed": 74,
+  "matched": 0,
+  "url": "https://iclr.cc/archive/www/doku.php%3Fid=iclr2015:accepted-main.html",
+  "note": "iclr.cc archive page, linked titles; title match"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2016,
+  "track": "main",
+  "listed": 80,
+  "matched": 0,
+  "url": "https://iclr.cc/archive/www/doku.php%3Fid=iclr2016:accepted-main.html",
+  "note": "iclr.cc archive page, linked titles; title match"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2016,
+  "track": "workshop",
+  "listed": 107,
+  "matched": 0,
+  "url": "https://iclr.cc/archive/www/2016.html",
+  "note": "iclr.cc archive page, linked titles; title match"
+ },
+ {
+  "venue": "ICLR",
+  "year": 2017,
+  "track": "main",
+  "listed": null,
+  "matched": null,
+  "url": "https://openreview.net/group?id=ICLR.cc/2017/conference",
+  "note": "ICLR 2017 conference and workshop track are listed only on OpenReview: not reached; DBLP covers the titles"
+ },
+ {
+  "venue": "ICLR",
+  "year": null,
+  "track": "workshop",
+  "listed": null,
+  "matched": null,
+  "url": "",
+  "note": "ICLR workshop track 2017 and 2019+ and all ICLR workshops are OpenReview-only: not reached (except workshops that publish in PMLR, see pmlr.py)"
+ },
+ {
+  "venue": "TMLR",
+  "year": 2022,
+  "track": "journal",
+  "listed": 216,
+  "matched": 0,
+  "url": "https://jmlr.org/tmlr/papers/",
+  "note": "jmlr.org/tmlr accepted papers (titles only; abstracts are OpenReview-only, left empty); title match"
+ },
+ {
+  "venue": "TMLR",
+  "year": 2023,
+  "track": "journal",
+  "listed": 611,
+  "matched": 0,
+  "url": "https://jmlr.org/tmlr/papers/",
+  "note": "jmlr.org/tmlr accepted papers (titles only; abstracts are OpenReview-only, left empty); title match"
+ },
+ {
+  "venue": "TMLR",
+  "year": 2024,
+  "track": "journal",
+  "listed": 955,
+  "matched": 0,
+  "url": "https://jmlr.org/tmlr/papers/",
+  "note": "jmlr.org/tmlr accepted papers (titles only; abstracts are OpenReview-only, left empty); title match"
+ },
+ {
+  "venue": "TMLR",
+  "year": 2025,
+  "track": "journal",
+  "listed": 1432,
+  "matched": 1,
+  "url": "https://jmlr.org/tmlr/papers/",
+  "note": "jmlr.org/tmlr accepted papers (titles only; abstracts are OpenReview-only, left empty); title match"
+ },
+ {
+  "venue": "TMLR",
+  "year": 2026,
+  "track": "journal",
+  "listed": 2082,
+  "matched": 4,
+  "url": "https://jmlr.org/tmlr/papers/",
+  "note": "jmlr.org/tmlr accepted papers (titles only; abstracts are OpenReview-only, left empty); title match"
+ },
+ {
+  "venue": "COLM",
+  "year": 2024,
+  "track": "main",
+  "listed": 299,
+  "matched": 0,
+  "url": "https://colmweb.org/2024/AcceptedPapers.html",
+  "note": "union of colmweb.org accepted papers page (299) and colm.cc virtual-site JSON (0), 0 in both (titles spelled differently in the two sources count twice); title match (no abstracts listed), abstract from the colm.cc poster page where one exists"
+ },
+ {
+  "venue": "COLM",
+  "year": 2025,
+  "track": "main",
+  "listed": 444,
+  "matched": 0,
+  "url": "https://colmweb.org/2025/AcceptedPapers.html",
+  "note": "union of colmweb.org accepted papers page (418) and colm.cc virtual-site JSON (418), 392 in both (titles spelled differently in the two sources count twice); title match (no abstracts listed), abstract from the colm.cc poster page where one exists"
+ },
+ {
+  "venue": "COLM",
+  "year": 2026,
+  "track": "main",
+  "listed": 856,
+  "matched": 1,
+  "url": "",
+  "note": "union of colmweb.org accepted papers page (0) and colm.cc virtual-site JSON (856), 0 in both (titles spelled differently in the two sources count twice); title match (no abstracts listed), abstract from the colm.cc poster page where one exists"
+ },
+ {
+  "venue": "COLM",
+  "year": null,
+  "track": "workshop",
+  "listed": null,
+  "matched": null,
+  "url": "",
+  "note": "COLM workshop papers are OpenReview-only: not reached"
+ }
+]

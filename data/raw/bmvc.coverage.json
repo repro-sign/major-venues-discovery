@@ -1,0 +1,425 @@
+[
+ {
+  "venue": "BMVC",
+  "year": 1987,
+  "track": "main",
+  "listed": 47,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1987/index.html",
+  "note": "Alvey Vision Conference, the predecessor of BMVC"
+ },
+ {
+  "venue": "BMVC",
+  "year": 1988,
+  "track": "main",
+  "listed": 46,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1988/index.html",
+  "note": "Alvey Vision Conference, the predecessor of BMVC"
+ },
+ {
+  "venue": "BMVC",
+  "year": 1989,
+  "track": "main",
+  "listed": 57,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1989/index.html",
+  "note": "Alvey Vision Conference, the predecessor of BMVC"
+ },
+ {
+  "venue": "BMVC",
+  "year": 1990,
+  "track": "main",
+  "listed": 74,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1990/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1991,
+  "track": "main",
+  "listed": 62,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1991/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1992,
+  "track": "main",
+  "listed": 62,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1992/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1993,
+  "track": "main",
+  "listed": 66,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1993/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1994,
+  "track": "main",
+  "listed": 79,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1994/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1995,
+  "track": "main",
+  "listed": 70,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1995/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1996,
+  "track": "main",
+  "listed": 70,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1996/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1997,
+  "track": "main",
+  "listed": 69,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1997/papers/index.htm",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1998,
+  "track": "main",
+  "listed": 91,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1998/title/index.htm",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1999,
+  "track": "main",
+  "listed": 64,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/1999/contents.htm",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2000,
+  "track": "main",
+  "listed": 82,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2000/contents.htm",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2001,
+  "track": "main",
+  "listed": 72,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2001/contents.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2002,
+  "track": "main",
+  "listed": 83,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2002/contents.htm",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2003,
+  "track": "main",
+  "listed": 81,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2003/table_of_contents.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2004,
+  "track": "main",
+  "listed": 99,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2004/BMVC_2004a.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2005,
+  "track": "main",
+  "listed": 95,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2005/table_of_contents.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2006,
+  "track": "main",
+  "listed": 129,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2006/papers/Volume1.htm https://www.bmva-archive.org.uk/bmvc/2006/papers/Volume2.htm https://www.bmva-archive.org.uk/bmvc/2006/papers/Volume3.htm",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2007,
+  "track": "main",
+  "listed": 114,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2007/contents.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2008,
+  "track": "main",
+  "listed": 118,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2008/contents.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2009,
+  "track": "main",
+  "listed": 125,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2009/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2010,
+  "track": "main",
+  "listed": 116,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2010/conference/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2010,
+  "track": "workshop",
+  "listed": 11,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2010/workshop/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2011,
+  "track": "main",
+  "listed": 136,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2011/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2012,
+  "track": "main",
+  "listed": 136,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2012/toc.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2012,
+  "track": "workshop",
+  "listed": 6,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2012/workshop.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2013,
+  "track": "main",
+  "listed": 134,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2013/ToC.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2013,
+  "track": "workshop",
+  "listed": 6,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2013/workshop.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2014,
+  "track": "main",
+  "listed": 131,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2014/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2015,
+  "track": "main",
+  "listed": 189,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2015/toc.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2015,
+  "track": "workshop",
+  "listed": 33,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2015/bmvw/index.html https://www.bmva-archive.org.uk/bmvc/2015/mvab/index.html https://www.bmva-archive.org.uk/bmvc/2015/diffcv/index.html https://www.bmva-archive.org.uk/bmvc/2015/cvppp/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2016,
+  "track": "main",
+  "listed": 146,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2016/toc.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2017,
+  "track": "main",
+  "listed": 187,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2017/toc.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2018,
+  "track": "main",
+  "listed": 253,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2018/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2018,
+  "track": "workshop",
+  "listed": 20,
+  "matched": 0,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2018/index.html",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2019,
+  "track": "main",
+  "listed": 229,
+  "matched": 2,
+  "url": "https://web.archive.org/web/20210121183154/https://bmvc2019.org/programme/detailed-programme/",
+  "note": "bmvc2019.org is gone; read from the Wayback Machine copy"
+ },
+ {
+  "venue": "BMVC",
+  "year": 2020,
+  "track": "main",
+  "listed": 196,
+  "matched": 1,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2020/programme/accepted-papers/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2021,
+  "track": "main",
+  "listed": 435,
+  "matched": 2,
+  "url": "https://www.bmva-archive.org.uk/bmvc/2021/programme/accepted-papers/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2022,
+  "track": "main",
+  "listed": 365,
+  "matched": 2,
+  "url": "https://bmvc2022.mpi-inf.mpg.de/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2023,
+  "track": "main",
+  "listed": 267,
+  "matched": 0,
+  "url": "https://www.bmvc2023.org/proceedings/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2023,
+  "track": "workshop",
+  "listed": 17,
+  "matched": 0,
+  "url": "https://www.bmvc2023.org/workshops",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2024,
+  "track": "main",
+  "listed": 263,
+  "matched": 3,
+  "url": "https://bmvc2024.org/proceedings/conference-proceedings/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2024,
+  "track": "workshop",
+  "listed": 35,
+  "matched": 0,
+  "url": "https://bmvc2024.org/proceedings/workshop-proceedings/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2025,
+  "track": "main",
+  "listed": 276,
+  "matched": 2,
+  "url": "https://bmvc2025.bmva.org/proceedings/conference-proceedings/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2025,
+  "track": "workshop",
+  "listed": 47,
+  "matched": 0,
+  "url": "https://bmvc2025.bmva.org/proceedings/workshop-proceedings/",
+  "note": ""
+ }
+]

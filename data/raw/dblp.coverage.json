@@ -1,0 +1,5258 @@
+[
+ {
+  "venue": "AAAI",
+  "year": 1980,
+  "track": "main",
+  "listed": 95,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1982,
+  "track": "main",
+  "listed": 104,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1983,
+  "track": "main",
+  "listed": 92,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1984,
+  "track": "main",
+  "listed": 69,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1986,
+  "track": "main",
+  "listed": 199,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1987,
+  "track": "main",
+  "listed": 149,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1988,
+  "track": "main",
+  "listed": 150,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1990,
+  "track": "main",
+  "listed": 174,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1991,
+  "track": "main",
+  "listed": 144,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1991,
+  "track": "workshop",
+  "listed": 16,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1992,
+  "track": "main",
+  "listed": 134,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1993,
+  "track": "main",
+  "listed": 135,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1994,
+  "track": "main",
+  "listed": 302,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1996,
+  "track": "main",
+  "listed": 305,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1997,
+  "track": "main",
+  "listed": 226,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1997,
+  "track": "workshop",
+  "listed": 24,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1998,
+  "track": "main",
+  "listed": 206,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 1999,
+  "track": "main",
+  "listed": 193,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2000,
+  "track": "main",
+  "listed": 233,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2002,
+  "track": "main",
+  "listed": 180,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2004,
+  "track": "main",
+  "listed": 194,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2005,
+  "track": "main",
+  "listed": 325,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2006,
+  "track": "main",
+  "listed": 385,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2007,
+  "track": "main",
+  "listed": 368,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2008,
+  "track": "main",
+  "listed": 356,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2010,
+  "track": "main",
+  "listed": 427,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2011,
+  "track": "main",
+  "listed": 476,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2012,
+  "track": "main",
+  "listed": 395,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2013,
+  "track": "main",
+  "listed": 321,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2013,
+  "track": "workshop",
+  "listed": 42,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2014,
+  "track": "main",
+  "listed": 519,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2014,
+  "track": "workshop",
+  "listed": 11,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2015,
+  "track": "main",
+  "listed": 674,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2015,
+  "track": "workshop",
+  "listed": 119,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2016,
+  "track": "main",
+  "listed": 691,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2016,
+  "track": "workshop",
+  "listed": 122,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2017,
+  "track": "main",
+  "listed": 786,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2017,
+  "track": "workshop",
+  "listed": 151,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2018,
+  "track": "main",
+  "listed": 1102,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2018,
+  "track": "workshop",
+  "listed": 123,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2019,
+  "track": "main",
+  "listed": 1395,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2020,
+  "track": "main",
+  "listed": 1905,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 2063,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 1702,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 2077,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 2883,
+  "matched": 10,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 3509,
+  "matched": 8,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 4920,
+  "matched": 6,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 1995,
+  "track": "main",
+  "listed": 56,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 1998,
+  "track": "main",
+  "listed": 190,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2006,
+  "track": "main",
+  "listed": 192,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2007,
+  "track": "main",
+  "listed": 179,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2009,
+  "track": "main",
+  "listed": 166,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2010,
+  "track": "main",
+  "listed": 209,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2010,
+  "track": "workshop",
+  "listed": 89,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2012,
+  "track": "main",
+  "listed": 226,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2012,
+  "track": "workshop",
+  "listed": 78,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2014,
+  "track": "main",
+  "listed": 227,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2014,
+  "track": "workshop",
+  "listed": 153,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2016,
+  "track": "main",
+  "listed": 143,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2016,
+  "track": "workshop",
+  "listed": 134,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2018,
+  "track": "main",
+  "listed": 269,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2018,
+  "track": "workshop",
+  "listed": 41,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2020,
+  "track": "main",
+  "listed": 254,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2020,
+  "track": "workshop",
+  "listed": 13,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2022,
+  "track": "main",
+  "listed": 304,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2022,
+  "track": "workshop",
+  "listed": 25,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2024,
+  "track": "main",
+  "listed": 242,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACCV",
+  "year": 2024,
+  "track": "workshop",
+  "listed": 46,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 1993,
+  "track": "main",
+  "listed": 54,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 1994,
+  "track": "main",
+  "listed": 62,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 1995,
+  "track": "main",
+  "listed": 78,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 1996,
+  "track": "main",
+  "listed": 36,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 1997,
+  "track": "main",
+  "listed": 42,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 1998,
+  "track": "main",
+  "listed": 73,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 1999,
+  "track": "main",
+  "listed": 132,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2000,
+  "track": "main",
+  "listed": 98,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2000,
+  "track": "workshop",
+  "listed": 56,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2001,
+  "track": "main",
+  "listed": 129,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2001,
+  "track": "workshop",
+  "listed": 17,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2002,
+  "track": "main",
+  "listed": 119,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2003,
+  "track": "main",
+  "listed": 157,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2004,
+  "track": "main",
+  "listed": 262,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2005,
+  "track": "main",
+  "listed": 236,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2006,
+  "track": "main",
+  "listed": 246,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2007,
+  "track": "main",
+  "listed": 253,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2007,
+  "track": "workshop",
+  "listed": 19,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2008,
+  "track": "main",
+  "listed": 330,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2009,
+  "track": "main",
+  "listed": 327,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2010,
+  "track": "main",
+  "listed": 563,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2011,
+  "track": "main",
+  "listed": 398,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2012,
+  "track": "main",
+  "listed": 397,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2013,
+  "track": "main",
+  "listed": 338,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2014,
+  "track": "main",
+  "listed": 366,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2015,
+  "track": "main",
+  "listed": 334,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2016,
+  "track": "main",
+  "listed": 348,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2017,
+  "track": "main",
+  "listed": 336,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2017,
+  "track": "workshop",
+  "listed": 65,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2018,
+  "track": "main",
+  "listed": 390,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2019,
+  "track": "main",
+  "listed": 439,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2020,
+  "track": "main",
+  "listed": 638,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2021,
+  "track": "main",
+  "listed": 765,
+  "matched": 6,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2022,
+  "track": "main",
+  "listed": 937,
+  "matched": 4,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2023,
+  "track": "main",
+  "listed": 1023,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2024,
+  "track": "main",
+  "listed": 1237,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ACM MM",
+  "year": 2025,
+  "track": "main",
+  "listed": 1620,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 1995,
+  "track": "main",
+  "listed": 42,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 1997,
+  "track": "main",
+  "listed": 59,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 1999,
+  "track": "main",
+  "listed": 45,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2001,
+  "track": "main",
+  "listed": 46,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2003,
+  "track": "main",
+  "listed": 44,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2005,
+  "track": "main",
+  "listed": 57,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2013,
+  "track": "main",
+  "listed": 71,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2014,
+  "track": "main",
+  "listed": 122,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2015,
+  "track": "main",
+  "listed": 127,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2016,
+  "track": "main",
+  "listed": 164,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2017,
+  "track": "main",
+  "listed": 167,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2018,
+  "track": "main",
+  "listed": 216,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2019,
+  "track": "main",
+  "listed": 360,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2020,
+  "track": "main",
+  "listed": 423,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2021,
+  "track": "main",
+  "listed": 455,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2022,
+  "track": "main",
+  "listed": 492,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2023,
+  "track": "main",
+  "listed": 496,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2024,
+  "track": "main",
+  "listed": 547,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "AISTATS",
+  "year": 2025,
+  "track": "main",
+  "listed": 583,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1987,
+  "track": "main",
+  "listed": 46,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1988,
+  "track": "main",
+  "listed": 45,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1989,
+  "track": "main",
+  "listed": 56,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1990,
+  "track": "main",
+  "listed": 74,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1991,
+  "track": "main",
+  "listed": 62,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1992,
+  "track": "main",
+  "listed": 62,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1993,
+  "track": "main",
+  "listed": 66,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1994,
+  "track": "main",
+  "listed": 79,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1995,
+  "track": "main",
+  "listed": 70,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1996,
+  "track": "main",
+  "listed": 70,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1997,
+  "track": "main",
+  "listed": 71,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1998,
+  "track": "main",
+  "listed": 90,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 1999,
+  "track": "main",
+  "listed": 64,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2000,
+  "track": "main",
+  "listed": 82,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2001,
+  "track": "main",
+  "listed": 72,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2002,
+  "track": "main",
+  "listed": 83,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2003,
+  "track": "main",
+  "listed": 81,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2004,
+  "track": "main",
+  "listed": 99,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2005,
+  "track": "main",
+  "listed": 95,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2006,
+  "track": "main",
+  "listed": 129,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2007,
+  "track": "main",
+  "listed": 113,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2008,
+  "track": "main",
+  "listed": 120,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2009,
+  "track": "main",
+  "listed": 125,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2010,
+  "track": "main",
+  "listed": 118,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2011,
+  "track": "main",
+  "listed": 132,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2012,
+  "track": "main",
+  "listed": 136,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2013,
+  "track": "main",
+  "listed": 134,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2014,
+  "track": "main",
+  "listed": 131,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2015,
+  "track": "main",
+  "listed": 189,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2016,
+  "track": "main",
+  "listed": 146,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2017,
+  "track": "main",
+  "listed": 190,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2018,
+  "track": "main",
+  "listed": 279,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2019,
+  "track": "main",
+  "listed": 229,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2020,
+  "track": "main",
+  "listed": 196,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2021,
+  "track": "main",
+  "listed": 435,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2022,
+  "track": "main",
+  "listed": 365,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2023,
+  "track": "main",
+  "listed": 267,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2023,
+  "track": "workshop",
+  "listed": 17,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2024,
+  "track": "main",
+  "listed": 263,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2024,
+  "track": "workshop",
+  "listed": 35,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "BMVC",
+  "year": 2025,
+  "track": "main",
+  "listed": 276,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 1988,
+  "track": "main",
+  "listed": 141,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 1989,
+  "track": "main",
+  "listed": 97,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 1991,
+  "track": "main",
+  "listed": 146,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 1992,
+  "track": "main",
+  "listed": 160,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 1993,
+  "track": "main",
+  "listed": 186,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 1994,
+  "track": "main",
+  "listed": 165,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 1996,
+  "track": "main",
+  "listed": 137,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 1997,
+  "track": "main",
+  "listed": 171,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 1998,
+  "track": "main",
+  "listed": 144,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 1999,
+  "track": "main",
+  "listed": 192,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2000,
+  "track": "main",
+  "listed": 229,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2001,
+  "track": "main",
+  "listed": 273,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2003,
+  "track": "main",
+  "listed": 207,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2003,
+  "track": "workshop",
+  "listed": 100,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2004,
+  "track": "main",
+  "listed": 271,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2004,
+  "track": "workshop",
+  "listed": 188,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2005,
+  "track": "main",
+  "listed": 359,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2005,
+  "track": "workshop",
+  "listed": 175,
+  "matched": 4,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2006,
+  "track": "main",
+  "listed": 323,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2006,
+  "track": "workshop",
+  "listed": 201,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2007,
+  "track": "main",
+  "listed": 538,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2008,
+  "track": "main",
+  "listed": 506,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2008,
+  "track": "workshop",
+  "listed": 235,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2009,
+  "track": "main",
+  "listed": 382,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2009,
+  "track": "workshop",
+  "listed": 143,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2010,
+  "track": "main",
+  "listed": 461,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2010,
+  "track": "workshop",
+  "listed": 231,
+  "matched": 5,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2011,
+  "track": "main",
+  "listed": 439,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2011,
+  "track": "workshop",
+  "listed": 145,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2012,
+  "track": "main",
+  "listed": 466,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2012,
+  "track": "workshop",
+  "listed": 143,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2013,
+  "track": "main",
+  "listed": 471,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2013,
+  "track": "workshop",
+  "listed": 156,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2014,
+  "track": "main",
+  "listed": 540,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2014,
+  "track": "workshop",
+  "listed": 126,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2015,
+  "track": "main",
+  "listed": 602,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2015,
+  "track": "workshop",
+  "listed": 132,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2016,
+  "track": "main",
+  "listed": 643,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2016,
+  "track": "workshop",
+  "listed": 193,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2017,
+  "track": "main",
+  "listed": 783,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2017,
+  "track": "workshop",
+  "listed": 281,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2018,
+  "track": "main",
+  "listed": 979,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2018,
+  "track": "workshop",
+  "listed": 350,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2019,
+  "track": "main",
+  "listed": 1294,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2019,
+  "track": "workshop",
+  "listed": 614,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2020,
+  "track": "main",
+  "listed": 1465,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2020,
+  "track": "workshop",
+  "listed": 523,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2021,
+  "track": "main",
+  "listed": 1660,
+  "matched": 5,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2021,
+  "track": "workshop",
+  "listed": 517,
+  "matched": 10,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2022,
+  "track": "main",
+  "listed": 2072,
+  "matched": 5,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2022,
+  "track": "workshop",
+  "listed": 560,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2023,
+  "track": "main",
+  "listed": 2356,
+  "matched": 8,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2023,
+  "track": "workshop",
+  "listed": 698,
+  "matched": 5,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2024,
+  "track": "main",
+  "listed": 2731,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2024,
+  "track": "workshop",
+  "listed": 803,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2025,
+  "track": "main",
+  "listed": 2884,
+  "matched": 6,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2025,
+  "track": "workshop",
+  "listed": 659,
+  "matched": 7,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "CVPR",
+  "year": 2026,
+  "track": "main",
+  "listed": 4042,
+  "matched": 8,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 1990,
+  "track": "main",
+  "listed": 79,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 1992,
+  "track": "main",
+  "listed": 105,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 1994,
+  "track": "main",
+  "listed": 114,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 1996,
+  "track": "main",
+  "listed": 142,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 1998,
+  "track": "main",
+  "listed": 112,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2000,
+  "track": "main",
+  "listed": 116,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2002,
+  "track": "main",
+  "listed": 245,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2004,
+  "track": "main",
+  "listed": 188,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2004,
+  "track": "workshop",
+  "listed": 105,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2006,
+  "track": "main",
+  "listed": 238,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2006,
+  "track": "workshop",
+  "listed": 11,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2008,
+  "track": "main",
+  "listed": 244,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2010,
+  "track": "main",
+  "listed": 328,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2010,
+  "track": "workshop",
+  "listed": 63,
+  "matched": 6,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2012,
+  "track": "main",
+  "listed": 408,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2012,
+  "track": "workshop",
+  "listed": 201,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2014,
+  "track": "main",
+  "listed": 362,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2014,
+  "track": "workshop",
+  "listed": 204,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2016,
+  "track": "main",
+  "listed": 415,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2016,
+  "track": "workshop",
+  "listed": 196,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2018,
+  "track": "main",
+  "listed": 776,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2018,
+  "track": "workshop",
+  "listed": 324,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2020,
+  "track": "main",
+  "listed": 1358,
+  "matched": 6,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2020,
+  "track": "workshop",
+  "listed": 280,
+  "matched": 12,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2022,
+  "track": "main",
+  "listed": 1645,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2022,
+  "track": "workshop",
+  "listed": 367,
+  "matched": 4,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2024,
+  "track": "main",
+  "listed": 2386,
+  "matched": 8,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2024,
+  "track": "workshop",
+  "listed": 573,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2026,
+  "track": "main",
+  "listed": 2835,
+  "matched": 12,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 1996,
+  "track": "main",
+  "listed": 66,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 1998,
+  "track": "main",
+  "listed": 99,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2000,
+  "track": "main",
+  "listed": 87,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2002,
+  "track": "main",
+  "listed": 68,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2004,
+  "track": "main",
+  "listed": 145,
+  "matched": 6,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2006,
+  "track": "main",
+  "listed": 103,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2008,
+  "track": "main",
+  "listed": 167,
+  "matched": 10,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2011,
+  "track": "main",
+  "listed": 151,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2013,
+  "track": "main",
+  "listed": 126,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2015,
+  "track": "main",
+  "listed": 95,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2017,
+  "track": "main",
+  "listed": 143,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2018,
+  "track": "main",
+  "listed": 121,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2019,
+  "track": "main",
+  "listed": 119,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2020,
+  "track": "main",
+  "listed": 146,
+  "matched": 6,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2021,
+  "track": "main",
+  "listed": 150,
+  "matched": 8,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2023,
+  "track": "main",
+  "listed": 77,
+  "matched": 5,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2024,
+  "track": "main",
+  "listed": 160,
+  "matched": 10,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2025,
+  "track": "main",
+  "listed": 117,
+  "matched": 7,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "FG",
+  "year": 2026,
+  "track": "main",
+  "listed": 139,
+  "matched": 6,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 1988,
+  "track": "main",
+  "listed": 88,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 1990,
+  "track": "main",
+  "listed": 126,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 1993,
+  "track": "main",
+  "listed": 101,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 1995,
+  "track": "main",
+  "listed": 162,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 1998,
+  "track": "main",
+  "listed": 167,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 1999,
+  "track": "main",
+  "listed": 177,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2001,
+  "track": "main",
+  "listed": 219,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2003,
+  "track": "main",
+  "listed": 199,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2005,
+  "track": "main",
+  "listed": 269,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2007,
+  "track": "main",
+  "listed": 405,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2009,
+  "track": "main",
+  "listed": 308,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2011,
+  "track": "main",
+  "listed": 339,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2013,
+  "track": "main",
+  "listed": 454,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2015,
+  "track": "main",
+  "listed": 526,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2017,
+  "track": "main",
+  "listed": 621,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2019,
+  "track": "main",
+  "listed": 1075,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2021,
+  "track": "main",
+  "listed": 1623,
+  "matched": 7,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2023,
+  "track": "main",
+  "listed": 2156,
+  "matched": 6,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICCV",
+  "year": 2025,
+  "track": "main",
+  "listed": 3496,
+  "matched": 30,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2013,
+  "track": "main",
+  "listed": 23,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2013,
+  "track": "workshop",
+  "listed": 32,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2014,
+  "track": "main",
+  "listed": 35,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2014,
+  "track": "workshop",
+  "listed": 38,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2015,
+  "track": "main",
+  "listed": 31,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2015,
+  "track": "workshop",
+  "listed": 73,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2016,
+  "track": "main",
+  "listed": 80,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2017,
+  "track": "main",
+  "listed": 198,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2017,
+  "track": "workshop",
+  "listed": 111,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2018,
+  "track": "main",
+  "listed": 336,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2018,
+  "track": "workshop",
+  "listed": 195,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2019,
+  "track": "main",
+  "listed": 560,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2020,
+  "track": "main",
+  "listed": 687,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2021,
+  "track": "main",
+  "listed": 860,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2022,
+  "track": "main",
+  "listed": 1094,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2023,
+  "track": "main",
+  "listed": 1792,
+  "matched": 4,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2024,
+  "track": "main",
+  "listed": 2454,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2025,
+  "track": "main",
+  "listed": 3704,
+  "matched": 5,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICLR",
+  "year": 2026,
+  "track": "main",
+  "listed": 5351,
+  "matched": 11,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 1988,
+  "track": "main",
+  "listed": 49,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 1989,
+  "track": "main",
+  "listed": 128,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 1990,
+  "track": "main",
+  "listed": 50,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 1991,
+  "track": "main",
+  "listed": 128,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 1992,
+  "track": "main",
+  "listed": 60,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 1993,
+  "track": "main",
+  "listed": 44,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 1994,
+  "track": "main",
+  "listed": 45,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 1995,
+  "track": "main",
+  "listed": 71,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 1996,
+  "track": "main",
+  "listed": 66,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 1997,
+  "track": "main",
+  "listed": 48,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 1998,
+  "track": "main",
+  "listed": 66,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 1999,
+  "track": "main",
+  "listed": 54,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2000,
+  "track": "main",
+  "listed": 151,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2001,
+  "track": "main",
+  "listed": 80,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2002,
+  "track": "main",
+  "listed": 87,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2003,
+  "track": "main",
+  "listed": 117,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2004,
+  "track": "main",
+  "listed": 117,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2005,
+  "track": "main",
+  "listed": 134,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2006,
+  "track": "main",
+  "listed": 157,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2007,
+  "track": "main",
+  "listed": 150,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2008,
+  "track": "main",
+  "listed": 157,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2009,
+  "track": "main",
+  "listed": 180,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2010,
+  "track": "main",
+  "listed": 159,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2011,
+  "track": "main",
+  "listed": 152,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2012,
+  "track": "main",
+  "listed": 243,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2013,
+  "track": "main",
+  "listed": 283,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2014,
+  "track": "main",
+  "listed": 310,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2015,
+  "track": "main",
+  "listed": 306,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2016,
+  "track": "main",
+  "listed": 331,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2017,
+  "track": "main",
+  "listed": 434,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2018,
+  "track": "main",
+  "listed": 621,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2019,
+  "track": "main",
+  "listed": 774,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2020,
+  "track": "main",
+  "listed": 1103,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2021,
+  "track": "main",
+  "listed": 1183,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2022,
+  "track": "main",
+  "listed": 1234,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2022,
+  "track": "workshop",
+  "listed": 14,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2023,
+  "track": "main",
+  "listed": 1828,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2024,
+  "track": "main",
+  "listed": 2610,
+  "matched": 5,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "ICML",
+  "year": 2025,
+  "track": "main",
+  "listed": 3341,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1969,
+  "track": "main",
+  "listed": 63,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1971,
+  "track": "main",
+  "listed": 66,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1973,
+  "track": "main",
+  "listed": 85,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1975,
+  "track": "main",
+  "listed": 148,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1977,
+  "track": "main",
+  "listed": 235,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1979,
+  "track": "main",
+  "listed": 226,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1981,
+  "track": "main",
+  "listed": 219,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1983,
+  "track": "main",
+  "listed": 271,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1985,
+  "track": "main",
+  "listed": 263,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1987,
+  "track": "main",
+  "listed": 244,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1989,
+  "track": "main",
+  "listed": 269,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1991,
+  "track": "main",
+  "listed": 223,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1993,
+  "track": "main",
+  "listed": 259,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1995,
+  "track": "main",
+  "listed": 346,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1997,
+  "track": "main",
+  "listed": 238,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1997,
+  "track": "workshop",
+  "listed": 16,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1999,
+  "track": "main",
+  "listed": 221,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1999,
+  "track": "workshop",
+  "listed": 12,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2001,
+  "track": "main",
+  "listed": 221,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2001,
+  "track": "workshop",
+  "listed": 12,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2003,
+  "track": "main",
+  "listed": 348,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2005,
+  "track": "main",
+  "listed": 381,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2007,
+  "track": "main",
+  "listed": 499,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2009,
+  "track": "main",
+  "listed": 354,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2011,
+  "track": "main",
+  "listed": 511,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2013,
+  "track": "main",
+  "listed": 547,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2015,
+  "track": "main",
+  "listed": 747,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2016,
+  "track": "main",
+  "listed": 741,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2017,
+  "track": "main",
+  "listed": 868,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2018,
+  "track": "main",
+  "listed": 1022,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2019,
+  "track": "main",
+  "listed": 1063,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2020,
+  "track": "main",
+  "listed": 836,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 778,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 993,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 867,
+  "matched": 4,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 1056,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 1288,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 972,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1987,
+  "track": "journal",
+  "listed": 7,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1988,
+  "track": "journal",
+  "listed": 17,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1989,
+  "track": "journal",
+  "listed": 24,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1990,
+  "track": "journal",
+  "listed": 25,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1991,
+  "track": "journal",
+  "listed": 17,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1992,
+  "track": "journal",
+  "listed": 32,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1993,
+  "track": "journal",
+  "listed": 29,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1994,
+  "track": "journal",
+  "listed": 25,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1995,
+  "track": "journal",
+  "listed": 36,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1996,
+  "track": "journal",
+  "listed": 49,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1997,
+  "track": "journal",
+  "listed": 62,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1998,
+  "track": "journal",
+  "listed": 58,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 1999,
+  "track": "journal",
+  "listed": 60,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2000,
+  "track": "journal",
+  "listed": 71,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2001,
+  "track": "journal",
+  "listed": 56,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2002,
+  "track": "journal",
+  "listed": 78,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2003,
+  "track": "journal",
+  "listed": 52,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2004,
+  "track": "journal",
+  "listed": 71,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2005,
+  "track": "journal",
+  "listed": 57,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2006,
+  "track": "journal",
+  "listed": 95,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2007,
+  "track": "journal",
+  "listed": 95,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2008,
+  "track": "journal",
+  "listed": 96,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2009,
+  "track": "journal",
+  "listed": 96,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2010,
+  "track": "journal",
+  "listed": 103,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2011,
+  "track": "journal",
+  "listed": 95,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2012,
+  "track": "journal",
+  "listed": 94,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2013,
+  "track": "journal",
+  "listed": 95,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2014,
+  "track": "journal",
+  "listed": 95,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2015,
+  "track": "journal",
+  "listed": 92,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2016,
+  "track": "journal",
+  "listed": 89,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2017,
+  "track": "journal",
+  "listed": 104,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2018,
+  "track": "journal",
+  "listed": 77,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2019,
+  "track": "journal",
+  "listed": 94,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2020,
+  "track": "journal",
+  "listed": 157,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2021,
+  "track": "journal",
+  "listed": 168,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2022,
+  "track": "journal",
+  "listed": 155,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2023,
+  "track": "journal",
+  "listed": 174,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2024,
+  "track": "journal",
+  "listed": 300,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2025,
+  "track": "journal",
+  "listed": 420,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "IJCV",
+  "year": 2026,
+  "track": "journal",
+  "listed": 518,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2000,
+  "track": "journal",
+  "listed": 4,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2001,
+  "track": "journal",
+  "listed": 21,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2002,
+  "track": "journal",
+  "listed": 50,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2003,
+  "track": "journal",
+  "listed": 81,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2004,
+  "track": "journal",
+  "listed": 55,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2005,
+  "track": "journal",
+  "listed": 73,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2006,
+  "track": "journal",
+  "listed": 100,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2007,
+  "track": "journal",
+  "listed": 182,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2008,
+  "track": "journal",
+  "listed": 86,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2009,
+  "track": "journal",
+  "listed": 195,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2010,
+  "track": "journal",
+  "listed": 333,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2011,
+  "track": "journal",
+  "listed": 313,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2012,
+  "track": "journal",
+  "listed": 428,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2013,
+  "track": "journal",
+  "listed": 121,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2014,
+  "track": "journal",
+  "listed": 120,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2015,
+  "track": "journal",
+  "listed": 118,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2016,
+  "track": "journal",
+  "listed": 236,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2017,
+  "track": "journal",
+  "listed": 234,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2018,
+  "track": "journal",
+  "listed": 84,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2019,
+  "track": "journal",
+  "listed": 184,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2020,
+  "track": "journal",
+  "listed": 216,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2021,
+  "track": "journal",
+  "listed": 290,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2022,
+  "track": "journal",
+  "listed": 351,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2023,
+  "track": "journal",
+  "listed": 400,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2024,
+  "track": "journal",
+  "listed": 421,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2025,
+  "track": "journal",
+  "listed": 308,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "JMLR",
+  "year": 2026,
+  "track": "journal",
+  "listed": 50,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1987,
+  "track": "main",
+  "listed": 90,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1988,
+  "track": "main",
+  "listed": 95,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1989,
+  "track": "main",
+  "listed": 101,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1990,
+  "track": "main",
+  "listed": 143,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1991,
+  "track": "main",
+  "listed": 144,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1992,
+  "track": "main",
+  "listed": 127,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1993,
+  "track": "main",
+  "listed": 158,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1994,
+  "track": "main",
+  "listed": 140,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1995,
+  "track": "main",
+  "listed": 152,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1996,
+  "track": "main",
+  "listed": 151,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1997,
+  "track": "main",
+  "listed": 156,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1998,
+  "track": "main",
+  "listed": 151,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 1999,
+  "track": "main",
+  "listed": 150,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2000,
+  "track": "main",
+  "listed": 153,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2001,
+  "track": "main",
+  "listed": 197,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2002,
+  "track": "main",
+  "listed": 207,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2003,
+  "track": "main",
+  "listed": 198,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2004,
+  "track": "main",
+  "listed": 207,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2005,
+  "track": "main",
+  "listed": 207,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2006,
+  "track": "main",
+  "listed": 204,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2007,
+  "track": "main",
+  "listed": 217,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2008,
+  "track": "main",
+  "listed": 250,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2009,
+  "track": "main",
+  "listed": 262,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2010,
+  "track": "main",
+  "listed": 292,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2011,
+  "track": "main",
+  "listed": 338,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2012,
+  "track": "main",
+  "listed": 370,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2013,
+  "track": "main",
+  "listed": 360,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2014,
+  "track": "main",
+  "listed": 433,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2015,
+  "track": "main",
+  "listed": 440,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2016,
+  "track": "main",
+  "listed": 591,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2016,
+  "track": "workshop",
+  "listed": 6,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2017,
+  "track": "main",
+  "listed": 679,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2018,
+  "track": "main",
+  "listed": 1010,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2019,
+  "track": "main",
+  "listed": 1519,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2020,
+  "track": "main",
+  "listed": 1949,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2021,
+  "track": "main",
+  "listed": 2563,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2022,
+  "track": "main",
+  "listed": 2849,
+  "matched": 5,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2023,
+  "track": "main",
+  "listed": 3540,
+  "matched": 8,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2024,
+  "track": "main",
+  "listed": 4494,
+  "matched": 6,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "NeurIPS",
+  "year": 2025,
+  "track": "main",
+  "listed": 5823,
+  "matched": 11,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TMLR",
+  "year": 2022,
+  "track": "journal",
+  "listed": 216,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TMLR",
+  "year": 2023,
+  "track": "journal",
+  "listed": 611,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TMLR",
+  "year": 2024,
+  "track": "journal",
+  "listed": 955,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TMLR",
+  "year": 2025,
+  "track": "journal",
+  "listed": 1432,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TMLR",
+  "year": 2026,
+  "track": "journal",
+  "listed": 1824,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1979,
+  "track": "journal",
+  "listed": 57,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1980,
+  "track": "journal",
+  "listed": 48,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1981,
+  "track": "journal",
+  "listed": 86,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1982,
+  "track": "journal",
+  "listed": 101,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1983,
+  "track": "journal",
+  "listed": 84,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1984,
+  "track": "journal",
+  "listed": 95,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1985,
+  "track": "journal",
+  "listed": 87,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1986,
+  "track": "journal",
+  "listed": 81,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1987,
+  "track": "journal",
+  "listed": 86,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1988,
+  "track": "journal",
+  "listed": 97,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1989,
+  "track": "journal",
+  "listed": 138,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1990,
+  "track": "journal",
+  "listed": 122,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1991,
+  "track": "journal",
+  "listed": 116,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1992,
+  "track": "journal",
+  "listed": 112,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1993,
+  "track": "journal",
+  "listed": 135,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1994,
+  "track": "journal",
+  "listed": 147,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1995,
+  "track": "journal",
+  "listed": 140,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1996,
+  "track": "journal",
+  "listed": 143,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1997,
+  "track": "journal",
+  "listed": 151,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1998,
+  "track": "journal",
+  "listed": 140,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 1999,
+  "track": "journal",
+  "listed": 140,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2000,
+  "track": "journal",
+  "listed": 134,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2001,
+  "track": "journal",
+  "listed": 132,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2002,
+  "track": "journal",
+  "listed": 151,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2003,
+  "track": "journal",
+  "listed": 162,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2004,
+  "track": "journal",
+  "listed": 157,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2005,
+  "track": "journal",
+  "listed": 185,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2006,
+  "track": "journal",
+  "listed": 187,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2007,
+  "track": "journal",
+  "listed": 195,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2008,
+  "track": "journal",
+  "listed": 191,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2009,
+  "track": "journal",
+  "listed": 190,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2010,
+  "track": "journal",
+  "listed": 181,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2011,
+  "track": "journal",
+  "listed": 201,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2012,
+  "track": "journal",
+  "listed": 196,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2013,
+  "track": "journal",
+  "listed": 227,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2014,
+  "track": "journal",
+  "listed": 194,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2015,
+  "track": "journal",
+  "listed": 196,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2016,
+  "track": "journal",
+  "listed": 193,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2017,
+  "track": "journal",
+  "listed": 188,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2018,
+  "track": "journal",
+  "listed": 229,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2019,
+  "track": "journal",
+  "listed": 220,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2020,
+  "track": "journal",
+  "listed": 229,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2021,
+  "track": "journal",
+  "listed": 318,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2022,
+  "track": "journal",
+  "listed": 685,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2023,
+  "track": "journal",
+  "listed": 1041,
+  "matched": 5,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2024,
+  "track": "journal",
+  "listed": 732,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2025,
+  "track": "journal",
+  "listed": 778,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "TPAMI",
+  "year": 2026,
+  "track": "journal",
+  "listed": 979,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 1992,
+  "track": "main",
+  "listed": 36,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 1994,
+  "track": "main",
+  "listed": 35,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 1996,
+  "track": "main",
+  "listed": 44,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 1998,
+  "track": "main",
+  "listed": 61,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2000,
+  "track": "main",
+  "listed": 36,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2002,
+  "track": "main",
+  "listed": 55,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2005,
+  "track": "main",
+  "listed": 116,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2007,
+  "track": "main",
+  "listed": 56,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2008,
+  "track": "main",
+  "listed": 52,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2009,
+  "track": "main",
+  "listed": 91,
+  "matched": 3,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2011,
+  "track": "main",
+  "listed": 98,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2012,
+  "track": "main",
+  "listed": 60,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2013,
+  "track": "main",
+  "listed": 73,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2014,
+  "track": "main",
+  "listed": 152,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2015,
+  "track": "main",
+  "listed": 155,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2015,
+  "track": "workshop",
+  "listed": 12,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2016,
+  "track": "main",
+  "listed": 189,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2016,
+  "track": "workshop",
+  "listed": 9,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2017,
+  "track": "main",
+  "listed": 140,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2017,
+  "track": "workshop",
+  "listed": 12,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2018,
+  "track": "main",
+  "listed": 221,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2018,
+  "track": "workshop",
+  "listed": 11,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2019,
+  "track": "main",
+  "listed": 230,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2019,
+  "track": "workshop",
+  "listed": 17,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2020,
+  "track": "main",
+  "listed": 378,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2020,
+  "track": "workshop",
+  "listed": 24,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2021,
+  "track": "main",
+  "listed": 406,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2021,
+  "track": "workshop",
+  "listed": 23,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2022,
+  "track": "main",
+  "listed": 406,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2022,
+  "track": "workshop",
+  "listed": 80,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2023,
+  "track": "main",
+  "listed": 634,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2023,
+  "track": "workshop",
+  "listed": 74,
+  "matched": 0,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2024,
+  "track": "main",
+  "listed": 845,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2024,
+  "track": "workshop",
+  "listed": 123,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2025,
+  "track": "main",
+  "listed": 929,
+  "matched": 2,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2025,
+  "track": "workshop",
+  "listed": 166,
+  "matched": 1,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ },
+ {
+  "venue": "WACV",
+  "year": 2026,
+  "track": "main",
+  "listed": 1022,
+  "matched": 4,
+  "url": "https://dblp.org/xml/",
+  "note": ""
+ }
+]

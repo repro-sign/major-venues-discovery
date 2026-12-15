@@ -1,0 +1,47 @@
+[
+ {
+  "venue": "SLRTP",
+  "year": 2020,
+  "track": "workshop",
+  "listed": 10,
+  "matched": 10,
+  "url": "https://www.slrtp.com/",
+  "note": "10 of 10 matched to Springer LNCS (ECCV 2020 Workshops) via Crossref; others keep the site PDF"
+ },
+ {
+  "venue": "SLRTP",
+  "year": 2020,
+  "track": "workshop-nonarchival",
+  "listed": 8,
+  "matched": 8,
+  "url": "https://www.slrtp.com/",
+  "note": "extended abstracts, PDFs on the workshop site only"
+ },
+ {
+  "venue": "SLRTP",
+  "year": 2022,
+  "track": "workshop",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://slrtp-2022.github.io/",
+  "note": "no paper track: challenge (BOBSL, BSL Corpus) and invited talks only; held as part 2 of the joint 'Sign Language Understanding Workshop' with the ChaLearn CSLR workshop, whose papers are in other_workshops"
+ },
+ {
+  "venue": "SLRTP",
+  "year": 2025,
+  "track": "workshop",
+  "listed": 4,
+  "matched": 4,
+  "url": "https://openaccess.thecvf.com/CVPR2025_workshops/SLRTP",
+  "note": "site says 5 papers accepted; CVF open access has 4 (incl. the challenge report)"
+ },
+ {
+  "venue": "SLRTP",
+  "year": 2025,
+  "track": "workshop-nonarchival",
+  "listed": 2,
+  "matched": 2,
+  "url": "https://slrtpworkshop.github.io/schedule/",
+  "note": "accepted or presented papers not in CVF open access: BUTID has a site PDF only; 'Exploring Pose-based Sign Language Translation' appears only as an oral in the programme, with no authors or link. Challenge team entries are not separate papers. No 2026 edition is listed on the site."
+ }
+]

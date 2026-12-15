@@ -1,0 +1,710 @@
+id	title	decision	reason
+acl:1996.amta-1.17	Space, metaphor and schematization in sign: sign language translation in the ZARDOZ system	include	hand-screened in the first ACL Anthology pass
+acl:2000.amta-papers.6	A machine translation system from English to American Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2002.jeptalnrecital-recital.5	Problèmes posés par la reconnaissance de gestes en Langue des Signes	include	hand-screened in the first ACL Anthology pass
+acl:2002.tmi-papers.12	Sign language generation using HPSG	include	hand-screened in the first ACL Anthology pass
+acl:2004.iwslt-evaluation.10	The ISL EDTRL system	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2004.iwslt-evaluation.11	The ISL statistical translation system for spoken language translation	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2004.tmi-1.7	Spatial and planning models of ASL classifier predicates for machine translation	include	hand-screened in the first ACL Anthology pass
+acl:2005.jeptalnrecital-long.21	Amélioration de la segmentation automatique des textes grâce aux connaissances acquises par l’analyse sémantique latente	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2005.jeptalnrecital-recitalcourt.5	Utilisation de la Linguistique Systémique Fonctionnelle pour la détection des noms de personnes ambigus	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2005.mtsummit-ebmt.14	An Example-Based Approach to Translating Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2006.eamt-1.21	Morpho-Syntax Based Statistical Methods for Automatic Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2006.jeptalnrecital-recital.3	Problèmes de représentation de la Langue des Signes Française en vue du traitement automatique	include	hand-screened in the first ACL Anthology pass
+acl:2007.mtsummit-papers.44	Combining data-driven MT systems for improved sign language translation	include	hand-screened in the first ACL Anthology pass
+acl:2007.tal-3.1	Préface [Foreword]	include	hand-screened in the first ACL Anthology pass
+acl:2007.tal-3.2	Research Directions in Sign Language Processing	include	hand-screened in the first ACL Anthology pass
+acl:2007.tal-3.3	Vers un système de traduction automatique : français/langue des signes française (TLF) [Towards a French/French Sign Language Machine-Translation System (TLF)]	include	hand-screened in the first ACL Anthology pass
+acl:2007.tal-3.4	Comparative Correlatives in Italian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2007.tal-3.5	Compositionnalité morphophonétique de la langue des signes française (LSF) et exploration des relations structurales entre paramètres [Morphophonetic Compositionality of French Sign Language (LSF) and Exploration of Structural Relationships Between Parameters]	include	hand-screened in the first ACL Anthology pass
+acl:2007.tal-3.6	Formalisme de description des gestes de la langue des signes française pour la génération du mouvement de signeurs virtuels [French Sign Language Gesture Description Formalism for the Generation of Virtual Signer Motion]	include	hand-screened in the first ACL Anthology pass
+acl:2007.tal-3.7	Description lexicale des signes — Intérêts linguistiques d’un modèle géométrique à dépendances [Lexical Description of Signs — Linguistic Benefits of a Geometric Dependency Model]	include	hand-screened in the first ACL Anthology pass
+acl:2007.tal-3.8	Modèles et méthodes de traitement d’images pour l’analyse de la langue des signes [Image processing models and methods for sign language analysis]	include	hand-screened in the first ACL Anthology pass
+acl:2007.tal-3.9	Langue des signes et schémas [Sign language and diagrams]	include	hand-screened in the first ACL Anthology pass
+acl:2007.tmi-papers.26	Hand in hand: automatic sign language to English translation	include	hand-screened in the first ACL Anthology pass
+acl:2010.iwslt-papers.17	Sign language machine translation overkill	include	hand-screened in the first ACL Anthology pass
+acl:2010.jeptalnrecital-demonstration.7	Traitement automatique des langues des signes : le projet Dicta-Sign, des corpus aux applications	include	hand-screened in the first ACL Anthology pass
+acl:2011.tc-1.15	Sign language – are we making information accessible?	include	hand-screened in the first ACL Anthology pass
+acl:2012.eamt-1.23	ATLAS - Automatic Translation into Sign Languages	include	hand-screened in the first ACL Anthology pass
+acl:2013.iwslt-papers.1	Using viseme recognition to improve a sign language translation system	include	hand-screened in the first ACL Anthology pass
+acl:2013.mtsummit-european.18	SIGNSPEAK: Scientific Understanding and Vision-based Technological Development for Continuous Sign Language Recognition and Translation	include	hand-screened in the first ACL Anthology pass
+acl:2016.amta-users.31	Wearable Devices to Enable Communication via ASL (Sign Language Translation)	include	hand-screened in the first ACL Anthology pass
+acl:2016.eamt-2.2	WiTKoM – virtual sign language translator project	include	hand-screened in the first ACL Anthology pass
+acl:2016.jeptalnrecital-jep.63	Que disents nos silences? Apport des données acoustiques, articulatoires et physiologiques pour l’étude des pauses silencieuses (What do our silences say? Contribution of acoustic, articulatory and physiological data to the study on silent pauses)	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2016.jeptalnrecital-jep.84	Variation prosodique et traduction poétique (LSF/français) : Que devient la prosodie lorsqu’elle change de canal ? (Prosodic variation and poetic translation (LSF/French): What happens to prosody with a channel change?)	include	hand-screened in the first ACL Anthology pass
+acl:2016.jeptalnrecital-poster.13	Description de la juxtaposition en Langue des Signes Française à partir d’une grammaire récursive (The present communication tackles formal grammar developpement of French Sign Language (LSF))	include	hand-screened in the first ACL Anthology pass
+acl:2018.jeptalnrecital-deft.9	LSE au DEFT 2018 : Classification de tweets basée sur les réseaux de neurones profonds (LSE at DEFT 2018 : Sentiment analysis model based on deep learning)	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2019.gwc-1.40	Building ASLNet, a Wordnet for American Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2019.jeptalnrecital-recital.11	Vers la traduction automatique d’adverbiaux temporels du français vers la langue des signes française (Towards the automatic translation of temporal adverbials from French to French sign language)	include	hand-screened in the first ACL Anthology pass
+acl:2020.amta-user.26	American Sign Language (ASL) to English Machine Translation	include	hand-screened in the first ACL Anthology pass
+acl:2020.clicit-1.11	Building a Treebank in Universal Dependencies for Italian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2020.coling-main.525	Better Sign Language Translation with STMC-Transformer	include	hand-screened in the first ACL Anthology pass
+acl:2020.conll-1.51	A Dataset for Linguistic Understanding, Visual Evaluation, and Recognition of Sign Languages: The K-RSL	include	hand-screened in the first ACL Anthology pass
+acl:2020.eamt-1.49	Document-Level Machine Translation Evaluation Project: Methodology, Effort and Inter-Annotator Agreement	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2020.fnp-1.1	The Financial Narrative Summarisation Shared Task (FNS 2020)	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2020.icon-main.47	Towards Performance Improvement in Indian Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2020.icon-demos.15	Airport Announcement System for Deaf	include	hand-screened in the first ACL Anthology pass
+acl:2020.icon-demos.16	Railway Stations Announcement System for Deaf	include	hand-screened in the first ACL Anthology pass
+acl:2020.icon-demos.17	Automatic Translation of Complex English Sentences to Indian Sign Language Synthetic Video Animations	include	hand-screened in the first ACL Anthology pass
+acl:2020.jeptalnrecital-jep.48	Représentation phonologique des signes à deux mains en LSF : faut-il reconsidérer l’orientation absolue dans les modèles phonologiques des langues des signes ? (Phonological representation of 2-handed signs in LSF : reconsidering absolute orientation in the phonological models of sign language ?)	include	hand-screened in the first ACL Anthology pass
+acl:2020.lrec-1.405	The CLARIN Knowledge Centre for Atypical Communication Expertise	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2020.lrec-1.735	What Comes First: Combining Motion Capture and Eye Tracking Data to Study the Order of Articulators in Constructed Action in Sign Language Narratives	include	hand-screened in the first ACL Anthology pass
+acl:2020.lrec-1.736	LSF-ANIMAL: A Motion Capture Corpus in French Sign Language Designed for the Animation of Signing Avatars	include	hand-screened in the first ACL Anthology pass
+acl:2020.lrec-1.737	Sign Language Recognition with Transformer Networks	include	hand-screened in the first ACL Anthology pass
+acl:2020.lrec-1.738	Annotating a Fable in Italian Sign Language (LIS)	include	hand-screened in the first ACL Anthology pass
+acl:2020.lrec-1.739	HamNoSyS2SiGML: Translating HamNoSys Into SiGML	include	hand-screened in the first ACL Anthology pass
+acl:2020.lrec-1.740	Dicta-Sign-LSF-v2: Remake of a Continuous French Sign Language Dialogue Corpus and a First Baseline for Automatic Sign Language Processing	include	hand-screened in the first ACL Anthology pass
+acl:2020.lrec-1.741	An HMM Approach with Inherent Model Selection for Sign Language and Gesture Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2020.lrec-1.742	VROAV: Using Iconicity to Visually Represent Abstract Verbs	include	hand-screened in the first ACL Anthology pass
+acl:2020.lrec-1.743	MEDIAPI-SKEL - A 2D-Skeleton Video Database of French Sign Language With Aligned French Subtitles	include	hand-screened in the first ACL Anthology pass
+acl:2020.lrec-1.744	Alignment Data base for a Sign Language Concordancer	include	hand-screened in the first ACL Anthology pass
+acl:2020.lrec-1.745	Evaluation of Manual and Non-manual Components for Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2020.lrec-1.746	TheRuSLan: Database of Russian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2020.nlpcovid19-2.37	Real-time Classification, Geolocation and Interactive Visualization of COVID-19 Information Shared on Social Media to Better Understand Global Developments	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2020.signlang-1.1	Back and Forth between Theory and Application: Shared Phonological Coding Between ASL Signbank and ASL-LEX	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.2	Improving and Extending Continuous Sign Language Recognition: Taking Iconicity and Spatial Language into account	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.3	Utterance-Unit Annotation for the JSL Dialogue Corpus: Toward a Multimodal Approach to Corpus Linguistics	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.4	Measuring Lexical Similarity across Sign Languages in Global Signbank	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.5	Optimised Preprocessing for Automatic Mouth Gesture Classification	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.6	PE2LGP Animator: A Tool To Animate A Portuguese Sign Language Avatar	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.7	Translating an Aesop’s Fable to Filipino Sign Language through 3D Animation	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.8	LSE_UVIGO: A Multi-source Database for Spanish Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.9	Elicitation and Corpus of Spontaneous Sign Language Discourse Representation Diagrams	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.10	The Synthesis of Complex Shape Deployments in Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.11	Signing as Input for a Dictionary Query: Matching Signs Based on Joint Positions of the Dominant Hand	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.12	Extending the Public DGS Corpus in Size and Depth	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.13	SignHunter – A Sign Elicitation Tool Suitable for Deaf Events	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.14	An Isolated-Signing RGBD Dataset of 100 American Sign Language Signs Produced by Fluent ASL Signers	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.15	Approaches to the Anonymisation of Sign Language Corpora	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.16	Sign Language Motion Capture Dataset for Data-driven Synthesis	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.17	A survey of Shading Techniques for Facial Deformations on Sign Language Avatars	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.18	Use Cases for a Sign Language Concordancer	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.19	Towards Kurdish Text to Sign Translation	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.20	Recognition of Static Features in Sign Language Using Key-Points	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.21	Collocations in Sign Language Lexicography: Towards Semantic Abstractions for Word Sense Discrimination	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.22	Machine Learning for Enhancing Dementia Screening in Ageing Deaf Signers of British Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.23	Machine Translation from Spoken Language to Sign Language using Pre-trained Language Model as Encoder	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.24	Towards Large-Scale Data Mining for Data-Driven Analysis of Sign Languages	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.25	Extending a Model for Animating Adverbs of Manner in American Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.26	From Dictionary to Corpus and Back Again – Linking Heterogeneous Language Resources for DGS	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.27	Automatic Classification of Handshapes in Russian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.28	Design and Evaluation for a Prototype of an Online Tool to Access Mathematics Notions in Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.29	STS-korpus: A Sign Language Web Corpus Tool for Teaching and Public Use	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.30	BosphorusSign22k Sign Language Recognition Dataset	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.31	Unsupervised Term Discovery for Continuous Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.32	The Corpus of Finnish Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.33	Tools for the Use of SignWriting as a Language Resource	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.34	Video-to-HamNoSys Automated Annotation System	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.35	Cross-Lingual Keyword Search for Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2020.signlang-1.36	One Side of the Coin: Development of an ASL-English Parallel Corpus by Leveraging SRT Files	include	hand-screened in the first ACL Anthology pass
+acl:2021.acl-long.402	Bootstrapped Unsupervised Sentence Representation Learning	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2021.acl-long.570	Including Signed Languages in Natural Language Processing	include	hand-screened in the first ACL Anthology pass
+acl:2021.bea-1.1	Negation Scope Resolution for Chinese as a Second Language	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2021.bucc-1.4	Syntax-aware Transformers for Neural Machine Translation: The Case of Text to Sign Gloss Translation	include	hand-screened in the first ACL Anthology pass
+acl:2021.emnlp-main.405	Signed Coreference Resolution	include	hand-screened in the first ACL Anthology pass
+acl:2021.gwc-1.8	Implementing ASLNet V1.0: Progress and Plans	include	hand-screened in the first ACL Anthology pass
+acl:2021.isa-1.6	Converting Multilayer Glosses into Semantic and Pragmatic forms with GENLIS	include	hand-screened in the first ACL Anthology pass
+acl:2021.jeptalnrecital-recital.9	Traduction Assistée par Ordinateur des Langues des Signes: élaboration d’un premier prototype (Computer-assisted Translation of Sign Languages: elaborating a first prototype)	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-at4ssl.1	Data Augmentation for Sign Language Gloss Translation	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-at4ssl.2	Is “good enough” good enough? Ethical and responsible development of sign language technologies	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-at4ssl.3	Sign and Search: Sign Search Functionality for Sign Language Lexica	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-at4ssl.4	The Myth of Signing Avatars	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-at4ssl.5	AVASAG: A German Sign Language Translation System for Public Services (short paper)	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-at4ssl.6	Using Computer Vision to Analyze Non-manual Marking of Questions in KRSL	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-at4ssl.7	Approaching Sign Language Gloss Translation as a Low-Resource Machine Translation Task	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-at4ssl.8	Automatic generation of a 3D sign language avatar on AR glasses given 2D videos of human signers	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-at4ssl.9	Online Evaluation of Text-to-sign Translation by Deaf End Users: Some Methodological Recommendations (short paper)	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-at4ssl.10	Frozen Pretrained Transformers for Neural Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-at4ssl.11	Defining meaningful units. Challenges in sign segmentation and segment-meaning mapping (short paper)	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-up.20	Early-stage development of the SignON application and open framework – challenges and opportunities	include	hand-screened in the first ACL Anthology pass
+acl:2021.mtsummit-loresmt.11	Findings of the LoResMT 2021 Shared Task on COVID and Sign Language for Low-resource Languages	include	hand-screened in the first ACL Anthology pass
+acl:2021.ranlp-1.121	CLexIS2: A New Corpus for Complex Word Identification Research in Computing Studies	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2021.triton-1.13	Sign Language Translation in a Healthcare Setting	include	hand-screened in the first ACL Anthology pass
+acl:2022.acl-long.119	Searching for fingerspelled content in American Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2022.acl-long.150	OpenHands: Making Sign Language Recognition Accessible with Pose-based Pretrained Models across Languages	include	hand-screened in the first ACL Anthology pass
+acl:2022.acl-long.317	Multilingual Generative Language Models for Zero-Shot Cross-Lingual Event Argument Extraction	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2022.acl-short.49	WLASL-LEX: a Dataset for Recognising Phonological Properties in American Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2022.acl-srw.21	Using Neural Machine Translation Methods for Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2022.acl-demo.8	Automatic Gloss Dictionary for Sign Language Learners	include	hand-screened in the first ACL Anthology pass
+acl:2022.amta-research.18	Sign Language Machine Translation and the Sign Language Lexicon: A Linguistically Informed Approach	include	hand-screened in the first ACL Anthology pass
+acl:2022.amta-upg.26	A Proposed User Study on MT-Enabled Scanning	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2022.clib-1.6	WordNet-Based Bulgarian Sign Language Dictionary of Crisis Management Terminology	include	hand-screened in the first ACL Anthology pass
+acl:2022.coling-1.294	CCTC: A Cross-Sentence Chinese Text Correction Dataset for Native Speakers	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2022.coling-1.344	CSL: A Large-scale Chinese Scientific Literature Dataset	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2022.computel-1.9	Using LARA to create image-based and phonetically annotated multimodal texts for endangered languages	include	hand-screened in the first ACL Anthology pass
+acl:2022.eamt-1.21	nEYron: Implementation and Deployment of an MT System for a Large Audit & Consulting Corporation	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2022.eamt-1.52	Sign Language Translation: Ongoing Development, Challenges and Innovations in the SignON Project	include	hand-screened in the first ACL Anthology pass
+acl:2022.emnlp-main.427	Open-Domain Sign Language Translation Learned from Online Video	include	hand-screened in the first ACL Anthology pass
+acl:2022.emnlp-main.707	CISLR: Corpus for Indian Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2022.findings-acl.228	Modeling Intensification for Sign Language Generation: A Computational Approach	include	hand-screened in the first ACL Anthology pass
+acl:2022.findings-acl.297	Prior Knowledge and Memory Enriched Transformer for Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2022.findings-naacl.205	Explore More Guidance: A Task-aware Instruction Network for Sign Language Translation Enhanced with Data Augmentation	include	hand-screened in the first ACL Anthology pass
+acl:2022.gwll-1.2	Towards the Linking of a Sign Language Ontology with Lexical Data	include	hand-screened in the first ACL Anthology pass
+acl:2022.icon-main.17	English To Indian Sign Language:Rule-Based Translation System Along With Multi-Word Expressions and Synonym Substitution	include	hand-screened in the first ACL Anthology pass
+acl:2022.lateraisse-1.6	An Open Source Contractual Language Understanding Application Using Machine Learning	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2022.loresmt-1.10	Translating Spanish into Spanish Sign Language: Combining Rules and Data-driven Approaches	include	hand-screened in the first ACL Anthology pass
+acl:2022.lrec-1.18	How to be FAIR when you CARE: The DGS Corpus as a Case Study of Open Science Resources for Minority Languages	include	hand-screened in the first ACL Anthology pass
+acl:2022.lrec-1.104	CLeLfPC: a Large Open Multi-Speaker Corpus of French Cued Speech	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2022.lrec-1.163	Sign Language Production With Avatar Layering: A Critical Use Case over Rare Words	include	hand-screened in the first ACL Anthology pass
+acl:2022.lrec-1.167	A First Corpus of AZee Discourse Expressions	include	hand-screened in the first ACL Anthology pass
+acl:2022.lrec-1.264	Challenges with Sign Language Datasets for Sign Language Recognition and Translation	include	hand-screened in the first ACL Anthology pass
+acl:2022.lrec-1.265	A Low-Cost Motion Capture Corpus in French Sign Language for Interpreting Iconicity and Spatial Referencing Mechanisms	include	hand-screened in the first ACL Anthology pass
+acl:2022.lrec-1.269	Quevedo: Annotation and Processing of Graphical Languages	include	hand-screened in the first ACL Anthology pass
+acl:2022.lrec-1.271	Crowdsourcing Kazakh-Russian Sign Language: FluentSigners-50	include	hand-screened in the first ACL Anthology pass
+acl:2022.lrec-1.297	Multidimensional Coding of Multimodal Languaging in Multi-Party Settings	include	hand-screened in the first ACL Anthology pass
+acl:2022.lrec-1.423	Towards a new Ontology for Sign Languages	include	hand-screened in the first ACL Anthology pass
+acl:2022.lrec-1.529	Rosetta-LSF: an Aligned Corpus of French Sign Language and French for Text-to-Sign Translation	include	hand-screened in the first ACL Anthology pass
+acl:2022.lrec-1.734	Automatic Gloss-level Data Augmentation for Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2022.lrec-1.797	Bidirectional Skeleton-Based Isolated Sign Recognition using Graph Convolutional Networks	include	hand-screened in the first ACL Anthology pass
+acl:2022.ltedi-1.5	Using BERT Embeddings to Model Word Importance in Conversational Transcripts for Deaf and Hard of Hearing Users	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2022.naacl-main.227	MuCGEC: a Multi-Reference Multi-Source Evaluation Dataset for Chinese Grammatical Error Correction	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2022.naacl-main.323	Improving Compositional Generalization with Latent Structure and Data Augmentation	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2022.paclic-1.93	The Development and Assessment of Pattern Matching Algorithms Used by ZEE: A Filipino Sign Language (FSL) Dictionary and English-Learning App	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.1	PeruSIL: A Framework to Build a Continuous Peruvian Sign Language Interpretation Dataset	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.2	Introducing Sign Languages to a Multilingual Wordnet: Bootstrapping Corpora and Lexical Resources of Greek Sign Language and German Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.3	Introducing the signglossR Package	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.4	Moving towards a Functional Approach in the Flemish Sign Language Dictionary Making Process	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.5	Phonetics of Negative Headshake in Russian Sign Language: A Small-Scale Corpus Study	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.6	Documenting the Use of Iranian Sign Language (ZEI) in Kermanshah	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.7	Applying the Transcription System Typannot to Mouth Gestures	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.8	Libras Portal: A Way of Documentation, a Way of Sharing	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.9	Representation and Synthesis of Geometric Relocations	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.10	Sign Language Phonetic Annotator-Analyzer: Open-Source Software for Form-Based Analysis of Sign Languages	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.11	ASL-Homework-RGBD Dataset: An Annotated Dataset of 45 Fluent and Non-fluent Signers Performing American Sign Language Homeworks	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.12	MY DGS – ANNIS: ANNIS and the Public DGS Corpus	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.13	Outreach and Science Communication in the DGS-Korpus Project: Accessibility of Data and the Benefit of Interactive Exchange between Communities	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.14	MC-TRISLAN: A Large 3D Motion Capture Sign Language Data-set	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.15	A Machine Learning-based Segmentation Approach for Measuring Similarity between Sign Languages	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.16	The Sign Language Dataset Compendium: Creating an Overview of Digital Linguistic Resources	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.17	Making Sign Language Corpora Comparable: A Study of Palm-Up and Throw-Away in Polish Sign Language, German Sign Language, and Russian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.18	Open Repository of the Polish Sign Language Corpus: Publication Project of the Polish Sign Language Corpus	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.19	Functional Data Analysis of Non-manual Marking of Questions in Kazakh-Russian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.20	Two New AZee Production Rules Refining Multiplicity in French Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.21	Language Planning in Action: Depiction as a Driver of New Terminology in Irish Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.22	Facilitating the Spread of New Sign Language Technologies across Europe	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.23	ISL-LEX v.1: An Online Lexical Resource of Israeli Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.24	Towards Large Vocabulary Kazakh-Russian Sign Language Dataset: KRSL-OnlineSchool	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.25	Towards Semi-automatic Sign Language Annotation Tool: SLAN-tool	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.26	Resources for Computer-Based Sign Recognition from Video, and the Criticality of Consistency of Gloss Labeling across Multiple Large ASL Video Corpora	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.27	Signed Language Transcription and the Creation of a Cross-linguistic Comparative Database	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.28	Integrating Auslan Resources into the Language Data Commons of Australia	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.29	Capturing Distalization	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.30	The Corpus of Israeli Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.31	Segmentation of Signs for Research Purposes: Comparing Humans and Machines	include	hand-screened in the first ACL Anthology pass
+acl:2022.signlang-1.32	Sign Language Video Anonymization	include	hand-screened in the first ACL Anthology pass
+acl:2022.slpat-1.8	Applying the Stereotype Content Model to assess disability bias in popular pre-trained NLP models underlying AI-based assistive technologies	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2022.sltat-1.1	Synthesis for the Kinematic Control of Identity in Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.2	Analysis of Torso Movement for Signing Avatar Using Deep Learning	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.3	Isolated Sign Recognition using ASL Datasets with Consistent Text-based Gloss Labeling and Curriculum Learning	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.4	Example-based Multilinear Sign Language Generation from a Hierarchical Representation	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.5	Fine-tuning of Convolutional Neural Networks for the Recognition of Facial Expressions in Sign Language Video Samples	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.6	Signing Avatar Performance Evaluation within EASIER Project	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.7	Improving Signer Independent Sign Language Recognition for Low Resource Languages	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.8	Improved Facial Realism through an Enhanced Representation of Anatomical Behavior in Sign Language Avatars	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.9	KoSign Sign Language Translation Project: Introducing The NIASL2021 Dataset	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.10	A Novel Approach to Managing Lower Face Complexity in Signing Avatars	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.11	A Software Toolkit for Pre-processing Sign Language Video Streams	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.12	Greek Sign Language Recognition for the SL-ReDu Learning Platform	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.13	Signing Avatars in a New Dimension: Challenges and Opportunities in Virtual Reality	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.14	Mouthing Recognition with OpenPose in Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.15	Skeletal Graph Self-Attention: Embedding a Skeleton Inductive Bias into Sign Language Production	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.16	Multi-track Bottom-Up Synthesis from Non-Flattened AZee Scores	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.17	First Steps Towards a Signing Avatar for Railway Travel Announcements in the Netherlands	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.18	Changing the Representation: Examining Language Representation for Neural Sign Language Production	include	hand-screened in the first ACL Anthology pass
+acl:2022.sltat-1.19	Supporting Mouthing in Signed Languages: New innovations and a proposal for future corpus building	include	hand-screened in the first ACL Anthology pass
+acl:2022.tal-2.4	Avatar signeur – Synthèse de la langue des signes française à partir de texte [Virtual signer - Text to speech French sign language synthesis]	include	hand-screened in the first ACL Anthology pass
+acl:2022.tsar-1.11	A Dataset of Word-Complexity Judgements from Deaf and Hard-of-Hearing Adults for Text Simplification	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2022.wmt-1.71	Findings of the First WMT Shared Task on Sign Language Translation (WMT-SLT22)	include	hand-screened in the first ACL Anthology pass
+acl:2022.wmt-1.93	Clean Text and Full-Body Transformer: Microsoft’s Submission to the WMT22 Shared Task on Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2022.wmt-1.94	Spatio-temporal Sign Language Representation and Translation	include	hand-screened in the first ACL Anthology pass
+acl:2022.wmt-1.95	Experimental Machine Translation of the Swiss German Sign Language via 3D Augmentation of Body Keypoints	include	hand-screened in the first ACL Anthology pass
+acl:2022.wmt-1.96	TTIC’s WMT-SLT 22 Sign Language Translation System	include	hand-screened in the first ACL Anthology pass
+acl:2022.wmt-1.97	Tackling Low-Resourced Sign Language Translation: UPC at WMT-SLT 22	include	hand-screened in the first ACL Anthology pass
+acl:2023.acl-long.700	Neural Machine Translation Methods for Translating Text to Sign Language Glosses	include	hand-screened in the first ACL Anthology pass
+acl:2023.acl-long.722	Gloss-Free End-to-End Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2023.acl-long.726	A Crosslingual Investigation of Conceptualization in 1335 Languages	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2023.acl-short.60	Considerations for meaningful sign language machine translation based on glosses	include	hand-screened in the first ACL Anthology pass
+acl:2023.arabicnlp-1.66	ISL-AAST at NADI 2023 shared task: Enhancing Arabic Dialect Identification in the Era of Globalization and Technological Progress	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2023.at4ssl-1.1	Analyzing the Potential of Linguistic Features for Sign Spotting: A Look at Approximative Features	include	hand-screened in the first ACL Anthology pass
+acl:2023.at4ssl-1.2	A Linked Data Approach for linking and aligning Sign Language and Spoken Language Data	include	hand-screened in the first ACL Anthology pass
+acl:2023.at4ssl-1.3	An Open-Source Gloss-Based Baseline for Spoken to Signed Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2023.at4ssl-1.4	A New English-Dutch-NGT Corpus for the Hospitality Domain	include	hand-screened in the first ACL Anthology pass
+acl:2023.at4ssl-1.5	BSL-Hansard: A parallel, multimodal corpus of English and interpreted British Sign Language data from parliamentary proceedings	include	hand-screened in the first ACL Anthology pass
+acl:2023.at4ssl-1.6	Towards Accommodating Gerunds within the Sign Language Lexicon	include	hand-screened in the first ACL Anthology pass
+acl:2023.contents-1.3	Use of NLP Techniques in Translation by ChatGPT: Case Study	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2023.eacl-main.34	Scaling Back-Translation with Domain Text Generation for Sign Language Gloss Translation	include	hand-screened in the first ACL Anthology pass
+acl:2023.eacl-main.200	Improving Sign Recognition with Phonology	include	hand-screened in the first ACL Anthology pass
+acl:2023.eamt-1.3	Example-Based Machine Translation from Textto a Hierarchical Representation of Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2023.eamt-1.53	SignON: Sign Language Translation. Progress and challenges.	include	hand-screened in the first ACL Anthology pass
+acl:2023.eamt-1.54	GoSt-ParC-Sign: Gold Standard Parallel Corpus of Sign and spoken language	include	hand-screened in the first ACL Anthology pass
+acl:2023.eamt-1.56	First WMT Shared Task on Sign Language Translation (WMT-SLT22)	include	hand-screened in the first ACL Anthology pass
+acl:2023.findings-eacl.127	Machine Translation between Spoken Languages and Signed Languages Represented in SignWriting	include	hand-screened in the first ACL Anthology pass
+acl:2023.findings-acl.379	Negation Scope Refinement via Boundary Shift Loss	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2023.findings-acl.424	Listen, Decipher and Sign: Toward Unsupervised Speech-to-Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2023.findings-acl.665	ISLTranslate: Dataset for Translating Indian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2023.findings-acl.699	Contrastive Token-Wise Meta-Learning for Unseen Performer Visual Temporal-Aligned Translation	include	hand-screened in the first ACL Anthology pass
+acl:2023.findings-emnlp.79	Adaptive Structure Induction for Aspect-based Sentiment Analysis with Spectral Perspective	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2023.findings-emnlp.88	Toxicity in chatgpt: Analyzing persona-assigned language models	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2023.findings-emnlp.124	Making Body Movement in Sign Language Corpus Accessible for Linguists and Machines with Three-Dimensional Normalization of MediaPipe	include	hand-screened in the first ACL Anthology pass
+acl:2023.findings-emnlp.198	Handshape-Aware Sign Language Recognition: Extended Datasets and Exploration of Handshape-Inclusive Methods	include	hand-screened in the first ACL Anthology pass
+acl:2023.findings-emnlp.630	Target-Aware Spatio-Temporal Reasoning via Answering Questions in Dynamic Audio-Visual Scenarios	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2023.findings-emnlp.664	JWSign: A Highly Multilingual Corpus of Bible Translations for more Diversity in Sign Language Processing	include	hand-screened in the first ACL Anthology pass
+acl:2023.findings-emnlp.766	Enhancing Accessible Communication: from European Portuguese to Portuguese Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2023.findings-emnlp.797	HEAR: Hearing Enhanced Audio Response for Video-grounded Dialogue	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2023.findings-emnlp.846	Linguistically Motivated Sign Language Segmentation	include	hand-screened in the first ACL Anthology pass
+acl:2023.findings-emnlp.904	Cross-modality Data Augmentation for End-to-End Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2023.gwc-1.21	Are there just WordNets or also SignNets?	include	hand-screened in the first ACL Anthology pass
+acl:2023.gwc-1.29	Towards an RDF Representation of the Infrastructure consisting in using Wordnets as a conceptual Interlingua between multilingual Sign Language Datasets	include	hand-screened in the first ACL Anthology pass
+acl:2023.inqbnb-1.6	The indefinite-interrogative affinity in sign languages: the case of Catalan Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2023.jeptalnrecital-short.2	Une grammaire formelle pour les langues des signes basée sur AZee : une proposition établie sur une étude de corpus	include	hand-screened in the first ACL Anthology pass
+acl:2023.jeptalnrecital-international.4	Traduction à base d’exemples du texte vers une représentation hiérarchique de la langue des signes	include	hand-screened in the first ACL Anthology pass
+acl:2023.jeptalnrecital-demos.2	Éditeur logiciel pour une représentation graphique de la langue des signes française	include	hand-screened in the first ACL Anthology pass
+acl:2023.jeptalnrecital-demos.4	Voice2Picto : un système de traduction automatique de la parole vers des pictogrammes	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2023.ldk-1.38	A uniform RDF-based Representation of the Interlinking of Wordnets and Sign Language Data	include	hand-screened in the first ACL Anthology pass
+acl:2023.ltedi-1.2	English2BSL: A Rule-Based System for Translating English into British Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2023.mtsummit-research.10	Enhancing Translation of Myanmar Sign Language by Transfer Learning and Self-Training	include	hand-screened in the first ACL Anthology pass
+acl:2023.nodalida-1.18	Extracting Sign Language Articulation from Videos with MediaPipe	include	hand-screened in the first ACL Anthology pass
+acl:2023.ranlp-1.71	Sign Language Recognition and Translation: A Multi-Modal Approach Using Computer Vision and Natural Language Processing	include	hand-screened in the first ACL Anthology pass
+acl:2023.resourceful-1.1	Ableist Language Teching over Sign Language Research	include	hand-screened in the first ACL Anthology pass
+acl:2023.resourceful-1.9	Linked Open Data compliant Representation of the Interlinking of Nordic Wordnets and Sign Language Data	include	hand-screened in the first ACL Anthology pass
+acl:2023.resourceful-1.10	Part-of-Speech tagging Spanish Sign Language data and its applications in Sign Language machine translation	include	hand-screened in the first ACL Anthology pass
+acl:2023.starsem-1.1	Including Facial Expressions in Contextual Embeddings for Sign Language Generation	include	hand-screened in the first ACL Anthology pass
+acl:2023.wmt-1.4	Findings of the Second WMT Shared Task on Sign Language Translation (WMT-SLT23)	include	hand-screened in the first ACL Anthology pass
+acl:2023.wmt-1.35	TTIC’s Submission to WMT-SLT 23	include	hand-screened in the first ACL Anthology pass
+acl:2023.wmt-1.36	KnowComp Submission for WMT23 Sign Language Translation Task	include	hand-screened in the first ACL Anthology pass
+acl:2023.yrrsds-1.12	Exploring the Synergy of Deep Learning and Anthropomorphism in Multimodal Dialogue Systems	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2024.acl-long.183	T2S-GPT: Dynamic Vector Quantization for Autoregressive Sign Language Production from Text	include	hand-screened in the first ACL Anthology pass
+acl:2024.acl-long.467	Towards Privacy-Aware Sign Language Translation at Scale	include	hand-screened in the first ACL Anthology pass
+acl:2024.acl-long.504	Semi-Supervised Spoken Language Glossification	include	hand-screened in the first ACL Anthology pass
+acl:2024.acl-long.839	American Sign Language Handshapes Reflect Pressures for Communicative Efficiency	include	hand-screened in the first ACL Anthology pass
+acl:2024.acl-short.40	Sign Language Translation with Sentence Embedding Supervision	include	hand-screened in the first ACL Anthology pass
+acl:2024.ccl-3.44	结合LLM与3D动画技术的手语数字人系统	include	hand-screened in the first ACL Anthology pass
+acl:2024.ccl-3.45	Translation Quality Evaluation of Sign Language Avatar	include	hand-screened in the first ACL Anthology pass
+acl:2024.cl4health-1.1	Improving Sign Language Production in the Healthcare Domain Using UMLS and Multi-task Learning	include	hand-screened in the first ACL Anthology pass
+acl:2024.clicit-1.17	Multisource Approaches to Italian Sign Language (LIS) Recognition: Insights from the MultiMedaLIS Dataset	include	hand-screened in the first ACL Anthology pass
+acl:2024.eamt-1.13	Bootstrapping Pre-trained Word Embedding Models for Sign Language Gloss Translation	include	hand-screened in the first ACL Anthology pass
+acl:2024.eamt-2.25	SignON – a Co-creative Machine Translation for Sign and Spoken Languages (end-of-project results, contributions and lessons learned)	include	hand-screened in the first ACL Anthology pass
+acl:2024.emnlp-main.17	Studying and Mitigating Biases in Sign Language Understanding Models	include	hand-screened in the first ACL Anthology pass
+acl:2024.emnlp-main.360	Reconsidering Sentence-Level Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2024.emnlp-main.518	SignCLIP: Connecting Text and Sign Language by Contrastive Learning	include	hand-screened in the first ACL Anthology pass
+acl:2024.emnlp-main.578	Contextualized Sequence Likelihood: Enhanced Confidence Scores for Natural Language Generation	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2024.emnlp-main.619	Towards Online Continuous Sign Language Recognition and Translation	include	hand-screened in the first ACL Anthology pass
+acl:2024.emnlp-main.801	ASL STEM Wiki: Dataset and Benchmark for Interpreting STEM Articles	include	hand-screened in the first ACL Anthology pass
+acl:2024.emnlp-main.1104	Unsupervised Discrete Representations of American Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2024.emnlp-main.1224	The Greatest Good Benchmark: Measuring LLMs’ Alignment with Utilitarian Moral Dilemmas	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2024.emnlp-demo.19	sign.mt: Real-Time Multilingual Sign Language Translation Application	include	hand-screened in the first ACL Anthology pass
+acl:2024.findings-naacl.140	Signer Diversity-driven Data Augmentation for Signer-Independent Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2024.findings-acl.432	MS2SL: Multimodal Spoken Data-Driven Continuous Sign Language Production	include	hand-screened in the first ACL Anthology pass
+acl:2024.findings-acl.643	iSign: A Benchmark for Indian Sign Language Processing	include	hand-screened in the first ACL Anthology pass
+acl:2024.findings-acl.835	Unsupervised Sign Language Translation and Generation	include	hand-screened in the first ACL Anthology pass
+acl:2024.findings-emnlp.584	Word-Conditioned 3D American Sign Language Motion Generation	include	hand-screened in the first ACL Anthology pass
+acl:2024.findings-emnlp.947	Gloss2Text: Sign Language Gloss translation using LLMs and Semantically Aware Label Smoothing	include	hand-screened in the first ACL Anthology pass
+acl:2024.iwslt-1.2	Pause-Aware Automatic Dubbing using LLM and Voice Cloning	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2024.jeptalnrecital-taln.29	Extension d’AZee avec des règles de production concernant les gestes non-manuels pour la langue des signes française	include	hand-screened in the first ACL Anthology pass
+acl:2024.kemt-1.5	Can True Zero-shot Methods with Large Language Models be Adopted for Sign Language Machine Translation?	include	hand-screened in the first ACL Anthology pass
+acl:2024.law-1.5	Automatic Annotation Elaboration as Feedback to Sign Language Learners	include	hand-screened in the first ACL Anthology pass
+acl:2024.loresmt-1.5	Linguistically Informed Transformers for Text to American Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.29	Action-Concentrated Embedding Framework: This Is Your Captain Sign-tokening	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.34	Adaptive Simultaneous Sign Language Translation with Confident Translation Length Estimation	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.55	A Hong Kong Sign Language Corpus Collected from Sign-interpreted TV News	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.161	Automated Extraction of Prosodic Structure from Unannotated Sign Language Video	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.319	Comparative Analysis of Sign Language Interpreting Agents Perception: A Study of the Deaf	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.383	CyberAgressionAdo-v2: Leveraging Pragmatic-Level Information to Decipher Online Hate in French Multiparty Chats	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2024.lrec-main.434	DGS-Fabeln-1: A Multi-Angle Parallel Corpus of Fairy Tales between German Sign Language and German Text	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.455	DMON: A Simple Yet Effective Approach for Argument Structure Learning	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2024.lrec-main.484	Dynamic Spatial-Temporal Aggregation for Skeleton-Aware Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.614	Extending AZee with Non-manual Gesture Rules for French Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.620	Factorized Learning Assisted with Large Language Model for Gloss-free Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.869	SSL: Korean Disaster Safety Information Sign Language Translation Benchmark Dataset	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.901	Lessons from Deploying the First Bilingual Peruvian Sign Language - Spanish Online Dictionary	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.1015	Motion Capture Analysis of Verb and Adjective Types in Austrian Sign Language (ÖGS)	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.1022	Multi-Channel Spatio-Temporal Transformer for Sign Language Production	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.1266	Select and Reorder: A Novel Approach for Neural Sign Language Production	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.1289	SignBLEU: Automatic Evaluation of Multi-channel Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.1342	SwissSLi: The Multi-parallel Sign Language Corpus for Switzerland	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.1387	The Key Points: Using Feature Importance to Identify Shortcomings in Sign Language Recognition Models	include	hand-screened in the first ACL Anthology pass
+acl:2024.lrec-main.1541	WW-CSL: A New Dataset for Word-Based Wearable Chinese Sign Language Detection	include	hand-screened in the first ACL Anthology pass
+acl:2024.naacl-industry.13	Generating Signed Language Instructions in Large-Scale Dialogue Systems	include	hand-screened in the first ACL Anthology pass
+acl:2024.paclic-1.148	TinyFSL: Tiny Machine Learning for Filipino Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2024.propor-1.7	Exploring Pre-Trained Transformers for Translating Portuguese Text to Brazilian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2024.rail-1.1	Doing Phonetics in the Rift Valley: Sound Systems of Maasai, Iraqw and Hadza	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2024.signlang-1.1	Advancing Annotation for Continuous Data in Swiss German Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.2	Person Identification from Pose Estimates in Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.3	Data Integration, Annotation, and Transcription Methods for Sign Language Dialogue with Latency in Videoconferencing	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.4	Evaluating the Alignment of Utterances in the Swedish Sign Language Corpus	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.5	How to Approach Lexical Variation in Sign Language Corpora	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.6	Systemic Biases in Sign Language AI Research: A Deaf-Led Call to Reevaluate Research Agendas	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.7	Evaluating Inter-Annotator Agreement for Non-Manual Markers in Sign Languages	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.8	A software editor for the AZVD graphical Sign Language representation system	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.9	Content Questions in Sign Language – From theory to language description via corpus, experiments, and fieldwork	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.10	Matignon-LSF: a Large Corpus of Interpreted French Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.11	Phonological Transcription of the Canadian Dictionary of ASL as a Language Resource	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.12	Retrospective of Kazakh-Russian Sign Language Corpus Formation	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.13	Enhancing Syllabic Component Classification in Japanese Sign Language by Pre-training on Non-Japanese Sign Language Data	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.14	Building Your Query Step by Step: A Query Wizard for the MY DGS – ANNIS Portal of the DGS Corpus	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.15	Investigating Motion History Images and Convolutional Neural Networks for Isolated Irish Sign Language Fingerspelling Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.16	Shedding Light on the Underexplored: Tackling the Minor Sign Language Research Topics	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.17	Headshakes in NGT: Relation between Phonetic Properties & Linguistic Functions	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.18	Nonmanual Marking of Questions in Balinese Homesign Interactions: a Computer-Vision Assisted Analysis	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.19	An Extension of the NGT Dataset in Global Signbank	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.20	Corpus à la carte – Improving Access to the Public DGS Corpus	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.21	Introducing the DW-DGS – The Digital Dictionary of DGS	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.22	Annotation of LSF subtitled videos without a pre-existing dictionary	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.23	Capturing Motion: Using Radar to Build Better Sign Language Corpora	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.24	Exploring Latent Sign Language Representations with Isolated Signs, Sentences and In-the-Wild Data	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.25	Quantitative Analysis of Hand Locations in both Sign Language and Non-linguistic Gesture Videos	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.26	Formal Representation of Interrogation in French Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.27	Multilingual Synthesis of Depictions through Structured Descriptions of Sign: An Initial Case Study	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.28	Swedish Sign Language Resources from a User’s Perspective	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.29	Sign Language Translation with Gloss Pair Encoding	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.30	SignCollect: A ‘Touchless’ Pipeline for Constructing Large-scale Sign Language Repositories	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.31	The EASIER Mobile Application and Avatar End-User Evaluation Methodology	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.32	VisuoLab: Building a sign language multilingual, multimodal and multifunctional platform	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.33	3D-LEX v1.0 – 3D Lexicons for American Sign Language and Sign Language of the Netherlands	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.34	Signbank 2.0 of Sign Languages: Easy to Administer, Easy to Use, Easy to Share	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.35	STK LSF: A Motion Capture Dataset in LSF for SignToKids	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.36	Preprocessing Mediapipe Keypoints with Keypoint Reconstruction and Anchors for Isolated Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.37	Decoding Sign Languages: The SL-FE Framework for Phonological Analysis and Automated Annotation	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.38	Signs and Synonymity: Continuing Development of the Multilingual Sign Language Wordnet	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.39	Facial Expressions for Sign Language Synthesis using FACSHuman and AZee	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.40	Eye Blink Detection in Sign Language Data Using CNNs and Rule-Based Methods	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.41	SEDA: Simple and Effective Data Augmentation for Sign Language Understanding	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.42	HamNoSys-based Motion Editing Method for Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.43	SignaMed: a Cooperative Bilingual LSE-Spanish Dictionary in the Healthcare Domain	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.44	Diffusion Models for Sign Language Video Anonymization	include	hand-screened in the first ACL Anthology pass
+acl:2024.signlang-1.45	A Multimodal Spatio-Temporal GCN Model with Enhancements for Isolated Sign Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2025.acl-long.1245	On Many-Shot In-Context Learning for Long-Context Evaluation	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.acl-long.1397	SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction	include	hand-screened in the first ACL Anthology pass
+acl:2025.acl-short.10	BQA: Body Language Question Answering Dataset for Video Large Language Models	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.acl-short.43	Multilingual Gloss-free Sign Language Translation: Towards Building a Sign Language Foundation Model	include	hand-screened in the first ACL Anthology pass
+acl:2025.acl-demo.22	DEEP: an automatic bidirectional translator leveraging an ASR for translation of Italian sign language	include	hand-screened in the first ACL Anthology pass
+acl:2025.acl-srw.93	Sign Language Video Segmentation Using Temporal Boundary Identification	include	hand-screened in the first ACL Anthology pass
+acl:2025.arabicnlp-sharedtasks.109	ISL-NLP at PalmX 2025: Retrieval-Augmented Fine-Tuning for Arabic Cultural Question Answering	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.at4ssl-1.1	Pose-Based Sign Language Appearance Transfer	include	hand-screened in the first ACL Anthology pass
+acl:2025.at4ssl-1.2	Spontaneous Catalan Sign Language Recognition: Data Acquisition and Classification	include	hand-screened in the first ACL Anthology pass
+acl:2025.at4ssl-1.3	User Involvement in the Research and Development Life Cycle of Sign Language Machine Translation Systems	include	hand-screened in the first ACL Anthology pass
+acl:2025.at4ssl-1.4	PaSCo1: A Parallel Video-SiGML Swiss French Sign Language Corpus in Medical Domain	include	hand-screened in the first ACL Anthology pass
+acl:2025.babylm-main.4	Are BabyLMs Deaf to Gricean Maxims? A Pragmatic Evaluation of Sample-efficient Language Models	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.bucc-1.1	Bilingual resources for Moroccan Sign Language Generation and Standard Arabic Skills Improvement of Deaf Children	include	hand-screened in the first ACL Anthology pass
+acl:2025.coling-main.219	Improvement in Sign Language Translation Using Text CTC Alignment	include	hand-screened in the first ACL Anthology pass
+acl:2025.coling-main.241	Improving Multilingual Sign Language Translation with Automatically Clustered Language Family Information	include	hand-screened in the first ACL Anthology pass
+acl:2025.coling-main.558	Structured List-Grounded Question Answering	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.crac-1.7	Exploring Coreference Resolution in Glosses of German Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2025.cxgsnlp-1.1	A Computational Construction Grammar Framework for Modelling Signed Languages	include	hand-screened in the first ACL Anthology pass
+acl:2025.emnlp-main.189	CIE: Controlling Language Model Text Generations Using Continuous Signals	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.emnlp-main.698	PoseStitch-SLT: Linguistically Inspired Pose-Stitching for End-to-End Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2025.emnlp-main.1238	Logos as a Well-Tempered Pre-train for Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2025.emnlp-main.1276	WebMMU: A Benchmark for Multimodal Multilingual Website Understanding and Code Generation	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.emnlp-main.1483	Improving Handshape Representations for Sign Language Processing: A Graph Neural Network Approach	include	hand-screened in the first ACL Anthology pass
+acl:2025.findings-naacl.348	Dynamic Feature Fusion for Sign Language Translation Using HyperNetworks	include	hand-screened in the first ACL Anthology pass
+acl:2025.findings-naacl.389	The American Sign Language Knowledge Graph: Infusing ASL Models with Linguistic Knowledge	include	hand-screened in the first ACL Anthology pass
+acl:2025.findings-acl.177	GRAMMAR-LLM: Grammar-Constrained Natural Language Generation	include	hand-screened in the first ACL Anthology pass
+acl:2025.findings-acl.190	SignAlignLM: Integrating Multimodal Sign Language Processing into Large Language Models	include	hand-screened in the first ACL Anthology pass
+acl:2025.findings-acl.308	ProMedTS: A Self-Supervised, Prompt-Guided Multimodal Approach for Integrating Medical Text and Time Series	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.findings-acl.569	2M-BELEBELE: Highly Multilingual Speech and American Sign Language Comprehension Dataset Download PDF	include	hand-screened in the first ACL Anthology pass
+acl:2025.findings-acl.918	Sign2Vis: Automated Data Visualization from Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2025.findings-acl.1157	SignMusketeers: An Efficient Multi-Stream Approach for Sign Language Translation at Scale	include	hand-screened in the first ACL Anthology pass
+acl:2025.findings-emnlp.813	Character is Destiny: Can Persona-assigned Language Models Make Personal Choices?	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.findings-emnlp.997	Rethinking Sign Language Translation: The Impact of Signer Dependence on Model Evaluation	include	hand-screened in the first ACL Anthology pass
+acl:2025.findings-emnlp.1243	Investigating Dictionary Expansion for Video-based Sign Language Dictionaries	include	hand-screened in the first ACL Anthology pass
+acl:2025.ijcnlp-long.66	Improving Sign Language Understanding with a Multi-Stream Masked Autoencoder Trained on ASL Videos	include	hand-screened in the first ACL Anthology pass
+acl:2025.jeptalnrecital-recital.6	Corpus bilingue sous-titrage et Langue des Signes Française : la problématique de l’alignement automatique des données	include	hand-screened in the first ACL Anthology pass
+acl:2025.ldk-1.28	Making Sign Language Research Findable: The sign-lang@LREC Anthology and the Sign Language Dataset Compendium	include	hand-screened in the first ACL Anthology pass
+acl:2025.mtsummit-1.17	Non-autoregressive Modeling for Sign-gloss to Texts Translation	include	hand-screened in the first ACL Anthology pass
+acl:2025.naacl-long.19	Fingerspelling within Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2025.naacl-long.197	An Efficient Gloss-Free Sign Language Translation Using Spatial Configurations and Motion Dynamics with LLMs	include	hand-screened in the first ACL Anthology pass
+acl:2025.naacl-long.202	How to Align Multiple Signed Language Corpora for Better Sign-to-Sign Translations?	include	hand-screened in the first ACL Anthology pass
+acl:2025.naacl-long.314	FLEURS-ASL: Including American Sign Language in Massively Multilingual Multitask Evaluation	include	hand-screened in the first ACL Anthology pass
+acl:2025.naacl-long.546	Continual Learning in Multilingual Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2025.quasy-1.7	Syntactic Complexity in L2 Reading: A Comparison of Adapted and Original Czech Texts	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.ranlp-1.54	SiLVERScore: Semantically-Aware Embeddings for Sign Language Generation Evaluation	include	hand-screened in the first ACL Anthology pass
+acl:2025.ranlp-1.159	Seeing, Signing, and Saying: A Vision-Language Model-Assisted Pipeline for Sign Language Data Acquisition and Curation from Social Media	include	hand-screened in the first ACL Anthology pass
+acl:2025.scil-1.18	Are syntactic categories ISL-2 inferrable? A corpus study	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.sciprodllm-1.2	Human-Centered Disability Bias Detection in Large Language Models	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.winlp-main.26	Emotionally Aware or Tone-Deaf? Evaluating Emotional Alignment in LLM-Based Conversational Recommendation Systems	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2025.wmt-1.4	Meaningful Pose-Based Sign Language Evaluation	include	hand-screened in the first ACL Anthology pass
+acl:2025.wmt-1.18	SONAR-SLT: Multilingual Sign Language Translation via Language-Agnostic Sentence Embedding Supervision	include	hand-screened in the first ACL Anthology pass
+acl:2025.wslp-main.1	Overview of the First Workshop on Sign Language Processing (WSLP 2025)	include	hand-screened in the first ACL Anthology pass
+acl:2025.wslp-main.2	Indian Sign Language Recognition and Translation into Odia	include	hand-screened in the first ACL Anthology pass
+acl:2025.wslp-main.3	Low-Resource Sign Language Glossing Profits From Data Augmentation	include	hand-screened in the first ACL Anthology pass
+acl:2025.wslp-main.4	Augmenting Sign Language Translation Datasets with Large Language Models	include	hand-screened in the first ACL Anthology pass
+acl:2025.wslp-main.5	Multilingual Sign Language Translation with Unified Datasets and Pose-Based Transformers	include	hand-screened in the first ACL Anthology pass
+acl:2025.wslp-main.6	Continuous Fingerspelling Dataset for Indian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2025.wslp-main.7	Enhancing Indian Sign Language Translation via Motion-Aware Modeling	include	hand-screened in the first ACL Anthology pass
+acl:2025.wslp-main.8	Pose-Based Temporal Convolutional Networks for Isolated Indian Sign Language Word Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2025.wslp-main.9	Cross-Linguistic Phonological Similarity Analysis in Sign Languages Using HamNoSys	include	hand-screened in the first ACL Anthology pass
+acl:2025.wslp-main.10	Pose-Based Sign Language Spotting via an End-to-End Encoder Architecture	include	hand-screened in the first ACL Anthology pass
+acl:2025.wslp-main.11	Finetuning Pre-trained Language Models for Bidirectional Sign Language Gloss to Text Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.aacl-short.11	Breaking the Silence: A Dataset and Benchmark for Bangla Text-to-Gloss Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.acl-long.31	Hybrid Autoregressive-Diffusion Model for Real-Time Sign Language Production	include	hand-screened in the first ACL Anthology pass
+acl:2026.acl-long.454	Think in Latent Thoughts: A New Paradigm for Gloss-Free Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.acl-long.618	Toward Consistent World Models with Multi-Token Prediction and Latent Semantic Enhancement	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.acl-long.659	Stable Signer: Hierarchical Sign Language Generative Model	include	hand-screened in the first ACL Anthology pass
+acl:2026.acl-long.973	SAME: Signer-Aware Mixture-of-Experts for Test-Time Adaptation in Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.acl-long.1302	Semantic Hardness Is Not Visual Hardness: Sign-Aware Hard Negative Mining for Sign Language Retrieval	include	hand-screened in the first ACL Anthology pass
+acl:2026.acl-long.1401	Segment, Embed, and Align: A Universal Recipe for Aligning Subtitles to Signing	include	hand-screened in the first ACL Anthology pass
+acl:2026.acl-long.1610	WSDPO: A Generative Word Sense Disambiguation Framework with Chain-of-Thought and Preference Optimization	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.acl-long.1697	Probing Audio-Visual Reasoning in Multimodal Language Models through the Lens of Audio	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.acl-long.1896	CNSL-bench: Benchmarking the Sign Language Understanding Capabilities of MLLMs on Chinese National Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2026.acl-long.1907	The Visual Iconicity Challenge: Evaluating Vision-Language Models on Sign Language Form–Meaning Mapping	include	hand-screened in the first ACL Anthology pass
+acl:2026.acl-long.1928	Sign-Language Datasets at Scale: A Comprehensive Survey on Resources, Benchmarks, and Annotation Standards	include	hand-screened in the first ACL Anthology pass
+acl:2026.acl-long.2116	Selective Contrastive Learning For Gloss Free Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.alvr-main.21	Temporal-Linguistic Adaptive Streaming for Continuous Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.blackboxnlp-1.52	Explaining the Influence of Nonverbal Streams Across Sentence Types	include	hand-screened in the first ACL Anthology pass
+acl:2026.cdl-1.8	Fine-tuned speech representations track spoken language convergence to adult models in infants and children who are deaf/hard-of-hearing	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.eacl-demo.14	BOOM: Beyond Only One Modality KIT’s Multimodal Multilingual Lecture Companion	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.eacl-srw.54	How Do Lexical Senses Correspond Between Spoken German and German Sign Language?	include	hand-screened in the first ACL Anthology pass
+acl:2026.eamt-2.15	Scalable Video-Based Search in the VGT Dictionary	include	hand-screened in the first ACL Anthology pass
+acl:2026.emnlp-main.183	DiscoSign: Discourse-Aware Text to Sign Language Gloss Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.emnlp-main.199	Stabilizing Unsupervised Self-Evolution of MLLMs via Continuous Softened Retracing reSampling	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.emnlp-main.292	Towards Efficient Reasoning: Learning Causal Shortcuts for Diffusion Language Models	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.emnlp-main.578	Beyond CTC Spikes: LLM-Driven Gloss-Temporal Supervision for Continuous Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2026.emnlp-main.870	Prefix-Adaptive Block Diffusion for Efficient Document Recognition	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.emnlp-main.1810	Can Large Language Models Forecast What Researchers Study Next?	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.emnlp-main.1999	FEA-SLT: A Gloss-Free End-to-End Framework for Facial-Expression-Aware Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.emnlp-main.2253	FiMA: Redundancy-Aware Description Enhancement for Gloss-Free Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.emnlp-main.2573	ExTax: Explainable Disinformation Detection via Persuasion, Emotion, and Narrative Role Taxonomies	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.emnlp-main.2650	Looks Right, Works Right: A Project-Level Benchmark for Multi-Screen Mobile App Generation	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.emnlp-demos.26	BNB Agent Studio: An Open Toolchain for Provisioning, Deploying, and Operating Economically Autonomous LLM Agents	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.findings-acl.48	Adaptive Layer Selection for Layer-Wise Token Pruning in LLM Inference	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.findings-acl.1609	Can Small Vision–Language Models Perform Sign Language Translation?	include	hand-screened in the first ACL Anthology pass
+acl:2026.findings-acl.1821	J-Shuwa: A Large-Scale Web-Collected Japanese Sign Language-Japanese Parallel Corpus	include	hand-screened in the first ACL Anthology pass
+acl:2026.findings-emnlp.366	TxSum: User-Centered Ethereum Transaction Understanding with Micro-Level Semantic Grounding	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.findings-emnlp.828	SignFLIP: A Unified Model for Sign Language Translation and Generation via Stage-wise Alignment at Scale	include	hand-screened in the first ACL Anthology pass
+acl:2026.findings-emnlp.850	CAPO-SLT: Confidence-Aware Policy Optimization for Stable Sign Language Translation Generation	include	hand-screened in the first ACL Anthology pass
+acl:2026.findings-emnlp.1435	Attention-Steered Vision-Language Models for Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.findings-emnlp.1780	Variance-Adaptive Muon: Pre-Orthogonalization Variance Modulation for Efficient Language Model Pretraining	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.findings-emnlp.1976	Surveying Representation Collapse in Pretrained Models of American Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2026.findings-emnlp.2342	FigmaBench: Evaluating Design-to-Code Generation in Real-World Handoff Scenarios	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.findings-aacl.72	SignSim: A Landmark Driven Model for Phonological Sign Similarity Prediction	include	hand-screened in the first ACL Anthology pass
+acl:2026.findings-aacl.165	DEAF: A Benchmark for Diagnostic Evaluation of Acoustic Faithfulness in Large Audio Language Models	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.fnp-1.15	SpanDiffusion: Flow Matching over Continuous Span Masks for Financial Causal Question Answering	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.htres-2.10	Evaluating Automatic Speech Recognition for Holocaust Testimonies: A Large-Scale Analysis of Whisper Performance on the Fortunoff Video Archive	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.lrec-1.654	Text+: A National Hub Including Legacy Language Data	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.lrec-1.669	How Pragmatics Shape Articulation: A Computational Case Study in STEM ASL Discourse	include	hand-screened in the first ACL Anthology pass
+acl:2026.lrec-1.735	Generating Sign Language Poses from HamNoSys and Natural Language Descriptions	include	hand-screened in the first ACL Anthology pass
+acl:2026.lrec-1.746	Bridging Text-to-Sign Translation via Codebook-Oriented Pretraining	include	hand-screened in the first ACL Anthology pass
+acl:2026.lrec-1.747	A Resource and Evaluation Method for Phonological Continuity in Japanese Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2026.lrec-1.748	Sentiment Analysis of German Sign Language Fairy Tales	include	hand-screened in the first ACL Anthology pass
+acl:2026.lrec-1.749	A Critical Study of Automatic Evaluation in Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.lrec-1.750	How Much Data Is Enough Data? A New Motion Capture Corpus for Probabilistic Sign Language Generation	include	hand-screened in the first ACL Anthology pass
+acl:2026.lrec-1.751	Decomposing Sign Language Movements: A Multi-Band Visualization Method for Articulatory Analysis	include	hand-screened in the first ACL Anthology pass
+acl:2026.lrec-1.781	Evaluating Large Language Models for Text-to-Gloss Translation in Kazakh-Russian Sign Language: A Pilot Study	include	hand-screened in the first ACL Anthology pass
+acl:2026.lrec-1.820	Introducing a Bangla Sentence – Gloss Pair Dataset for Bangla Sign Language Translation and Research	include	hand-screened in the first ACL Anthology pass
+acl:2026.mint-1.10	Including Non-Manual Markers in Studies of American Sign Language Dialogue	include	hand-screened in the first ACL Anthology pass
+acl:2026.nlp4call-1.17	A corpus of written Swedish texts and keystroke data from deaf and hard-of-hearing children and adolescents	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.nlp4pi-1.3	Accessible Translation from Standard Arabic to Moroccan Sign Language: A Rule-Based System for Low-Resource Sign Languages	include	hand-screened in the first ACL Anthology pass
+acl:2026.propor-1.112	Libras-UFPel Corpus: A Parallel Dataset of Brazilian Sign Language and Portuguese for Multimodal Research and Processing	include	hand-screened in the first ACL Anthology pass
+acl:2026.scil-main.28	Learning Process Interaction Through Simplex ISL Transducers	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.semeval-1.443	CoPol at SemEval-2026 Task 9: Modeling Polarization Type Co-occurrence with Label Correlation Networks	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:2026.signlang-1.1	Capturing Methodology for Generating Synthetic and 3D Training Data in Catalan Sign Language (LSC): The Case of Verbal Agreement	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.2	Leveraging Unannotated Sign Language Data via a Robust Data Augmentation Method for Contrastive Representation Learning	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.3	The SMILE Continuous DSGS Corpus: A Resource for Longitudinal Exploration of Continuous Swiss German Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.4	The In-Car Sign Language Corpus (ICSL): A Multi-Modal Resource for Constrained-Space Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.5	Seeing Who Is Signing and With Which Hand	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.6	SignGPT and the Visual Language Toolkit	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.7	Processing Kinematics of Nonmanual Markers in R	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.8	A Small Model for Big Articulators: Sign Language Detection With a Tiny Machine Learning Model	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.9	"A Sacred Bird Called the Phoenix". Auditing the most-used Parallel Corpus for German Sign Language Recognition and Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.10	Diffusion-Based 3D Sign Language Motion Anonymization: A Feasibility Study on Balancing Identity Confusion and Semantic Preservation	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.11	GeoQuery-LSFB: A French Belgian Sign Language Corpus with Procedural Semantic Annotations	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.12	The De-Sign Platform: An Online Psychometric Tool for Dementia Screening of Deaf Older Adults in two Sign Languages, GSL and ÖGS	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.13	Feature Analysis of MoCap Data for Optimised Sign Language Processing	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.14	Leveraging Text-side Augmentation For Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.15	The Construction of the CORALSE Corpus, Now and Beyond: A Tool for Documenting Spanish Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.16	The Community and Ethics Shaping the Norwegian Sign Language Corpus	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.17	Generations in the DGS Corpus: Evolving Outreach Activities and Cross-Generational Stories on Social Media in a Long-Term Corpus Project	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.18	Formalising Sign Language Depiction, Characterising Categories and Measuring Iconicity with AZee	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.19	Extracting Signs from Weakly Aligned Sign Language Corpora: A Study on LSF and LSM	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.20	An Annotation Formalism for a French–LSF Bilingual Corpus Supporting Sign Language Generation	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.21	A Pose-Based Pipeline for Annotation of Headshakes in Sign Language Corpora	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.22	Learning to Spot Signs from Named Entities. A study on French Sign Language.	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.23	The Iterative Development and Evaluation Framework for Kazakh-Russian Signing Avatars Targeted to Native Deaf Signers	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.24	Movement Coherence in High Visual Load Environments: Implications for Attention in Mixed-Hearing Classes	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.25	A Comparative Analysis of Traditional and Contemporary Visual Features for Computational Annotation of Irish Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.26	HeSLEx: A novel online questionnaire for heritage sign language research	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.27	Comparison of Low Bitrate Quantizers for Encoding Swedish Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.28	Exploring Aspects of Spontaneous Signing in the DGS Corpus	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.29	Two-Handed Signs and Handedness: Phonological Implications for Sign Language Structure	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.30	HNS2CF: A Mapping Tool from HamNoSys to SL CatForm	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.31	Emotion Recognition in German Sign Language with Facial Action Units	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.32	DGS-BIGEKO: A Dataset for Hypothetical Emergency Scenarios in German Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.33	Perceptual Validation of 3D Pose, Guided Sign Language Synthesis	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.34	The Displacement-Velocity Dissociation in Sign Language Learning: Kinematic Signatures of Event Structure in Novice ÖGS Signers	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.35	CEFR-Based Assessment in Sign Languages: The Case of LSE and Perspectives for LIS	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.36	Improving phonological distance measures for signs: the CatFormCompare tool	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.37	Assisting Corpus Annotation: Automatic BIO-Tagging of Clause-Like Units in Polish Sign Language. A Pilot Study on Corpus Data	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.38	Introducing VISTA-SL: A Multilingual e-Learning Platform for Deaf and Hearing Learners of Sign Languages	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.39	Evaluation of Pose Estimation Systems for Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.40	Designing a Data Model for a Diachronic Sign Language Database: A Case Study of Nineteenth-Century Bohemian Sources	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.41	A Video-Based Reverse Dictionary for Sign Language Using Gesture Similarity	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.42	Norwegian Sign Language: Overview of Resources and Experiments with Automatic SignWriting Transcription	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.43	Long-Term Sign Language Data Crowdsourcing Through Collaborative Lexicons	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.44	Effect of Data Augmentation with Multi-View Perspectives of Signers on the DGS-Fabeln-1 Dataset	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.45	Lost in Expression: Diagnosing Systemic Challenges with Non-Manual Generalization in Sign Language Understanding Tasks	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.46	The SignBeach Dataset of Dutch Sign Language (NGT) signs	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.47	Comparing Computer Vision Instruments for Eye Blink Analysis	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.48	Grounding Sign Language Representation Learning in Phonology	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.49	Towards Integrating Pose Estimation with Neuroimaging for the Analysis of Signed Language Video Stimuli	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.50	KWIC view on Constructed Action (CA) and its Collocates in German Sign Language (DGS) – Possibilities and Limitations	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.51	Beyond BLEU: Linguistic Invisibility and Interactional Repair Sequence in End-to-End Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.signlang-1.52	Continuous Sign Language Recognition using Multimodal Input and Handshape-aware Boundary Detection	include	hand-screened in the first ACL Anthology pass
+acl:2026.stil-1.55	Explorando a Integração de Múltiplas Modalidades Visuais no Reconhecimento Contínuo de Libras	include	hand-screened in the first ACL Anthology pass
+acl:2026.stil-1.60	Concatenative Synthesis for Brazilian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2026.unlp-1.6	UkrSL: Towards a Ukrainian Continuous Sign Language Dataset	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.1	Second Workshop on Sign Language Processing (WSLP-2026)	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.2	Findings of the Shared Tasks at the Second Workshop on Sign Language Processing (WSLP 2026)	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.3	ISLiM: A Compact End-to-End Sign Language Translation Framework	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.4	Whitening and Fine-Tuning Are Substitutes: One-Shot Indian Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.5	What Actually Transfers? Diagnosing Output-Projection Initialization in Low-Resource Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.6	LSC-CARE: An annotated dataset for medical Catalan Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.7	Metric-Learning Retrieval for Cross-Signer Isolated Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.8	Multiple-Instance Contrastive Alignment for Pose-Based Sign Spotting	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.9	Isolated Sign Language Recognition for Icelandic Sign Language: Experiments in a Low-resource Setting	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.10	Using Sign Phonology to Improve Few-Shot Cross-Lingual Transfer Learning for Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.11	Recognizing Uruguayan Sign Language Glosses in Continuous Discourse: A Curated Dataset and First Baselines	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.12	Coverage Is Not Enough: A Controlled Study of Annotation Selection for Low-Resource Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.13	Shared-Encoder Contrastive Grounding for Pose-Based Indian Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.14	CARE: A Coverage-Aware Retrieval Ensemble for Isolated Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.15	Bukva: Russian Sign Language Alphabet	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.16	Cross-Lingual Transfer of Self-Supervised Representations for Sign Language Translation: A Case Study for Turkish Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.17	SpaMo-BdSL: Gloss-Free Bangla Sign Language Translation Using Spatial Configurations and Motion Dynamics with LLMs	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.18	Zero-Shot Cross-Lingual Recognition of Sign Language Handshapes	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.19	HandReader: Advanced Techniques for Efficient Fingerspelling Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.20	Znaki: A Russian Fingerspelling Recognition Dataset	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.21	TransAlign-SLT: Complementary Temporal and Semantic Supervision for Gloss-Free Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.22	Articulator-Level Cross-Lingual Transfer in Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.23	SignaFusion@WSLP 2026: Gated Vision–Language Adjudication and Multi-Expert Fusion for Isolated Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:2026.wslp-1.24	Testing Video MLLM Sensitivity to Hand-Localized Visual Detail in Chinese Sign Recognition: A Matched Visual Intervention Study	include	hand-screened in the first ACL Anthology pass
+acl:F12-2030	Méthodologie d’exploration de corpus et de formalisation de règles grammaticales pour les langues des signes (Methodology for corpus exploration and grammatical rule building in Sign Language) [in French]	include	hand-screened in the first ACL Anthology pass
+acl:F12-2053	Enjeux méthodologiques, linguistiques et informatiques pour le traitement du français écrit des sourds (Methodological, linguistic and computational challenges for processing written French of deaf people) [in French]	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:F12-3017	Analyse automatique de discours en langue des signes : Représentation et traitement de l’espace de signation (Automatic Analysis of Discourse in Sign Language : Signing Space Representation and Processing) [in French]	include	hand-screened in the first ACL Anthology pass
+acl:F13-2006	Interactive editing of utterances in French sign language dedicated to signing avatars (Édition interactive d’énoncés en langue des signes française dédiée aux avatars signeurs) [in French]	include	hand-screened in the first ACL Anthology pass
+acl:F14-2024	Non-linear recursive grammar for Sign languages (Grammaire récursive non linéaire pour les langues des signes) [in French]	include	hand-screened in the first ACL Anthology pass
+acl:F14-2025	Supporting Sign Languages Exploratory Linguistics with an Automatization of the Annotation Process (Vers un traitement automatique en soutien d’une linguistique exploratoire des Langues des Signes) [in French]	include	hand-screened in the first ACL Anthology pass
+acl:F14-4007	Description of structures of time (in French sign language) based on a formal grammar (Une description des structures de la durée en Langue des Signes Française à partir d’une grammaire formelle) [in French]	include	hand-screened in the first ACL Anthology pass
+acl:H01-1071	Towards Automatic Sign Translation	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:I08-3006	Prototype Machine Translation System From Text-To-Indian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:I08-7008	A Multilingual Multimedia Indian Sign Language Dictionary Tool	include	hand-screened in the first ACL Anthology pass
+acl:I17-2005	Analyzing Well-Formedness of Syllables in Japanese Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:J75-4035	A Frame Analysis of American Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:J76-1002	A Computer Simulation of American Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:L02-1223	Multimodal Annotations in Gesture and Sign Language Studies	include	hand-screened in the first ACL Anthology pass
+acl:L02-1318	An Annotated Japanese Sign Language Corpus	include	hand-screened in the first ACL Anthology pass
+acl:L02-1330	iLex - A tool for Sign Language Lexicography and Corpus Analysis	include	hand-screened in the first ACL Anthology pass
+acl:L02-1332	Japanese and American Sign Language Dictionary System for Japanese and English Users	include	hand-screened in the first ACL Anthology pass
+acl:L04-1280	Collaborative Annotation of Sign Language Data with Peer-to-Peer Technology	include	hand-screened in the first ACL Anthology pass
+acl:L04-1419	Toward an Annotation Software for Video of Sign Language, Including Image Processing Tools and Signing Space Modelling	include	hand-screened in the first ACL Anthology pass
+acl:L06-1082	ELAN: a Professional Framework for Multimodality Research	include	hand-screened in the first ACL Anthology pass
+acl:L06-1146	On the Web Trilingual Sign Language Dictionary to Learn the foreign Sign Language without Learning a Target Spoken Language	include	hand-screened in the first ACL Anthology pass
+acl:L06-1347	Sign Language corpus analysis: Synchronisation of linguistic annotation and numerical data	include	hand-screened in the first ACL Anthology pass
+acl:L06-1418	A German Sign Language Corpus of the Domain Weather Report	include	hand-screened in the first ACL Anthology pass
+acl:L06-1503	Annotation and Analysis of Emotionally Relevant Behavior in the ISL Meeting Corpus	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:L08-1468	Sign Language Corpus Annotation: toward a new Methodology	include	hand-screened in the first ACL Anthology pass
+acl:L08-1469	Benchmark Databases for Video-Based Automatic Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:L08-1470	The ATIS Sign Language Corpus	include	hand-screened in the first ACL Anthology pass
+acl:L08-1471	Collection and Preprocessing of Czech Sign Language Corpus for Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:L10-1009	The Sign Linguistics Corpora Network: Towards Standards for Signed Language Resources	include	hand-screened in the first ACL Anthology pass
+acl:L10-1010	A Bilingual Dictionary Mexican Sign Language-Spanish/Spanish-Mexican Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:L10-1116	Video Retrieval in Sign Language Videos : How to Model and Compare Signs?	include	hand-screened in the first ACL Anthology pass
+acl:L10-1238	The SignSpeak Project - Bridging the Gap Between Signers and Speakers	include	hand-screened in the first ACL Anthology pass
+acl:L10-1245	The Creagest Project: a Digitized and Annotated Corpus for French Sign Language (LSF) and Natural Gestural Languages	include	hand-screened in the first ACL Anthology pass
+acl:L10-1289	Heterogeneous Data Sources for Signed Language Analysis and Synthesis: The SignCom Project	include	hand-screened in the first ACL Anthology pass
+acl:L10-1381	Sign Language Corpora for Analysis, Processing and Evaluation	include	hand-screened in the first ACL Anthology pass
+acl:L12-1057	Detecting Reduplication in Videos of American Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:L12-1061	BiBiKit - A Bilingual Bimodal Reading and Writing Tool for Sign Language Users	include	hand-screened in the first ACL Anthology pass
+acl:L12-1123	Recognition of Nonmanual Markers in American Sign Language (ASL) Using Non-Parametric Adaptive 2D-3D Face Tracking	include	hand-screened in the first ACL Anthology pass
+acl:L12-1152	Comparing computer vision analysis of signed language video with motion capture recordings	include	hand-screened in the first ACL Anthology pass
+acl:L12-1210	Resource production of written forms of Sign Languages by a user-centered editor, SWift (SignWriting improved fast transcriber)	include	hand-screened in the first ACL Anthology pass
+acl:L12-1240	Towards Automatic Gesture Stroke Detection	include	hand-screened in the first ACL Anthology pass
+acl:L12-1432	DEGELS1: A comparable corpus of French Sign Language and co-speech gestures	include	hand-screened in the first ACL Anthology pass
+acl:L12-1433	Semi-Automatic Sign Language Corpora Annotation using Lexical Representations of Signs	include	hand-screened in the first ACL Anthology pass
+acl:L12-1503	RWTH-PHOENIX-Weather: A Large Vocabulary Sign Language Recognition and Translation Corpus	include	hand-screened in the first ACL Anthology pass
+acl:L12-1541	A platform-independent user-friendly dictionary from Italian to LIS	include	hand-screened in the first ACL Anthology pass
+acl:L14-1018	Gold-standard for Topic-specific Sentiment Analysis of Economic Texts	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:L14-1096	A New Framework for Sign Language Recognition based on 3D Handshape Identification and Linguistic Modeling	include	hand-screened in the first ACL Anthology pass
+acl:L14-1208	SLMotion - An extensible sign language oriented video analysis tool	include	hand-screened in the first ACL Anthology pass
+acl:L14-1253	A Colloquial Corpus of Japanese Sign Language: Linguistic Resources for Observing Sign Language Conversations	include	hand-screened in the first ACL Anthology pass
+acl:L14-1318	3D Face Tracking and Multi-Scale, Spatio-temporal Analysis of Linguistically Significant Facial Expressions and Head Positions in ASL	include	hand-screened in the first ACL Anthology pass
+acl:L14-1319	Exploring factors that contribute to successful fingerspelling comprehension	include	hand-screened in the first ACL Anthology pass
+acl:L14-1377	S-pot - a benchmark in spotting signs within continuous signing	include	hand-screened in the first ACL Anthology pass
+acl:L14-1472	Extensions of the Sign Language Recognition and Translation Corpus RWTH-PHOENIX-Weather	include	hand-screened in the first ACL Anthology pass
+acl:L14-1484	Expanding n-gram analytics in ELAN and a case study for sign synthesis	include	hand-screened in the first ACL Anthology pass
+acl:L14-1506	The Use of a FileMaker Pro Database in Evaluating Sign Language Notation Systems	include	hand-screened in the first ACL Anthology pass
+acl:L16-1013	A Language Resource of German Errors Written by Children with Dyslexia	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:L16-1220	BosphorusSign: A Turkish Sign Language Recognition Corpus in Health and Finance Domains	include	hand-screened in the first ACL Anthology pass
+acl:L16-1223	CORILSE: a Spanish Sign Language Repository for Linguistic Analysis	include	hand-screened in the first ACL Anthology pass
+acl:L16-1229	A Web Tool for Building Parallel Corpora of Spoken and Sign Languages	include	hand-screened in the first ACL Anthology pass
+acl:L16-1490	Detection of Major ASL Sign Types in Continuous Signing For ASL Recognition	include	hand-screened in the first ACL Anthology pass
+acl:L16-1526	Using a Language Technology Infrastructure for German in order to Anonymize German Sign Language Corpus Data	include	hand-screened in the first ACL Anthology pass
+acl:L16-1551	Multimodal Resources for Human-Robot Communication Modelling	include	hand-screened in the first ACL Anthology pass
+acl:L16-1670	Modelling a Parallel Corpus of French and French Belgian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:L18-1271	Linguistically-driven Framework for Computationally Efficient and Scalable Sign Recognition	include	hand-screened in the first ACL Anthology pass
+acl:L18-1374	Signbank: Software to Support Web Based Dictionaries of Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:L18-1666	SMILE Swiss German Sign Language Dataset	include	hand-screened in the first ACL Anthology pass
+acl:L18-1667	IPSL: A Database of Iconicity Patterns in Sign Languages. Creation and Use	include	hand-screened in the first ACL Anthology pass
+acl:L18-1668	Sign Languages and the Online World Online Dictionaries & Lexicostatistics	include	hand-screened in the first ACL Anthology pass
+acl:L18-1669	Elicitation protocol and material for a corpus of long prepared monologues in Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:L18-1670	Deep JSLC: A Multimodal Corpus Collection for Data-driven Generation of Japanese Sign Language Expressions	include	hand-screened in the first ACL Anthology pass
+acl:L18-1671	Modeling French Sign Language: a proposal for a semantically compositional system	include	hand-screened in the first ACL Anthology pass
+acl:N04-2005	A Multi-Path Architecture for Machine Translation of English Text into American Sign Language Animation	include	hand-screened in the first ACL Anthology pass
+acl:O00-1012	PC-Based 台灣手語轉語音溝通輔助系統 (PC-based Taiwanese Sign Language to Speech Communication Aided System)[In Chinese]	include	hand-screened in the first ACL Anthology pass
+acl:O09-2004	不需平行語料而基於共振峰與線頻譜頻率映對之語者特質轉換系統 (A Voice Conversion System based on Formant and LSF Mapping without Using Parallel Corpus) [In Chinese]	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:P01-1051	Error Profiling: Toward a Model of English Acquisition for Deaf Learners	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:P03-2018	A Prototype Text to British Sign Language (BSL) Translation System	include	hand-screened in the first ACL Anthology pass
+acl:P05-2007	American Sign Language Generation: Multimodal NLG with Multiple Linguistic Channels	include	hand-screened in the first ACL Anthology pass
+acl:P13-1027	Translating Italian connectives into Italian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:P13-2059	Sign Language Lexical Recognition With Propositional Dynamic Logic	include	hand-screened in the first ACL Anthology pass
+acl:P14-2061	Unsupervised Feature Learning for Visual Sign Language Identification	include	hand-screened in the first ACL Anthology pass
+acl:P16-1196	Continuous Profile Models in ASL Syntactic Facial Expression Synthesis	include	hand-screened in the first ACL Anthology pass
+acl:P16-2027	An Open Web Platform for Rule-Based Speech-to-Sign Translation	include	hand-screened in the first ACL Anthology pass
+acl:Q14-1038	Learning Strictly Local Subsequential Functions	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:W04-2212	Bilingual Sign Language Dictionary to Learn the Second Sign Language without Learning a Target Spoken Language	include	hand-screened in the first ACL Anthology pass
+acl:W07-0727	The ISL Phrase-Based MT System for the 2007 ACL Workshop on Statistical Machine Translation	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:W07-1907	Design and Evaluation of an American Sign Language Generator	include	hand-screened in the first ACL Anthology pass
+acl:W08-2213	Analysis of ASL Motion Capture Data towards Identification of Verb Type	include	hand-screened in the first ACL Anthology pass
+acl:W09-3111	Toward Categorization of Sign Language Corpora	include	hand-screened in the first ACL Anthology pass
+acl:W10-1312	Collecting a Motion-Capture Corpus of American Sign Language for Data-Driven Generation Research	include	hand-screened in the first ACL Anthology pass
+acl:W11-2309	Source Language Categorization for improving a Speech into Sign Language Translation System	include	hand-screened in the first ACL Anthology pass
+acl:W11-2311	Arabic Text to Arabic Sign Language Translation System for the Deaf and Hearing-Impaired Community	include	hand-screened in the first ACL Anthology pass
+acl:W11-2823	Building a Generator for Italian Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:W12-1201	Défi d’annotation DEGELS2012 : la segmentation (DEGELS2012 annotation challenge: Segmentation) [in French]	include	hand-screened in the first ACL Anthology pass
+acl:W12-1202	Critères de segmentation de la gestualité co-verbale (Segmentation criteria for the annotation of co-speech gestures) [in French]	exclude	co-speech gesture only (DEGELS workshop), no sign language
+acl:W12-1203	Par où couper pour aller à la plage ? (Where do you switch to get the band ?) [in French]	exclude	co-speech gesture only (DEGELS workshop), no sign language
+acl:W12-1204	Segmentation et annotation du geste : Méthodologie pour travailler en équipe (Gesture segmentation and coding: a methodology for team working) [in French]	exclude	co-speech gesture only (DEGELS workshop), no sign language
+acl:W12-1205	Segmenter et annoter le discours d’un locuteur de LSF : permanence formelle et variablité fonctionnelle des unités (Segment and annotate a discourse of a French Sign Language speaker: formal continuity and fonctional variation of units) [in French]	include	hand-screened in the first ACL Anthology pass
+acl:W12-1206	Influence de la segmentation temporelle sur la caractérisation de signes (Influence of the temporal segmentation on the sign characterization) [in French]	include	hand-screened in the first ACL Anthology pass
+acl:W12-1207	SPPAS : un outil << user-friendly >> pour l’alignement texte/son (SPPAS : a tool to perform text/speech alignement) [in French]	exclude	co-speech gesture only (DEGELS workshop), no sign language
+acl:W12-1208	Un système de segmentation automatique de gestes appliqué à la Langue des Signes (An automatic gesture segmentation system applied to Sign Language) [in French]	include	hand-screened in the first ACL Anthology pass
+acl:W12-1517	Sign Language Generation with Expert Systems and CCG	include	hand-screened in the first ACL Anthology pass
+acl:W12-2909	Learning a Vector-Based Model of American Sign Language Inflecting Verbs from Motion-Capture Data	include	hand-screened in the first ACL Anthology pass
+acl:W13-2905	Text Modification for Bulgarian Sign Language Users	include	hand-screened in the first ACL Anthology pass
+acl:W13-3908	Improving Continuous Sign Language Recognition: Speech Recognition Techniques and System Design	include	hand-screened in the first ACL Anthology pass
+acl:W14-4209	Proper Name Machine Translation from Japanese to Japanese Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:W15-1834	Enriching the Swedish Sign Language Corpus with Part of Speech Tags Using Joint Bayesian Word Alignment and Annotation Transfer	include	hand-screened in the first ACL Anthology pass
+acl:W15-2815	Coupling Natural Language Processing and Animation Synthesis in Portuguese Sign Language Translation	include	hand-screened in the first ACL Anthology pass
+acl:W15-5101	Talking Heads, Signing Avatars and Social Robots	include	hand-screened in the first ACL Anthology pass
+acl:W15-5102	Bridging the gap between sign language machine translation and sign language animation using sequence classification	include	hand-screened in the first ACL Anthology pass
+acl:W15-5103	Synthesizing the finger alphabet of Swiss German Sign Language and evaluating the comprehensibility of the resulting animations	include	hand-screened in the first ACL Anthology pass
+acl:W15-5104	Contour-based Hand Pose Recognition for Sign Language Recognition	include	hand-screened in the first ACL Anthology pass
+acl:W15-5105	Synthesizing and Evaluating Animations of American Sign Language Verbs Modeled from Motion-Capture Data	include	hand-screened in the first ACL Anthology pass
+acl:W15-5106	Evaluating a Dynamic Time Warping Based Scoring Algorithm for Facial Expressions in ASL Animations	include	hand-screened in the first ACL Anthology pass
+acl:W15-5107	Qualitative investigation of the display of speech recognition results for communication with deaf people	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:W15-5124	From European Portuguese to Portuguese Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:W16-4116	Morphological Complexity Influences Verb-Object Order in Swedish Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:W16-6319	Automatic Translation of English Text to Indian Sign Language Synthetic Animations	include	hand-screened in the first ACL Anthology pass
+acl:W17-0226	Iconic Locations in Swedish Sign Language: Mapping Form to Meaning with Lexical Databases	include	hand-screened in the first ACL Anthology pass
+acl:W17-0243	Universal Dependencies for Swedish Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:W17-7522	Tutorial for Deaf – Teaching Punjabi Alphabet using Synthetic Animations	include	hand-screened in the first ACL Anthology pass
+acl:W18-3911	Transfer Learning for British Sign Language Modelling	include	hand-screened in the first ACL Anthology pass
+acl:W19-1702	Modeling Acoustic-Prosodic Cues for Word Importance Prediction in Spoken Dialogues	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:W19-6615	Improving American Sign Language Recognition with Synthetic Data	include	hand-screened in the first ACL Anthology pass
+acl:W94-0333	Sign-Language Generation in ZARDOZ: An English to Sign-Language Translation System	include	hand-screened in the first ACL Anthology pass
+acl:W97-0508	A Tutor for Teaching English as a Second Language for Deaf Users of American Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:W98-0504	How to define a context-free backbone for DGs: Implementing a DG in the LFG formalism	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:W99-0408	Modeling User Language Proficiency in a Writing Tutor for Deaf Learners of English	exclude	hand-screened in the first ACL Anthology pass: not about sign language
+acl:Y05-1006	From Text to Sign Language: Exploiting the Spatial and Motioning Dimension	include	hand-screened in the first ACL Anthology pass
+acl:Y05-1030	On the Web Communication Assist Aide based on the Bilingual Sign Language Dictionary	include	hand-screened in the first ACL Anthology pass
+acl:Y06-1059	Research on Word Segmentation for Chinese Sign Language	include	hand-screened in the first ACL Anthology pass
+acl:Y08-1002	From archive to corpus: transcription and annotation in the creation of signed language corpora	include	hand-screened in the first ACL Anthology pass
+acl:Y08-1046	Sign language and Computing in a Developing Country: A Research Roadmap for the Next Two Decades in the Philippines	include	hand-screened in the first ACL Anthology pass

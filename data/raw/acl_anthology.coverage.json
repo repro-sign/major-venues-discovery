@@ -1,0 +1,2765 @@
+[
+ {
+  "venue": "ACL Anthology",
+  "year": 1995,
+  "track": "1995.tmi-1",
+  "listed": 28,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/1995.tmi-1/",
+  "note": "Proceedings of the Sixth Conference on Theoretical and Methodological Issues in Machine Translation of Natural Languages"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1996,
+  "track": "1996.amta-1",
+  "listed": 39,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/1996.amta-1/",
+  "note": "Conference of the Association for Machine Translation in the Americas"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2000,
+  "track": "2000.amta-papers",
+  "listed": 18,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2000.amta-papers/",
+  "note": "Proceedings of the Fourth Conference of the Association for Machine Translation in the Americas: Technical Papers"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2002,
+  "track": "2002.jeptalnrecital-recital",
+  "listed": 8,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2002.jeptalnrecital-recital/",
+  "note": "Actes de la 9ème conférence sur le Traitement Automatique des Langues Naturelles. REncontres jeunes Chercheurs en Informatique pour le Traitement Automatique des Langues"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2002,
+  "track": "2002.tmi-papers",
+  "listed": 21,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2002.tmi-papers/",
+  "note": "Proceedings of the 9th Conference on Theoretical and Methodological Issues in Machine Translation of Natural Languages: Papers"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2004,
+  "track": "2004.iwslt-evaluation",
+  "listed": 15,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2004.iwslt-evaluation/",
+  "note": "Proceedings of the First International Workshop on Spoken Language Translation: Evaluation Campaign"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2004,
+  "track": "2004.tmi-1",
+  "listed": 16,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2004.tmi-1/",
+  "note": "Proceedings of the 10th Conference on Theoretical and Methodological Issues in Machine Translation of Natural Languages"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2005,
+  "track": "2005.jeptalnrecital-recitalcourt",
+  "listed": 16,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2005.jeptalnrecital-recitalcourt/",
+  "note": "Actes de la 12ème conférence sur le Traitement Automatique des Langues Naturelles. REncontres jeunes Chercheurs en Informatique pour le Traitement Automatique des Langues (articles courts)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2005,
+  "track": "2005.mtsummit-ebmt",
+  "listed": 17,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2005.mtsummit-ebmt/",
+  "note": "Workshop on example-based machine translation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2006,
+  "track": "2006.amta-papers",
+  "listed": 28,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2006.amta-papers/",
+  "note": "Proceedings of the 7th Conference of the Association for Machine Translation in the Americas: Technical Papers"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2006,
+  "track": "2006.eamt-1",
+  "listed": 31,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2006.eamt-1/",
+  "note": "Proceedings of the 11th Annual Conference of the European Association for Machine Translation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2006,
+  "track": "2006.jeptalnrecital-recital",
+  "listed": 8,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2006.jeptalnrecital-recital/",
+  "note": "Actes de la 13ème conférence sur le Traitement Automatique des Langues Naturelles. REncontres jeunes Chercheurs en Informatique pour le Traitement Automatique des Langues"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2007,
+  "track": "2007.mtsummit-papers",
+  "listed": 74,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2007.mtsummit-papers/",
+  "note": "Proceedings of Machine Translation Summit XI: Papers"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2007,
+  "track": "2007.tal-3",
+  "listed": 9,
+  "matched": 9,
+  "url": "https://aclanthology.org/volumes/2007.tal-3/",
+  "note": "Traitement Automatique des Langues, Volume 48, Numéro 3 : Modélisation et traitement des langues des signes [Sign Language Modelling and Processing]"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2007,
+  "track": "2007.tmi-papers",
+  "listed": 29,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2007.tmi-papers/",
+  "note": "Proceedings of the 11th Conference on Theoretical and Methodological Issues in Machine Translation of Natural Languages: Papers"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2010,
+  "track": "2010.iwslt-papers",
+  "listed": 19,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2010.iwslt-papers/",
+  "note": "Proceedings of the 7th International Workshop on Spoken Language Translation: Papers"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2010,
+  "track": "2010.jeptalnrecital-demonstration",
+  "listed": 16,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2010.jeptalnrecital-demonstration/",
+  "note": "Actes de la 17e conférence sur le Traitement Automatique des Langues Naturelles. Démonstrations"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2011,
+  "track": "2011.tc-1",
+  "listed": 17,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2011.tc-1/",
+  "note": "Proceedings of Translating and the Computer 33"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2012,
+  "track": "2012.eamt-1",
+  "listed": 67,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2012.eamt-1/",
+  "note": "Proceedings of the 16th Annual Conference of the European Association for Machine Translation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2013,
+  "track": "2013.iwslt-papers",
+  "listed": 19,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2013.iwslt-papers/",
+  "note": "Proceedings of the 10th International Workshop on Spoken Language Translation: Papers"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2013,
+  "track": "2013.mtsummit-european",
+  "listed": 23,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2013.mtsummit-european/",
+  "note": "Proceedings of Machine Translation Summit XIV: European projects"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2014,
+  "track": "2014.clicit-1",
+  "listed": 76,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2014.clicit-1/",
+  "note": "Proceedings of the First Italian Conference on Computational Linguistics (CLiC-it 2014)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2016,
+  "track": "2016.amta-users",
+  "listed": 35,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2016.amta-users/",
+  "note": "Conferences of the Association for Machine Translation in the Americas: MT Users' Track"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2016,
+  "track": "2016.eamt-2",
+  "listed": 24,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2016.eamt-2/",
+  "note": "Proceedings of the 19th Annual Conference of the European Association for Machine Translation: Projects/Products"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2016,
+  "track": "2016.jeptalnrecital-jep",
+  "listed": 86,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2016.jeptalnrecital-jep/",
+  "note": "Actes de la conférence conjointe JEP-TALN-RECITAL 2016. volume 1 : JEP"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2016,
+  "track": "2016.jeptalnrecital-poster",
+  "listed": 31,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2016.jeptalnrecital-poster/",
+  "note": "Actes de la conférence conjointe JEP-TALN-RECITAL 2016. volume 2 : TALN (Posters)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2018,
+  "track": "2018.jeptalnrecital-court",
+  "listed": 42,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2018.jeptalnrecital-court/",
+  "note": "Actes de la Conférence TALN. Volume 1 - Articles longs, articles courts de TALN"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2018,
+  "track": "2018.jeptalnrecital-deft",
+  "listed": 12,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2018.jeptalnrecital-deft/",
+  "note": "Actes de la Conférence TALN. Volume 2 - Démonstrations, articles des Rencontres Jeunes Chercheurs, ateliers DeFT"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2019,
+  "track": "2019.gwc-1",
+  "listed": 51,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2019.gwc-1/",
+  "note": "Proceedings of the 10th Global Wordnet Conference"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2019,
+  "track": "2019.jeptalnrecital-recital",
+  "listed": 11,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2019.jeptalnrecital-recital/",
+  "note": "Actes de la Conférence sur le Traitement Automatique des Langues Naturelles (TALN) PFIA 2019. Volume III : RECITAL"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.acl-main",
+  "listed": 778,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.acl-main/",
+  "note": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.amta-user",
+  "listed": 28,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.amta-user/",
+  "note": "Proceedings of the 14th Conference of the Association for Machine Translation in the Americas (Volume 2: User Track)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.clicit-1",
+  "listed": 73,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.clicit-1/",
+  "note": "Proceedings of the Seventh Italian Conference on Computational Linguistics (CLiC-it 2020)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.coling-main",
+  "listed": 612,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.coling-main/",
+  "note": "Proceedings of the 28th International Conference on Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.conll-1",
+  "listed": 53,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.conll-1/",
+  "note": "Proceedings of the 24th Conference on Computational Natural Language Learning"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.emnlp-main",
+  "listed": 751,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.emnlp-main/",
+  "note": "Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.findings-emnlp",
+  "listed": 447,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.findings-emnlp/",
+  "note": "Findings of the Association for Computational Linguistics: EMNLP 2020"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.icon-main",
+  "listed": 66,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.icon-main/",
+  "note": "Proceedings of the 17th International Conference on Natural Language Processing (ICON)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.icon-demos",
+  "listed": 18,
+  "matched": 3,
+  "url": "https://aclanthology.org/volumes/2020.icon-demos/",
+  "note": "Proceedings of the 17th International Conference on Natural Language Processing (ICON): System Demonstrations"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.jeptalnrecital-jep",
+  "listed": 73,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.jeptalnrecital-jep/",
+  "note": "Actes de la 6e conférence conjointe Journées d’Études sur la Parole (JEP, 33e édition), Traitement Automatique des Langues Naturelles (TALN, 27e édition), Rencontre des Étudiants Chercheurs en Informatique pour le Traitement Automatique des Langues (RÉCITAL, 22e édition). Volume 1 : Journées d’Études sur la Parole"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.lrec-1",
+  "listed": 895,
+  "matched": 14,
+  "url": "https://aclanthology.org/volumes/2020.lrec-1/",
+  "note": "Proceedings of the Twelfth Language Resources and Evaluation Conference"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.mwe-1",
+  "listed": 20,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.mwe-1/",
+  "note": "Proceedings of the Joint Workshop on Multiword Expressions and Electronic Lexicons"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.peoples-1",
+  "listed": 15,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.peoples-1/",
+  "note": "Proceedings of the Third Workshop on Computational Modeling of People's Opinions, Personality, and Emotion's in Social Media"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.scil-1",
+  "listed": 61,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.scil-1/",
+  "note": "Proceedings of the Society for Computation in Linguistics 2020"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.signlang-1",
+  "listed": 36,
+  "matched": 36,
+  "url": "https://aclanthology.org/volumes/2020.signlang-1/",
+  "note": "Proceedings of the LREC2020 9th Workshop on the Representation and Processing of Sign Languages: Sign Language Resources in the Service of the Language Community, Technological Challenges and Application Perspectives"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2020,
+  "track": "2020.trac-1",
+  "listed": 25,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2020.trac-1/",
+  "note": "Proceedings of the Second Workshop on Trolling, Aggression and Cyberbullying"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2021,
+  "track": "2021.acl-long",
+  "listed": 571,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2021.acl-long/",
+  "note": "Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2021,
+  "track": "2021.bucc-1",
+  "listed": 10,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2021.bucc-1/",
+  "note": "Proceedings of the 14th Workshop on Building and Using Comparable Corpora (BUCC 2021)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2021,
+  "track": "2021.emnlp-main",
+  "listed": 847,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2021.emnlp-main/",
+  "note": "Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2021,
+  "track": "2021.findings-acl",
+  "listed": 457,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2021.findings-acl/",
+  "note": "Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2021,
+  "track": "2021.gwc-1",
+  "listed": 34,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2021.gwc-1/",
+  "note": "Proceedings of the 11th Global Wordnet Conference"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2021,
+  "track": "2021.isa-1",
+  "listed": 7,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2021.isa-1/",
+  "note": "Proceedings of the 17th Joint ACL - ISO Workshop on Interoperable Semantic Annotation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2021,
+  "track": "2021.jeptalnrecital-recital",
+  "listed": 10,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2021.jeptalnrecital-recital/",
+  "note": "Actes de la 28e Conférence sur le Traitement Automatique des Langues Naturelles. Volume 2 : 23e REncontres jeunes Chercheurs en Informatique pour le TAL (RECITAL)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2021,
+  "track": "2021.mtsummit-at4ssl",
+  "listed": 11,
+  "matched": 11,
+  "url": "https://aclanthology.org/volumes/2021.mtsummit-at4ssl/",
+  "note": "Proceedings of the 1st International Workshop on Automatic Translation for Signed and Spoken Languages (AT4SSL)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2021,
+  "track": "2021.mtsummit-up",
+  "listed": 30,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2021.mtsummit-up/",
+  "note": "Proceedings of Machine Translation Summit XVIII: Users and Providers Track"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2021,
+  "track": "2021.mtsummit-loresmt",
+  "listed": 17,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2021.mtsummit-loresmt/",
+  "note": "Proceedings of the 4th Workshop on Technologies for MT of Low Resource Languages (LoResMT2021)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2021,
+  "track": "2021.ranlp-1",
+  "listed": 185,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2021.ranlp-1/",
+  "note": "Proceedings of the International Conference on Recent Advances in Natural Language Processing (RANLP 2021)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2021,
+  "track": "2021.triton-1",
+  "listed": 25,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2021.triton-1/",
+  "note": "Proceedings of the Translation and Interpreting Technology Online Conference"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.acl-long",
+  "listed": 603,
+  "matched": 3,
+  "url": "https://aclanthology.org/volumes/2022.acl-long/",
+  "note": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.acl-short",
+  "listed": 97,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.acl-short/",
+  "note": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.acl-srw",
+  "listed": 39,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.acl-srw/",
+  "note": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.acl-demo",
+  "listed": 27,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.acl-demo/",
+  "note": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: System Demonstrations"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.amta-research",
+  "listed": 25,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.amta-research/",
+  "note": "Proceedings of the 15th biennial conference of the Association for Machine Translation in the Americas (Volume 1: Research Track)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.clib-1",
+  "listed": 26,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.clib-1/",
+  "note": "Proceedings of the Fifth International Conference on Computational Linguistics in Bulgaria (CLIB 2022)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.coling-1",
+  "listed": 632,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.coling-1/",
+  "note": "Proceedings of the 29th International Conference on Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.computel-1",
+  "listed": 23,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.computel-1/",
+  "note": "Proceedings of the Fifth Workshop on the Use of Computational Methods in the Study of Endangered Languages"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.eamt-1",
+  "listed": 71,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.eamt-1/",
+  "note": "Proceedings of the 23rd Annual Conference of the European Association for Machine Translation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.emnlp-main",
+  "listed": 828,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2022.emnlp-main/",
+  "note": "Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.findings-acl",
+  "listed": 331,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2022.findings-acl/",
+  "note": "Findings of the Association for Computational Linguistics: ACL 2022"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.findings-naacl",
+  "listed": 209,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2022.findings-naacl/",
+  "note": "Findings of the Association for Computational Linguistics: NAACL 2022"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.gwll-1",
+  "listed": 13,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.gwll-1/",
+  "note": "Proceedings of Globalex Workshop on Linked Lexicography within the 13th Language Resources and Evaluation Conference"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.icon-main",
+  "listed": 40,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.icon-main/",
+  "note": "Proceedings of the 19th International Conference on Natural Language Processing (ICON)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.lchange-1",
+  "listed": 22,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.lchange-1/",
+  "note": "Proceedings of the 3rd Workshop on Computational Approaches to Historical Language Change"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.loresmt-1",
+  "listed": 14,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.loresmt-1/",
+  "note": "Proceedings of the Fifth Workshop on Technologies for Machine Translation of Low-Resource Languages (LoResMT 2022)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.lrec-1",
+  "listed": 804,
+  "matched": 13,
+  "url": "https://aclanthology.org/volumes/2022.lrec-1/",
+  "note": "Proceedings of the Thirteenth Language Resources and Evaluation Conference"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.lt4hala-1",
+  "listed": 31,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.lt4hala-1/",
+  "note": "Proceedings of the Second Workshop on Language Technologies for Historical and Ancient Languages"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.ltedi-1",
+  "listed": 58,
+  "matched": 15,
+  "url": "https://aclanthology.org/volumes/2022.ltedi-1/",
+  "note": "Proceedings of the Second Workshop on Language Technology for Equality, Diversity and Inclusion"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.paclic-1",
+  "listed": 94,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.paclic-1/",
+  "note": "Proceedings of the 36th Pacific Asia Conference on Language, Information and Computation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.semeval-1",
+  "listed": 233,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.semeval-1/",
+  "note": "Proceedings of the 16th International Workshop on Semantic Evaluation (SemEval-2022)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.signlang-1",
+  "listed": 32,
+  "matched": 32,
+  "url": "https://aclanthology.org/volumes/2022.signlang-1/",
+  "note": "Proceedings of the LREC2022 10th Workshop on the Representation and Processing of Sign Languages: Multilingual Sign Language Resources"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.slpat-1",
+  "listed": 10,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.slpat-1/",
+  "note": "Ninth Workshop on Speech and Language Processing for Assistive Technologies (SLPAT-2022)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.sltat-1",
+  "listed": 19,
+  "matched": 19,
+  "url": "https://aclanthology.org/volumes/2022.sltat-1/",
+  "note": "Proceedings of the 7th International Workshop on Sign Language Translation and Avatar Technology: The Junction of the Visual and the Textual: Challenges and Perspectives"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.tal-2",
+  "listed": 4,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.tal-2/",
+  "note": "Traitement Automatique des Langues, Volume 63, Numéro 2 : Traitement automatique des langues intermodal et multimodal [Cross-modal and multimodal natural language processing]"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.tsar-1",
+  "listed": 30,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2022.tsar-1/",
+  "note": "Proceedings of the Workshop on Text Simplification, Accessibility, and Readability (TSAR-2022)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2022,
+  "track": "2022.wmt-1",
+  "listed": 125,
+  "matched": 6,
+  "url": "https://aclanthology.org/volumes/2022.wmt-1/",
+  "note": "Proceedings of the Seventh Conference on Machine Translation (WMT)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.acl-long",
+  "listed": 911,
+  "matched": 6,
+  "url": "https://aclanthology.org/volumes/2023.acl-long/",
+  "note": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.acl-short",
+  "listed": 164,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.acl-short/",
+  "note": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.arabicnlp-1",
+  "listed": 91,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2023.arabicnlp-1/",
+  "note": "Proceedings of ArabicNLP 2023"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.at4ssl-1",
+  "listed": 6,
+  "matched": 6,
+  "url": "https://aclanthology.org/volumes/2023.at4ssl-1/",
+  "note": "Proceedings of the Second International Workshop on Automatic Translation for Signed and Spoken Languages"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.clicit-1",
+  "listed": 77,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.clicit-1/",
+  "note": "Proceedings of the Ninth Italian Conference on Computational Linguistics (CLiC-it 2023)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.clinicalnlp-1",
+  "listed": 58,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.clinicalnlp-1/",
+  "note": "Proceedings of the 5th Clinical Natural Language Processing Workshop"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.contents-1",
+  "listed": 8,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2023.contents-1/",
+  "note": "Proceedings of the Workshop on Computational Terminology in NLP and Translation Studies (ConTeNTS) Incorporating the 16th Workshop on Building and Using Comparable Corpora (BUCC)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.eacl-main",
+  "listed": 280,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2023.eacl-main/",
+  "note": "Proceedings of the 17th Conference of the European Chapter of the Association for Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.eamt-1",
+  "listed": 61,
+  "matched": 4,
+  "url": "https://aclanthology.org/volumes/2023.eamt-1/",
+  "note": "Proceedings of the 24th Annual Conference of the European Association for Machine Translation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.fieldmatters-1",
+  "listed": 10,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.fieldmatters-1/",
+  "note": "Proceedings of the Second Workshop on NLP Applications to Field Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.findings-eacl",
+  "listed": 197,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.findings-eacl/",
+  "note": "Findings of the Association for Computational Linguistics: EACL 2023"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.findings-acl",
+  "listed": 901,
+  "matched": 3,
+  "url": "https://aclanthology.org/volumes/2023.findings-acl/",
+  "note": "Findings of the Association for Computational Linguistics: ACL 2023"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.findings-emnlp",
+  "listed": 1059,
+  "matched": 8,
+  "url": "https://aclanthology.org/volumes/2023.findings-emnlp/",
+  "note": "Findings of the Association for Computational Linguistics: EMNLP 2023"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.gwc-1",
+  "listed": 43,
+  "matched": 4,
+  "url": "https://aclanthology.org/volumes/2023.gwc-1/",
+  "note": "Proceedings of the 12th Global Wordnet Conference"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.inqbnb-1",
+  "listed": 6,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.inqbnb-1/",
+  "note": "Proceedings of the 4th Workshop on Inquisitiveness Below and Beyond the Sentence Boundary"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.jeptalnrecital-short",
+  "listed": 9,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.jeptalnrecital-short/",
+  "note": "Actes de CORIA-TALN 2023. Actes de la 30e Conférence sur le Traitement Automatique des Langues Naturelles (TALN), volume 2 : travaux de recherche originaux -- articles courts"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.jeptalnrecital-international",
+  "listed": 19,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.jeptalnrecital-international/",
+  "note": "Actes de CORIA-TALN 2023. Actes de la 30e Conférence sur le Traitement Automatique des Langues Naturelles (TALN), volume 4 : articles déjà soumis ou acceptés en conférence internationale"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.jeptalnrecital-deft",
+  "listed": 7,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.jeptalnrecital-deft/",
+  "note": "Actes de CORIA-TALN 2023. Actes du Défi Fouille de Textes@TALN2023"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.jeptalnrecital-demos",
+  "listed": 4,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2023.jeptalnrecital-demos/",
+  "note": "Actes de CORIA-TALN 2023. Actes de la 30e Conférence sur le Traitement Automatique des Langues Naturelles (TALN), volume 5 : démonstrations"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.ldk-1",
+  "listed": 73,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.ldk-1/",
+  "note": "Proceedings of the 4th Conference on Language, Data and Knowledge"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.ltedi-1",
+  "listed": 47,
+  "matched": 12,
+  "url": "https://aclanthology.org/volumes/2023.ltedi-1/",
+  "note": "Proceedings of the Third Workshop on Language Technology for Equality, Diversity and Inclusion"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.mtsummit-research",
+  "listed": 33,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.mtsummit-research/",
+  "note": "Proceedings of Machine Translation Summit XIX, Vol. 1: Research Track"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.nodalida-1",
+  "listed": 79,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2023.nodalida-1/",
+  "note": "Proceedings of the 24th Nordic Conference on Computational Linguistics (NoDaLiDa)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.paclic-1",
+  "listed": 91,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.paclic-1/",
+  "note": "Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.ranlp-1",
+  "listed": 135,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.ranlp-1/",
+  "note": "Proceedings of the 14th International Conference on Recent Advances in Natural Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.resourceful-1",
+  "listed": 16,
+  "matched": 3,
+  "url": "https://aclanthology.org/volumes/2023.resourceful-1/",
+  "note": "Proceedings of the Second Workshop on Resources and Representations for Under-Resourced Languages and Domains (RESOURCEFUL-2023)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.rocling-1",
+  "listed": 56,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.rocling-1/",
+  "note": "Proceedings of the 35th Conference on Computational Linguistics and Speech Processing (ROCLING 2023)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.scil-1",
+  "listed": 30,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.scil-1/",
+  "note": "Proceedings of the Society for Computation in Linguistics 2023"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.starsem-1",
+  "listed": 45,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.starsem-1/",
+  "note": "Proceedings of the 12th Joint Conference on Lexical and Computational Semantics (*SEM 2023)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.udfestbr-1",
+  "listed": 10,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.udfestbr-1/",
+  "note": "Proceedings of the 2nd Edition of the Universal Dependencies Brazilian Festival"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.wmt-1",
+  "listed": 100,
+  "matched": 3,
+  "url": "https://aclanthology.org/volumes/2023.wmt-1/",
+  "note": "Proceedings of the Eighth Conference on Machine Translation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2023,
+  "track": "2023.yrrsds-1",
+  "listed": 24,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2023.yrrsds-1/",
+  "note": "Proceedings of the 19th Annual Meeting of the Young Reseachers' Roundtable on Spoken Dialogue Systems"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.acl-long",
+  "listed": 864,
+  "matched": 4,
+  "url": "https://aclanthology.org/volumes/2024.acl-long/",
+  "note": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.acl-short",
+  "listed": 76,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.acl-short/",
+  "note": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.ccl-3",
+  "listed": 45,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2024.ccl-3/",
+  "note": "Proceedings of the 23rd Chinese National Conference on Computational Linguistics (Volume 3: Evaluations)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.cl4health-1",
+  "listed": 33,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.cl4health-1/",
+  "note": "Proceedings of the First Workshop on Patient-Oriented Language Processing (CL4Health) @ LREC-COLING 2024"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.clicit-1",
+  "listed": 138,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.clicit-1/",
+  "note": "Proceedings of the Tenth Italian Conference on Computational Linguistics (CLiC-it 2024)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.eamt-1",
+  "listed": 55,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.eamt-1/",
+  "note": "Proceedings of the 25th Annual Conference of the European Association for Machine Translation (Volume 1)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.eamt-2",
+  "listed": 31,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.eamt-2/",
+  "note": "Proceedings of the 25th Annual Conference of the European Association for Machine Translation (Volume 2)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.emnlp-main",
+  "listed": 1268,
+  "matched": 7,
+  "url": "https://aclanthology.org/volumes/2024.emnlp-main/",
+  "note": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.emnlp-demo",
+  "listed": 52,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.emnlp-demo/",
+  "note": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: System Demonstrations"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.findings-naacl",
+  "listed": 296,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.findings-naacl/",
+  "note": "Findings of the Association for Computational Linguistics: NAACL 2024"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.findings-acl",
+  "listed": 975,
+  "matched": 3,
+  "url": "https://aclanthology.org/volumes/2024.findings-acl/",
+  "note": "Findings of the Association for Computational Linguistics: ACL 2024"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.findings-emnlp",
+  "listed": 1003,
+  "matched": 3,
+  "url": "https://aclanthology.org/volumes/2024.findings-emnlp/",
+  "note": "Findings of the Association for Computational Linguistics: EMNLP 2024"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.jeptalnrecital-taln",
+  "listed": 48,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.jeptalnrecital-taln/",
+  "note": "Actes de la 31ème Conférence sur le Traitement Automatique des Langues Naturelles, volume 1 : articles longs et prises de position"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.kemt-1",
+  "listed": 5,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.kemt-1/",
+  "note": "Proceedings of the First International Workshop on Knowledge-Enhanced Machine Translation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.law-1",
+  "listed": 20,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.law-1/",
+  "note": "Proceedings of the 18th Linguistic Annotation Workshop (LAW-XVIII)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.loresmt-1",
+  "listed": 20,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.loresmt-1/",
+  "note": "Proceedings of the Seventh Workshop on Technologies for Machine Translation of Low-Resource Languages (LoResMT 2024)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.lrec-main",
+  "listed": 1554,
+  "matched": 19,
+  "url": "https://aclanthology.org/volumes/2024.lrec-main/",
+  "note": "Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.mwe-1",
+  "listed": 27,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.mwe-1/",
+  "note": "Proceedings of the Joint Workshop on Multiword Expressions and Universal Dependencies (MWE-UD) @ LREC-COLING 2024"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.naacl-industry",
+  "listed": 43,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.naacl-industry/",
+  "note": "Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 6: Industry Track)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.paclic-1",
+  "listed": 151,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.paclic-1/",
+  "note": "Proceedings of the 38th Pacific Asia Conference on Language, Information and Computation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.propor-1",
+  "listed": 74,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.propor-1/",
+  "note": "Proceedings of the 16th International Conference on Computational Processing of Portuguese - Vol. 1"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.rail-1",
+  "listed": 17,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2024.rail-1/",
+  "note": "Proceedings of the Fifth Workshop on Resources for African Indigenous Languages @ LREC-COLING 2024"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2024,
+  "track": "2024.signlang-1",
+  "listed": 45,
+  "matched": 45,
+  "url": "https://aclanthology.org/volumes/2024.signlang-1/",
+  "note": "Proceedings of the LREC-COLING 2024 11th Workshop on the Representation and Processing of Sign Languages: Evaluation of Sign Language Resources"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.acl-long",
+  "listed": 1602,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.acl-long/",
+  "note": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.acl-short",
+  "listed": 97,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2025.acl-short/",
+  "note": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.acl-demo",
+  "listed": 64,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.acl-demo/",
+  "note": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 3: System Demonstrations)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.acl-srw",
+  "listed": 86,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.acl-srw/",
+  "note": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 4: Student Research Workshop)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.arabicnlp-main",
+  "listed": 39,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.arabicnlp-main/",
+  "note": "Proceedings of The Third Arabic Natural Language Processing Conference"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.arabicnlp-sharedtasks",
+  "listed": 138,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2025.arabicnlp-sharedtasks/",
+  "note": "Proceedings of The Third Arabic Natural Language Processing Conference: Shared Tasks"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.at4ssl-1",
+  "listed": 4,
+  "matched": 4,
+  "url": "https://aclanthology.org/volumes/2025.at4ssl-1/",
+  "note": "Proceedings of the Third International Workshop on Automatic Translation for Signed and Spoken Languages (AT4SSL)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.babylm-main",
+  "listed": 41,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.babylm-main/",
+  "note": "Proceedings of the First BabyLM Workshop"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.bucc-1",
+  "listed": 10,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.bucc-1/",
+  "note": "Proceedings of the 18th Workshop on Building and Using Comparable Corpora (BUCC)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.coling-main",
+  "listed": 757,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2025.coling-main/",
+  "note": "Proceedings of the 31st International Conference on Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.crac-1",
+  "listed": 14,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.crac-1/",
+  "note": "Proceedings of the Eighth Workshop on Computational Models of Reference, Anaphora and Coreference"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.cxgsnlp-1",
+  "listed": 21,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.cxgsnlp-1/",
+  "note": "Proceedings of the Second International Workshop on Construction Grammars and NLP"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.emnlp-main",
+  "listed": 1809,
+  "matched": 4,
+  "url": "https://aclanthology.org/volumes/2025.emnlp-main/",
+  "note": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.findings-naacl",
+  "listed": 475,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2025.findings-naacl/",
+  "note": "Findings of the Association for Computational Linguistics: NAACL 2025"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.findings-acl",
+  "listed": 1387,
+  "matched": 6,
+  "url": "https://aclanthology.org/volumes/2025.findings-acl/",
+  "note": "Findings of the Association for Computational Linguistics: ACL 2025"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.findings-emnlp",
+  "listed": 1405,
+  "matched": 3,
+  "url": "https://aclanthology.org/volumes/2025.findings-emnlp/",
+  "note": "Findings of the Association for Computational Linguistics: EMNLP 2025"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.findings-ijcnlp",
+  "listed": 147,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.findings-ijcnlp/",
+  "note": "Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.gwc-1",
+  "listed": 34,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2025.gwc-1/",
+  "note": "Proceedings of the 13th Global Wordnet Conference"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.ijcnlp-long",
+  "listed": 196,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.ijcnlp-long/",
+  "note": "Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.jeptalnrecital-recital",
+  "listed": 16,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.jeptalnrecital-recital/",
+  "note": "Actes des 18e Rencontres Jeunes Chercheurs en RI (RJCRI) et 27ème Rencontre des Étudiants Chercheurs en Informatique pour le Traitement Automatique des Langues (RECITAL)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.konvens-1",
+  "listed": 31,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.konvens-1/",
+  "note": "Proceedings of the 21st Conference on Natural Language Processing (KONVENS 2025): Long and Short Papers"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.law-1",
+  "listed": 30,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.law-1/",
+  "note": "Proceedings of the 19th Linguistic Annotation Workshop (LAW-XIX-2025)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.ldk-1",
+  "listed": 34,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.ldk-1/",
+  "note": "Proceedings of the 5th Conference on Language, Data and Knowledge"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.mol-1",
+  "listed": 13,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.mol-1/",
+  "note": "Proceedings of the 18th Meeting on the Mathematics of Language"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.mtsummit-1",
+  "listed": 47,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.mtsummit-1/",
+  "note": "Proceedings of Machine Translation Summit XX: Volume 1"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.naacl-long",
+  "listed": 637,
+  "matched": 5,
+  "url": "https://aclanthology.org/volumes/2025.naacl-long/",
+  "note": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.ranlp-1",
+  "listed": 166,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2025.ranlp-1/",
+  "note": "Proceedings of the 15th International Conference on Recent Advances in Natural Language Processing - Natural Language Processing in the Generative AI Era"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.scil-1",
+  "listed": 43,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.scil-1/",
+  "note": "Proceedings of the Society for Computation in Linguistics 2025"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.sciprodllm-1",
+  "listed": 5,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.sciprodllm-1/",
+  "note": "Proceedings of The First Workshop on Human–LLM Collaboration for Ethical and Responsible Science Production (SciProdLLM)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.vlsp-1",
+  "listed": 54,
+  "matched": 5,
+  "url": "https://aclanthology.org/volumes/2025.vlsp-1/",
+  "note": "Proceedings of the 11th International Workshop on Vietnamese Language and Speech Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.winlp-main",
+  "listed": 29,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2025.winlp-main/",
+  "note": "Proceedings of the 9th Widening NLP Workshop"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.wmt-1",
+  "listed": 112,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2025.wmt-1/",
+  "note": "Proceedings of the Tenth Conference on Machine Translation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2025,
+  "track": "2025.wslp-main",
+  "listed": 11,
+  "matched": 11,
+  "url": "https://aclanthology.org/volumes/2025.wslp-main/",
+  "note": "Proceedings of the Workshop on Sign Language Processing (WSLP)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.aacl-short",
+  "listed": 60,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.aacl-short/",
+  "note": "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 2: Short Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.acl-long",
+  "listed": 2222,
+  "matched": 12,
+  "url": "https://aclanthology.org/volumes/2026.acl-long/",
+  "note": "Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.alvr-main",
+  "listed": 23,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2026.alvr-main/",
+  "note": "Proceedings of the 4th Workshop on Advances in Language and Vision Research (ALVR)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.blackboxnlp-1",
+  "listed": 74,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.blackboxnlp-1/",
+  "note": "Proceedings of the 9th BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.cdl-1",
+  "listed": 10,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.cdl-1/",
+  "note": "Proceedings of the 1st Workshop on Computational Developmental Linguistics (CDL)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.eacl-srw",
+  "listed": 71,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.eacl-srw/",
+  "note": "Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 4: Student Research Workshop)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.eamt-2",
+  "listed": 32,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.eamt-2/",
+  "note": "Proceedings of the 26th Annual Conference of the European Association for Machine Translation (Volume 2)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.emnlp-main",
+  "listed": 2704,
+  "matched": 5,
+  "url": "https://aclanthology.org/volumes/2026.emnlp-main/",
+  "note": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.findings-acl",
+  "listed": 2163,
+  "matched": 3,
+  "url": "https://aclanthology.org/volumes/2026.findings-acl/",
+  "note": "Findings of the Association for Computational Linguistics: ACL 2026"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.findings-emnlp",
+  "listed": 2478,
+  "matched": 6,
+  "url": "https://aclanthology.org/volumes/2026.findings-emnlp/",
+  "note": "Findings of the Association for Computational Linguistics: EMNLP 2026"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.findings-aacl",
+  "listed": 248,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2026.findings-aacl/",
+  "note": "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.htres-2",
+  "listed": 11,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.htres-2/",
+  "note": "Proceedings of The Second Workshop on Holocaust Testimonies as Language Resources (HTRes)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.lrec-1",
+  "listed": 944,
+  "matched": 12,
+  "url": "https://aclanthology.org/volumes/2026.lrec-1/",
+  "note": "Proceedings of the Fifteenth Language Resources and Evaluation Conference"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.mathnlp-main",
+  "listed": 24,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.mathnlp-main/",
+  "note": "The Proceedings of the 4th Workshop on Mathematical Natural Language Processing (MathNLP 2026)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.mint-1",
+  "listed": 18,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.mint-1/",
+  "note": "Proceedings of the 1st Workshop on Multimodal Interaction in Face-to-Face Dialogue"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.mwe-1",
+  "listed": 34,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.mwe-1/",
+  "note": "Proceedings of the 22nd Workshop on Multiword Expressions (MWE 2026)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.nlp4call-1",
+  "listed": 25,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.nlp4call-1/",
+  "note": "Proceedings of the 15th Workshop on Natural Language Processing for Computer Assisted Language Learning"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.nlp4dh-1",
+  "listed": 36,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.nlp4dh-1/",
+  "note": "Proceedings of the 6th International Conference on Natural Language Processing for the Digital Humanities"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.nlp4pi-1",
+  "listed": 45,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2026.nlp4pi-1/",
+  "note": "Proceedings of the Fifth Workshop on NLP for Positive Impact (NLP4PI)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.propor-1",
+  "listed": 116,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.propor-1/",
+  "note": "Proceedings of the 17th International Conference on Computational Processing of Portuguese (PROPOR 2026) - Vol. 1"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.scil-main",
+  "listed": 51,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.scil-main/",
+  "note": "Proceedings of the Society for Computation in Linguistics 2026"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.signlang-1",
+  "listed": 52,
+  "matched": 52,
+  "url": "https://aclanthology.org/volumes/2026.signlang-1/",
+  "note": "Proceedings of the LREC 2026 12th Workshop on the Representation and Processing of Sign Languages: Language in Motion"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.sigul-1",
+  "listed": 31,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.sigul-1/",
+  "note": "Proceedings of the SIGUL 2026 Joint Workshop with ELE, EURALI, and DCLRL: Towards Inclusivity and Equality: Language Resources and Technologies for Under-Resourced and Endangered Languages"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.stil-1",
+  "listed": 61,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/2026.stil-1/",
+  "note": "Proceedings of the 17th Brazilian Symposium in Information and Human Language Technology"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.unlp-1",
+  "listed": 22,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/2026.unlp-1/",
+  "note": "Proceedings of the Fifth Ukrainian Natural Language Processing Conference (UNLP 2026)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2026,
+  "track": "2026.wslp-1",
+  "listed": 24,
+  "matched": 24,
+  "url": "https://aclanthology.org/volumes/2026.wslp-1/",
+  "note": "Proceedings of the Second Workshop on Sign Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2014,
+  "track": "C14-1",
+  "listed": 221,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/C14-1/",
+  "note": "Proceedings of COLING 2014, the 25th International Conference on Computational Linguistics: Technical Papers"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1994,
+  "track": "C94-1",
+  "listed": 104,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/C94-1/",
+  "note": "COLING 1994 Volume 1: The 15th International Conference on Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1994,
+  "track": "C94-2",
+  "listed": 108,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/C94-2/",
+  "note": "COLING 1994 Volume 2: The 15th International Conference on Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1996,
+  "track": "C96-1",
+  "listed": 97,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/C96-1/",
+  "note": "COLING 1996 Volume 1: The 16th International Conference on Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1996,
+  "track": "C96-2",
+  "listed": 118,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/C96-2/",
+  "note": "COLING 1996 Volume 2: The 16th International Conference on Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2018,
+  "track": "D18-1",
+  "listed": 549,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/D18-1/",
+  "note": "Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2019,
+  "track": "D19-1",
+  "listed": 681,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/D19-1/",
+  "note": "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2006,
+  "track": "E06-1",
+  "listed": 52,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/E06-1/",
+  "note": "11th Conference of the European Chapter of the Association for Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2009,
+  "track": "E09-1",
+  "listed": 100,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/E09-1/",
+  "note": "Proceedings of the 12th Conference of the European Chapter of the ACL (EACL 2009)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1991,
+  "track": "E91-1",
+  "listed": 55,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/E91-1/",
+  "note": "Fifth Conference of the European Chapter of the Association for Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2012,
+  "track": "F12-2",
+  "listed": 53,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/F12-2/",
+  "note": "Proceedings of the Joint Conference JEP-TALN-RECITAL 2012, volume 2: TALN"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2012,
+  "track": "F12-3",
+  "listed": 26,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/F12-3/",
+  "note": "Proceedings of the Joint Conference JEP-TALN-RECITAL 2012, volume 3: RECITAL"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2013,
+  "track": "F13-2",
+  "listed": 35,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/F13-2/",
+  "note": "Proceedings of TALN 2013 (Volume 2: Short Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2014,
+  "track": "F14-2",
+  "listed": 36,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/F14-2/",
+  "note": "Proceedings of TALN 2014 (Volume 2: Short Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2014,
+  "track": "F14-4",
+  "listed": 12,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/F14-4/",
+  "note": "Proceedings of TALN 2014 (Volume 4: RECITAL - Student Research Workshop)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2001,
+  "track": "H01-1",
+  "listed": 75,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/H01-1/",
+  "note": "Proceedings of the First International Conference on Human Language Technology Research"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2005,
+  "track": "H05-1",
+  "listed": 127,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/H05-1/",
+  "note": "Proceedings of Human Language Technology Conference and Conference on Empirical Methods in Natural Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2008,
+  "track": "I08-1",
+  "listed": 74,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/I08-1/",
+  "note": "Proceedings of the Third International Joint Conference on Natural Language Processing: Volume-I"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2008,
+  "track": "I08-3",
+  "listed": 20,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/I08-3/",
+  "note": "Proceedings of the IJCNLP-08 Workshop on NLP for Less Privileged Languages"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2008,
+  "track": "I08-7",
+  "listed": 22,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/I08-7/",
+  "note": "Proceedings of the 6th Workshop on Asian Language Resources"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2017,
+  "track": "I17-2",
+  "listed": 76,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/I17-2/",
+  "note": "Proceedings of the Eighth International Joint Conference on Natural Language Processing (Volume 2: Short Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1975,
+  "track": "J75-4",
+  "listed": 42,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/J75-4/",
+  "note": "American Journal of Computational Linguistics (November 1975)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1976,
+  "track": "J76-1",
+  "listed": 9,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/J76-1/",
+  "note": "American Journal of Computational Linguistics (February 1976)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1981,
+  "track": "J81-3",
+  "listed": 11,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/J81-3/",
+  "note": "American Journal of Computational Linguistics, Volume 7, Number 3, July-September 1981"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1997,
+  "track": "J97-4",
+  "listed": 14,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/J97-4/",
+  "note": "Computational Linguistics, Volume 23, Number 4, December 1997"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2002,
+  "track": "L02-1",
+  "listed": 354,
+  "matched": 4,
+  "url": "https://aclanthology.org/volumes/L02-1/",
+  "note": "Proceedings of the Third International Conference on Language Resources and Evaluation (LREC’02)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2004,
+  "track": "L04-1",
+  "listed": 524,
+  "matched": 4,
+  "url": "https://aclanthology.org/volumes/L04-1/",
+  "note": "Proceedings of the Fourth International Conference on Language Resources and Evaluation (LREC’04)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2006,
+  "track": "L06-1",
+  "listed": 513,
+  "matched": 6,
+  "url": "https://aclanthology.org/volumes/L06-1/",
+  "note": "Proceedings of the Fifth International Conference on Language Resources and Evaluation (LREC’06)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2008,
+  "track": "L08-1",
+  "listed": 620,
+  "matched": 4,
+  "url": "https://aclanthology.org/volumes/L08-1/",
+  "note": "Proceedings of the Sixth International Conference on Language Resources and Evaluation (LREC'08)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2010,
+  "track": "L10-1",
+  "listed": 645,
+  "matched": 7,
+  "url": "https://aclanthology.org/volumes/L10-1/",
+  "note": "Proceedings of the Seventh International Conference on Language Resources and Evaluation (LREC'10)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2012,
+  "track": "L12-1",
+  "listed": 670,
+  "matched": 10,
+  "url": "https://aclanthology.org/volumes/L12-1/",
+  "note": "Proceedings of the Eighth International Conference on Language Resources and Evaluation (LREC'12)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2014,
+  "track": "L14-1",
+  "listed": 746,
+  "matched": 10,
+  "url": "https://aclanthology.org/volumes/L14-1/",
+  "note": "Proceedings of the Ninth International Conference on Language Resources and Evaluation (LREC'14)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2016,
+  "track": "L16-1",
+  "listed": 745,
+  "matched": 9,
+  "url": "https://aclanthology.org/volumes/L16-1/",
+  "note": "Proceedings of the Tenth International Conference on Language Resources and Evaluation (LREC'16)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2018,
+  "track": "L18-1",
+  "listed": 728,
+  "matched": 10,
+  "url": "https://aclanthology.org/volumes/L18-1/",
+  "note": "Proceedings of the Eleventh International Conference on Language Resources and Evaluation (LREC 2018)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2004,
+  "track": "N04-2",
+  "listed": 10,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/N04-2/",
+  "note": "Proceedings of the Student Research Workshop at HLT-NAACL 2004"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2004,
+  "track": "N04-4",
+  "listed": 40,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/N04-4/",
+  "note": "Proceedings of HLT-NAACL 2004: Short Papers"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2006,
+  "track": "N06-2",
+  "listed": 51,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/N06-2/",
+  "note": "Proceedings of the Human Language Technology Conference of the NAACL, Companion Volume: Short Papers"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2010,
+  "track": "N10-1",
+  "listed": 146,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/N10-1/",
+  "note": "Human Language Technologies: The 2010 Annual Conference of the North American Chapter of the Association for Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2015,
+  "track": "N15-1",
+  "listed": 186,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/N15-1/",
+  "note": "Proceedings of the 2015 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2000,
+  "track": "O00-1",
+  "listed": 12,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/O00-1/",
+  "note": "Proceedings of Research on Computational Linguistics Conference XIII"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2009,
+  "track": "O09-2",
+  "listed": 10,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/O09-2/",
+  "note": "ROCLING 2009 Poster Papers"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2013,
+  "track": "O13-3",
+  "listed": 4,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/O13-3/",
+  "note": "International Journal of Computational Linguistics & Chinese Language Processing, Volume 18, Number 2, June 2013-Special Issue on Chinese Lexical Resources: Theories and Applications"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2001,
+  "track": "P01-1",
+  "listed": 70,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/P01-1/",
+  "note": "Proceedings of the 39th Annual Meeting of the Association for Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2003,
+  "track": "P03-2",
+  "listed": 41,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/P03-2/",
+  "note": "The Companion Volume to the Proceedings of 41st Annual Meeting of the Association for Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2005,
+  "track": "P05-2",
+  "listed": 26,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/P05-2/",
+  "note": "Proceedings of the ACL Student Research Workshop"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2006,
+  "track": "P06-2",
+  "listed": 125,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/P06-2/",
+  "note": "Proceedings of the COLING/ACL 2006 Main Conference Poster Sessions"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2007,
+  "track": "P07-1",
+  "listed": 131,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/P07-1/",
+  "note": "Proceedings of the 45th Annual Meeting of the Association of Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2013,
+  "track": "P13-1",
+  "listed": 174,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/P13-1/",
+  "note": "Proceedings of the 51st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2013,
+  "track": "P13-2",
+  "listed": 154,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/P13-2/",
+  "note": "Proceedings of the 51st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2014,
+  "track": "P14-2",
+  "listed": 139,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/P14-2/",
+  "note": "Proceedings of the 52nd Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2015,
+  "track": "P15-2",
+  "listed": 144,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/P15-2/",
+  "note": "Proceedings of the 53rd Annual Meeting of the Association for Computational Linguistics and the 7th International Joint Conference on Natural Language Processing (Volume 2: Short Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2016,
+  "track": "P16-1",
+  "listed": 231,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/P16-1/",
+  "note": "Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2016,
+  "track": "P16-2",
+  "listed": 97,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/P16-2/",
+  "note": "Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2017,
+  "track": "P17-1",
+  "listed": 195,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/P17-1/",
+  "note": "Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2018,
+  "track": "P18-1",
+  "listed": 256,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/P18-1/",
+  "note": "Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2012,
+  "track": "S12-1",
+  "listed": 109,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/S12-1/",
+  "note": "*SEM 2012: The First Joint Conference on Lexical and Computational Semantics – Volume 1: Proceedings of the main conference and the shared task, and Volume 2: Proceedings of the Sixth International Workshop on Semantic Evaluation (SemEval 2012)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2016,
+  "track": "S16-1",
+  "listed": 212,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/S16-1/",
+  "note": "Proceedings of the 10th International Workshop on Semantic Evaluation (SemEval-2016)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2016,
+  "track": "S16-2",
+  "listed": 27,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/S16-2/",
+  "note": "Proceedings of the Fifth Joint Conference on Lexical and Computational Semantics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2018,
+  "track": "S18-1",
+  "listed": 194,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/S18-1/",
+  "note": "Proceedings of the 12th International Workshop on Semantic Evaluation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1975,
+  "track": "T75-2",
+  "listed": 37,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/T75-2/",
+  "note": "Theoretical Issues in Natural Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2015,
+  "track": "U15-1",
+  "listed": 20,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/U15-1/",
+  "note": "Proceedings of the Australasian Language Technology Association Workshop 2015"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2003,
+  "track": "W03-2",
+  "listed": 10,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/W03-2/",
+  "note": "Proceedings of the HLT-NAACL 03 Workshop on Building Educational Applications Using Natural Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2003,
+  "track": "W03-3",
+  "listed": 21,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W03-3/",
+  "note": "Proceedings of the HLT-NAACL 2003 Workshop on Building and Using Parallel Texts: Data Driven Machine Translation and Beyond"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2003,
+  "track": "W03-4",
+  "listed": 35,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W03-4/",
+  "note": "Proceedings of the Seventh Conference on Natural Language Learning at HLT-NAACL 2003"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2004,
+  "track": "W04-8",
+  "listed": 64,
+  "matched": 3,
+  "url": "https://aclanthology.org/volumes/W04-8/",
+  "note": "Proceedings of SENSEVAL-3, the Third International Workshop on the Evaluation of Systems for the Semantic Analysis of Text"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2004,
+  "track": "W04-17",
+  "listed": 13,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W04-17/",
+  "note": "Proceedings of the Workshop on eLearning for Computational Linguistics and Computational Linguistics for eLearning"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2004,
+  "track": "W04-22",
+  "listed": 16,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W04-22/",
+  "note": "Proceedings of the Workshop on Multilingual Linguistic Resources"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2007,
+  "track": "W07-7",
+  "listed": 38,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W07-7/",
+  "note": "Proceedings of the Second Workshop on Statistical Machine Translation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2007,
+  "track": "W07-19",
+  "listed": 9,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W07-19/",
+  "note": "Proceedings of the Workshop on Embodied Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2008,
+  "track": "W08-22",
+  "listed": 32,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W08-22/",
+  "note": "Semantics in Text Processing. STEP 2008 Conference Proceedings"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2009,
+  "track": "W09-31",
+  "listed": 11,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W09-31/",
+  "note": "Proceedings of the 2nd Workshop on Building and Using Comparable Corpora: from Parallel to Non-parallel Corpora (BUCC)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2010,
+  "track": "W10-13",
+  "listed": 13,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W10-13/",
+  "note": "Proceedings of the NAACL HLT 2010 Workshop on Speech and Language Processing for Assistive Technologies"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2011,
+  "track": "W11-23",
+  "listed": 16,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/W11-23/",
+  "note": "Proceedings of the Second Workshop on Speech and Language Processing for Assistive Technologies"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2011,
+  "track": "W11-28",
+  "listed": 53,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W11-28/",
+  "note": "Proceedings of the 13th European Workshop on Natural Language Generation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2012,
+  "track": "W12-12",
+  "listed": 8,
+  "matched": 8,
+  "url": "https://aclanthology.org/volumes/W12-12/",
+  "note": "JEP-TALN-RECITAL 2012, Workshop DEGELS 2012: Défi GEste Langue des Signes (DEGELS 2012: Gestures and Sign Language Challenge)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2012,
+  "track": "W12-15",
+  "listed": 28,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W12-15/",
+  "note": "INLG 2012 Proceedings of the Seventh International Natural Language Generation Conference"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2012,
+  "track": "W12-29",
+  "listed": 10,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W12-29/",
+  "note": "Proceedings of the Third Workshop on Speech and Language Processing for Assistive Technologies"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2013,
+  "track": "W13-29",
+  "listed": 9,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W13-29/",
+  "note": "Proceedings of the Second Workshop on Predicting and Improving Text Readability for Target Reader Populations"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2013,
+  "track": "W13-39",
+  "listed": 20,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W13-39/",
+  "note": "Proceedings of the Fourth Workshop on Speech and Language Processing for Assistive Technologies"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2013,
+  "track": "W13-54",
+  "listed": 17,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W13-54/",
+  "note": "Proceedings of the 6th International Conference on Generative Approaches to the Lexicon (GL2013)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2014,
+  "track": "W14-42",
+  "listed": 13,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W14-42/",
+  "note": "Proceedings of the EMNLP’2014 Workshop on Language Technology for Closely Related Languages and Language Variants"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2015,
+  "track": "W15-1",
+  "listed": 33,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W15-1/",
+  "note": "Proceedings of the 11th International Conference on Computational Semantics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2015,
+  "track": "W15-18",
+  "listed": 45,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W15-18/",
+  "note": "Proceedings of the 20th Nordic Conference of Computational Linguistics (NODALIDA 2015)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2015,
+  "track": "W15-28",
+  "listed": 16,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W15-28/",
+  "note": "Proceedings of the Fourth Workshop on Vision and Language"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2015,
+  "track": "W15-47",
+  "listed": 27,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W15-47/",
+  "note": "Proceedings of the 15th European Workshop on Natural Language Generation (ENLG)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2015,
+  "track": "W15-51",
+  "listed": 24,
+  "matched": 8,
+  "url": "https://aclanthology.org/volumes/W15-51/",
+  "note": "Proceedings of SLPAT 2015: 6th Workshop on Speech and Language Processing for Assistive Technologies"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2016,
+  "track": "W16-41",
+  "listed": 25,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W16-41/",
+  "note": "Proceedings of the Workshop on Computational Linguistics for Linguistic Complexity (CL4LC)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2016,
+  "track": "W16-63",
+  "listed": 40,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W16-63/",
+  "note": "Proceedings of the 13th International Conference on Natural Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2017,
+  "track": "W17-2",
+  "listed": 49,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/W17-2/",
+  "note": "Proceedings of the 21st Nordic Conference on Computational Linguistics"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2017,
+  "track": "W17-72",
+  "listed": 6,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W17-72/",
+  "note": "Proceedings of the Computing Natural Language Inference Workshop"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2017,
+  "track": "W17-75",
+  "listed": 63,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W17-75/",
+  "note": "Proceedings of the 14th International Conference on Natural Language Processing (ICON-2017)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2018,
+  "track": "W18-18",
+  "listed": 21,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W18-18/",
+  "note": "Proceedings of the 13th Conference of the Association for Machine Translation in the Americas (Volume 1: Research Track)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2018,
+  "track": "W18-30",
+  "listed": 27,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W18-30/",
+  "note": "Proceedings of the Third Workshop on Representation Learning for NLP"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2018,
+  "track": "W18-39",
+  "listed": 33,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W18-39/",
+  "note": "Proceedings of the Fifth Workshop on NLP for Similar Languages, Varieties and Dialects (VarDial 2018)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2019,
+  "track": "W19-1",
+  "listed": 29,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/W19-1/",
+  "note": "Proceedings of the Society for Computation in Linguistics (SCiL) 2019"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2019,
+  "track": "W19-17",
+  "listed": 7,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W19-17/",
+  "note": "Proceedings of the Eighth Workshop on Speech and Language Processing for Assistive Technologies"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2019,
+  "track": "W19-25",
+  "listed": 16,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W19-25/",
+  "note": "Proceedings of the 3rd Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2019,
+  "track": "W19-66",
+  "listed": 27,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W19-66/",
+  "note": "Proceedings of Machine Translation Summit XVII: Research Track"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2019,
+  "track": "W19-69",
+  "listed": 11,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W19-69/",
+  "note": "Proceedings of the Celtic Language Technology Workshop"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2019,
+  "track": "W19-71",
+  "listed": 2,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W19-71/",
+  "note": "Proceedings of the Second Workshop on Multilingualism at the Intersection of Knowledge Bases and Machine Translation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1994,
+  "track": "W93-4",
+  "listed": 28,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W93-4/",
+  "note": "Proceedings of the 9th Nordic Conference of Computational Linguistics (NODALIDA 1993)"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1994,
+  "track": "W94-3",
+  "listed": 33,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W94-3/",
+  "note": "Proceedings of the Seventh International Workshop on Natural Language Generation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1997,
+  "track": "W97-5",
+  "listed": 10,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W97-5/",
+  "note": "Natural Language Processing for Communication Aids"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1998,
+  "track": "W98-5",
+  "listed": 13,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W98-5/",
+  "note": "Processing of Dependency-Based Grammars"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 1999,
+  "track": "W99-4",
+  "listed": 11,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/W99-4/",
+  "note": "Computer Mediated Language Assessment and Evaluation in Natural Language Processing"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2005,
+  "track": "Y05-1",
+  "listed": 35,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/Y05-1/",
+  "note": "Proceedings of the 19th Pacific Asia Conference on Language, Information and Computation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2006,
+  "track": "Y06-1",
+  "listed": 71,
+  "matched": 1,
+  "url": "https://aclanthology.org/volumes/Y06-1/",
+  "note": "Proceedings of the 20th Pacific Asia Conference on Language, Information and Computation"
+ },
+ {
+  "venue": "ACL Anthology",
+  "year": 2008,
+  "track": "Y08-1",
+  "listed": 51,
+  "matched": 2,
+  "url": "https://aclanthology.org/volumes/Y08-1/",
+  "note": "Proceedings of the 22nd Pacific Asia Conference on Language, Information and Computation"
+ }
+]

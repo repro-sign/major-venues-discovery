@@ -1,0 +1,2378 @@
+[
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 94,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/683",
+  "note": "AAAI-26 Technical Tracks 1 (Vol. 40 No. 1) | title match; AAAI Technical Track on Application Domains I: 94"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 94,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/684",
+  "note": "AAAI-26 Technical Tracks 2 (Vol. 40 No. 2) | title match; AAAI Technical Track on Application Domains II: 94"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 67,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/685",
+  "note": "AAAI-26 Technical Tracks 3 (Vol. 40 No. 3) | title match; AAAI Technical Track on Cognitive Modeling & Cognitive Systems: 67"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 100,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/686",
+  "note": "AAAI-26 Technical Tracks 4 (Vol. 40 No. 4) | title match; AAAI Technical Track on Computer Vision I: 100"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 100,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/687",
+  "note": "AAAI-26 Technical Tracks 5 (Vol. 40 No. 5) | title match; AAAI Technical Track on Computer Vision II: 100"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 101,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/733",
+  "note": "AAAI-26 Technical Tracks 6 (Vol. 40 No. 6) | title match; AAAI Technical Track on Computer Vision III: 101"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 100,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/688",
+  "note": "AAAI-26 Technical Tracks 7 (Vol. 40 No. 7) | title match; AAAI Technical Track on Computer Vision IV: 100"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 101,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/689",
+  "note": "AAAI-26 Technical Tracks 8 (Vol. 40 No. 8) | title match; AAAI Technical Track on Computer Vision V: 101"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 101,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/690",
+  "note": "AAAI-26 Technical Tracks 9 (Vol. 40 No. 9) | title match; AAAI Technical Track on Computer Vision VI: 101"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 100,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/691",
+  "note": "AAAI-26 Technical Tracks 10 (Vol. 40 No. 10) | title match; AAAI Technical Track on Computer Vision VII: 100"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 100,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/692",
+  "note": "AAAI-26 Technical Tracks 11 (Vol. 40 No. 11) | title match; AAAI Technical Track on Computer Vision VIII: 100"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 100,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/693",
+  "note": "AAAI-26 Technical Tracks 12 (Vol. 40 No. 12) | title match; AAAI Technical Track on Computer Vision IX: 100"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 100,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/694",
+  "note": "AAAI-26 Technical Tracks 13 (Vol. 40 No. 13) | title match; AAAI Technical Track on Computer Vision X: 100"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 101,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/695",
+  "note": "AAAI-26 Technical Tracks 14 (Vol. 40 No. 14) | title match; AAAI Technical Track on Computer Vision XI: 101"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 100,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/696",
+  "note": "AAAI-26 Technical Tracks 15 (Vol. 40 No. 15) | title match; AAAI Technical Track on Computer Vision XII: 100"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 109,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/697",
+  "note": "AAAI-26 Technical Tracks 16 (Vol. 40 No. 16) | title match; AAAI Technical Track on Computer Vision XIII: 109"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 102,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/698",
+  "note": "AAAI-26 Technical Tracks 17 (Vol. 40 No. 17) | title match; AAAI Technical Track on Constraint Satisfaction and Optimization: 35; AAAI Technical Track on Data Mining & Knowledge Management I: 67"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 90,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/699",
+  "note": "AAAI-26 Technical Tracks 18 (Vol. 40 No. 18) | title match; AAAI Technical Track on Data Mining & Knowledge Management II: 90"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 84,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/700",
+  "note": "AAAI-26 Technical Tracks 19 (Vol. 40 No. 19) | title match; AAAI Technical Track on Data Mining & Knowledge Management III: 84"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 85,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/701",
+  "note": "AAAI-26 Technical Tracks 20 (Vol. 40 No. 20) | title match; AAAI Technical Track on Game Theory and Economic Paradigms: 85"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 87,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/702",
+  "note": "AAAI-26 Technical Tracks 21 (Vol. 40 No. 21) | title match; AAAI Technical Track on Humans and AI: 87"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 87,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/703",
+  "note": "AAAI-26 Technical Tracks 22 (Vol. 40 No. 22) | title match; AAAI Technical Track on Intelligent Robotics: 87"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 67,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/704",
+  "note": "AAAI-26 Technical Tracks 23 (Vol. 40 No. 23) | title match; AAAI Technical Track on Knowledge Representation and Reasoning: 67"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 102,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/705",
+  "note": "AAAI-26 Technical Tracks 24 (Vol. 40 No. 24) | title match; AAAI Technical Track on Machine Learning I: 102"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 103,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/707",
+  "note": "AAAI-26 Technical Tracks 25 (Vol. 40 No. 25) | title match; AAAI Technical Track on Machine Learning II: 103"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 102,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/708",
+  "note": "AAAI-26 Technical Tracks 26 (Vol. 40 No. 26) | title match; AAAI Technical Track on Machine Learning III: 102"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 102,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/709",
+  "note": "AAAI-26 Technical Tracks 27 (Vol. 40 No. 27) | title match; AAAI Technical Track on Machine Learning IV: 102"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 102,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/710",
+  "note": "AAAI-26 Technical Tracks 28 (Vol. 40 No. 28) | title match; AAAI Technical Track on Machine Learning V: 102"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 101,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/711",
+  "note": "AAAI-26 Technical Tracks 29 (Vol. 40 No. 29) | title match; AAAI Technical Track on Machine Learning VI: 101"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 103,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/712",
+  "note": "AAAI-26 Technical Tracks 30 (Vol. 40 No. 30) | title match; AAAI Technical Track on Machine Learning VII: 103"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 103,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/713",
+  "note": "AAAI-26 Technical Tracks 31 (Vol. 40 No. 31) | title match; AAAI Technical Track on Machine Learning VIII: 103"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 90,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/714",
+  "note": "AAAI-26 Technical Tracks 32 (Vol. 40 No. 32) | title match; AAAI Technical Track on Machine Learning IX: 90"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 95,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/715",
+  "note": "AAAI-26 Technical Tracks 33 (Vol. 40 No. 33) | title match; AAAI Technical Track on Machine Learning X: 95"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 94,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/716",
+  "note": "AAAI-26 Technical Tracks 34 (Vol. 40 No. 34) | title match; AAAI Technical Track on Machine Learning XI: 94"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 74,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/717",
+  "note": "AAAI-26 Technical Tracks 35 (Vol. 40 No. 35) | title match; AAAI Technical Track on Multiagent Systems: 74"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 101,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/718",
+  "note": "AAAI-26 Technical Tracks 36 (Vol. 40 No. 36) | title match; AAAI Technical Track on Natural Language Processing I: 101"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 101,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/719",
+  "note": "AAAI-26 Technical Tracks 37 (Vol. 40 No. 37) | title match; AAAI Technical Track on Natural Language Processing II: 101"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 100,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/720",
+  "note": "AAAI-26 Technical Tracks 38 (Vol. 40 No. 38) | title match; AAAI Technical Track on Natural Language Processing III: 100"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 107,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/721",
+  "note": "AAAI-26 Technical Tracks 39 (Vol. 40 No. 39) | title match; AAAI Technical Track on Natural Language Processing IV: 107"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 94,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/722",
+  "note": "AAAI-26 Technical Tracks 40 (Vol. 40 No. 40) | title match; AAAI Technical Track on Natural Language Processing V: 94"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 92,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/723",
+  "note": "AAAI-26 Technical Tracks 41 (Vol. 40 No. 41) | title match; AAAI Technical Track on Natural Language Processing VI: 92"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 91,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/724",
+  "note": "AAAI-26 Technical Tracks 42 (Vol. 40 No. 42) | title match; AAAI Technical Track on Philosophy and Ethics of AI: 91"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 122,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/725",
+  "note": "AAAI-26 Technical Tracks 43 (Vol. 40 No. 43) | title match; AAAI Technical Track on Planning, Routing, and Scheduling: 54; AAAI Technical Track on Reasoning under Uncertainty: 21; AAAI Technical Track on Search and Optimization: 47"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 106,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/726",
+  "note": "AAAI-26 Special Track on AI Alignment (Vol. 40 No. 44) | title match; AAAI Special Track on AI Alignment: 106"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 88,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/727",
+  "note": "AAAI-26 Special Track AI for Social Impact I (Vol. 40 No. 45) | title match; AAAI Special Track on AI for Social Impact I: 88"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 93,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/728",
+  "note": "AAAI-26 Special Track AI for Social Impact II and Senior Member Presentations (Vol. 40 No. 46) | title match; AAAI Special Track on AI for Social Impact II: 74; Senior Member Presentation: 19"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "journal",
+  "listed": 193,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/729",
+  "note": "AAAI-26 New Faculty Highlights, Journal Track, IAAI-26 and EAAI-26 Main Track (Vol. 40 No. 47) | title match; New Faculty Highlights: 29; AAAI Journal Track: 58; IAAI Technical Track on Deployed Highly Innovative Applications of AI: 29; IAAI Technical Track on Emerging Applications of AI: 41; IAAI Technical Track on Tools and Methodologies for Moving Faster and Safer: 4; EAAI Symposium: Main track: 23; EAAI Symposium: Resources for Teaching AI in K-12: 9"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2026,
+  "track": "student",
+  "listed": 291,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/732",
+  "note": "EAAI-26 AI for Education, Model AI Assignments, AAAI-26 Emerging Trends, Doctoral Consortium, Student Abstracts, Undergraduate Consortium and Demonstrations (Vol. 40 No. 48) | title match; EAAI Symposium: AI for Education: 15; EAAI Symposium: Model AI Assignments: 1; AAAI Emerging Trends in AI: 10; AAAI Doctoral Consortium Track: 40; AAAI Student Abstract and Poster Program: 132; AAAI Undergraduate Consortium: 22; AAAI Demonstration Track: 71"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 139,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/624",
+  "note": "AAAI-25 Technical Tracks 1 (Vol. 39 No. 1) | title match; AAAI Technical Track on Application Domains: 139"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 123,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/625",
+  "note": "AAAI-25 Technical Tracks 2 (Vol. 39 No. 2) | title match; AAAI Technical Track on Cognitive Modeling & Cognitive Systems: 50; AAAI Technical Track on Computer Vision I: 73"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 124,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/626",
+  "note": "AAAI-25 Technical Tracks 3 (Vol. 39 No. 3) | title match; AAAI Technical Track on Computer Vision II: 124"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 118,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/627",
+  "note": "AAAI-25 Technical Tracks 4 (Vol. 39 No. 4) | title match; AAAI Technical Track on Computer Vision III: 118"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 117,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/628",
+  "note": "AAAI-25 Technical Tracks 5 (Vol. 39 No. 5) | title match; AAAI Technical Track on Computer Vision IV: 117"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 123,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/629",
+  "note": "AAAI-25 Technical Tracks 6 (Vol. 39 No. 6) | title match; AAAI Technical Track on Computer Vision V: 123"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 122,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/630",
+  "note": "AAAI-25 Technical Tracks 7 (Vol. 39 No. 7) | title match; AAAI Technical Track on Computer Vision VI: 122"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 123,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/631",
+  "note": "AAAI-25 Technical Tracks 8 (Vol. 39 No. 8) | title match; AAAI Technical Track on Computer Vision VII: 123"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 123,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/632",
+  "note": "AAAI-25 Technical Tracks 9 (Vol. 39 No. 9) | title match; AAAI Technical Track on Computer Vision VIII: 123"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 121,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/633",
+  "note": "AAAI-25 Technical Tracks 10 (Vol. 39 No. 10) | title match; AAAI Technical Track on Computer Vision IX: 121"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 123,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/634",
+  "note": "AAAI-25 Technical Tracks 11 (Vol. 39 No. 11) | title match; AAAI Technical Track on Constraint Satisfaction and Optimization: 34; AAAI Technical Track on Data Mining & Knowledge Management I: 89"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 144,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/635",
+  "note": "AAAI-25 Technical Tracks 12 (Vol. 39 No. 12) | title match; AAAI Technical Track on Data Mining & Knowledge Management II: 144"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 119,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/636",
+  "note": "AAAI-25 Technical Tracks 13 (Vol. 39 No. 13) | title match; AAAI Technical Track on Game Theory and Economic Paradigms: 80; AAAI Technical Track on Humans and AI: 39"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 83,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/637",
+  "note": "AAAI-25 Technical Tracks 14 (Vol. 39 No. 14) | title match; AAAI Technical Track on Intelligent Robots: 26; AAAI Technical Track on Knowledge Representation and Reasoning: 57"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 125,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/638",
+  "note": "AAAI-25 Technical Tracks 15 (Vol. 39 No. 15) | title match; AAAI Technical Track on Machine Learning I: 125"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 125,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/639",
+  "note": "AAAI-25 Technical Tracks 16 (Vol. 39 No. 16) | title match; AAAI Technical Track on Machine Learning II: 125"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 126,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/640",
+  "note": "AAAI-25 Technical Tracks 17 (Vol. 39 No. 17) | title match; AAAI Technical Track on Machine Learning III: 126"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 126,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/641",
+  "note": "AAAI-25 Technical Tracks 18 (Vol. 39 No. 18) | title match; AAAI Technical Track on Machine Learning IV: 126"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 126,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/642",
+  "note": "AAAI-25 Technical Tracks 19 (Vol. 39 No. 19) | title match; AAAI Technical Track on Machine Learning V: 126"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 125,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/652",
+  "note": "AAAI-25 Technical Tracks 20 (Vol. 39 No. 20) | title match; AAAI Technical Track on Machine Learning VI: 125"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 123,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/644",
+  "note": "AAAI-25 Technical Tracks 21 (Vol. 39 No. 21) | title match; AAAI Technical Track on Machine Learning VII: 123"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 110,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/645",
+  "note": "AAAI-25 Technical Tracks 22 (Vol. 39 No. 22) | title match; AAAI Technical Track on Multiagent Systems: 32; AAAI Technical Track on Natural Language Processing I: 78"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 115,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/646",
+  "note": "AAAI-25 Technical Tracks 23 (Vol. 39 No. 23) | title match; AAAI Technical Track on Natural Language Processing II: 115"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 115,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/647",
+  "note": "AAAI-25 Technical Tracks 24 (Vol. 39 No. 24) | title match; AAAI Technical Track on Natural Language Processing III: 115"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 110,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/648",
+  "note": "AAAI-25 Technical Tracks 25 (Vol. 39 No. 25) | title match; AAAI Technical Track on Philosophy and Ethics of AI: 27; AAAI Technical Track on Planning, Routing, and Scheduling: 35; AAAI Technical Track on Reasoning under Uncertainty: 13; AAAI Technical Track on Search and Optimization: 35"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 66,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/649",
+  "note": "AAAI-25 Special Track on AI Alignment (Vol. 39 No. 26) | title match; AAAI Technical Track on AI Alignment: 66"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "journal",
+  "listed": 145,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/650",
+  "note": "AAAI-25 Special Track on AI for Social Impact, Senior Member Presentations, New Faculty Highlights, Journal Track (Vol. 39 No. 27) | title match; AAAI Technical Track on AI for Social Impact Track: 88; Senior Member Presentation: Blue Sky Papers: 7; Senior Member Presentation: Bridge Sky Papers: 3; Senior Member Presentation: Summary Sky Papers: 5; New Faculty Highlights: 35; AAAI Journal Track: 7"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2025,
+  "track": "student",
+  "listed": 247,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/651",
+  "note": "IAAI-25, EAAI-25, AAAI-25 Student Abstracts, Undergraduate Consortium and Demonstrations (Vol. 39 No. 28) | title match; IAAI Technical Track on Deployed Highly Innovative Applications of AI: 9; IAAI Technical Track on Emerging Applications of AI: 9; IAAI Technical Track on Deployed Innovative Tools for Enabling AI Applications: 3; IAAI Technical Track on Innovative Inter-disciplinary AI Integration: 2; IAAI Technical Track on AI Incidents and Best Practices: 3; EAAI Symposium: Main Track: 17; EAAI Symposium: Resources for Teaching AI in K-12: 17; EAAI Symposium: Model AI Assignments: 1; AAAI Doctoral Consortium Track: 39; AAAI Student Abstract and Poster Program: 87; AAAI Undergraduate Consortium: "
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 75,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/576",
+  "note": "AAAI-24 Technical Tracks 1 (Vol. 38 No. 1) | title match; AAAI Technical Track on Application Domains: 50; AAAI Technical Track on Cognitive Modeling & Cognitive Systems: 25"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 122,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/577",
+  "note": "AAAI-24 Technical Tracks 2 (Vol. 38 No. 2) | title match; AAAI Technical Track on Computer Vision I: 122"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 123,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/578",
+  "note": "AAAI-24 Technical Tracks 3 (Vol. 38 No. 3) | title match; AAAI Technical Track on Computer Vision II: 123"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 123,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/579",
+  "note": "AAAI-24 Technical Tracks 4 (Vol. 38 No. 4) | title match; AAAI Technical Track on Computer Vision III: 123"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 123,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/580",
+  "note": "AAAI-24 Technical Tracks 5 (Vol. 38 No. 5) | title match; AAAI Technical Track on Computer Vision IV: 123"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 156,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/581",
+  "note": "AAAI-24 Technical Tracks 6 (Vol. 38 No. 6) | title match; AAAI Technical Track on Computer Vision V: 156"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 157,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/582",
+  "note": "AAAI-24 Technical Tracks 7 (Vol. 38 No. 7) | title match; AAAI Technical Track on Computer Vision VI: 157"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 170,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/583",
+  "note": "AAAI-24 Technical Tracks 8 (Vol. 38 No. 8) | title match; AAAI Technical Track on Constraint Satisfaction and Optimization: 35; AAAI Technical Track on Data Mining & Knowledge Management: 135"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 150,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/584",
+  "note": "AAAI-24 Technical Tracks 9 (Vol. 38 No. 9) | title match; Intelligent Robots (ROB): 16; AAAI Technical Track on Game Theory and Economic Paradigms: 65; AAAI Technical Track on Humans and AI: 31; AAAI Technical Track on Knowledge Representation and Reasoning: 38"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 124,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/585",
+  "note": "AAAI-24 Technical Tracks 10 (Vol. 38 No. 10) | title match; AAAI Technical Track on Machine Learning I: 124"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 123,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/586",
+  "note": "AAAI-24 Technical Tracks 11 (Vol. 38 No. 11) | title match; AAAI Technical Track on Machine Learning II: 123"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 122,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/587",
+  "note": "AAAI-24 Technical Tracks 12 (Vol. 38 No. 12) | title match; AAAI Technical Track on Machine Learning III: 122"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 124,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/588",
+  "note": "AAAI-24 Technical Tracks 13 (Vol. 38 No. 13) | title match; AAAI Technical Track on Machine Learning IV: 124"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 117,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/589",
+  "note": "AAAI-24 Technical Tracks 14 (Vol. 38 No. 14) | title match; AAAI Technical Track on Machine Learning V: 117"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 118,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/590",
+  "note": "AAAI-24 Technical Tracks 15 (Vol. 38 No. 15) | title match; AAAI Technical Track on Machine Learning VI: 118"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 135,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/591",
+  "note": "AAAI-24 Technical Tracks 16 (Vol. 38 No. 16) | title match; AAAI Technical Track on Multiagent Systems: 39; AAAI Technical Track on Natural Language Processing I: 96"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 144,
+  "matched": 2,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/592",
+  "note": "AAAI-24 Technical Tracks 17 (Vol. 38 No. 17) | title match; AAAI Technical Track on Natural Language Processing II: 144"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 125,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/593",
+  "note": "AAAI-24 Technical Tracks 18 (Vol. 38 No. 18) | title match; AAAI Technical Track on Philosophy and Ethics of AI: 24; AAAI Technical Track on Planning, Routing, and Scheduling: 32; AAAI Technical Track on Reasoning under Uncertainty: 37; AAAI Technical Track on Search and Optimization: 32"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 109,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/594",
+  "note": "AAAI-24 Special Track Safe, Robust and Responsible AI Track (Vol. 38 No. 19) | title match; AAAI Technical Track on Safe, Robust and Responsible AI Track: 109"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "journal",
+  "listed": 141,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/595",
+  "note": "AAAI-24 Special Track AI for Social Impact, Senior Member Presentations, New Faculty Highlights, Journal Track (Vol. 38 No. 20) | title match; AAAI Technical Track on AI for Social Impact Track: 77; Senior Member Presentation: Blue Sky Papers: 6; Senior Member Presentation: Bridge Sky Papers: 1; Senior Member Presentation: Summary Sky Papers: 3; New Faculty Highlights: 29; AAAI Journal Track: 25"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2024,
+  "track": "student",
+  "listed": 284,
+  "matched": 2,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/596",
+  "note": "IAAI-24, EAAI-24, AAAI-24 Student Abstracts, Undergraduate Consortium and Demonstrations (Vol. 38 No. 21) | title match; IAAI Technical Track on Deployed Highly Innovative Applications of AI: 13; IAAI Technical Track on Emerging Applications of AI: 22; IAAI Technical Track on Deployed Innovative Tools for Enabling AI Applications: 3; IAAI Technical Track on Innovative Inter-disciplinary AI Integration: 2; IAAI Technical Track on AI Incidents and Best Practices: 4; EAAI Symposium: Main track: 12; EAAI Symposium: AI for Education: 11; EAAI Symposium: Resources for Teaching AI in K-12: 8; EAAI: Mentored Undergraduate Research Challenge: AI for Accessibility in Comm: 5; EAAI Symposium: Model AI Assignme"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 156,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/548",
+  "note": "AAAI-23 Technical Tracks 1 (Vol. 37 No. 1) | title match; AAAI Technical Track on Cognitive Modeling & Cognitive Systems: 17; AAAI Technical Track on Computer Vision I: 139"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 138,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/549",
+  "note": "AAAI-23 Technical Tracks 2 (Vol. 37 No. 2) | title match; AAAI Technical Track on Computer Vision II: 138"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 139,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/550",
+  "note": "AAAI-23 Technical Tracks 3 (Vol. 37 No. 3) | title match; AAAI Technical Track on Computer Vision III: 139"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 175,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/551",
+  "note": "AAAI-23 Technical Tracks 4 (Vol. 37 No. 4) | title match; AAAI Technical Track on Constraint Satisfaction and Optimization: 27; AAAI Technical Track on Data Mining and Knowledge Management: 96; AAAI Technical Track on Domain(s) of Application: 52"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 136,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/552",
+  "note": "AAAI-23 Technical Tracks 5 (Vol. 37 No. 5) | title match; AAAI Technical Track on Game Theory and Economic Paradigms: 55; AAAI Technical Track on Humans and AI: 26; AAAI Technical Track on Intelligent Robotics: 7; AAAI Technical Track on Knowledge Representation and Reasoning: 48"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 137,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/553",
+  "note": "AAAI-23 Technical Tracks 6 (Vol. 37 No. 6) | title match; AAAI Technical Track on Machine Learning I: 137"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 138,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/554",
+  "note": "AAAI-23 Technical Tracks 7 (Vol. 37 No. 7) | title match; AAAI Technical Track on Machine Learning II: 138"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 137,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/555",
+  "note": "AAAI-23 Technical Tracks 8 (Vol. 37 No. 8) | title match; AAAI Technical Track on Machine Learning III: 137"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 135,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/556",
+  "note": "AAAI-23 Technical Tracks 9 (Vol. 37 No. 9) | title match; AAAI Technical Track on Machine Learning IV: 135"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 114,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/557",
+  "note": "AAAI-23 Technical Tracks 10 (Vol. 37 No. 10) | title match; AAAI Technical Track on Multiagent Systems: 31; AAAI Technical Track on Philosophy and Ethics of AI: 16; AAAI Technical Track on Planning, Routing, and Scheduling: 26; AAAI Technical Track on Reasoning Under Uncertainty: 19; AAAI Technical Track on Search and Optimization: 22"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 173,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/558",
+  "note": "AAAI-23 Technical Tracks 11 (Vol. 37 No. 11) | title match; AAAI Technical Track on Speech & Natural Language Processing: 173"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 142,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/559",
+  "note": "AAAI-23 Special Tracks (Vol. 37 No. 12) | title match; AAAI Special Track on AI for Social Impact: 66; AAAI Special Track on Safe and Robust AI: 76"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2023,
+  "track": "student",
+  "listed": 303,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/560",
+  "note": "AAAI-23 Special Programs, IAAI-23, EAAI-23, Student Papers and Demonstrations (Vol. 37 No. 13) | title match; Senior Member Presentation: Blue Sky Papers: 4; Senior Member Presentation: Bridge Papers: 3; Senior Member Presentation: Summary Papers: 2; New Faculty Highlights: 35; IAAI Technical Track on deployed Highly Innovative Applications of AI: 18; IAAI Technical Track on emerging Applications of AI: 19; IAAI Technical Track on Innovative Tools for Enabling AI Application: 2; IAAI Technical Track on nnovative Inter-disciplinary AI Integration: 2; EAAI Symposium: Main Track: 12; EAAI Symposium: AI for Education: 10; EAAI Symposium: Resources for Teaching AI in K-12: 10; EAAI Symposium: "
+ },
+ {
+  "venue": "AAAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 135,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/507",
+  "note": "AAAI-22 Technical Tracks 1 (Vol. 36 No. 1) | title match; AAAI Technical Track on Cognitive Modeling & Cognitive Systems: 7; AAAI Technical Track on Computer Vision I: 128"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 136,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/508",
+  "note": "AAAI-22 Technical Tracks 2 (Vol. 36 No. 2) | title match; AAAI Technical Track on Computer Vision II: 136"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 136,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/509",
+  "note": "AAAI-22 Technical Tracks 3 (Vol. 36 No. 3) | title match; AAAI Technical Track on Computer Vision III: 136"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 120,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/510",
+  "note": "AAAI-22 Technical Tracks 4 (Vol. 36 No. 4) | title match; AAAI Technical Track on Constraint Satisfaction and Optimization: 25; AAAI Technical Track on Data Mining and Knowledge Management: 58; AAAI Technical Track on Domain(s) Of Application: 37"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 141,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/511",
+  "note": "AAAI-22 Technical Tracks 5 (Vol. 36 No. 5) | title match; AAAI Technical Track on Game Theory and Economic Paradigms: 63; AAAI Technical Track on Humans and AI: 12; AAAI Technical Track on Intelligent Robotics: 8; AAAI Technical Track on Knowledge Representation and Reasoning: 58"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 125,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/512",
+  "note": "AAAI-22 Technical Tracks 6 (Vol. 36 No. 6) | title match; AAAI Technical Track on Machine Learning I: 125"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 125,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/513",
+  "note": "AAAI-22 Technical Tracks 7 (Vol. 36 No. 7) | title match; AAAI Technical Track on Machine Learning II: 125"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 125,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/514",
+  "note": "AAAI-22 Technical Tracks 8 (Vol. 36 No. 8) | title match; AAAI Technical Track on Machine Learning III: 125"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 125,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/519",
+  "note": "AAAI-22 Technical Tracks 9 (Vol. 36 No. 9) | title match; AAAI Technical Track on Multiagent Systems: 23; AAAI Technical Track on Philosophy and Ethics of AI: 15; AAAI Technical Track on Planning, Routing, and Scheduling: 40; AAAI Technical Track on Reasoning under Uncertainty: 14; AAAI Technical Track on Search and Optimization: 33"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 151,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/520",
+  "note": "AAAI-22 Technical Tracks 10 (Vol. 36 No. 10) | title match; AAAI Technical Track on Speech and Natural Language Processing: 151"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2022,
+  "track": "student",
+  "listed": 305,
+  "matched": 2,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/521",
+  "note": "IAAI-22, EAAI-22, AAAI-22 Special Programs and Special Track, Student Papers and Demonstrations (Vol. 36 No. 11) | title match; AAAI Special Track on AI for Social Impact: 50; Senior Member Presentation: Blue Sky Papers: 10; Senior Member Presentation: Summary Papers: 6; IAAI Technical Track on Highly Innovative Applications of AI: 8; IAAI Technical Track on Emerging Applications of AI: 31; IAAI Technical Track on Innovative Tools for Enabling AI Application: 3; IAAI Technical Track on AI Integration: 1; EAAI Symposium: Full Papers: 22; EAAI Symposium: Lightning Talk: 3; EAAI Symposium: Model AI Assignment Abstracts: 1; The Twenty - Seventh AAAI / SIGAI Doctoral Consortium: 16; AAAI Student Abstract and Po"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 99,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/385",
+  "note": "AAAI-21 Technical Tracks 1 (Vol. 35 No. 1) | title match; AAAI Technical Track on Application Domains: 88; AAAI Technical Track on Cognitive Modeling and Cognitive Systems: 11"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 104,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/386",
+  "note": "AAAI-21 Technical Tracks 2 (Vol. 35 No. 2) | title match; AAAI Technical Track on Computer Vision I: 104"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 102,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/387",
+  "note": "AAAI-21 Technical Tracks 3 (Vol. 35 No. 3) | title match; AAAI Technical Track on Computer Vision II: 102"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 103,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/388",
+  "note": "AAAI-21 Technical Tracks 4 (Vol. 35 No. 4) | title match; AAAI Technical Track on Computer Vision III: 103"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 128,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/389",
+  "note": "AAAI-21 Technical Tracks 5 (Vol. 35 No. 5) | title match; AAAI Technical Track on Constraint Satisfaction and Optimization: 34; AAAI Technical Track on Data Mining and Knowledge Management: 94"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 123,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/390",
+  "note": "AAAI-21 Technical Tracks 6 (Vol. 35 No. 6) | title match; AAAI Technical Track Focus Area on AI for Conference Organization and Delivery: 5; AAAI Technical Track Focus Area on AI Responses to the COVID-19 Pandemic: 11; AAAI Technical Track Focus Area on Neuro-Symbolic AI: 18; AAAI Technical Track on Game Theory and Economic Paradigms: 89"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 81,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/391",
+  "note": "AAAI-21 Technical Tracks 7 (Vol. 35 No. 7) | title match; AAAI Technical Track on Human-Computation and Crowd Sourcing: 3; AAAI Technical Track on Humans and AI: 21; AAAI Technical Track on Intelligent Robots: 14; AAAI Technical Track on Knowledge Representation and Reasoning: 43"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 106,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/392",
+  "note": "AAAI-21 Technical Tracks 8 (Vol. 35 No. 8) | title match; AAAI Technical Track on Machine Learning I: 106"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 106,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/393",
+  "note": "AAAI-21 Technical Tracks 9 (Vol. 35 No. 9) | title match; AAAI Technical Track on Machine Learning II: 106"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 104,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/394",
+  "note": "AAAI-21 Technical Tracks 10 (Vol. 35 No. 10) | title match; AAAI Technical Track on Machine Learning III: 104"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 105,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/395",
+  "note": "AAAI-21 Technical Tracks 11 (Vol. 35 No. 11) | title match; AAAI Technical Track on Machine Learning IV: 105"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 106,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/396",
+  "note": "AAAI-21 Technical Tracks 12 (Vol. 35 No. 12) | title match; AAAI Technical Track on Machine Learning V: 106"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 112,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/397",
+  "note": "AAAI-21 Technical Tracks 13 (Vol. 35 No. 13) | title match; AAAI Technical Track on Multiagent Systems: 20; AAAI Technical Track on Philosophy and Ethics of AI: 34; AAAI Technical Track on Planning, Routing, and Scheduling: 39; AAAI Technical Track on Reasoning under Uncertainty: 19"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 110,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/398",
+  "note": "AAAI-21 Technical Tracks 14 (Vol. 35 No. 14) | title match; AAAI Technical Track on Search and Optimization: 28; AAAI Technical Track on Speech and Natural Language Processing I: 82"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 82,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/399",
+  "note": "AAAI-21 Technical Tracks 15 (Vol. 35 No. 15) | title match; AAAI Technical Track on Speech and Natural Language Processing II: 82"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 83,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/400",
+  "note": "AAAI-21 Technical Tracks 16 (Vol. 35 No. 16) | title match; AAAI Technical Track on Speech and Natural Language Processing III: 83"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 124,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/401",
+  "note": "IAAI-21, EAAI-21, AAAI-21 Special Programs and Special Track (Vol. 35 No. 17) | title match; AAAI Special Track on AI for Social Impact: 40; Senior Member Presentation: Blue Sky Papers: 5; Senior Member Presentation: Summary Papers: 2; IAAI Technical Track on Highly Innovative Applications of AI: 14; IAAI Technical Track on Emerging Applications of AI: 27; IAAI Technical Track on Innovative Tools for Enabling AI Application: 2; IAAI Technical Track on AI Best Practices, Challenge Problems, Training AI Users: 3; EAAI Symposium: Full Papers: 30; EAAI Symposium: Model AI Assignment Abstracts: 1"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2021,
+  "track": "student",
+  "listed": 183,
+  "matched": 2,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/402",
+  "note": "AAAI-21 Student Papers and Demonstrations (Vol. 35 No. 18) | title match; The Twenty-Sixth AAAI/SIGAI Doctoral Consortium: 18; AAAI Student Abstract and Poster Program: 105; AAAI Undergraduate Consortium: 14; AAAI Demonstration Track: 46"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2020,
+  "track": "main",
+  "listed": 157,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/249",
+  "note": "AAAI-20 Technical Tracks 1 (Vol. 34 No. 01) | title match; AAAI Technical Track: AI and the Web: 42; AAAI Special Technical Track: AI for Social Impact: 25; AAAI Technical Track: Applications: 90"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2020,
+  "track": "main",
+  "listed": 127,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/250",
+  "note": "AAAI-20 Technical Tracks 2 (Vol. 34 No. 02) | title match; AAAI Technical Track: Cognitive Modeling: 7; AAAI Technical Track: Cognitive Systems: 3; AAAI Technical Track: Computational Sustainability: 5; AAAI Technical Track: Constraint Satisfaction and Optimization: 34; AAAI Technical Track: Game Playing and Interactive Entertainment: 7; AAAI Technical Track: Game Theory and Economic Paradigms: 71"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2020,
+  "track": "main",
+  "listed": 94,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/251",
+  "note": "AAAI-20 Technical Tracks 3 (Vol. 34 No. 03) | title match; AAAI Technical Track: Heuristic Search and Optimization: 15; AAAI Technical Track: Human-AI Collaboration: 13; AAAI Technical Track: Humans and AI: 16; AAAI Technical Track: Human-Computation and Crowd Sourcing: 4; AAAI Technical Track: Knowledge Representation and Reasoning: 46"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2020,
+  "track": "main",
+  "listed": 482,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/252",
+  "note": "AAAI-20 Technical Tracks 4 (Vol. 34 No. 04) | title match; AAAI Technical Track: Machine Learning: 482"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2020,
+  "track": "main",
+  "listed": 337,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/253",
+  "note": "AAAI-20 Technical Tracks 5 (Vol. 34 No. 05) | title match; AAAI Technical Track: Multiagent Systems: 38; AAAI Technical Track: Natural Language Processing: 299"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2020,
+  "track": "main",
+  "listed": 80,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/254",
+  "note": "AAAI-20 Technical Tracks 6 (Vol. 34 No. 06) | title match; AAAI Technical Track: Planning, Routing, and Scheduling: 31; AAAI Technical Track: Reasoning under Uncertainty: 38; AAAI Technical Track: Robotics: 11"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2020,
+  "track": "main",
+  "listed": 333,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/255",
+  "note": "AAAI-20 Technical Tracks 7 (Vol. 34 No. 07) | title match; AAAI Technical Track: Vision: 333"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2020,
+  "track": "main",
+  "listed": 39,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/256",
+  "note": "AAAI-20 / IAAI-20 Technical Tracks (Vol. 34 No. 08) | title match; IAAI Technical Track: Deployed Papers: 11; IAAI Technical Track: Emerging Papers: 27; IAAI Technical: Challenge Papers: 1"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2020,
+  "track": "main",
+  "listed": 70,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/257",
+  "note": "Issue 9: EAAI-20 / AAAI Special Programs (Vol. 34 No. 09) | title match; EAAI Symposium: Full Papers: 12; EAAI Symposium: Poster Papers: 3; EAAI Symposium: Model AI Assignments: 1; Senior Member Presentation Track: Blue Sky Papers: 8; Senior Member Presentation Track: Summary Talks: 6; Demonstration Track: 25; Sister Conference Track: 15"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2020,
+  "track": "student",
+  "listed": 146,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/258",
+  "note": "Issue 10: AAAI-20 Student Tracks (Vol. 34 No. 10) | title match; Doctoral Consortium Track: 17; Student Abstract Track: 129"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2019,
+  "track": "main",
+  "listed": 1343,
+  "matched": 1,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/246",
+  "note": "AAAI-19, IAAI-19, EAAI-20 (Vol. 33 No. 01) | title match; AAAI Technical Track: AI and the Web: 57; AAAI Special Technical Track: AI for Social Impact: 45; AAAI Technical Track: Applications: 58; AAAI Technical Track: Cognitive Modeling: 4; AAAI Technical Track: Cognitive Systems: 5; AAAI Technical Track: Computational Sustainability: 5; AAAI Technical Track: Constraint Satisfaction and Optimization: 33; AAAI Technical Track: Game Playing and Interactive Entertainment: 4; AAAI Technical Track: Game Theory and Economic Paradigms: 67; AAAI Technical Track: Heuristic Search and Optimization: 18; AAAI Technical Track: Human-AI Collaboration:"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2018,
+  "track": "main",
+  "listed": 1102,
+  "matched": 3,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/301",
+  "note": "Thirty-Second AAAI Conference on Artificial Intelligence (Vol. 32 No. 1 (2018)) | title match; AAAI Technical Track: AI and the Web: 43; AAAI Technical Track: Applications: 29; AAAI Technical Track: Cognitive Modeling: 5; AAAI Technical Track: Cognitive Systems: 13; AAAI Technical Track: Game Playing and Interactive Entertainment: 4; AAAI Technical Track: Game Theory and Economic Paradigms: 51; AAAI Technical Track: Heuristic Search and Optimization: 19; AAAI Technical Track: Human-AI Collaboration: 11; AAAI Technical Track: Humans and AI: 10; AAAI Technical Track: Human-Computation and Crowd Sourcing: 10; AAAI Technical Track: Knowledge Representation and Reasoning: 41; AA"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2017,
+  "track": "main",
+  "listed": 765,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/302",
+  "note": "Thirty-First AAAI Conference on Artificial Intelligence (Vol. 31 No. 1 (2017)) | title match; AAAI Technical Track: AI and the Web: 26; AAAI Technical Track: Applications: 11; AAAI Technical Track: Game Playing and Interactive Entertainment: 1; AAAI Technical Track: Game Theory and Economic Paradigms: 65; AAAI Technical Track: Heuristic Search and Optimization: 25; AAAI Technical Track: Humans and AI: 6; AAAI Technical Track: Human-Computation and Crowd Sourcing: 3; AAAI Technical Track: Knowledge Representation and Reasoning: 33; AAAI Technical Track: Multiagent Systems: 9; AAAI Technical Track: Reasoning under Uncertainty: 16; AAAI Technical Track: Robotics: 7; AAAI Tech"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2017,
+  "track": "main",
+  "listed": 21,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/485",
+  "note": "The Twenty-Ninth Innovative Applications of Artificial Intelligence Conference (Vol. 31 No. 2 (2017)) | title match; IAAI Deployed Papers: 2; IAAI Emerging Application Papers: 17; IAAI Challenge Papers: 2"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2016,
+  "track": "main",
+  "listed": 676,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/303",
+  "note": "Thirtieth AAAI Conference on Artificial Intelligence (Vol. 30 No. 1 (2016)) | title match; Technical Papers: Applications: 11; Technical Papers: AI and the Web: 33; Technical Papers: Cognitive Modeling: 2; Technical Papers: Computational Sustainability and AI: 2; Technical Papers: Game Playing and Interactive Entertainment: 2; Technical Papers: Game Theory and Economic Paradigms: 42; Technical Papers: Heuristic Search and Optimization: 22; Technical Papers: Human-Computation and Crowd Sourcing: 1; Technical Papers: Humans and AI: 4; Technical Papers: Knowledge Representation and Reasoning: 36; Technical Papers: Machine Learning Applications: 46; Technical Papers: Machin"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2016,
+  "track": "main",
+  "listed": 15,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/484",
+  "note": "The Twenty-Eighth Conference on Innovative Applications of Artificial Intelligence (Vol. 30 No. 2 (2016)) | title match; IAAI Deployed Papers: 3; IAAI Emerging Application Papers: 11; IAAI Challenge Papers: 1 | few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2015,
+  "track": "main",
+  "listed": 652,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/304",
+  "note": "Twenty-Ninth AAAI Conference on Artificial Intelligence (Vol. 29 No. 1 (2015)) | title match; AAAI Technical Track: AI and the Web: 59; AAAI Technical Track: Applications: 8; AAAI Technical Track: Cognitive Modeling: 2; AAAI Technical Track: Cognitive Systems: 14; AAAI Technical Track: Game Playing and Interactive Entertainment: 2; AAAI Technical Track: Game Theory and Economic Paradigms: 44; AAAI Technical Track: Heuristic Search and Optimization: 24; AAAI Technical Track: Humans and AI: 3; AAAI Technical Track: Human-Computation and Crowd Sourcing: 8; AAAI Technical Track: Knowledge Representation and Reasoning: 38; AAAI Technical Track: Multiagent Systems: 22; AAAI Tech"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2015,
+  "track": "main",
+  "listed": 22,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/483",
+  "note": "The Twenty-Seventh Conference on Innovative Applications of Artificial Intelligence (Vol. 29 No. 2 (2015)) | title match; IAAI Deployed Papers: 6; IAAI Emerging Application Papers: 13; IAAI Challenge Papers: 3"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2014,
+  "track": "main",
+  "listed": 447,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/305",
+  "note": "Twenty-Eighth AAAI Conference on Artificial Intelligence (Vol. 28 No. 1 (2014)) | title match; AAAI Technical Track: AI and the Web: 34; AAAI Technical Track: Applications: 11; AAAI Technical Track: Cognitive Modeling: 4; AAAI Technical Track: Cognitive Systems: 7; AAAI Technical Track: Game Playing and Interactive Entertainment: 4; AAAI Technical Track: Game Theory and Economic Paradigms: 41; AAAI Technical Track: Heuristic Search and Optimization: 9; AAAI Technical Track: Humans and AI: 7; AAAI Technical Track: Human-Computation and Crowd Sourcing: 2; AAAI Technical Track: Knowledge Representation and Reasoning: 26; AAAI Technical Track: Multiagent Systems: 18; AAAI Techn"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2014,
+  "track": "main",
+  "listed": 21,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/481",
+  "note": "Twenty-Sixth Innovative Applications of Artificial Intelligence Conference (Vol. 28 No. 2 (2014)) | title match; IAAI Deployed Papers: 7; IAAI Emerging Application Papers: 14"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2014,
+  "track": "main",
+  "listed": 6,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/482",
+  "note": "Fifth Symposium on Educational Advances in Artificial Intelligence (Vol. 28 No. 3 (2014)) | title match; EAAI Full Papers: 3; EAAI Poster Papers: 2; EAAI Model AI Assignments: 1 | few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2013,
+  "track": "main",
+  "listed": 251,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/306",
+  "note": "Twenty-Seventh AAAI Conference on Artificial Intelligence (Vol. 27 No. 1 (2013)) | title match; Frontmatter: 8; Main Technical Papers: 150; AAAI Technical Track: AI and the Web: 18; Cognitive Systems Special Track: 7; Computational Sustainability and Artificial Intelligence: 16; Robotics Program: 11; Pre-PhD Student Abstracts: 25; Doctoral Consortium: 16"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2013,
+  "track": "main",
+  "listed": 21,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/479",
+  "note": "Twenty-Fifth Conference on Innovative Applications of Artificial Intelligence (Vol. 27 No. 2 (2013)) | title match; IAAI Technical Track: Deployed Papers: 5; IAAI Technical Track: Emerging Papers: 15; IAAI Technical: Challenge Papers: 1"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2013,
+  "track": "main",
+  "listed": 5,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/480",
+  "note": "Fourth Symposium on Educational Advances in Artificial Intelligence (Vol. 27 No. 3 (2013)) | title match; EAAI Symposium: Full Papers: 2; EAAI Symposium: Poster Papers: 2; EAAI Symposium: Model AI Assignments: 1 | few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2012,
+  "track": "main",
+  "listed": 353,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/307",
+  "note": "Twenty-Sixth AAAI Conference on Artificial Intelligence (Vol. 26 No. 1 (2012)) | title match; AAAI Technical Track: AI and the Web: 26; AAAI Technical Track: Cognitive Systems: 11; AAAI Technical Track: Computational Sustainability: 21; Constraints, Satisfiability, and Search: 26; Knowledge-Based Information Systems: 14; AAAI Technical Track: Knowledge Representation and Reasoning: 22; AAAI Technical Track: Machine Learning: 55; AAAI Technical Track: Multiagent Systems: 38; Multidisciplinary Topics: 18; AAAI Technical Track: Natural Language Processing: 13; Reasoning about Plans, Processes and Actions: 17; Reasoning Under Uncertainty: 16; Robotics: 17; Spotlight: 17; Docto"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2012,
+  "track": "main",
+  "listed": 23,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/477",
+  "note": "Twenty-Fourth Innovative Applications of Artificial Intelligence Conference (Vol. 26 No. 2 (2012)) | title match; IAAI Technical Track: Deployed Papers: 8; IAAI Technical Track: Emerging Papers: 15"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2012,
+  "track": "main",
+  "listed": 7,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/478",
+  "note": "Third Symposium on Educational Advances in Artificial Intelligence (Vol. 26 No. 3 (2012)) | title match; EAAI Symposium: Full Papers: 2; EAAI Symposium: Poster Papers: 4; EAAI Symposium: Model AI Assignments: 1 | few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2011,
+  "track": "main",
+  "listed": 304,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/308",
+  "note": "Twenty-Fifth AAAI Conference on Artificial Intelligence (Vol. 25 No. 1 (2011)) | title match; Constraints, Satisfiability, and Search: 19; Knowledge-Based Information Systems: 6; AAAI Technical Track: Knowledge Representation and Reasoning: 20; AAAI Technical Track: Machine Learning: 48; AAAI Technical Track: Multiagent Systems: 29; Multidisciplinary Topics: 14; AAAI Technical Track: Natural Language Processing: 13; Reasoning about Plans, Processes and Actions: 14; Reasoning Under Uncertainty: 9; AAAI Technical Track: Robotics: 7; Special Track on AI and the Web: 28; Special Track on Computational Sustainability and AI: 18; Special Track on Integrated Intelligence: 5; Phys"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2011,
+  "track": "main",
+  "listed": 19,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/469",
+  "note": "Twenty-Third Innovative Applications of Artificial Intelligence Conference (Vol. 25 No. 2 (2011)) | title match; IAAI Technical Track: Deployed Papers: 5; IAAI Technical Track: Emerging Papers: 14 | few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2011,
+  "track": "main",
+  "listed": 6,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/470",
+  "note": "Second Symposium on Educational Advances in Artificial Intelligence (Vol. 25 No. 3 (2011)) | title match; EAAI Symposium: Full Papers: 4; EAAI Symposium: Poster Papers: 1; EAAI Symposium Model AI Assignments: 1 | few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2010,
+  "track": "main",
+  "listed": 301,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/309",
+  "note": "Twenty-Fourth AAAI Conference on Artificial Intelligence (Vol. 24 No. 1 (2010)) | title match; Constraints, Satisfiability, and Search: 35; Knowledge-Based Information Systems: 3; Knowledge Representation and Reasoning: 23; AAAI Technical Track: Machine Learning: 49; AAAI Technical Track: Multiagent Systems: 42; Multidisciplinary Topics: 8; AAAI Technical Track: Natural Language Processing: 7; Reasoning about Plans, Processes and Actions: 17; Reasoning Under Uncertainty: 10; AAAI Technical Track: Robotics: 5; Short Papers: 3; AI and Bioinformatics Special Track: 4; AAAI Technical Track: AI and the Web: 31; Challenges in AI Special Track: 4; Integrated Intelligence Special T"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2010,
+  "track": "main",
+  "listed": 23,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/467",
+  "note": "Twenty-Second Innovative Applications of Artificial Intelligence Conference (Vol. 24 No. 2 (2010)) | title match; IAAI Technical Track: Deployed Papers: 4; IAAI Technical Track: Emerging Papers: 19"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2010,
+  "track": "main",
+  "listed": 9,
+  "matched": 0,
+  "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/468",
+  "note": "First Symposium on Education Advances in Artificial Intelligence (Vol. 24 No. 3 (2010)) | title match; EAAI Symposium: Full Papers: 6; EAAI Symposium: Poster Papers: 2; EAAI Symposium Model AI Assignments: 1 | few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1980,
+  "track": "main",
+  "listed": 95,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-01-1980/",
+  "note": "aaai.org digital library aaai-01-1980 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1982,
+  "track": "main",
+  "listed": 104,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-02-1982/",
+  "note": "aaai.org digital library aaai-02-1982 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1983,
+  "track": "main",
+  "listed": 92,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-03-1983/",
+  "note": "aaai.org digital library aaai-03-1983 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1984,
+  "track": "main",
+  "listed": 69,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-04-1984/",
+  "note": "aaai.org digital library aaai-04-1984 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1986,
+  "track": "main",
+  "listed": 188,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-05-1986/",
+  "note": "aaai.org digital library aaai-05-1986 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1987,
+  "track": "main",
+  "listed": 149,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-06-1987/",
+  "note": "aaai.org digital library aaai-06-1987 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1988,
+  "track": "main",
+  "listed": 150,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-07-1988/",
+  "note": "aaai.org digital library aaai-07-1988 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1989,
+  "track": "main",
+  "listed": 31,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai89/",
+  "note": "aaai.org digital library iaai89 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1990,
+  "track": "main",
+  "listed": 173,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-08-1990/",
+  "note": "aaai.org digital library aaai-08-1990 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1990,
+  "track": "main",
+  "listed": 23,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai90/",
+  "note": "aaai.org digital library iaai90 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1991,
+  "track": "main",
+  "listed": 142,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-09-1991/",
+  "note": "aaai.org digital library aaai-09-1991 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1991,
+  "track": "main",
+  "listed": 23,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai91/",
+  "note": "aaai.org digital library iaai91 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1992,
+  "track": "main",
+  "listed": 134,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-10-1992/",
+  "note": "aaai.org digital library aaai-10-1992 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1992,
+  "track": "main",
+  "listed": 22,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai92/",
+  "note": "aaai.org digital library iaai92 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1993,
+  "track": "main",
+  "listed": 133,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-11-1993/",
+  "note": "aaai.org digital library aaai-11-1993 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1993,
+  "track": "main",
+  "listed": 16,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai93/",
+  "note": "aaai.org digital library iaai93 (via its WordPress REST listing); title match; few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1994,
+  "track": "main",
+  "listed": 301,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-12-1994/",
+  "note": "aaai.org digital library aaai-12-1994 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1994,
+  "track": "main",
+  "listed": 16,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai94/",
+  "note": "aaai.org digital library iaai94 (via its WordPress REST listing); title match; few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1995,
+  "track": "main",
+  "listed": 17,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai95/",
+  "note": "aaai.org digital library iaai95 (via its WordPress REST listing); title match; few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1996,
+  "track": "main",
+  "listed": 275,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-13-1996/",
+  "note": "aaai.org digital library aaai-13-1996 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1996,
+  "track": "main",
+  "listed": 18,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai96/",
+  "note": "aaai.org digital library iaai96 (via its WordPress REST listing); title match; few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1997,
+  "track": "main",
+  "listed": 175,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-14-1997/",
+  "note": "aaai.org digital library aaai-14-1997 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1997,
+  "track": "main",
+  "listed": 32,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai97/",
+  "note": "aaai.org digital library iaai97 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1998,
+  "track": "main",
+  "listed": 183,
+  "matched": 1,
+  "url": "https://aaai.org/proceeding/aaai-15-1998/",
+  "note": "aaai.org digital library aaai-15-1998 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1998,
+  "track": "main",
+  "listed": 22,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai98/",
+  "note": "aaai.org digital library iaai98 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1999,
+  "track": "main",
+  "listed": 176,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-16-1999/",
+  "note": "aaai.org digital library aaai-16-1999 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 1999,
+  "track": "main",
+  "listed": 18,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai99/",
+  "note": "aaai.org digital library iaai99 (via its WordPress REST listing); title match; few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2000,
+  "track": "main",
+  "listed": 206,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-17-2000/",
+  "note": "aaai.org digital library aaai-17-2000 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2000,
+  "track": "main",
+  "listed": 19,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai00/",
+  "note": "aaai.org digital library iaai00 (via its WordPress REST listing); title match; few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2001,
+  "track": "main",
+  "listed": 12,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai-13-2001/",
+  "note": "aaai.org digital library iaai-13-2001 (via its WordPress REST listing); title match; few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2001,
+  "track": "main",
+  "listed": 1,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai01/",
+  "note": "aaai.org digital library iaai01 (via its WordPress REST listing); title match; few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2002,
+  "track": "main",
+  "listed": 178,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-18-2002/",
+  "note": "aaai.org digital library aaai-18-2002 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2002,
+  "track": "main",
+  "listed": 1,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai02/",
+  "note": "aaai.org digital library iaai02 (via its WordPress REST listing); title match; few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2003,
+  "track": "main",
+  "listed": 21,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai-15-2003/",
+  "note": "aaai.org digital library iaai-15-2003 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2003,
+  "track": "main",
+  "listed": 4,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai03/",
+  "note": "aaai.org digital library iaai03 (via its WordPress REST listing); title match; few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2004,
+  "track": "main",
+  "listed": 171,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-19-2004/",
+  "note": "aaai.org digital library aaai-19-2004 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2004,
+  "track": "main",
+  "listed": 27,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai04/",
+  "note": "aaai.org digital library iaai04 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2005,
+  "track": "main",
+  "listed": 304,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-20-2005/",
+  "note": "aaai.org digital library aaai-20-2005 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2005,
+  "track": "main",
+  "listed": 20,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai05/",
+  "note": "aaai.org digital library iaai05 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2006,
+  "track": "main",
+  "listed": 383,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-21-2006/",
+  "note": "aaai.org digital library aaai-21-2006 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2006,
+  "track": "main",
+  "listed": 3,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/iaai06/",
+  "note": "aaai.org digital library iaai06 (via its WordPress REST listing); title match; few papers, check"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2007,
+  "track": "main",
+  "listed": 366,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-22-2007/",
+  "note": "aaai.org digital library aaai-22-2007 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": 2008,
+  "track": "main",
+  "listed": 353,
+  "matched": 0,
+  "url": "https://aaai.org/proceeding/aaai-23-2008/",
+  "note": "aaai.org digital library aaai-23-2008 (via its WordPress REST listing); title match"
+ },
+ {
+  "venue": "AAAI",
+  "year": null,
+  "track": "main",
+  "listed": null,
+  "matched": null,
+  "url": "https://aaai.org/aaai-publications/aaai-conference-proceedings/",
+  "note": "no AAAI conference in 1981, 1985, 1989, 1995, 2001, 2003, 2009 (IJCAI years); IAAI 2007 is inside AAAI-07, IAAI 2009 (iaai-21-2009) has no papers in the library listing"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1969,
+  "track": "main",
+  "listed": 62,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1969/",
+  "note": "IJCAI 1969; title match; sections: Man-machine Symbiosis in Problem Solving: 5; Pattern Recognition--signal Processing: 5; Pictorial Pattern Recognition: 9; Heuristic Problem Solving: 4; Programming Systems and Models for Artificial Intelligence: 3; Theorem Proving: 3; Question-answering Systems and Computer Understanding: 4; Self-organizing Systems: 4; Physiological Modeling: 4; Integrated Artificial Intelligence Systems: 6; Linguistic Research Relevant to Artificial Intelligence: 4; Linguistic and Contextual Methods in Pattern Recognition: 4; Psychological Modeling: 7"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1971,
+  "track": "main",
+  "listed": 66,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1971/",
+  "note": "IJCAI 1971; title match; sections: Papers: 66"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1973,
+  "track": "main",
+  "listed": 85,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1973/",
+  "note": "IJCAI 1973; title match; sections: Theory of Heuristic Search: 4; Theorem Proving and Logic: 1: 5; Applications and Implications of A. I.: 5; Theorem Proving and Logic: 2: 6; Natural Language: Speech: 6; Formalisms for A.I.: 4; Natural Language: Systems: 5; Robot I mplementations: 5; Natural Language; Semantics and Parsing: 6; Robot Problem Solving: 6; Psychology and A.I: 6; Automatic Programming: 7; Computer Vision: 5; General Problem Solving: 5; Perception for Robots: 5; Hardware and Software for A.I.: 5"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1975,
+  "track": "main",
+  "listed": 148,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1975/",
+  "note": "IJCAI 1975; title match; sections: Mathematical and Theoretical Aspects of A.I: 13; Representation Of Problems and Knowledge: 12; Planning and Problem Solving: 8; Learning Debugging And Automatic Programming: 12; Search Techniques: 12; Natural Language Understanding: 14; Speech Understanding: 8; A.I. Software: 16; Visual Information Processing: 17; Robots And Productivity Technology: 17; Miscellaneous Applications Of A.I.: 8; Psychological Aspects Of A.I.: 11"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1977,
+  "track": "main",
+  "listed": 238,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1977-1/",
+  "note": "IJCAI 1977-1; title match; sections: Natural Language: 40; Representation of Knowledge: 25; Knowledge Acquisition: 17; Aids to Programming: 12; Problem-solving and Search: 19; Theorem Proving: 14; Vision: 41; Robotics: 14; Specialized Systems: 17; Applications: 10; Languages and Systems: 8; Invited Panel: 18; Other papers: 3"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1977,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1977-2/",
+  "note": "IJCAI 1977-2; title match; 238 papers already listed on the other volume page, counted once; sections: Natural Language: 0; Representation of Knowledge: 0; Knowledge Acquisition: 0; Aids to Programming: 0; Problem-solving and Search: 0; Theorem Proving: 0; Vision: 0; Robotics: 0; Specialized Systems: 0; Applications: 0; Languages and Systems: 0; Invited Panel: 0; Other papers: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1979,
+  "track": "main",
+  "listed": 238,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1979-1/",
+  "note": "IJCAI 1979-1; title match; sections: Papers: 238"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1979,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1979-2/",
+  "note": "IJCAI 1979-2; title match; 238 papers already listed on the other volume page, counted once; sections: Papers: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1981,
+  "track": "main",
+  "listed": 219,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1981-1/",
+  "note": "IJCAI 1981-1; title match; sections: Natural Language: 19; Learning: 15; Cognitive Science: 11; Nowledge Representation: 16; INFERENCE and REASONING: 17; Natural Language Applications: 8; Theoretical Foundations: 9; Theorem Proving: 8; Search: 7; Vision: 3-d: 19; Vision: Motion: 8; Vision: Low-level: 8; Robotics: 10; Expert Systems: 14; Medical Application: 4; Programming Environments: 7; Hardware: 3; Computer Aided Instruction: 3; Man-machine Interaction: 2; Automatic Programming: 8; Program Synthesis: 3; Program Demonstrations: 12; Films: 3; Invited Talk: 5"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1981,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1981-2/",
+  "note": "IJCAI 1981-2; title match; 219 papers already listed on the other volume page, counted once; sections: Natural Language: 0; Learning: 0; Cognitive Science: 0; Nowledge Representation: 0; INFERENCE and REASONING: 0; Natural Language Applications: 0; Theoretical Foundations: 0; Theorem Proving: 0; Search: 0; Vision: 3-d: 0; Vision: Motion: 0; Vision: Low-level: 0; Robotics: 0; Expert Systems: 0; Medical Application: 0; Programming Environments: 0; Hardware: 0; Computer Aided Instruction: 0; Man-machine Interaction: 0; Automatic Programming: 0; Program Synthesis: 0; Program Demonstrations: 0; Films: 0; Invited Talk: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1983,
+  "track": "main",
+  "listed": 273,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1983-1/",
+  "note": "IJCAI 1983-1; title match; sections: Automatic Programming: 9; Cognitive Modelling: 17; Expert Systems: 40; Knowledge Representation: 32; Learning and Knowledge Acquisition: 21; Logic Programming: 14; Natural Language: 45; Planning and Search: 14; Robotics: 11; Systems Support: 5; Theorem Proving: 14; Vision: 42; General: 6; Panels: 3"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1983,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1983-2/",
+  "note": "IJCAI 1983-2; title match; 273 papers already listed on the other volume page, counted once; sections: Automatic Programming: 0; Cognitive Modelling: 0; Expert Systems: 0; Knowledge Representation: 0; Learning and Knowledge Acquisition: 0; Logic Programming: 0; Natural Language: 0; Planning and Search: 0; Robotics: 0; Systems Support: 0; Theorem Proving: 0; Vision: 0; General: 0; Panels: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1985,
+  "track": "main",
+  "listed": 264,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1985-1/",
+  "note": "IJCAI 1985-1; title match; sections: AI and Education: 6; AI Architectures: 8; Automated Reasoning: 22; Automatic Programming: 7; Cognitive Modelling: 12; Expert Systems: 28; Knowledge Representation: 21; Learning and Acquisition: 31; Logic Programming: 12; Natural Language: 28; Perception: 24; Philosophical Foundations: 2; Planning and Search: 20; Robotics: 11; Theorem Proving: 13; General: 18; Other papers: 1"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1985,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1985-2/",
+  "note": "IJCAI 1985-2; title match; 264 papers already listed on the other volume page, counted once; sections: AI and Education: 0; AI Architectures: 0; Automated Reasoning: 0; Automatic Programming: 0; Cognitive Modelling: 0; Expert Systems: 0; Knowledge Representation: 0; Learning and Acquisition: 0; Logic Programming: 0; Natural Language: 0; Perception: 0; Philosophical Foundations: 0; Planning and Search: 0; Robotics: 0; Theorem Proving: 0; General: 0; Other papers: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1987,
+  "track": "main",
+  "listed": 241,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1987-1/",
+  "note": "IJCAI 1987-1; title match; sections: Architectures and Languages: 19; Cognitive Modeling: 17; Knowledge Acquisition: 39; Knowledge Representation: 43; Natural Language: 26; Perception: 36; Reasoning: 45; Robotics: 9; Panels and Invited Talks: 7"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1987,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1987-2/",
+  "note": "IJCAI 1987-2; title match; 241 papers already listed on the other volume page, counted once; sections: Architectures and Languages: 0; Cognitive Modeling: 0; Knowledge Acquisition: 0; Knowledge Representation: 0; Natural Language: 0; Perception: 0; Reasoning: 0; Robotics: 0; Panels and Invited Talks: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1989,
+  "track": "main",
+  "listed": 269,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1989-1/",
+  "note": "IJCAI 1989-1; title match; sections: Foundations: 3; Tools: 20; Parallel and Distributed Processing: 11; Real-time and High Performance: 7; Search: 13; Automated Deduction: 22; Intelligent Tutoring Systems: 3; Cognitive Models: 13; Machine Learning: 44; Planning, Scheduling, Reasoning About Actions: 30; Commonsense Reasoning: 19; Knowledge Representation: 47; Speech and Natural Language: 16; Vision and Robotics: 16; Panels: 4; Other papers: 1"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1989,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1989-2/",
+  "note": "IJCAI 1989-2; title match; 269 papers already listed on the other volume page, counted once; sections: Foundations: 0; Tools: 0; Parallel and Distributed Processing: 0; Real-time and High Performance: 0; Search: 0; Automated Deduction: 0; Intelligent Tutoring Systems: 0; Cognitive Models: 0; Machine Learning: 0; Planning, Scheduling, Reasoning About Actions: 0; Commonsense Reasoning: 0; Knowledge Representation: 0; Speech and Natural Language: 0; Vision and Robotics: 0; Panels: 0; Other papers: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1991,
+  "track": "main",
+  "listed": 192,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1991-1/",
+  "note": "IJCAI 1991-1; title match; sections: Architectures & Languages: 14; Automated Reasoning: 36; Cognitive Modeling: 6; Knowledge Representation: 25; Panels: 5; Award and Invited Papers: 2; Learning Be Knowledge Acquisition: 36; Logic Programming: 9; Natural Language: 19; Philosophical Foundations: 6; Principles of AI Applications: 4; Qualitative Reasoning: 16; Robotics: 5; Vision: 9"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1991,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1991-2/",
+  "note": "IJCAI 1991-2; title match; 192 papers already listed on the other volume page, counted once; sections: Architectures & Languages: 0; Automated Reasoning: 0; Cognitive Modeling: 0; Knowledge Representation: 0; Panels: 0; Award and Invited Papers: 0; Learning Be Knowledge Acquisition: 0; Logic Programming: 0; Natural Language: 0; Philosophical Foundations: 0; Principles of AI Applications: 0; Qualitative Reasoning: 0; Robotics: 0; Vision: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1993,
+  "track": "main",
+  "listed": 240,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1993-1/",
+  "note": "IJCAI 1993-1; title match; sections: Automated Reasoning: 24; Cognitive Modeling: 6; Constraint Satisfaction Problems: 12; Distributed AI: 20; Intelligent Tutoring Systems: 4; Knowledge Base Technology: 6; Knowledge Representation: 32; Invited Speakers: 8; Awards: 1; Logic Programming: 7; Machine Learning: 36; Natural Language: 24; Neural Networks: 8; Planning: 10; Qualitative Reasoning and Naive Physics: 18; Robotics and Vision: 12; Panels: 7; Videos: 4; Other papers: 1"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1993,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1993-2/",
+  "note": "IJCAI 1993-2; title match; 240 papers already listed on the other volume page, counted once; sections: Automated Reasoning: 0; Cognitive Modeling: 0; Constraint Satisfaction Problems: 0; Distributed AI: 0; Intelligent Tutoring Systems: 0; Knowledge Base Technology: 0; Knowledge Representation: 0; Invited Speakers: 0; Awards: 0; Logic Programming: 0; Machine Learning: 0; Natural Language: 0; Neural Networks: 0; Planning: 0; Qualitative Reasoning and Naive Physics: 0; Robotics and Vision: 0; Panels: 0; Videos: 0; Other papers: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1995,
+  "track": "main",
+  "listed": 278,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1995-1/",
+  "note": "IJCAI 1995-1; title match; sections: Action and Perception: 22; Automated Reasoning: 25; Case Based Reasoning: 7; Cognitive Modelling: 7; Connectionist Models: 9; Constraint Satisfaction: 15; Distributed AI: 8; Genetic Algorithms: 4; Knowledge Base Technology: 6; Knowledge Representation: 18; Awards: 2; Invited Speakers: 8; Learning: 28; Natural Language: 26; Non-monotonic Reasoning: 14; Planning: 19; Reasoning Under Uncertainty: 12; Qualitative Reasoning and Diagnosis: 16; Temporal Reasoning: 12; Panels: 4; Videos: 15; Other papers: 1"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1995,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1995-2/",
+  "note": "IJCAI 1995-2; title match; 278 papers already listed on the other volume page, counted once; sections: Action and Perception: 0; Automated Reasoning: 0; Case Based Reasoning: 0; Cognitive Modelling: 0; Connectionist Models: 0; Constraint Satisfaction: 0; Distributed AI: 0; Genetic Algorithms: 0; Knowledge Base Technology: 0; Knowledge Representation: 0; Awards: 0; Invited Speakers: 0; Learning: 0; Natural Language: 0; Non-monotonic Reasoning: 0; Planning: 0; Reasoning Under Uncertainty: 0; Qualitative Reasoning and Diagnosis: 0; Temporal Reasoning: 0; Panels: 0; Videos: 0; Other papers: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1997,
+  "track": "main",
+  "listed": 237,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1997-1/",
+  "note": "IJCAI 1997-1; title match; sections: AI Challenges: 9; Automated Reasoning: 24; Case-based Reasoning: 6; Cognitive Modeling: 9; Computer-aided Education: 3; Constraint Satisfaction: 12; Diagnosis and Qualitative Reasoning: 21; Distributed Artificial Intelligence: 11; Expert Systems: 3; Game Playing: 4; Information Retrieval: 12; Learning: 22; Natural-language Processing and Graphical Presentation: 17; Neural Networks: 13; Planning and Scheduling: 17; Probabilistic Reasoning: 9; Robotics: 6; Search: 4; Temporal Reasoning: 9; Vision: 5; Panel: 1; Videos: 2; Doctoral Consortium Abstracts: 8; Invited Speakers: 10"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1997,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1997-2/",
+  "note": "IJCAI 1997-2; title match; 237 papers already listed on the other volume page, counted once; sections: AI Challenges: 0; Automated Reasoning: 0; Case-based Reasoning: 0; Cognitive Modeling: 0; Computer-aided Education: 0; Constraint Satisfaction: 0; Diagnosis and Qualitative Reasoning: 0; Distributed Artificial Intelligence: 0; Expert Systems: 0; Game Playing: 0; Information Retrieval: 0; Learning: 0; Natural-language Processing and Graphical Presentation: 0; Neural Networks: 0; Planning and Scheduling: 0; Probabilistic Reasoning: 0; Robotics: 0; Search: 0; Temporal Reasoning: 0; Vision: 0; Panel: 0; Videos: 0; Doctoral Consortium Abstracts: 0; Invited Speakers: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1999,
+  "track": "main",
+  "listed": 203,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1999-1/",
+  "note": "IJCAI 1999-1; title match; sections: Automated Reasoning: 26; Case-based Reasoning: 6; Challenge Papers: 10; Cognitive Modeling: 8; Constraint Satisfaction: 12; Distributed AI: 12; Computer Game Playing: 4; Knowledge-based Applications: 9; Machine Learning: 29; Natural Language Processing: 11; Planning and Scheduling: 13; Qualitative Reasoning and Diagnosis: 12; Robotics and Perception: 7; Search: 7; Software Agents: 3; Temporal Reasoning: 3; Uncertainty and Probabilistic Reasoning: 14; Invited Speakers: 6; Awards: 2; Other papers: 9"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 1999,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/1999-2/",
+  "note": "IJCAI 1999-2; title match; 203 papers already listed on the other volume page, counted once; sections: Automated Reasoning: 0; Case-based Reasoning: 0; Challenge Papers: 0; Cognitive Modeling: 0; Constraint Satisfaction: 0; Distributed AI: 0; Computer Game Playing: 0; Knowledge-based Applications: 0; Machine Learning: 0; Natural Language Processing: 0; Planning and Scheduling: 0; Qualitative Reasoning and Diagnosis: 0; Robotics and Perception: 0; Search: 0; Software Agents: 0; Temporal Reasoning: 0; Uncertainty and Probabilistic Reasoning: 0; Invited Speakers: 0; Awards: 0; Other papers: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2001,
+  "track": "main",
+  "listed": 193,
+  "matched": 2,
+  "url": "https://www.ijcai.org/proceedings/2001-1/",
+  "note": "IJCAI 2001-1; title match; sections: Papers: 193"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2001,
+  "track": "main",
+  "listed": 0,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/2001-2/",
+  "note": "IJCAI 2001-2; title match; 193 papers already listed on the other volume page, counted once; sections: Papers: 0 | few papers, check"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2003,
+  "track": "main",
+  "listed": 292,
+  "matched": 1,
+  "url": "https://www.ijcai.org/proceedings/2003/",
+  "note": "IJCAI 2003; title match; sections: Papers: 292"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2005,
+  "track": "main",
+  "listed": 350,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/2005/",
+  "note": "IJCAI 2005; title match; sections: Papers: 350"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2007,
+  "track": "main",
+  "listed": 472,
+  "matched": 1,
+  "url": "https://www.ijcai.org/proceedings/2007/",
+  "note": "IJCAI 2007; title match; sections: Papers: 472"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2009,
+  "track": "main",
+  "listed": 335,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/2009/",
+  "note": "IJCAI 2009; title match; sections: Papers: 335"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2011,
+  "track": "main",
+  "listed": 482,
+  "matched": 1,
+  "url": "https://www.ijcai.org/proceedings/2011/",
+  "note": "IJCAI 2011; title match; sections: Papers: 482"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2013,
+  "track": "main",
+  "listed": 488,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/2013/",
+  "note": "IJCAI 2013; title match; sections: Papers: 488"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2015,
+  "track": "main",
+  "listed": 649,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/2015/",
+  "note": "IJCAI 2015; title match; sections: Agent and Multiagent Systems: 21; Artificial Intelligence and Social Sciences: 7; Auctions and Market-Based Systems: 3; Constraint Optimization: 5; Constraints, Satisfiability, and Search: 20; Distributed Search/CSP/Optimization: 4; Game Theory: 35; Graphical Models: 6; Heuristic Search: 12; Knowledge Acquisition: 4; Knowledge Representation, Reasoning, and Logic: 10; Machine Learning: 20; Model Verification / Model Checking: 4; Multiagent Systems: 6; Planning: 37; Multidisciplinary Topics and Applications: 8; Natural Language Processing: 32; Ontologies: 6; Recommender Systems: 13; Relational "
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2016,
+  "track": "main",
+  "listed": 651,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/2016/",
+  "note": "IJCAI 2016; title match; sections: Papers: 651"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2017,
+  "track": "main",
+  "listed": 781,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/2017/",
+  "note": "IJCAI 2017; title match; sections: Invited Speakers: 4; Main track: 513; Machine Learning S-Z: 135; AI and autonomy track: 12; Best Sister Conferences: 38; Journal track: 28; Early Career: 12; Doctoral Consortium: 29; Demos: 10; : 0"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2018,
+  "track": "main",
+  "listed": 870,
+  "matched": 1,
+  "url": "https://www.ijcai.org/proceedings/2018/",
+  "note": "IJCAI 2018; title match; sections: Invited Speakers: 3; Main track: 709; Evolution of the contours of AI: 6; Sister Conferences Best Papers: 46; Survey track: 16; Journal track: 24; Early Career: 19; Doctoral Consortium: 17; Demos: 30; : 0"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2019,
+  "track": "main",
+  "listed": 964,
+  "matched": 3,
+  "url": "https://www.ijcai.org/proceedings/2019/",
+  "note": "IJCAI 2019; title match; sections: Main track: 604; Machine Learning M-Z: 195; AI for Improving Human Well-being: 39; Understanding Intelligence and Human-level AI in the New Machine Learning era: 8; Best Sister Conferences: 25; Survey track: 12; Journal track: 8; Early Career: 7; Doctoral Consortium: 31; Demos: 35; : 0"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2020,
+  "track": "main",
+  "listed": 779,
+  "matched": 1,
+  "url": "https://www.ijcai.org/proceedings/2020/",
+  "note": "IJCAI 2020; title match; sections: Main track: 592; Special track on AI for CompSust and Human well-being: 19; Special Track on AI in FinTech: 35; Sister Conferences Best Papers: 21; Survey track: 28; Journal track: 29; Early Career: 7; Doctoral Consortium: 17; Demos: 31; : 0"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2021,
+  "track": "main",
+  "listed": 722,
+  "matched": 0,
+  "url": "https://www.ijcai.org/proceedings/2021/",
+  "note": "IJCAI 2021; title match; sections: Main Track: 586; Survey Track: 53; Sister Conferences Best Papers: 29; Doctoral Consortium: 28; Early Career: 9; Demo Track: 17; : 0"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2022,
+  "track": "main",
+  "listed": 862,
+  "matched": 3,
+  "url": "https://www.ijcai.org/proceedings/2022/",
+  "note": "IJCAI 2022; title match; sections: Main Track: 678; Special Track on AI, the Arts and Creativity: 17; Special Track on AI for Good: 33; Sister Conferences Best Papers: 26; Survey Track: 38; Journal Track: 19; Early Career: 8; Doctoral Consortium: 25; Demo Track: 18; : 0"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2023,
+  "track": "main",
+  "listed": 851,
+  "matched": 4,
+  "url": "https://www.ijcai.org/proceedings/2023/",
+  "note": "IJCAI 2023; title match; sections: Main Track: 639; AI and Arts: 13; AI for Good: 51; AI for Good - Projects: 8; Sister Conferences Best Papers: 20; Survey Track: 33; Journal Track: 34; Early Career: 10; Doctoral Consortium: 18; Demo Track: 20; Late Papers: 5; : 0"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2024,
+  "track": "main",
+  "listed": 1048,
+  "matched": 2,
+  "url": "https://www.ijcai.org/proceedings/2024/",
+  "note": "IJCAI 2024; title match; sections: Main Track: 790; AI for Good: 49; AI, Arts & Creativity: 26; Human-Centred AI: 11; Survey Track: 48; Sister Conferences Best Papers: 19; Journal Track: 15; Doctoral Consortium: 17; Early Career: 12; Demo Track: 61; : 0"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2025,
+  "track": "main",
+  "listed": 1280,
+  "matched": 1,
+  "url": "https://www.ijcai.org/proceedings/2025/",
+  "note": "IJCAI 2025; title match; sections: Main Track: 1014; AI4Tech: AI Enabling Technologies: 42; AI and Social Good: 58; AI, Arts & Creativity: 25; Human-Centred AI: 11; Survey Track: 52; Sister Conferences Best Papers: 19; Journal Track: 14; Doctoral Consortium: 10; Demo Track: 35; : 0"
+ },
+ {
+  "venue": "IJCAI",
+  "year": 2026,
+  "track": "main",
+  "listed": 974,
+  "matched": 1,
+  "url": "https://www.ijcai.org/proceedings/2026/",
+  "note": "IJCAI 2026; title match; sections: Main Track: 679; Search: 12; Uncertainty in AI: 3; AI4Tech: AI Enabling Technologies: 24; AI and Health: 45; AI and Social Good: 51; AI and Robotics: 10; Human-Centred AI: 10; Survey Track: 42; Early Career Spotlight: 11; Sister Conferences Best Papers: 17; Journal Track: 6; Doctoral Consortium: 17; Demo Track: 47; : 0"
+ }
+]

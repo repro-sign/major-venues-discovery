@@ -1,0 +1,47 @@
+[
+ {
+  "venue": "ECCV",
+  "year": 2024,
+  "track": "main",
+  "listed": 2387,
+  "matched": 8,
+  "url": "https://www.ecva.net/papers.php",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2022,
+  "track": "main",
+  "listed": 1645,
+  "matched": 2,
+  "url": "https://www.ecva.net/papers.php",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2020,
+  "track": "main",
+  "listed": 1358,
+  "matched": 6,
+  "url": "https://www.ecva.net/papers.php",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2018,
+  "track": "main",
+  "listed": 776,
+  "matched": 1,
+  "url": "https://www.ecva.net/papers.php",
+  "note": ""
+ },
+ {
+  "venue": "ECCV",
+  "year": 2026,
+  "track": "main",
+  "listed": null,
+  "matched": 0,
+  "url": "https://www.ecva.net/papers.php",
+  "note": "not (yet) listed on ECVA papers.php"
+ }
+]
