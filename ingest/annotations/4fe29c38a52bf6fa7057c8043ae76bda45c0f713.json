@@ -1,0 +1,85 @@
+{
+ "paper_id": "4fe29c38a52bf6fa7057c8043ae76bda45c0f713",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We use a pre-trained temporal segmentation model for British Sign Language (or BSL). We test it on three datasets, an American Sign Language (ASL) dataset, an Indian Sign Language (ISL), and an Australian Sign Language (or Auslan) dataset.",
+ "notes": "Uses Renz et al.'s pretrained BSL segmentation+sign classification model (https://github.com/RenzKa/sign-segmentation, not the authors' own) zero-shot on ASL/Auslan/ISL sentences; the fraction of matched predicted signs is read as lexical similarity. Area: chose Recognition + Segmentation / tokenization (alternative: Spotting / glossing). Linguistic purpose borderline (language-similarity measurement) but it is recognition of signs. BSL Corpus listed as borderline: only used as training data of the pretrained model, not trained on by the authors. Ranking 'no': Table 2 compares three metric variants and a classical similarity value, not several systems. Copied: 'Classic Similarity' column (25%, 77%) is from McKee and Kennedy (2000); ISL classic 7% computed manually by authors. Table 2 is garbled in the text extraction; check PDF. Code URL text-extracted as 'tonnidas/sign similarity'; github.com/tonnidas/sign_similarity returns HTTP 200.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Segmentation / tokenization"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/tonnidas/sign_similarity"
+  ],
+  "datasets": [
+   "How2Sign",
+   "Auslan Corpus",
+   "unnamed-needs-pocketbase-id",
+   "BSL Corpus"
+  ],
+  "new_datasets": [
+   {
+    "name": "Auslan Corpus",
+    "license": "",
+    "url": [
+     "http://hdl.handle.net/2196/00-0000-0000-0000-D7CF-8"
+    ],
+    "signed_languages": [
+     "asf"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Auslan (Australian Sign Language) corpus (Johnston and Schembri, 2006), archived at ELAR/endangered languages archive; videos with ELAN (EAF) annotations incl. FreeTransl and LitTransl translation tiers. Jui et al. (2022) used 118 sentences from Melbourne, Sydney and Northern Australia recordings."
+   },
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://tinyurl.com/429hzc85"
+    ],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "50 sentence videos (112 sign tokens) extracted from a YouTube Indian Sign Language tutorial by CADREE (2020), 'Simple Sentences in Indian Sign Language part 1', with English translations; segmented with moviepy. Ad-hoc dataset created for 'A Machine Learning-based Segmentation Approach for Measuring Similarity between Sign Languages'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "EXACT MATCH",
+   "MATCH SYNG",
+   "MATCH SYNGP"
+  ],
+  "new_metrics": [
+   {
+    "name": "EXACT MATCH",
+    "url": [],
+    "comments": "Percentage of ground-truth sign glosses of a sentence that appear (exact string) among the model's predicted signs for that sentence."
+   },
+   {
+    "name": "MATCH SYNG",
+    "url": [],
+    "comments": "Like EXACT MATCH but a ground-truth sign also counts as matched if any synonym of it appears among the predicted signs."
+   },
+   {
+    "name": "MATCH SYNGP",
+    "url": [],
+    "comments": "Like MATCH SYNG but synonyms of both ground-truth and predicted signs are considered for matching."
+   }
+  ],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: EXACT MATCH, MATCH SYNG and MATCH SYNGP (Woodward similarity and Swadesh similarity) for ASL (How2Sign test sample), Auslan and ISL vs. the BSL-pretrained model.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We found that our intermediate-strict metric coincides with a more classical analysis of the similarity between British and American Sign Language, as well as with the classical low measurement between Indian and British sign languages.",
+  "comments": "Table 3 (per-region Auslan breakdown) is secondary."
+ }
+}

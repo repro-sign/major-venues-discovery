@@ -1,0 +1,8 @@
+{
+ "paper_id": "3a9eea15ede833b0ba495603c644bc50f08e20eb",
+ "decision": "exclude",
+ "reason": "Requires specialized hardware",
+ "evidence": "RF-ChessSIGN was operated using a laptop to which a 77 GHz TI AWR2243 radar with DCA1000EVM data acquisition card was connected via the laptop’s USB and Ethernet ports.",
+ "notes": "Radar-based isolated ASL recognition (29 signs). Main data is their own RF-ChessSIGN radar(+webcam) recordings; the paper does not say this data is released. They also pre-train on the public radar set CI4R-ASL140, but the main experiment trains/tests on their own unreleased radar data. If the checker finds the RF-ChessSIGN data released, it would flip to include (Recognition / Isolated signing, Accuracy).",
+ "fields": {}
+}

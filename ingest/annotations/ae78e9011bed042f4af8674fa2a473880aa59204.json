@@ -1,0 +1,7 @@
+{
+ "paper_id": "ae78e9011bed042f4af8674fa2a473880aa59204",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This work addresses 3D human pose reconstruction in single images.",
+ "notes": "BORDERLINE: 3D pose uplifting (MLP + forward kinematics) trained/evaluated on SMILE DSGS data, with per-joint position error vs MediaPipe (Table 1), plus Panoptic/Human3.6M. No downstream linguistic task (no recognition/translation/production of signs), so judged below the linguistic level. If the survey counts sign-specific pose estimation as SLP, include with: area 'Pose estimation' (free-form), datasets SMILE (Swiss German SL) + PANOPTIC STUDIO + Human3.6M, metric per-joint position error (cm), Table 1, no code link in paper."
+}

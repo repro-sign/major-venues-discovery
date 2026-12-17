@@ -1,0 +1,39 @@
+{
+ "paper_id": "74514e67b5bfecf220f291159dc02e6fd5fccf71",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "The four datasets are weighted equally in the abstract (Tables 1-4), so all four are listed. The paper gives no code link, and one web search found no official repository. Metric naming: the paper defines ROUGE-L in Sec. 4.1 but labels the table columns 'ROUGE', so I used ROUGE-L. Prior-method rows cite other papers and the caption says some are 'reproduced by [48]/[57]', so the scores are copied. Gray rows (Uni-Sign, YouTube-ASL pretrained) use external data such as CSL-News and YouTube-ASL; RVLF itself does not train on them, so they are not listed. The text extraction garbles the tables; check the PDF. Uses 'deaf and hearing communities' wording, which is fine.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "CSL-Daily",
+   "PHOENIX-2014-T",
+   "How2Sign",
+   "OpenASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 1 (CSL-Daily), 2 (PHOENIX-2014T), 3 (How2Sign), 4 (OpenASL): rows SLT-SFT (Ours) and SLT-GRPO (Ours), gloss-free setting, test set, ROUGE and BLEU-1..4 (BLEU-4 is the headline metric).",
+  "compute_requirements": "All experiments are conducted on four NVIDIA V100 GPUs (32GB) in float16 precision to optimize memory efficiency.",
+  "textual_conclusion": "Our conceptually simple framework yields substantial gains under the gloss-free SLT setting without pre-training on any external large-scale sign language datasets, improving BLEU-4 scores by +5.1, +1.11, +1.4, and +1.61 on the CSL-Daily, PHOENIX-2014T, How2Sign, and OpenASL datasets, respectively.",
+  "comments": "Ablations (Tables 5-7) are on CSL-Daily only and are secondary. LLM backbone: Qwen3 with LoRA."
+ }
+}

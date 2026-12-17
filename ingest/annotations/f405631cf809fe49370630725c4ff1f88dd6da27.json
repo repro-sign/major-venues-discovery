@@ -1,0 +1,8 @@
+{
+ "paper_id": "f405631cf809fe49370630725c4ff1f88dd6da27",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We then randomly showed the videos to the participants and asked them to recognize the video content and grade the realism and accuracy on a 5-point Likert scale.",
+ "notes": "Motion-capture corpus description (LSF-ANIMAL); the only evaluation is a perceptual study with human participants (human judgement only), no automatic metrics. Also uses a 16-camera Qualisys optical mocap system and the corpus 'has not yet been made available', so 'Requires specialized hardware' would apply too; 'Not SLP' is arguable (corpus paper, little computation) but I chose the quantitative-experiments reason as clearest.",
+ "fields": {}
+}

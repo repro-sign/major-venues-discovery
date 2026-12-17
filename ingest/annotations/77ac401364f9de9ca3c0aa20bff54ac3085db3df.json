@@ -1,0 +1,7 @@
+{
+ "paper_id": "77ac401364f9de9ca3c0aa20bff54ac3085db3df",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper explores whether measurable quantitative linguistic relationships are readily apparent in the use of space of three different Sign Languages (SLs): British Sign Language (BSL), Dutch Sign Language (NGT) and Mexican Sign Language (LSM).",
+ "notes": "Borderline: uses computational tools (OpenPose hand locations, KDE, clustering scores, KS tests) but the purpose is a quantitative-linguistics study of signing space (Zipf-like hierarchy), not recognising/translating/segmenting sign units; numbers are descriptive statistics, not task metrics of a system. Alternative reason would be 'Does not have quantitative experiments'."
+}

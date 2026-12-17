@@ -1,0 +1,47 @@
+{
+ "paper_id": "0d5d183873de67a93520681be8dbc4abadc329b1",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Among standard machine learning approaches, Logistic Regression produced the best results, 73% of accuracy for dataset with 20 signs and 80.25% of accuracy for dataset with 2 classes (statement vs question).",
+ "notes": "Ad-hoc K-RSL dataset (2000 webcam videos, 3 interpreters). Robot (Pepper) only used for a demo; recognition uses a Logitech webcam, so not specialized hardware. Classes are question signs in statement vs question form (20 classes) plus a 2-class statement/question experiment; sub-area 'Isolated signing videos' (signs were recorded within phrases, but classified as isolated clips - check). Table 1 summarises 5-fold validation and 80/20 test accuracies; the 2-class results are only in the text/Figure 4 captions. Spoken languages: Russian/Kazakh mouthing mentioned; labels given in English. Code: one web search found only an unrelated-looking MediaPipe+LSTM K-RSL project page (kurshakuz.github.io), not confirmed as this paper's code, so N/A.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "rsl"
+    ],
+    "spoken_languages": [
+     "rus",
+     "kaz"
+    ],
+    "comments": "Kazakh-Russian Sign Language (K-RSL) dataset recorded at Nazarbayev University: 2000 RGB videos (Logitech C920 webcam, green background) by three native-signer professional interpreters; 10 question signs ('what for', 'who', 'which', 'which-2', 'when', 'where (direction)', 'where (location)', 'why', 'how', 'how much') each in statement and question phrases (20 classes), each phrase repeated ten times. ad-hoc dataset created for 'Towards Real-time Sign Language Interpreting Robot: Evaluation of Non-manual Components on Recognition Accuracy'; data must be requested from the authors. K-RSL has no own ISO code; coded as rsl (Russian SL) - check."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (Logistic Regression, 20 classes: 5-fold validation and 80/20 test accuracy for manual-only and manual + non-manual feature combinations); plus 2-class statement vs question test accuracies 77.5% / 80.25% (Section 4.1, Figure 4).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "And as expected, non-manual features improved recognition accuracy by 6% on average (from 66.75% accuracy to 73% accuracy) mainly between these signs (“Which2” pair had a decrease to 10% confusion, “Which” pair decreased to 20% confusion, “How” pair decreases its confusion to 55%).",
+  "comments": "",
+  "notes": ""
+ }
+}

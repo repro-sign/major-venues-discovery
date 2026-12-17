@@ -1,0 +1,70 @@
+{
+ "paper_id": "7f6231aae6e5eb5b62f85429f3ad8eaa96fee11e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We set a baseline for text-to-gloss translation, reporting a BLEU-4 score of 16.34/15.26 on dev/test sets.",
+ "notes": "Main experiment unclear: the abstract stresses both text-to-gloss translation on PHOENIX14T (Table 1) and video generation evaluated with SSIM/PSNR/MSE (Table 3 multi-signer on SMILE, Table 4 HD on Dynavis). Covered all three; reviewers may restrict to Table 1. Full text-to-video pipeline is only qualitative. Table 1 ranking is only Ours vs. Gloss2Text (opposite task), whose scores are copied from Camgoz et al. 2018 'as a reference'. Code: github.com/neccam/text2gloss (by co-author Camgoz) contains the Text2Gloss models of the preliminary BMVC 2018 version (Stoll et al. 2018), not the full Text2Sign pipeline; check whether it matches the IJCV numbers. No URLs given in the paper for SMILE or Dynavis; SMILE may already exist in the platform under another name (Ebling et al. 2018 SMILE DSGS dataset) - check. Ethics: 'deaf or suffer from disabling hearing loss' (paraphrasing WHO) - borderline.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss",
+   "Pose-to-video"
+  ],
+  "code_repos": [
+   "https://github.com/neccam/text2gloss"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "SMILE",
+   "Dynavis"
+  ],
+  "new_datasets": [
+   {
+    "name": "SMILE",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "sgg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "SMILE Swiss German Sign Language Assessment Dataset (Ebling et al., LREC 2018): 42 signers performing 100 isolated DSGS signs, three repetitions each; multi-view incl. Kinect colour stream. Created within the SNSF Sinergia project SMILE. Used in Text2Sign to train the multi-signer pose-to-video GAN."
+   },
+   {
+    "name": "Dynavis",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "bfi"
+    ],
+    "spoken_languages": [],
+    "comments": "1280x720 HD dissemination material of the 'Learning to Recognise Dynamic Visual Content from Broadcast Footage' (Dynavis) project (Bowden et al. 2016, University of Surrey): multiple videos of the same subject performing continuous British Sign Language; no sentence alignment. Used in Text2Sign (19,850 frames) to train the HD pose-to-video generator. Availability unclear; data must likely be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "WER",
+   "SSIM",
+   "PSNR",
+   "mean squared error (MSE)"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 1 (Text2Gloss (Ours) on PHOENIX-2014T dev/test: BLEU-1..4, ROUGE, WER; Gloss2Text row is copied reference); Table 3 (multi-signer generation on SMILE, SSIM/PSNR/MSE per signer); Table 4 (HD generation, HDSp vs HDSphf, SSIM/PSNR/MSE).",
+  "compute_requirements": "For text2pose generation we report an average time of 0.79 s per translated gloss using a Intel® CoreTM i7-6700 CPU (3.40 GHz, 8MB cache), where the majority of time is taken up by generating the pose maps (0.77 s/gloss). When testing on a GeForce GTX TITAN X we report an average time of 1.71 s per generated image. For both models we report an average time of 0.42 s per image generated during inference using a GeForce GTX TITAN X.",
+  "textual_conclusion": "Our results, as seen in Table 1, show that Text2Gloss performs comparably with the Gloss2Text network. While Gloss2Text achieves a higher BLEU-4 score, our Text2Gloss surpasses its performance on BLEU scores with smaller n-gram and ROUGE scores.",
+  "comments": "Text-to-gloss results (Table 1) on PHOENIX-2014-T; video generation (Tables 3-4) on SMILE and Dynavis.",
+  "notes": "Ethics quote: 'there are around 466 million people in the world that are deaf or suffer from disabling hearing loss (WHO ...)'."
+ }
+}

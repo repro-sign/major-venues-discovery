@@ -1,0 +1,76 @@
+{
+ "paper_id": "14c2f57f26c32eb7f9dc0df831adedb3dc7fc778",
+ "decision": "include",
+ "reason": "",
+ "evidence": "This work aims to convert sign language video footage into static illustrations, which serve as an additional educational resource to complement video content.",
+ "notes": "Borderline on criterion 2. The task is zero-shot style transfer and overlay of the start and end frames of single signs into dictionary-style illustrations. The unit is the lexical sign, so I included it, but the main metrics are generic image or style metrics. A checker may decide it is a CV task with sign language as the domain. No training happens: the method runs zero-shot on Stable Diffusion v1.4. The number of evaluated videos is not stated, except 20 videos in the user study. Data: sign videos and ground-truth illustrations from the SignSuisse dictionary [35]. The paper does not say which of the Swiss sign languages are used, so the language codes are a guess from SignSuisse's coverage (DSGS/LSF-CH/LIS-CH); check them. Style images come from SignPuddle Online [34]; I listed it as borderline (data retrieved from in the main system). User study (Table III): 58 participants, hearing status and signing skill not stated, so includes_human_evaluation=no (unclear). Table I text claims 'best performance' but Cross-Image is numerically better on LPIPS (0.23 vs 0.24) and Gram (3.44 vs 3.58). Table II row labels are swapped in places (AdaAttN cited as [23] vs [1] in Table I). Code: the project page shows 'Coming Soon!' with no link.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-illustration (sign dictionary illustrations)"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "SignSuisse",
+   "SignPuddle"
+  ],
+  "new_datasets": [
+   {
+    "name": "SignSuisse",
+    "license": "",
+    "url": [
+     "https://www.sgb-fss.ch/signsuisse/"
+    ],
+    "signed_languages": [
+     "sgg",
+     "ssr",
+     "slf"
+    ],
+    "spoken_languages": [
+     "deu",
+     "fra",
+     "ita"
+    ],
+    "comments": "Online sign language dictionary of the Swiss Federation of the Deaf (SGB-FSS), ~18,000 entries of isolated sign videos, some with artist-drawn illustrations (~1,400 commissioned). Used in IlluSign as source videos and ground-truth illustrations. Which Swiss sign language(s) the paper used is not stated."
+   },
+   {
+    "name": "SignPuddle",
+    "license": "",
+    "url": [
+     "https://www.signbank.org/signpuddle2.0/"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [],
+    "comments": "SignPuddle Online, a public sign language dictionary (SignWriting-based) with black-and-white sketch-like sign illustrations. IlluSign uses its illustrations as style reference images. Languages not stated in the paper."
+   }
+  ],
+  "metrics": [
+   "LPIPS",
+   "Gram Matrix Distance",
+   "CLIPScore",
+   "mean intersection over union (mIoU)"
+  ],
+  "new_metrics": [
+   {
+    "name": "Gram Matrix Distance",
+    "url": [],
+    "comments": "Distance between Gram matrices of deep (VGG) feature maps of the generated and style/reference images (Gatys et al. 2015); measures style similarity, lower is better."
+   },
+   {
+    "name": "CLIPScore",
+    "url": [],
+    "comments": "Cosine similarity between CLIP embeddings; used here for style alignment between generated and ground-truth illustrations, higher is better."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table I (LPIPS, Gram, CLIPScore vs style-transfer baselines) and Table II (mIOU of right/left/overall hand masks, Grounded-SAM masks vs masks from the original frames).",
+  "compute_requirements": "We recommend using a GPU with at least 15GB of RAM for optimal performance.",
+  "textual_conclusion": "Our method achieves the best performance, matching Cross-Image [1] on LPIPS and Gram distance metrics while outperforming all baselines on CLIPScore.",
+  "comments": "Zero-shot method (no training). User study in Table III is supplementary."
+ }
+}

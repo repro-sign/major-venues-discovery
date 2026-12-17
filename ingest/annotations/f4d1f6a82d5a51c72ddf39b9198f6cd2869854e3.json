@@ -1,0 +1,7 @@
+{
+ "paper_id": "f4d1f6a82d5a51c72ddf39b9198f6cd2869854e3",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Therefore, automated machine evaluation is not used.",
+ "notes": "Shared-task overview (CCL24-Eval Task 10, sign language avatars, Chinese -> CSL). The ranking is based only on human ratings (grammar accuracy, naturalness, readability, cultural adaptability) by deaf evaluators and interpreters; no automatic metrics."
+}

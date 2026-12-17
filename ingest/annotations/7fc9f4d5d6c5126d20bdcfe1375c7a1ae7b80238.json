@@ -1,0 +1,8 @@
+{
+ "paper_id": "7fc9f4d5d6c5126d20bdcfe1375c7a1ae7b80238",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "As a result, evaluation strategies must often rely on targeted test sets and qualitative evaluation of translation outputs.",
+ "notes": "Rule-based Arabic->Moroccan SL translation with LLM-based WSD. Evaluation (Sec. 4) only states that the disambiguation 'selects contextually appropriate meanings' on test sentences for 15 ambiguous words; no numbers reported.",
+ "fields": {}
+}

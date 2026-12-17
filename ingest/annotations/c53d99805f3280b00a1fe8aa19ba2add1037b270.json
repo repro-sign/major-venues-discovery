@@ -1,0 +1,37 @@
+{
+ "paper_id": "c53d99805f3280b00a1fe8aa19ba2add1037b270",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Table 1 presents a quantitative comparison with state-of-the-art gloss-free SLT methods.",
+ "notes": "Paper cites ROUGE (Lin, 2004) without variant -> 'ROUGE'. Copied scores: Table 1 caption says SLRT results 'are sourced from Yin et al. (2023) ... and Zhou et al. (2023a)'; other baselines are also evidently taken from the literature. ImageNet-pretrained ResNet-18 and mBART-large-50 are only initialisations, not listed. No code link in paper; quick web search found none. Compute not stated.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "ROUGE",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, rows 'SCL-SLT (Ours)' (w/o VLP and w/ VLP) and baselines, PHOENIX14T and CSL-Daily test sets, ROUGE and BLEU-1..4.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our SCL-SLT improves over the vanilla contrastive learning and achieves new state-of-the-art performance on PHOENIX14T and CSL-Daily.",
+  "comments": ""
+ }
+}

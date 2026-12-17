@@ -1,0 +1,8 @@
+{
+ "paper_id": "4a14cffb174a624ece0ae5419875fcb5ae868b4f",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, we present Heritage Sign Language Experience (HeSLEx), a novel online sociolinguistic questionnaire adapted from the heritage spoken language survey HeLEx",
+ "notes": "Sociolinguistic questionnaire tool (jsPsych); no computational SL method and no quantitative experiments either.",
+ "fields": {}
+}

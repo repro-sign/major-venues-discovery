@@ -1,0 +1,8 @@
+{
+ "paper_id": "aef6080b2aa10619f149240938e9d8785c10b05f",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper will briefly report on the development of the ASL Signbank, focusing on the adopted lemmatization principles.",
+ "notes": "Lexical database / lemmatization description; no computational method and no experiments either.",
+ "fields": {}
+}

@@ -1,0 +1,60 @@
+{
+ "paper_id": "42081fa0362909c848343117c4d71e3ad7f41e81",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as Section 4.2 comparisons: Table 1 (video back-translation), Table 2 (pose back-translation) and Table 3 (video quality). Table 4 (video-diffusion generative capability, SSIM/PSNR/LPIPS/Hand SSIM) is also in 4.2 but compares only the diffusion component; left out of metrics, checker may add. Table headers say 'ROUGE' but Sec. 4.1 cites ROUGE-L and Table 5 says ROUGE-L, so 'ROUGE-L' used. copied_scores=no is uncertain: baselines (SignGAN, SignGen, ProTran, MoMP...) have How2Sign numbers that the original papers did not report, so they look re-run, but the paper never says so explicitly. Human evaluation (App. D, Table 6) used 10 non-expert participants explicitly 'not require expert knowledge of sign language', so not target audience -> 'no'. sub_area 'Text-to-video' borrowed from the translation sub-area list (area is Generation / production).",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-video"
+  ],
+  "code_repos": [
+   "https://github.com/umnooob/signvip/"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "COMET",
+   "FID",
+   "CLIP-FID",
+   "FVD",
+   "Identity Similarity (IDS)"
+  ],
+  "new_metrics": [
+   {
+    "name": "COMET",
+    "url": [],
+    "comments": "Neural MT evaluation metric (Rei et al. 2020/2022) predicting human judgements of translation quality; here computed on back-translated text."
+   },
+   {
+    "name": "CLIP-FID",
+    "url": [],
+    "comments": "Variant of FID computed on CLIP image embeddings of frames instead of Inception features."
+   },
+   {
+    "name": "Identity Similarity (IDS)",
+    "url": [],
+    "comments": "Cosine similarity of face embeddings (YOLO5Face detection + Arc2Face embeddings) between generated and ground-truth videos; measures signer identity preservation."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (video back-translation: BLEU-1..4, ROUGE, COMET on RWTH-2014T and How2Sign), Table 2 (pose back-translation, same metrics) and Table 3 (FID, CLIP-FID, FVD, IDS on both datasets); rows SignViP (Ours) and baselines.",
+  "compute_requirements": "The training of the three stages are conducted on 4 NVIDIA RTX A6000 GPUs using Adam optimizer [30], with each stage consisting of 50,000 training steps.",
+  "textual_conclusion": "Experimental results demonstrate that SignViP achieves state-of-the-art performance in video quality, temporal coherence, and semantic fidelity.",
+  "comments": ""
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "paper_id": "62ed43eb001d31fcbdf6e77c25a7eb33097f1776",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Both benchmarks are stressed equally in the abstract, so both Table 3 and Table 4 count as the main experiment. All competitor rows in Tables 3/4 are copied ('Note that scores from previous papers are reported'); the re-run pure-attention baseline only appears in Table 2 (dev BLEU-4). WER only in Table 5 (SLR of the sign embeddings, secondary), so not listed. Frozen pre-trained sign embeddings (SMKD, CorrNet, CNN+LSTM+HMM) come from other work; the paper does not say what they were trained on, so no extra dataset listed. The paper also uses back-translated / OPUS-MT Zh-En augmented text from the same corpora (no new dataset). 'Rouge-L F1' is mapped to ROUGE-L. No hardware stated.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/Claire874/TextCTC-SLT"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (PHOENIX-2014-T) and Table 4 (CSL-Daily): row 'Ours (Joint CTC/Attention)', dev (BLEU-4, ROUGE-L) and test (BLEU-1..4, ROUGE-L); the other rows are copied from prior papers.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our proposed method outperforms pure-attention encoder-decoder models on PHOENIX14T (see Table 3) and achieves results comparable to the state-of-the-art on CSL-Daily, as shown in Table 4.",
+  "comments": "Main results Table 3 (PHOENIX-2014-T) and Table 4 (CSL-Daily); Table 2 is a dev-set ablation, Table 5 is secondary SLR (WER)."
+ }
+}

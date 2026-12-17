@@ -1,0 +1,49 @@
+{
+ "paper_id": "5171a33d1b066318e47540ea0290a8fe24946f93",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Multi-task paper (ISLR, CSLR, SLT) with no single dominant task; I covered Tables 3-6 as the main experiment. Pre-training data: CSL-News (CSL) and YouTube-ASL (ASL) are listed since they are used to pre-train the evaluated system. WLASL/MS-ASL subsets (100/200/300/1000/2000) are all under 'WLASL'/'MS-ASL'. Metrics: P-I top-1 mapped to 'Accuracy', P-C top-1 to 'Per-class accuracy' (proposed earlier in this ingest). Main tables show BLEU1/BLEU4; appendix Tables 19-21 also give BLEU-2/3 (not listed). Pose-only and RGB-pose rows are both 'Ours'. No compute/training time stated (only acknowledgement of a USTC GPU cluster). Ethics: Chinese example text in Fig. 3 contains '聋哑人士' (lit. deaf-mute) but the authors translate it as 'deaf individuals'; it is a dataset caption, so I answered 'no'.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos",
+   "Continuous signing videos",
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/ZechengLi19/Uni-Sign"
+  ],
+  "datasets": [
+   "CSL-News",
+   "Youtube-ASL",
+   "WLASL",
+   "MS-ASL",
+   "CSL-Daily",
+   "How2Sign",
+   "OpenASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy",
+   "Per-class accuracy",
+   "WER",
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (ISLR on MSASL100/1000 and WLASL100/2000, P-I and P-C top-1 accuracy), Table 4 (CSLR on CSL-Daily dev/test WER), Table 5 (SLT on CSL-Daily dev/test BLEU1/BLEU4/ROUGE) and Table 6 (gloss-free SLT on How2Sign and OpenASL, BLEU1/BLEU4/ROUGE/BLEURT); rows 'Uni-Sign (Ours)' (pose-only and RGB-pose) vs. prior methods.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Extensive experiments across multiple SLU benchmarks demonstrate that Uni-Sign achieves state-of-the-art performance across multiple downstream SLU tasks.",
+  "comments": "Main results span three tasks (ISLR, CSLR, SLT) in Tables 3-6; full results incl. BLEU-2/3 and MSASL200/WLASL300 in appendix Tables 18-21. Ablations (Tables 7-10) are secondary."
+ }
+}

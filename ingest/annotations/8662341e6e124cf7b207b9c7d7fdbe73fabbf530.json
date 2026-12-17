@@ -1,0 +1,51 @@
+{
+ "paper_id": "8662341e6e124cf7b207b9c7d7fdbe73fabbf530",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Area: fingerspelling detection (temporal localisation of fingerspelling in untrimmed video); chose 'Signing detection', alternative 'Segmentation / tokenization'. Metrics: AP@IoU could arguably map to catalogue 'mAP' but is a temporal-detection AP at fixed IoU thresholds, so proposed as new; AP@Acc and MSA are defined in this paper. Both datasets covered (equally reported in Table 1). No compute stated in main text (supplement not checked). No code found in paper or one web search.",
+ "fields": {
+  "area_of_slp": [
+   "Signing detection"
+  ],
+  "sub_area_of_slp": [
+   "Fingerspelling detection in continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ChicagoFSWild",
+   "ChicagoFSWild+"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "AP@IoU",
+   "AP@Acc",
+   "MSA"
+  ],
+  "new_metrics": [
+   {
+    "name": "AP@IoU",
+    "url": [],
+    "comments": "Average precision of temporal segment detections, predictions matched to ground-truth segments at an IoU threshold (reported at 0.1/0.3/0.5), as in action detection."
+   },
+   {
+    "name": "AP@Acc",
+    "url": [],
+    "comments": "Average precision where a detected segment matches a ground-truth fingerspelling segment if a downstream recognizer's letter accuracy on it exceeds a threshold (0/0.2/0.4), Shi et al. CVPR 2021."
+   },
+   {
+    "name": "MSA",
+    "url": [],
+    "comments": "Maximum Sequence Accuracy: letter accuracy (1 - edit distance/length) of the full-video letter sequence from recognizing detected segments, maximized over the detection score threshold (Shi et al. CVPR 2021)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (a) ChicagoFSWild and (b) ChicagoFSWild+ test sets: rows Base 1, Base 2, Base 3, BMN, Ours (GT oracle column for reference), AP@IoU (0.1/0.3/0.5), AP@Acc (0.0/0.2/0.4), MSA",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The model outperforms all alternative approaches across all metrics, establishing a state of the art on the benchmark.",
+  "comments": "Benchmark built from raw untrimmed videos of ChicagoFSWild/ChicagoFSWild+ split into 300-frame chunks; ablations (Tables 2-3) on ChicagoFSWild dev are secondary."
+ }
+}

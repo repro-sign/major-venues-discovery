@@ -1,0 +1,8 @@
+{
+ "paper_id": "352201c4a3e697890c67540500c5217f07c01719",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In January 2024, we conducted a survey to explore how users utilise Swedish sign language resources in their everyday lives, studies and work, regardless of hearing status and sign language skills.",
+ "notes": "User questionnaire about the STS dictionary/corpus websites; no computational method, no automatic metrics (would also fail criterion 3).",
+ "fields": {}
+}

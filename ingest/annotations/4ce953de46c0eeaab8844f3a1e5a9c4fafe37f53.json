@@ -1,0 +1,7 @@
+{
+ "paper_id": "4ce953de46c0eeaab8844f3a1e5a9c4fafe37f53",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper presents a set of bilingual Standard Arabic (SA)-Moroccan Sign Language (MSL) tools and resources to improve Moroccan Deaf children’s SA skills.",
+ "notes": "System/resource description (rule-based Arabic-to-MSL generator, educational software, crowdsourcing platform); no evaluation or numbers at all."
+}

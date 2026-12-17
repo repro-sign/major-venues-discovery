@@ -1,0 +1,49 @@
+{
+ "paper_id": "3f73332fc9a0752b5024ff4d39c4b4e016e51ece",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment: Table 4 (BOBSL, val+test, video-based models incl. final Context+Video+Spot-to-Text) and Table 2 (WMT-SLT 2022 SRF test, comparison with challenge participants); abstract names both. Table 3 (text-only models) and Table 1 (feature ablation) secondary. MeineDGS (DGS Corpus) used only to pretrain DGS-I3D compared in Table 1 ablation; final models use BSL-I3D (pretrained on BOBSL) -> DGS Corpus not listed. SRF dataset: no URL in paper and I did not open a page confirming one; name chosen 'WMT-SLT 2022 SRF' (paper calls it 'SRF partition of WMT-SLT'), check against platform. Spottings for BOBSL are Momeni et al. 2022 automatic dense annotations (part of BOBSL release). No code found in paper or one web search. BLEU via sacreBLEU, but paper names BLEU-1/BLEU-4; ROUGE is ROUGE-L F1.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "BOBSL",
+   "WMT-SLT 2022 SRF"
+  ],
+  "new_datasets": [
+   {
+    "name": "WMT-SLT 2022 SRF",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "sgg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "SRF partition of the training data of the WMT-SLT 2022 shared task on sign language translation (Müller et al. 2022): Swiss German Sign Language (DSGS) interpretation of SRF daily news and weather broadcasts, ~16 hours, 29 episodes, 3 signers, 7,071 subtitles manually aligned by Deaf annotators; official WMT-SLT 2022 dev and test sets used for evaluation."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L",
+   "chrF"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (BOBSL val and test, BLEU-1/BLEU-4/ROUGE/CHRF; all Video-to-Text, Context+Video-to-Text and Context+Video+Spot-to-Text rows; 'Albenie et al. [3]' row copied) and Table 2 ('Ours' rows on the full WMT-SLT SRF test set; challenge participant rows copied).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We evaluate our approach on two sign language datasets with large domains of discourse and obtain state-of-the-art results by doubling the BLEU-4 score.",
+  "comments": "Main results on BOBSL (Table 4) and WMT-SLT 2022 SRF (Table 2); Table 3 (text-only models) and Table 1 (feature ablation on dev) are secondary."
+ }
+}

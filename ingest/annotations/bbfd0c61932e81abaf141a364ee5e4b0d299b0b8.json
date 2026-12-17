@@ -1,0 +1,7 @@
+{
+ "paper_id": "bbfd0c61932e81abaf141a364ee5e4b0d299b0b8",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, we experiment with the task of 3D lifting to demonstrate that this dataset is suitable for generative modeling. The model is trained to predict 3D motion sequences based on 2D poses.",
+ "notes": "BORDERLINE. Dataset paper (STS Mocap v1, Swedish SL, released on Huggingface) with an experiment that is 2D-to-3D pose lifting (RMSE, jerk/acceleration, Euclidean distance), with no text/gloss/linguistic conditioning or output: judged below the linguistic level. Mocap/gloves are used only for collection of a released dataset, so hardware would not exclude it. If the checker considers this 'Generation / production', it would be an include with metrics RMSE / Euclidean distance, Table 2-4."
+}

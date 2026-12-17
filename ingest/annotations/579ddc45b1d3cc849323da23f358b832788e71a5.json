@@ -1,0 +1,50 @@
+{
+ "paper_id": "579ddc45b1d3cc849323da23f358b832788e71a5",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = Table 3 (BOBSL SENT-TEST); abstract stresses BOBSL, How2Sign (Table 4) presented as generality check -> secondary. Code repo found via project page URL given in the paper (https://www.robots.ox.ac.uk/~vgg/research/litfic/), which links https://github.com/art-jang/LiTFiC. 'IoU' here is IoU of predicted vs GT word token sets (lemmatised, synonyms not penalised), not spatial IoU; reused catalogue name 'IoU' - check it is acceptable. Copied scores: Albanie [2] and Sincan [64] rows come from earlier papers / outputs provided by Sincan; GFSLT and Sign2GPT were re-trained (marked †). LLM score is GPT-4o-mini based (CLAIR-adapted), so reproduction depends on a commercial API.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/art-jang/LiTFiC"
+  ],
+  "datasets": [
+   "BOBSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "BLEURT",
+   "ROUGE-L",
+   "CIDEr",
+   "IoU",
+   "LLM score"
+  ],
+  "new_metrics": [
+   {
+    "name": "CIDEr",
+    "url": [],
+    "comments": "Consensus-based image description evaluation (Vedantam et al. 2015): TF-IDF-weighted n-gram cosine similarity between prediction and reference."
+   },
+   {
+    "name": "LLM score",
+    "url": [],
+    "comments": "LLM-as-judge score (adapted from CLAIR): GPT-4o-mini rates each translation vs reference on a 0-5 scale using 12 in-context calibration examples."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (BOBSL SENT-TEST), VIDEO ONLY and EXTRA CUES blocks: Ours (Vid), Ours (Vid+PrevPred), Ours (Vid+PrevPred+PG), Ours (Vid+PrevPred+PG+BG) and baselines GFSLT, Sign2GPT; metrics B4, B-RT, R-L, CIDEr, IoU, LLM. ORACLE block optional.",
+  "compute_requirements": "We train on 4 H100 GPUs with a batch size of 2 per GPU, utilising the Adam optimizer [37].",
+  "textual_conclusion": "We show that our contextual approach significantly enhances the quality of the translations compared to previously reported results on BOBSL, and also to state-of-the-art methods that we implement as baselines.",
+  "comments": "Main results on BOBSL (Table 3); How2Sign results in Table 4 are secondary."
+ }
+}

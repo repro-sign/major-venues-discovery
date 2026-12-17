@@ -1,0 +1,7 @@
+{
+ "paper_id": "d8d55bc9fd2ed10fb73c1d896030f3ac6c182438",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper presents LSE_UVIGO, a multi-source database designed to foster research on Sign Language Recognition.",
+ "notes": "Dataset description only (LSE_Lex40_UVIGO, LSE_TVGWeather_UVIGO); no recognition experiments."
+}

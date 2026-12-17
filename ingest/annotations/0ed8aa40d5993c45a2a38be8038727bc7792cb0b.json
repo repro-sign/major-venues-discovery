@@ -1,0 +1,7 @@
+{
+ "paper_id": "0ed8aa40d5993c45a2a38be8038727bc7792cb0b",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "FID and KID scores are used for evaluation of the realism of the generated frames.",
+ "notes": "Signer-identity anonymization (full-body image animation) of ASL videos. Only quantitative evaluation is FID/KID of image realism (Table 1); no metric at the level of linguistic units, so treated as below the linguistic level (video generation quality). Borderline: could alternatively be seen as SL video generation; if included, datasets would be ASLLRP BU SignStream 3 Corpus and DSP data (527 videos each)."
+}

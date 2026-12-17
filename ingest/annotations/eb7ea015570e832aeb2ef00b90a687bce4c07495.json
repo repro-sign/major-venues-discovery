@@ -1,0 +1,104 @@
+{
+ "paper_id": "eb7ea015570e832aeb2ef00b90a687bce4c07495",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = Table 1 (BLEU-1..4 on How2Sign and iSign, dev/test); ROUGE-1/2/L for the same rows in App. Table 12, SacreBLEU of best model in App. Table 13 (not listed). Input is MediaPipe pose extracted from video -> sub-area 'Video-to-text' per the rule that pose from video counts as videos; 'Pose-to-text' would be the alternative. Datasets: WLASL and CISLR (word-level pose sources for stitching), BLiMP templates and BPCC text are used to build the four synthetic pretraining sets; I listed the four synthetic sets as new datasets and not BLiMP/BPCC themselves (text-only sources) - checker may want to add them. Synthetic datasets stated as released via the code repo (URL from paper, not opened). Copied scores: GloFE and Alvarez baseline numbers; Limitations says 'we could not fully replicate prior methods (e.g., GloFE)'. No compute stated.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/Exploration-Lab/PoseStich-SLT"
+  ],
+  "datasets": [
+   "How2Sign",
+   "iSign",
+   "WLASL",
+   "CISLR",
+   "BLIMP-ASL",
+   "BLIMP-ISL",
+   "BPCC-ASL",
+   "BPCC-ISL"
+  ],
+  "new_datasets": [
+   {
+    "name": "BLIMP-ASL",
+    "license": "",
+    "url": [
+     "https://github.com/Exploration-Lab/PoseStich-SLT"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Synthetic pose-stitched ASL dataset from PoseStitch-SLT (Joshi et al., EMNLP 2025): ~2.88M English sentences generated from BLiMP linguistic templates restricted to the BLiMP/WLASL shared vocabulary (~508 words), paired with MediaPipe pose sequences stitched from WLASL word videos in English word order (SWO) or random order (RWO)."
+   },
+   {
+    "name": "BLIMP-ISL",
+    "license": "",
+    "url": [
+     "https://github.com/Exploration-Lab/PoseStich-SLT"
+    ],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Synthetic pose-stitched ISL dataset from PoseStitch-SLT (Joshi et al., EMNLP 2025): ~22.2M English sentences generated from BLiMP templates restricted to the BLiMP/CISLR shared vocabulary (~504 words), paired with MediaPipe pose sequences stitched from CISLR word videos."
+   },
+   {
+    "name": "BPCC-ASL",
+    "license": "",
+    "url": [
+     "https://github.com/Exploration-Lab/PoseStich-SLT"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Synthetic pose-stitched ASL dataset from PoseStitch-SLT (Joshi et al., EMNLP 2025): ~1.17M English sentences selected from the BPCC corpus (>90% word overlap with WLASL vocabulary, merged to match How2Sign length distribution), paired with poses stitched from WLASL word videos."
+   },
+   {
+    "name": "BPCC-ISL",
+    "license": "",
+    "url": [
+     "https://github.com/Exploration-Lab/PoseStich-SLT"
+    ],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Synthetic pose-stitched ISL dataset from PoseStitch-SLT (Joshi et al., EMNLP 2025): ~1.64M English sentences selected from the BPCC corpus (>90% word overlap with CISLR vocabulary, merged to match iSign length distribution), paired with poses stitched from CISLR word videos."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-1",
+   "ROUGE-2",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, all rows (Alvarez, GloFE, w/o Pose Stitched, Pose Stitched RWO/SWO with BPCC/BLIMP sources, Best) on How2Sign and iSign, dev and test, BLEU-1..4; ROUGE for the same rows in App. Table 12.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We achieve BLEU-4 score improvements from 1.97 to 4.56 on How2Sign and from 0.55 to 3.43 on iSign, surpassing prior state-of-the-art methods for pose-based gloss-free translation.",
+  "comments": ""
+ }
+}

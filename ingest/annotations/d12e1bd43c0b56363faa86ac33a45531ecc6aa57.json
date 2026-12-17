@@ -1,0 +1,68 @@
+{
+ "paper_id": "d12e1bd43c0b56363faa86ac33a45531ecc6aa57",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Configuration Scratch Pre-trained (SWL) Top-1 Accuracy 42.63% 49.24% Top-5 Accuracy 67.65% 72.27%",
+ "notes": "Abstract says 'average accuracy of 71% on the top 5' but Table 1 gives 67.65% (scratch) / 72.27% (pre-trained) top-5; the abstract number matches neither, so the conclusion sentence was used for textual_conclusion. Pre-training: text says 'pre-trained models on datasets such as SWL-LSE and ASL Citizen' but Table 1 only has 'Pre-trained (SWL)'; the SWL-LSE baseline itself was pre-trained on ASL Citizen, so ASL Citizen is added as borderline. Unclear whether they pre-trained themselves or used released checkpoints. SWL-LSE URLs verified on Zenodo record (CC BY 4.0). The isolated-sign dataset derived from the LSC Corpus (105 classes, 15,000 clips) is the authors' own and released on their GitHub; recorded as part of the LSC Corpus record rather than a separate dataset - checker may want a separate record. Figure 7 per-class accuracies are graph-only. 'batch size 16 ... maximum capacity of the available GPU memory' does not name hardware -> compute N/A.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/LaSTUS-TALN-UPF/Spontaneous-LSC-Recognition"
+  ],
+  "datasets": [
+   "Corpus LSC",
+   "SWL-LSE",
+   "ASL Citizen"
+  ],
+  "new_datasets": [
+   {
+    "name": "Corpus LSC",
+    "license": "CC BY 4.0",
+    "url": [
+     "https://corpuslsc.iec.cat/",
+     "https://lsc.iec.cat/en/1214/"
+    ],
+    "signed_languages": [
+     "csc"
+    ],
+    "spoken_languages": [
+     "cat"
+    ],
+    "comments": "Corpus de referencia de la llengua de signes catalana (CORPUS LSC), Institut d'Estudis Catalans (project started 2012): spontaneous dialogues, monologues and elicitation tasks in Catalan Sign Language, gloss-annotated in ELAN. Garmendia, Saggion & McGill (AT4SSL 2025) cut it into 45,587 isolated sign clips (6,527 glosses; 1,885 lemma classes) and used 15,000 clips of 105 lemma classes (70/15/15 split); extracted data and code at https://github.com/LaSTUS-TALN-UPF/Spontaneous-LSC-Recognition. License CC BY 4.0 as stated in the paper."
+   },
+   {
+    "name": "SWL-LSE",
+    "license": "CC BY 4.0",
+    "url": [
+     "https://zenodo.org/records/13691887",
+     "https://github.com/mvazquezgts/SWL-LSE"
+    ],
+    "signed_languages": [
+     "ssp"
+    ],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "SignaMed Word-Level LSE (Vazquez-Enriquez et al., Technologies 2024, Universidade de Vigo): 8,000 sign sequences of 300 health-related isolated signs in Spanish Sign Language from 124 signers (deaf, interpreters, L2 learners) recorded via an online app; distributed as MediaPipe keypoints plus one RGB reference video per class, with train/val/test splits. Zenodo DOI 10.5281/zenodo.13691887."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: MSG3D on 105-class spontaneous LSC isolated signs, test split, Top-1 and Top-5 accuracy, rows 'Scratch' and 'Pre-trained (SWL)'.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We have tested two contemporary approaches to the task showing that by pre-training the models with diverse sign language data has a positive impact in recognition performance.",
+  "comments": ""
+ }
+}

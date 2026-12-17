@@ -1,0 +1,7 @@
+{
+ "paper_id": "ad8e116278cb6db45a6fd7d0380b0ca0689c220a",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper describes efforts to improve avatar mouthing by addressing these challenges, resulting in a new approach for mouthing animation. The paper concludes by proposing an experiment in corpus building using the new approach.",
+ "notes": "Avatar mouthing animation interface (Paula); results are only example animations (Table 1 lists examples, no numbers)."
+}

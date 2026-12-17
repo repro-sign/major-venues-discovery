@@ -1,0 +1,37 @@
+{
+ "paper_id": "2d2d5bb1d025c5e17abe13716599c93e1f131927",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Abstract stresses both datasets ('two challenging CSLR datasets'), so Table 5 (PHOENIX14) and Table 6 (CSL) both main. CSL = USTC-CSL continuous subset (Huang et al. 2018, 100 sentences, 50 signers), random 8:2 split following FCN [6], no official split. Proposed WDR/WAR metrics appear only in Fig. 6 (analysis), not in main tables, so not listed. No hardware/training time stated. Code URL from paper.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/ycmin95/VAC_CSLR"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "USTC-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 5, rows 'Baseline' and 'Baseline+VAC' (ResNet18), Dev and Test del/ins/WER on PHOENIX14 (other rows copied from literature); Table 6, rows 'Baseline' and 'Baseline+VAC', WER on CSL.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experimental results on two challenging CSLR datasets show that the proposed VAC makes CSLR networks end-to-end trainable and achieves competitive performance.",
+  "comments": "CSL results use an 8:2 train/test split without an official split (paper notes limited comparability)."
+ }
+}

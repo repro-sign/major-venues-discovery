@@ -1,0 +1,7 @@
+{
+ "paper_id": "cc9241a2922ac85173ad60db04f3e151c5bfdc46",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "A user study conducted among sign language speakers of varying ability compared our system against existing alternatives and the interviews indicated a clear preference for our new system.",
+ "notes": "System demo (ACL demo track). The main experiment is a user study with 10 hearing participants: ratings plus search success rates measured during user trials (only as a bar chart, Fig. 3, with averages of 6%/25%/66% in the text). That is human judgement, not an automatic metric. The only automatic number is in passing: the I3D recogniser 'achieves an accuracy of 60.21% at top-5' on WLASL. That is not presented as an experiment, so I excluded. A checker could argue for inclusion as Retrieval/Recognition on WLASL, but there is no results table. Possibly non-inclusive phrasing: 'people suffering the loss of ability to speak'."
+}

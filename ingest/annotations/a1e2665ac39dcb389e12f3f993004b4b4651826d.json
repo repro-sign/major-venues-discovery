@@ -1,0 +1,36 @@
+{
+ "paper_id": "a1e2665ac39dcb389e12f3f993004b4b4651826d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Abstract stresses all three benchmarks equally, so Tables 4-6 are the main experiment (PHOENIX-2014 is the one used for ablations). CSL here = continuous CSL (Huang et al. 2018, Split I/II) -> 'USTC-CSL'. The paper mentions the matched isolated CSL (500 words) 'for pre-training' only as a dataset description; unclear if used, not listed. Table 5 (CSL) and Table 6 report WER only; del/ins only in Table 4. No official code found (quick search). Ethics: 'to facilitate the daily communication between the deaf-mute and the hearing people'.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "USTC-CSL",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 4 (PHOENIX-2014 dev/test del/ins and WER, rows 'SMC (ours)' and 'STMC (ours)' vs. prior methods), Table 5 (CSL Split I and II WER, row 'STMC (ours)'), Table 6 (PHOENIX-2014-T dev/test WER, row 'STMC (ours)').",
+  "compute_requirements": "Experiments are run on 4 GTX 1080Ti GPUs.",
+  "textual_conclusion": "Experimental results demonstrate that the proposed method achieves new state-of-the-art performance on all three benchmarks.",
+  "comments": "Main results on PHOENIX-2014 (Table 4), CSL (Table 5) and PHOENIX-2014-T (Table 6); ablations in Tables 1-3 on PHOENIX-2014 are secondary."
+ }
+}

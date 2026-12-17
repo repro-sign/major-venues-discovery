@@ -1,0 +1,7 @@
+{
+ "paper_id": "590d4da2864b57f05e249b02dc1c1778d39b192e",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper identifies some common and specific pitfalls in the development of sign language technologies targeted at deaf communities, with a specific focus on signing avatars.",
+ "notes": "Position/ethics paper, no experiments."
+}

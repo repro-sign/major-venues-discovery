@@ -1,0 +1,7 @@
+{
+ "paper_id": "bfbacfd23778dfe3baf3bf0d68d9ed8adc7cb277",
+ "decision": "exclude",
+ "reason": "The paper is not in English",
+ "evidence": "Cet article présente une étude sur les gestes non-manuels (GNM) en utilisant AZee",
+ "notes": "Paper is written in French (only an English abstract). It would also fail criterion 3: it is a linguistic modelling / corpus annotation study (23 AZee non-manual production rules) without automatic-metric experiments."
+}

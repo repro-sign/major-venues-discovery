@@ -1,0 +1,7 @@
+{
+ "paper_id": "0a3d08fca2e59766705ae7dd765dbe35ac73a028",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We present ongoing work dealing with a Linked Data compliant representation of infrastruc- tures using wordnets for connecting multilin- gual Sign Language data sets.",
+ "notes": "RDF/OntoLex-Lemon encoding of sign lexicon data linked via Open Multilingual Wordnet; no experiments or numbers. Could also be excluded as 'not SLP' (resource representation, no processing method); chose the experiments criterion as the clearer one."
+}

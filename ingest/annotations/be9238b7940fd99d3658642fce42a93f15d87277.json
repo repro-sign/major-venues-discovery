@@ -1,0 +1,7 @@
+{
+ "paper_id": "be9238b7940fd99d3658642fce42a93f15d87277",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We tested the tool by presenting it to hearing-impaired individuals.",
+ "notes": "Rule-based Kurdish text-to-HamNoSys/SiGML avatar tool; the only evaluation is comprehension by hearing-impaired viewers (100% letters, 65% words, ~30% sentences) = human judgement only, no automatic metrics. Also uses 'Hiwa Center for Deaf and Mute' (institution name in acknowledgements) and 'hearing-impaired' throughout, irrelevant since excluded."
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "46584d0dd0831df8b1294fb96ea91bb415cfa4fb",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We report on the development of ASLNet, a wordnet for American Sign Language (ASL). ASLNet V1.0 is currently under construction by mapping easy-to-translate ASL lexical nouns to Princeton WordNet synsets.",
+ "notes": "Progress report on building a lexical resource; manual sign-synset mapping by lexicographers. Only reports mapping progress statistics (synsets processed / mapped), no automatic-metric experiment. Alternative reason 'Paper is not on Sign Language Processing' (lexicography, little computational method) is also arguable."
+}

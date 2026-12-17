@@ -1,0 +1,8 @@
+{
+ "paper_id": "f1fbd831ee57d1af9be71ad853fff3ec74591b46",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In the following the consideration of the DGS-Feedback data in relation to the corpus data in decision-making, analysis, and lexicographic description is explained and discussed by way of examples.",
+ "notes": "Lexicography using an online survey tool (DGS-Feedback); counts of survey responses only, no computational method or automatic metrics.",
+ "fields": {}
+}

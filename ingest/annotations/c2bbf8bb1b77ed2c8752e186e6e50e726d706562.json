@@ -1,0 +1,37 @@
+{
+ "paper_id": "c2bbf8bb1b77ed2c8752e186e6e50e726d706562",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We can see that our proposed model TG2S shows the highest BLEU-4 scores of 8.19 in the test set, compared to 7.84 for G2S and 7.56 for T2S.",
+ "notes": "Text(+gloss)-to-pose production evaluated by back-translation (modified SLT on poses) with BLEU-1..4 and ROUGE (paper does not say which ROUGE, so 'ROUGE'). Main experiment = Tables 3 (manual features) and 4 (manual + facial landmarks + AUs); Table 2 is the back-translation model on ground-truth poses (reference). Area: chose 'Generation / production' with sub-area 'Text-to-pose' (input is text plus gloss); could also be tagged Translation since sentence-level with BLEU. Note inconsistency: text says G2S test BLEU-4 6.37 in Table 4 but table shows 4.93 for G2S (6.37 is BLEU-3). Baselines (Progressive Transformers G2S/T2S) were retrained by the authors. No code found (one web search; arXiv 2202.05383 shows no repo link in search results). No explicit hardware stated (acknowledgements only).",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 and Table 4: back-translation BLEU-1..4 and ROUGE on dev and test sets for G2S, T2S and TG2S (Ours); Table 3 manual features only, Table 4 manual + facial landmarks + facial AUs.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We perform several experiments using the PHOENIX14-T weather forecast dataset and show that our model performs better than baseline models using only gloss or text.",
+  "comments": "",
+  "notes": ""
+ }
+}

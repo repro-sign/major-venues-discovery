@@ -1,0 +1,32 @@
+{
+ "paper_id": "8fc06dca541c2158feb054760dca39804868d44e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Paper has two equally weighted tasks: lipreading on GRID (Tables 1-3, not sign language) and ASL fingerspelling recognition on ChicagoFSWild (Table 4). I counted only the fingerspelling part as the SLP main experiment and left GRID out of datasets; the checker may want to add GRID. The extracted Table 4 is garbled: it seems to read HDC-FSR 42.8/41.9, IAF-FSR 46.8/45.1, FGVA 47.0/48.4, TDC-SL -/50.0, Ours(ResNet18) 54.9/54.1, Ours(ResNet50) 55.7/54.9 (dev/test); check the PDF. copied_scores=yes is inferred (baseline rows from published methods, one with a missing dev value; the paper does not say it re-ran them). No code in the paper; GitHub searches for 'CtoML' and the paper title found nothing official. Compute sentence is in the lipreading implementation details; fingerspelling says only that the meta-train setting is the same. Ethics: the intro motivates the task with 'persons with dysphonia necessitate reliance on visual perception for independent expressions, such as lip movements and hand gestures', which mischaracterises signers. I set 'no' but this is borderline.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous fingerspelling videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ChicagoFSWild"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Letter accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4: ChicagoFSWild, rows Ours (w. ResNet50) and Ours (w. ResNet18) vs. HDC-FSR, IAF-FSR, FGVA, TDC-SL; letter accuracy on dev and test (unseen-signer split of Shi et al. 2018).",
+  "compute_requirements": "The maximum number of epochs is 30 and the batch size is 32 with an NVIDIA GeForce RTX 3090 GPU. For our CtoML, each epoch takes around 3 hours.",
+  "textual_conclusion": "From Table 4, we can find that CtoML outperforms the others by averaging at least 4.9% and 8.7% on the development and test set.",
+  "comments": "Only the fingerspelling experiment (Table 4, ChicagoFSWild) is sign language; Tables 1-3 are lipreading on GRID (not SLP). The compute statement is given for lipreading."
+ }
+}

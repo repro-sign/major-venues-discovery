@@ -1,0 +1,40 @@
+{
+ "paper_id": "5534b7d197b531c720e76e5584841ec8d64f1151",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experimental results on PHOENIX2014T and CSL-Daily demonstrate the superiority of our adaptive policy over existing methods",
+ "notes": "Main results are shown as quality-latency curves (Figure 3) with numbers in Appendix Tables 2/3. Latency is measured as Average Lagging (AL, ms, via their SimulEval-SLT); mapped to catalogue 'Latency' since no 'Average Lagging' metric exists - checker may prefer a new metric 'Average Lagging (AL)'. Appendix reports 'ROUGE' unspecified, so 'ROUGE' (not ROUGE-L). BLEU via SacreBLEU, columns named BLEU1-BLEU4.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/tongsun99/CTL"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE",
+   "Latency"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Figure 3 / Appendix Table 2 (PHOENIX2014T) and Table 3 (CSL-Daily): all systems (SimulSLT, Wait-k, MU-ST, CTL, CTL++) at all latency settings, AL, BLEU1-4, ROUGE",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experimental results on PHOENIX2014T and CSL-Daily demonstrate the superiority of our adaptive policy over existing methods, particularly excelling in situations requiring extremely low latency.",
+  "comments": "Simultaneous SLT; results are quality-latency trade-off curves, numeric values only in Appendix A (Tables 2 and 3)."
+ }
+}

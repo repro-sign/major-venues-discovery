@@ -1,0 +1,62 @@
+{
+ "paper_id": "9976887c6af2cfc8dee9edce2f8bf86e63968613",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Using CNSL-bench, we extensively evaluate 21 open-source and proprietary up-to-date MLLMs.",
+ "notes": "Benchmark paper: zero-shot 4-way multiple-choice identification of the meaning of isolated Chinese National Sign Language entries from text description, illustrative image, or sign video. Classified as Recognition / Isolated signing videos (video modality is the SLP part; text and image modalities are also in Table 1). Datasets: CNSL-bench is built from the National Common Sign Language Dictionary (text+images) and CNSL-DP videos (Jin et al. 2025, Scientific Data); listed CNSL-DP too as borderline. No URL for CNSL-DP given in the paper. Human row in Table 1 = 3 sign-language students answering a 1,500-entry subset (reference performance, not judging system output) -> includes_human_evaluation 'no'. Ethics: 'people with hearing impairment' / 'hearing-impaired student' used (borderline label), but paper uses Deaf convention explicitly; set 'no'. No hardware/compute stated (inference via transformers/vLLM and APIs).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/rzhao-zhsq/CNSL-bench"
+  ],
+  "datasets": [
+   "CNSL-bench",
+   "CNSL-DP"
+  ],
+  "new_datasets": [
+   {
+    "name": "CNSL-bench",
+    "license": "",
+    "url": [
+     "https://github.com/rzhao-zhsq/CNSL-bench"
+    ],
+    "signed_languages": [
+     "csl"
+    ],
+    "spoken_languages": [
+     "zho"
+    ],
+    "comments": "Benchmark by Zhao et al. (Xiamen University, ACL 2026) for evaluating MLLMs on Chinese National Sign Language understanding. 6,707 unique sign entries from the National Common Sign Language Dictionary (8,214 glosses), each with aligned textual description, illustrative image and one sign video (from CNSL-DP); 20,121 four-way multiple-choice questions over text, image and video; subsets air-writing (407), finger-spelling (77), manual-alphabet (592). Data and code at the GitHub repo."
+   },
+   {
+    "name": "CNSL-DP",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "csl"
+    ],
+    "spoken_languages": [
+     "zho"
+    ],
+    "comments": "Large dual-view isolated sign language recognition dataset covering Chinese National Sign Language (Jin et al., 2025, 'A large dataset covering the Chinese national sign language for dual-view isolated sign language recognition', Scientific Data 12:660; Leshan Normal University). Multiple signers per sign entry, 1920x1080 at 50 fps. URL not given in the CNSL-bench paper."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: accuracy of all 21 MLLMs (plus Random and Human rows) on CNSL-bench, columns Text / Image / Video 2fps / Video 10fps, each with AW, FS, MA and All. The Video columns are the sign-language-video part.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our results reveal that, despite recent advances in multimodal modeling, current MLLMs remain substantially inferior to human performance, exhibiting systematic disparities across input modalities and manual articulatory forms.",
+  "comments": "Main results in Table 1; Table 2 (test-time scaling / reasoning effort) and appendix analyses are secondary."
+ }
+}

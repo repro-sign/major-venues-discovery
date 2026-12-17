@@ -1,0 +1,72 @@
+{
+ "paper_id": "ca5cc6dc2345a22b0e150d367ee77f4ae2efac70",
+ "decision": "include",
+ "reason": "",
+ "evidence": "E2 (continuous-stream, primary experiment) feeds 200 test discourse groups as unbroken gloss streams using LLM-generated timestamps, with no oracle sentence boundaries provided.",
+ "notes": "Gloss-to-text only (no video); main data are ASLG-PC12 (rule-based English glosses) and an LLM-generated synthetic gloss discourse dataset - checker may question whether this is real sign language data; included because ASLG-PC12 gloss-to-text papers are in the catalogue. SIGNUM (779 DGS sentence pairs) used in T5 fine-tuning; no URL in paper, not in catalogue, so proposed as new with empty url. Paper mentions SBERT and chrF++ but Table 2 only shows BLEU, ROUGE-L, Ret., so only those listed. 'Retention rate' proposed as new metric. Main experiment = Table 2 (T5 backend); Table 3 (Gemini/Ollama backends) could be argued as part of it.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Segmentation / tokenization"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/imics-lab/tlas-gloss2text"
+  ],
+  "datasets": [
+   "ASLG-PC12",
+   "unnamed-needs-pocketbase-id",
+   "SIGNUM"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://github.com/imics-lab/tlas-gloss2text"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Synthetic ASL gloss discourse dataset: 1,400 multi-sentence discourse groups (monologue ~40%, deaf-deaf dialog ~30%, deaf-hearing dialog ~30%) generated with Gemini LLM, with per-gloss timestamps (300-650 ms within sentences, 1.5-7 s between sentences); test split = first 200 groups (888 sentences), train = remaining 1,200 groups. Text glosses only, no video. Ad-hoc dataset created for 'Temporal-Linguistic Adaptive Streaming for Continuous Sign Language Translation' (Kermani et al., ALVR 2026); paper states it is released in the repository linked (url from paper footnote, not verified)."
+   },
+   {
+    "name": "SIGNUM",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "SIGNUM German Sign Language database (RWTH Aachen, von Agris et al.); this paper uses 779 DGS sentence pairs from everyday conversational topics for T5 fine-tuning. No URL given in the paper."
+   }
+  ],
+  "metrics": [
+   "BLEU",
+   "ROUGE-L",
+   "Retention rate"
+  ],
+  "new_metrics": [
+   {
+    "name": "Retention rate",
+    "url": [],
+    "comments": "Streaming policy BLEU divided by oracle (ground-truth-segmented batch) BLEU, in percent."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (E2 continuous-stream, T5 backend, 200 test discourse groups): all policies, BLEU, ROUGE-L, retention",
+  "compute_requirements": "Training uses AdamW with effective batch size 32, learning rate 5 × 10−5, warmup ratio 0.1, weight decay 0.01, label smoothing 0.1, and FP16 mixed precision for 5 epochs on a single GPU.",
+  "textual_conclusion": "On the primary E2 evaluation (200 discourse groups, 888 sentences), TLAS-temporal achieves 96.8% retention of oracle quality while Wait-k reaches only 7.6%.",
+  "comments": "Main experiment is E2 (Table 2, T5 backend); E1 sentence-level (Table 6), cross-backend (Table 3) and timestamp robustness (Table 5) are secondary."
+ }
+}

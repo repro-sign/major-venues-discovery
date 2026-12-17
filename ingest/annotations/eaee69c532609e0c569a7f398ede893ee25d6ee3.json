@@ -1,0 +1,34 @@
+{
+ "paper_id": "eaee69c532609e0c569a7f398ede893ee25d6ee3",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Radar is specialized hardware, but the paper uses an existing released challenge dataset (MultiMeDaLIS, provided via the ICCV 2025 Kaggle challenge), so the hardware exception applies; checker please confirm. Main experiment taken as Table 2 (unimodal Uni-Sign and RDM-Env vs prior benchmarks); Table 3 (late fusion) is a secondary negative result. Discrepancy: text says Uni-Sign reaches 99.84% but Table 2/3 show 99.80%. WLASL listed because the fine-tuned Uni-Sign starts from public weights 'pre-trained on WLASL100' (borderline: pretraining was done by others). ImageNet not listed (only pretrained backbones). Spoken language of labels (Italian words/letters) not recorded in the catalogue entry. No code found in paper or quick web search.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos",
+   "Isolated fingerspelling videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "MultiMeDaLIS",
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (unimodal top-1 accuracy on MultiMeDaLIS challenge data), rows 'Uni-Sign' and 'RDM-Env (VGGNet 16 / ConvNextV2 / Swin / DeiT)'; rows SL-GCN, SSTCN and Mineo et al. are copied from [2]/[22]. Optionally Table 3 (late fusion).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our results show that both Uni-Sign (for video-based ISL) and RDM-Env (for radar-based ISL) surpass previous state-of-the-art models in their respective modalities for this dataset.",
+  "comments": "Inputs are RGB video (Uni-Sign) and radar range-Doppler map videos (RDM-Env) from the MultiMeDaLIS challenge release; 100 medical signs + 26 fingerspelled letters in LIS."
+ }
+}

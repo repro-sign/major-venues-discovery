@@ -1,0 +1,7 @@
+{
+ "paper_id": "664f92ca2d5f4e9003c8f686034bc1a90b710abf",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We demonstrate here with the case of wrist trajectories in sign language, acquired with a motion capture system by the company MocapLab",
+ "notes": "Riemannian shape analysis of curves; sign language only a qualitative illustration (geodesics between repetitions of one LSF sign 'Femme', mocap data). No SLP task or metrics. Could also be excluded as no quantitative experiments / mocap hardware."
+}

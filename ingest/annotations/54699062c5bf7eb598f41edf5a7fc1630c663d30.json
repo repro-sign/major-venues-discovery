@@ -1,0 +1,43 @@
+{
+ "paper_id": "54699062c5bf7eb598f41edf5a7fc1630c663d30",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Metric paper: the 'systems' compared are evaluation metrics (BLEU-1..4, ROUGE, BERTScore, BLEURT, SiLVERScore) applied to back-translations from Guan et al. 2024's MSKA model / CiCo embeddings. The metrics of the main experiment are AUC and overlap percentage (Table 1), and Pearson correlation with prosody intensity (Table 2); I did not list BLEU/ROUGE/BERTScore/BLEURT as metrics since they are the objects being evaluated - checker may prefer to add them. area_of_slp is debatable: evaluation of generation, implemented as video-text embedding similarity (CiCo, retrieval model) - chose 'Generation / production' with sub-area 'evaluation metric'. Table 2 uses prosody annotations of PHOENIX-14T from Inan et al. 2022 (not a separate dataset). Section 5 / Table 3 (SignCLIP generalisation on ASL Citizen, ASL Signs, SemLex, WMT-SLT) is secondary, not listed. Code URL from paper footnote, not opened.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "evaluation metric"
+  ],
+  "code_repos": [
+   "https://github.com/sakimai/silverscore"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "AUC",
+   "Overlap percentage",
+   "correlation"
+  ],
+  "new_metrics": [
+   {
+    "name": "Overlap percentage",
+    "url": [],
+    "comments": "Percentage of intersection between the score distributions of two pair sets (e.g. correct vs. random video-text pairs) under a metric; lower means better discrimination."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (Overlap and ROC AUC for BLEU-1..4, ROUGE, BERTScore, BLEURT, SiLVERScore; 'Correct vs. Random' and 'Original vs. Reordered', PHOENIX-14T and CSL-Daily) and Table 2 (Pearson correlation with sentence-level prosody intensity, PHOENIX-14T).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "On PHOENIX-14T and CSL-Daily datasets, SiLVERScore achieves near-perfect discrimination between correct and random pairs (ROC AUC = 0.99, overlap < 7%), substantially outperforming traditional metrics.",
+  "comments": "Evaluation-metric paper; Section 5 (SignCLIP generalisation, Table 3) is secondary."
+ }
+}

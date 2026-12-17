@@ -1,0 +1,7 @@
+{
+ "paper_id": "6c4a52f9e25cefccc0389873f9695f11698e7af4",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The new approach, when applied to our avatar “Paula”, results in much quicker render times than more sophisticated, computationally intensive techniques.",
+ "notes": "Survey of illumination models plus a layered-texture technique for the Paula avatar; no numerical results (render times claimed but not reported). Also arguably below the linguistic level (rendering)."
+}

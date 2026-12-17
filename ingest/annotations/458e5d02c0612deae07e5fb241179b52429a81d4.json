@@ -1,0 +1,33 @@
+{
+ "paper_id": "458e5d02c0612deae07e5fb241179b52429a81d4",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The experimental results on the SP-10 dataset show that the average BLEU and ROUGE scores obtained by MLSLT exceed the MSLT baseline and the BSLT baseline",
+ "notes": "SP-10 already proposed in this ingest for this very paper; reused name. Paper does not specify ROUGE variant -> 'ROUGE'. Only a dataset repo (https://github.com/MLSLT/SP-10) found, no model code; code_repos N/A. Main experiment = Tables 3 (many-to-one), 4 (one-to-many), 5 (many-to-many); zero-shot (Table 6) and ablation (Table 7, has BLEU-1) treated as secondary. EfficientNet pre-trained on ImageNet only as feature extractor, not listed.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "SP-10"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (SP-10, 10 sign languages -> English: Single [3], Multi [20], MLSLT; Dev/Test BLEU-4 and ROUGE), plus Table 4 (BFI -> 10 spoken languages) and Table 5 (many-to-many, number of language pairs 2x2..10x10).",
+  "compute_requirements": "We use a single NVIDIA RTX 2080ti GPU with a batch size of 32 to train our model.",
+  "textual_conclusion": "Experimental results show that the average performance of MLSLT outperforms the baseline MSLT model and the combination of multiple BSLT models in many cases.",
+  "comments": "Results per language pair for other target/source languages are in the appendix."
+ }
+}

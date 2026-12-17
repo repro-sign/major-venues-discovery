@@ -1,0 +1,34 @@
+{
+ "paper_id": "a3c850001340266d4b2e7479f78387b5fda0815c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "No code URL in paper; one web search found no official repository. Main experiment = Table 4 (comparison on PHOENIX-2014 multi-signer, dev+test); Tables 2/3 are ablations of the same system. Input is right-hand crops provided with the dataset. VGG-S/GoogLeNet ImageNet (ILSVRC) initialisation not listed as dataset. Table 4 rows [16],[18],[19] are copied from the cited papers.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4, rows 'Our-end2end' and 'Ours' (plus literature baselines), Validation and Test del/ins/WER on RWTH-PHOENIX-Weather 2014 multi-signer.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We observe that our approach achieves comparable performance to the state-of-the-arts without using extra supervision, which contains a sign language lexicon mapping signs to hand shape sequences.",
+  "comments": ""
+ }
+}

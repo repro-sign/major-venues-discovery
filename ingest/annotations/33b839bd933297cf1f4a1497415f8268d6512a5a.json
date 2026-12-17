@@ -1,0 +1,8 @@
+{
+ "paper_id": "33b839bd933297cf1f4a1497415f8268d6512a5a",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "we start from a theoretically informed set of hypotheses about the structure of wh-questions in sign language, we test them using a sign language corpus, a designed production experiment, and structured fieldwork in three sign languages",
+ "notes": "Purely linguistic methodology study (GSL, LSF, STS wh-questions); corpus search and manual annotation only, no computational method or automatic metrics.",
+ "fields": {}
+}

@@ -1,0 +1,39 @@
+{
+ "paper_id": "98f41fed3f2af5a06cae931c430f877672d50a97",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Both datasets stressed in abstract, so Tables 1 and 2 are both main. ImageNet only via pre-trained ResNet18 (not listed). Baseline rows are cited from prior work (copied). BLEU computed with NLTK corpus BLEU smoothing method 3, not SacreBLEU. Code URL from paper, not opened.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/pallapumohankrishna/TransAlign-SLT"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14T) and Table 2 (CSL-Daily), row 'TransAlign-SLT (Ours)' vs. the fully gloss-free baselines, dev and test, BLEU-1 to BLEU-4 and ROUGE-L.",
+  "compute_requirements": "All experiments were conducted on an NVIDIA RTX A6000 GPU.",
+  "textual_conclusion": "TransAlign-SLT achieves 23.54 BLEU-4 / 48.46 ROUGE-L on PHOENIX14T and 16.39 BLEU-4 / 44.68 ROUGE-L on CSL-Daily, with 45.6M inference parameters and 123 GFLOPs.",
+  "comments": ""
+ }
+}

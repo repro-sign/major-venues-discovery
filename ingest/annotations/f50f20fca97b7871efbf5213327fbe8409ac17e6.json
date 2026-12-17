@@ -1,0 +1,7 @@
+{
+ "paper_id": "f50f20fca97b7871efbf5213327fbe8409ac17e6",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We present preliminary results of a comparison of face-to-face communication in Flemish Sign Language with real-time online communication and with video-recorded messages intended for later viewing.",
+ "notes": "Purely sign-linguistic (qualitative) study of VGT production in video-mediated communication; no computational method, no quantitative results either."
+}

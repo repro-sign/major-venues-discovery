@@ -1,0 +1,7 @@
+{
+ "paper_id": "2348ace8444b0da3053f47cd5bddd2117d751271",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper is primarily devoted to describing the preparation phase of a large-scale comparative study based on naturalistic linguistic data drawn from multiple sign language corpora.",
+ "notes": "Corpus-linguistic annotation study of palm-up/throw-away in PJM, DGS, RSL (manual annotation in ELAN, frequency counts); no computational method."
+}

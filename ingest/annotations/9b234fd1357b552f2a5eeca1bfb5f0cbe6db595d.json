@@ -1,0 +1,41 @@
+{
+ "paper_id": "9b234fd1357b552f2a5eeca1bfb5f0cbe6db595d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment: Table 1 G2T on PHOENIX-2014-T and ASLG-PC12 (abstract gains 1.65 / 1.42 BLEU-4 come from Table 1). Table 2 (S2G2T on PHOENIX with STMC recognition) is secondary. Ethical: 'builds a bridge for communication between deaf and normal people' (Introduction). Pre-trained BERT models (Hugging Face) not listed as datasets. Baseline rows cite other papers (e.g. 'Transformer (Yin and Read 2020)') -> copied scores.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/yongcaoplus/TIN-SLT"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "ASLG-PC12"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "METEOR"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 1 (G2T, PHOENIX-2014-T and ASLG-PC12, Dev and Test, BLEU-1..4, ROUGE-L, METEOR), row 'TIN-SLT (Ours)' vs. baselines; Table 3 ablation optional.",
+  "compute_requirements": "The experiments are conducted on Ubuntu 18.04 system with two NVIDIA V100 GPUs.",
+  "textual_conclusion": "We conduct extensive experiments on two challenging benchmark datasets, PHOENIX-2014-T and ASLG-PC12, on which our method outperforms former best solutions by 1.65 and 1.42 in terms of BLEU-4.",
+  "comments": "Main results are gloss-to-text (ground-truth glosses); S2G2T results on PHOENIX-2014-T (Table 2) are secondary.",
+  "notes": ""
+ }
+}

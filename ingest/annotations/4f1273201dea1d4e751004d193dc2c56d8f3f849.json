@@ -1,0 +1,8 @@
+{
+ "paper_id": "4f1273201dea1d4e751004d193dc2c56d8f3f849",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, we tackle the issues of science communication and dissemination within a sign language corpus project with a focus on spreading accessible information and involving the D/deaf community on various levels.",
+ "notes": "Outreach / public-relations paper about the DGS-Korpus project; no computational method, no experiments.",
+ "fields": {}
+}

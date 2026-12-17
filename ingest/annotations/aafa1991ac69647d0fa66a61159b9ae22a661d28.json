@@ -1,0 +1,7 @@
+{
+ "paper_id": "aafa1991ac69647d0fa66a61159b9ae22a661d28",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We started with a parallel corpus of 40 short news and 120 SL videos , which we aligned manually by segments of various length.",
+ "notes": "Resource/system description: manually built French-LSF alignment database (463 alignments) for a concordancer prototype; no evaluation, no numbers."
+}

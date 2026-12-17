@@ -1,0 +1,57 @@
+{
+ "paper_id": "c63cb30c90b2695c9405982ea5f5f2b365f8cfbe",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We compare our results to ratings from a human raters study and find strong correlation between human ratings and our tool.",
+ "notes": "Sign language assessment of learners' continuous DSGS sentence productions (SkeletonVAE + DTW + Gaussian Process motion envelope); scores are correlated with human (native DSGS rater) ratings of the learners' videos. Included because the reported numbers (standardised beta, Spearman) are automatic statistics; the human ratings are ground truth for learner videos, not judgements of system output, so includes_human_evaluation 'no' (checker may disagree). Area: none of the fixed labels fits; used free-form 'Assessment'. Metrics: catalogue has generic 'correlation' (no definition); proposed specific new metrics instead - could be merged into 'correlation'. Ranking 'yes' only in the sense that two scoring methods (PD Measure vs Out-of-Distribution Count) are compared. Dataset possibly related to the SMILE II learner corpus (Holzknecht et al. 2024) but the paper does not name it. No code found in the paper or via one web search.",
+ "fields": {
+  "area_of_slp": [
+   "Assessment"
+  ],
+  "sub_area_of_slp": [
+   "Sign language assessment of continuous sentences"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "sgg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Swiss German Sign Language (DSGS) Sentence Repetition Test dataset: 12 sentences of varying difficulty, repeated by 10 native signers (training) and 14 learners (evaluation), multi-view video recordings; learner videos rated by 8 native DSGS raters on six criteria with a 3-point scale (SMILE II project, University of Surrey / UZH / HfH Zurich). Ad-hoc dataset created for 'Modelling the Distribution of Human Motion for Sign Language Assessment'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "Standardised beta coefficient",
+   "Spearman rank correlation coefficient"
+  ],
+  "new_metrics": [
+   {
+    "name": "Standardised beta coefficient",
+    "url": [],
+    "comments": "Coefficient of a linear regression between z-scored system scores and z-scored human ratings (range -1 to +1)."
+   },
+   {
+    "name": "Spearman rank correlation coefficient",
+    "url": [],
+    "comments": "Rank-based correlation between system scores and human ratings (monotonic, not necessarily linear association)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (standardised beta coefficients) and Table 3 (Spearman rank correlation) for sentences A-L, both methods (Prob. Density Measure and Out of Dist. Count).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We compare our results to ratings from a human raters study and find strong correlation between human ratings and our tool.",
+  "comments": ""
+ }
+}

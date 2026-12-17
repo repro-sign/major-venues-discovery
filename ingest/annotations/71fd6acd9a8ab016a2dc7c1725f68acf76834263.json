@@ -1,0 +1,47 @@
+{
+ "paper_id": "71fd6acd9a8ab016a2dc7c1725f68acf76834263",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The frame-wise F1-score for this particular sequence reaches 86%, while it averages 59% on the whole corpus.",
+ "notes": "BORDERLINE on criterion 3: 4-page non-archival extended abstract, partly a position paper; the only quantitative result is one number in running text (frame-wise F1 averaging 59% over the corpus, signer-independent) plus 86% on a single example sequence. No table, no baselines, no split details. Excluding as 'Does not have quantitative experiments' would also be defensible. Area: framed as continuous recognition of depicting signs (frame-wise detection of a unit type); could alternatively be 'Spotting / glossing' or 'Segmentation / tokenization'. Dataset URL/license taken from the Hamburg sign-lang LREC data page (opened). No code found in paper or quick web search.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Dicta-Sign-LSF-v2"
+  ],
+  "new_datasets": [
+   {
+    "name": "Dicta-Sign-LSF-v2",
+    "license": "CC BY-NC-SA 4.0",
+    "url": [
+     "https://hdl.handle.net/11403/dicta-sign-lsf-v2"
+    ],
+    "signed_languages": [
+     "fsl"
+    ],
+    "spoken_languages": [
+     "fra"
+    ],
+    "comments": "Belissen, Gouiffès & Braffort (LREC 2020), LIMSI-CNRS: remake of the French Sign Language (LSF) part of the Dicta-Sign corpus; natural dialogue corpus with loose elicitation, >11 hours, fine temporal annotation of manual activity (lexical signs, depicting signs with sub-categories, pointing signs, buoys, ...). Distributed via Ortolang (registration required). Different from the multilingual Dicta-Sign lexicon record."
+   }
+  ],
+  "metrics": [
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 5 (text): frame-wise F1-score for depicting-sign recognition, signer-independent, averaged over Dicta-Sign-LSF-v2 (59%); also 86% on sequence S7_T2_A10 (Fig. 1).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "As a first attempt on the Dicta-Sign–LSF–v2 corpus, we have trained a CRNN to recognize depicting signs. Interesting recognition scores are met, especially when considering the unclear boundary between lexical and depicting signs.",
+  "comments": "Extended abstract; single result reported in text only (frame-wise F1 59%), no train/test split details beyond 'signer-independent'."
+ }
+}

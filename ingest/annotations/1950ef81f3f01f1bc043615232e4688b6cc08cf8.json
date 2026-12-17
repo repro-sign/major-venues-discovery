@@ -1,0 +1,38 @@
+{
+ "paper_id": "1950ef81f3f01f1bc043615232e4688b6cc08cf8",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment: Table 1 (text-to-sign, How2Sign + PHOENIX14T) and Table 2 (audio-to-sign, How2Sign only), since title/abstract stress production from text or speech. Evaluation via back-translation with the SLT model of Camgoz et al. 2020; which data that back-translation model was trained on (esp. for How2Sign) is not stated. Copied scores set 'no': baselines carry ± over 20 runs, suggesting re-runs, but not stated explicitly; check. Project page https://hechang25.github.io/MS2SL links to github.com/hechang25/MS2SL, but that repo (demo-pages branch) contains only a demo site/samples, no implementation code -> code_repos N/A; checker may want to list it anyway. User study (Table 3) uses 10 hearing volunteers (not target audience) -> includes_human_evaluation 'no'. Ethics borderline (set 'no'): 'specifically designed for the deaf and hearing-impaired community', 'hearing impairments hinder pronunciation ... making it strenuous to collect sign video with aligned audio', 'the difficulty for people with hearing impairments to perceive sound variations'; also evaluating sign output with non-signers.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose",
+   "Audio-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "How2Sign",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (text-to-sign, test sets of How2Sign and PHOENIX14T, rows PT, MOMP, Ham2Pose, T2M-GPT, MS2SL w/o ECL, MS2SL-T2S; BLEU-1..4 and ROUGE via back-translation) and Table 2 (audio-to-sign on How2Sign, all rows).",
+  "compute_requirements": "Our method is implemented using PyTorch on 2 RTX 4090 GPUs, with a training time of about 12 hours and an average inference time of 0.3 seconds.",
+  "textual_conclusion": "Experiments on How2Sign and PHOENIX14T datasets demonstrate that our model achieves competitive performance in sign language production.",
+  "comments": "Output is keypoint (pose) sequences, scored by back-translation BLEU/ROUGE-L; samples with >20 words removed."
+ }
+}

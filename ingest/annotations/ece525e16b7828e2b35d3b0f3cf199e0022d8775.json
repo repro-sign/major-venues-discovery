@@ -1,0 +1,7 @@
+{
+ "paper_id": "ece525e16b7828e2b35d3b0f3cf199e0022d8775",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We list three challenges that we intend to pursue using MEDIAPI-SKEL.",
+ "notes": "Dataset description paper (LSF 2D-skeleton corpus, Ortolang). Proposes alignment/segmentation/retrieval challenges but reports no experiments or baselines; only descriptive corpus statistics."
+}

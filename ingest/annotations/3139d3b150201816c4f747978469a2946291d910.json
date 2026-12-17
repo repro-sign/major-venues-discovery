@@ -1,0 +1,36 @@
+{
+ "paper_id": "3139d3b150201816c4f747978469a2946291d910",
+ "decision": "include",
+ "reason": "",
+ "evidence": "On the blind Codabench test set (n=526), ensemble reciprocal rank fusion attains 66.16% Top-1 (72.43% Top-5, 73.19% Top-10).",
+ "notes": "Shared-task system paper (WSLP 2026 Task 2, ISL isolated recognition). Dataset mapped to the proposed 'WSLP 2026 ISLR shared task' entry (4,398 train clips / 4,361 glosses / 526 test matches). CISLR clips are used to augment training for Qwen, DINOv2 and ViTPose experts, so listed. Table 2 reports Top-1 only per variant; Top-5/Top-10 given only for the final system in text. Leading system's 72.05% is mentioned in text, not in the table. No code found (one web search). Compute statement is vague (cluster name only).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WSLP 2026 ISLR shared task",
+   "CISLR"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (Codabench blind test set, n=526, Top-1 for all 15 system variants); for the final system 'Ensemble RRF' also Top-5 72.43 and Top-10 73.19 (Section 4.5 / Section 6 text).",
+  "compute_requirements": "Experiments run on the SVNIT Aurora GPU cluster with offline Hugging Face caches on compute nodes.",
+  "textual_conclusion": "The final Ensemble RRF achieves 66.16% Top-1, 72.43% Top-5, and 73.19% Top-10 accuracy on the blind test set. Although this improves over the 65.97% disagreement-gated RGB ensemble by only 0.19 percentage points and is not statistically significant, the experiments consistently show that unrestricted expert fusion can substantially degrade performance.",
+  "comments": "",
+  "notes": ""
+ }
+}

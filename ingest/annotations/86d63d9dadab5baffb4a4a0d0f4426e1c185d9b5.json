@@ -1,0 +1,32 @@
+{
+ "paper_id": "86d63d9dadab5baffb4a4a0d0f4426e1c185d9b5",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The BLEU scores on the test partition at the end of the training process for both models are: 3.04 BLEU for the model including mouthing and 2.57 for the model without mouthing.",
+ "notes": "Borderline include: paper is mostly a data/challenges overview plus an ELAN-processing framework; the only experiment is a proof-of-concept gloss-to-text NMT on Corpus NGT. Test BLEU numbers are given only in running text (Sec. 5.2); Figure 4 shows validation BLEU curves only as a graph. Input is GlossL+GlossR+Mouth tiers -> Dutch Free Translation, so 'Gloss-to-text' (with mouthing annotations as extra input). Code promised ('We will make the code ... available') but one web search found no repository -> N/A. BLEU is SacreBLEU -> 'BLEU'.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Corpus Nederlandse Gebarentaal (CNGT)"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 5.2 (running text): test-set SacreBLEU of the two Transformer gloss-to-text models on Corpus NGT data produced by the framework (8344 utterances, 70/20/10 split): with mouthing 3.04, without mouthing 2.57. Figure 4 (validation BLEU per epoch) is graph-only.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We employed the annotation data outputted by our framework to train an NMT model; and our preliminary results prove that neural models can indeed learn from data in the proposed format.",
+  "comments": "Main contribution is a dataset survey and an ELAN-to-ML-format framework; the NMT experiment is a proof of concept."
+ }
+}

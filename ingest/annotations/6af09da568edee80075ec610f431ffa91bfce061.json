@@ -1,0 +1,34 @@
+{
+ "paper_id": "6af09da568edee80075ec610f431ffa91bfce061",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experimental results show that the proposed network achieves state-of-the-art performance on benchmark datasets with RGB-based methods.",
+ "notes": "PHOENIX-2014-T added because the paper reports WER on its recognition partition in the text only (dev 23.3, test 25.1), not in a table - borderline, remove if considered secondary. No code link in paper; one web search found no official repo. Intro says 'people with disabled hearing' - borderline medical framing, marked no.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "USTC-CSL",
+   "PHOENIX-2014",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (CSL, test WER) and Table 2 (RWTH-PHOENIX-Weather 2014, dev/test WER), row 'Ours' (baseline rows copied from original papers); optionally Section 4.2 text: PHOENIX-2014-T recognition partition WER",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experimental results show that the proposed network achieves state-of-the-art performance on benchmark datasets with RGB-based methods.",
+  "comments": "CSL here is the continuous Huang et al. 2018 set (100 sentences, 50 signers), own signer-independent split 20k/5k. Baseline scores in Tables 1-2 are copied from original papers."
+ }
+}

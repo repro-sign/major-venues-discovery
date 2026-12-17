@@ -1,0 +1,8 @@
+{
+ "paper_id": "ea8f5b33b92a73e42868d43b5c9d855a595a4c25",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "the proposed project aims at co-designing and developing an ongoing AI-driven two-way sign language interpretation tool that can be deployed in homes",
+ "notes": "IJCAI AI-for-Good project proposal: plans, timeline, budget. The only numbers are BLEU scores quoted from the authors' earlier work (ASLing BLEU1 22.39 / BLEU4 12.25) and target metrics; no new experiment.",
+ "fields": {}
+}

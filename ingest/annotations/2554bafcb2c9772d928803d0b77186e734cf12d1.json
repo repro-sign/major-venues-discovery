@@ -1,0 +1,46 @@
+{
+ "paper_id": "2554bafcb2c9772d928803d0b77186e734cf12d1",
+ "decision": "include",
+ "reason": "",
+ "evidence": "In Table 1 we can see that the final accuracies of every model is over 95%.",
+ "notes": "Task is frame-level classification of phonological features (handshape 66 classes, palm orientation 12, location 33) from OpenPose keypoints of single-sign videos; recorded as Recognition / Isolated signing videos, though it is sub-sign level - checker may prefer a free-form sub-area. Table 1 pools both datasets (Noema+ GSL and Danish SL Dictionary); no per-dataset numbers. Three independent models for three features, no baselines -> ranking 'no'. Abstract says 'sequential models' but text describes MLPs per frame. No code found by one web search -> N/A. Noema+ has no URL in the paper. Danish dataset matched to catalogue 'The Danish Sign Language Dictionary' (tegnsprog.dk; the paper thanks Center for Tegnsprog, Ordbog over Dansk Tegnsprog).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Noema+",
+   "The Danish Sign Language Dictionary"
+  ],
+  "new_datasets": [
+   {
+    "name": "Noema+",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gss"
+    ],
+    "spoken_languages": [
+     "ell"
+    ],
+    "comments": "Greek Sign Language lexicon developed by ILSP / Athena RC: about 3000 lemmas signed by one native Greek signer, many recorded 2-3 times, 3195 videos annotated with HamNoSys. No URL given in Koulierakis et al. (sign-lang@LREC 2020)."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: test-set accuracy of the handshape (95.6%), palm orientation (96.1%) and location (96.8%) classifiers (train/val columns secondary).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The models have been applied to a Danish and a Greek Sign Language dataset, providing results around 96%.",
+  "comments": "Classification of static phonological features (handshape, palm orientation, location), not of signs; Table 1 pools both datasets."
+ }
+}

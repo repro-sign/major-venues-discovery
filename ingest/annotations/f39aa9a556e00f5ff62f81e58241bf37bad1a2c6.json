@@ -1,0 +1,52 @@
+{
+ "paper_id": "f39aa9a556e00f5ff62f81e58241bf37bad1a2c6",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We propose a simple baseline for ASL production and report the scores of 17.19 and 12.85 on BLEU-4 on the How2Sign dev/test sets.",
+ "notes": "Main experiment taken as the How2Sign (ASL) text2pose back-translation results (Tables I-III) plus SignDiff pose2video image quality (Table V), since the title stresses ASL production and both parts are contributions. The abstract also says the model achieves SOTA on PHOENIX14T (Table IV, back-translation BLEU-4/ROUGE). I treated that as secondary and did NOT list PHOENIX-2014-T; add it if the checker counts it as main. The paper does not say which back-translation model was used for How2Sign. Table V baseline numbers (EDN, vid2vid, Pix2PixHD, Stoll et al., SignGAN) match the numbers in Saunders et al. CVPR 2022 (SignGAN) and look copied; that paper evaluated on different data. The paper never says which dataset Table V was evaluated on (SignDiff is trained on How2Sign). NSA row in Table III (test only) is likely copied too. Code: the project page signdiff.github.io links only github.com/SignDiff/Processed-Data (preprocessed data, not code). A web search summary says the authors will not release the code (commercialisation), but I did not open that statement myself, so code_repos is N/A. 'Hand SSIM' and 'Hand Pose' are proposed as new metrics. DTW appears only in training-curve figures (no explicit numbers), so it is not listed.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose",
+   "Pose-to-video"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE",
+   "SSIM",
+   "FID",
+   "Hand SSIM",
+   "Hand Pose"
+  ],
+  "new_metrics": [
+   {
+    "name": "Hand SSIM",
+    "url": [],
+    "comments": "SSIM computed on a cropped region around each hand of the generated vs ground-truth frame (as in Saunders et al. 2022, SignGAN)."
+   },
+   {
+    "name": "Hand Pose",
+    "url": [],
+    "comments": "Mean absolute distance between 2D hand keypoints of generated and ground-truth hand images, estimated with a pre-trained hand pose model (Ge et al. 2019); lower is better."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table III (How2Sign text2pose back-translation, BLEU-4 and ROUGE, dev and test, row 'Fast-SLP Transformers (Ours)' vs Progressive Transformers); Table I has the full BLEU-1..4/ROUGE for Fast-SLP. Table V: SignDiff pose2video, SSIM / Hand SSIM / Hand Pose / FID.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We propose a simple baseline for ASL production and report the scores of 17.19 and 12.85 on BLEU-4 on the How2Sign dev/test sets.",
+  "comments": "Text2pose trained on ~8,000 of the How2Sign training segments. PHOENIX-14T back-translation results (Table IV) and the ablations (Tables II, VI) are secondary."
+ }
+}

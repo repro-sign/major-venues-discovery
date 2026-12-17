@@ -1,0 +1,72 @@
+{
+ "paper_id": "100af4a2171420ebd6b2d60d189e4115b9b4f1cf",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Code repo comes from the paper's 'Our dataset is available here' hyperlink (PDF annotation). The README says it has the Scene-PHOENIX generation code and a PHOENIX-2014/Scene-PHOENIX loader; I saw no training code for BR+DAE in the top-level listing (README, assets, examples, generate_scene_phoenix), so reproducing the trained models may need reimplementation. LSUN and SUN397 listed because the main experiment uses them: LSUN images for Background Randomization training, and both to build the Scene-PHOENIX test sets. Their URLs come from the repo README. Table 1 text extraction is garbled; check the PDF for exact numbers. Compute not stated (only batch size 2, 100 epochs).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/art-jang/Signing-Outside-the-Studio"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "Scene-PHOENIX",
+   "LSUN",
+   "SUN397"
+  ],
+  "new_datasets": [
+   {
+    "name": "Scene-PHOENIX",
+    "license": "",
+    "url": [
+     "https://github.com/art-jang/Signing-Outside-the-Studio"
+    ],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Background-robustness benchmark by Jang et al. (BMVC 2022, KAIST): dev and test splits of PHOENIX-2014 in which the signer is matted (person segmentation) onto natural scene images from LSUN (10 classes) and SUN397 (397 classes); one dev split and three test splits per scene source. Not redistributed: generated deterministically with the authors' script from PHOENIX-2014 + LSUN + SUN397."
+   },
+   {
+    "name": "LSUN",
+    "license": "",
+    "url": [
+     "https://github.com/fyu/lsun"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [],
+    "comments": "Large-scale scene understanding image dataset (Yu et al., 2015), ~1M images in 10 scene classes; generic image data used for background replacement (no sign language)."
+   },
+   {
+    "name": "SUN397",
+    "license": "",
+    "url": [
+     "https://vision.princeton.edu/projects/2010/SUN/"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [],
+    "comments": "SUN scene database (Xiao et al.), ~0.1M images in 397 scene classes; generic image data used for background replacement (no sign language)."
+   }
+  ],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: all rows (VAC-Oracle, Baseline, w/ pretrain, w/ BR + DAE, VAC, VAC w/ BR, VAC w/ BR + DAE for K=1/10/100/1000); WER on PHOENIX-2014 dev/test and Scene-PHOENIX WER_LSUN and WER_SUN dev/test (Scene-PHOENIX test = average over three test splits).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experiments on two datasets (PHOENIX-2014, Scene-PHOENIX) demonstrate strong robustness to background shifts while maintaining the existing model performance.",
+  "comments": "Main results are Table 1; Tables 2-3 (extra training data, backbones) are ablations."
+ }
+}

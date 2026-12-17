@@ -1,0 +1,8 @@
+{
+ "paper_id": "df218dab2afb5bbab52c9dc0cc79dc01c044cdfb",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "The main goal of the present paper is to describe a workflow management and quality assurance system used in the project of developing the Polish Sign Language (polski język migowy, PJM) Corpus",
+ "notes": "Corpus annotation workflow / issue-tracker report; no computational method, no quantitative experiments.",
+ "fields": {}
+}

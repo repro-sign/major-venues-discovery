@@ -1,0 +1,51 @@
+{
+ "paper_id": "771274ba52488acc75eec34923516e25690f9482",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = Table 2 (classifier trained on non-expert vs expert-sorted lexicon, test set). The 364-class scaling experiment (Sec 6.2, numbers only in text: acc 0.93, recall 0.65, F1 0.63) treated as secondary. Paper says code is public without URL; repo found via web search and its README confirms it is the official implementation; Mediapi-RGB ortolang URL taken from that README. Video Swin Transformer pre-trained on BSL data (frozen) not listed as dataset. Expert review (Step 2) is part of the pipeline/data cleaning, not human evaluation of outputs. Area could alternatively be Recognition (frame-wise classification of lexical signs in continuous video); chose Spotting / glossing per paper keywords. Ground truth is partial (automatically derived), see Sec 5.1.",
+ "fields": {
+  "area_of_slp": [
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Automatic annotation of lexical signs (frame-level classification) in continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/JulieLascar/Annotation-of-LSF-subtitled-videos"
+  ],
+  "datasets": [
+   "Mediapi-RGB"
+  ],
+  "new_datasets": [
+   {
+    "name": "Mediapi-RGB",
+    "license": "",
+    "url": [
+     "https://www.ortolang.fr/market/corpora/mediapi-rgb/"
+    ],
+    "signed_languages": [
+     "fsl"
+    ],
+    "spoken_languages": [
+     "fra"
+    ],
+    "comments": "Bilingual LSF/French corpus (Ouakrim, Bull et al., VISAPP 2024; Bull, Ouakrim, Lascar, Braffort, Gouiffès; ISLRN 421-833-561-507-6): 86 hours of LSF videos by deaf journalists/presenters from the online media Média'Pi!, with French subtitles by Deaf translators manually aligned to the signing. Distributed via ORTOLANG (incl. Swin video features)."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "F1",
+   "Recall"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: Recall, F1 and Accuracy on the test set for classifiers trained on data 'w/o expert' and 'w expert' (2-layer MLP on frozen Video Swin features).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The performance of the two classifiers is very promising and shows that, despite the fact that D1 contains more data, using D2 produces similar scores. There is no difference despite the more challenging conditions of the expertised lexicon and, above all, much greater precision.",
+  "comments": "Metrics are averaged per video then per class (Sec 5.3); ground truth is partial (weakly supervised annotations)."
+ }
+}

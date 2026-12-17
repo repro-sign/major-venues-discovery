@@ -1,0 +1,71 @@
+{
+ "paper_id": "38966c520e960fd25058ed792b46eaa5320e6821",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The correct dictionary entry is the first search result in 30.48% of the cases. When we consider the five first search results, we achieve an accuracy of 55.24%, and the top-20 accuracy is 63.81%.",
+ "notes": "Main results are only in running text (Sec. 5.1) plus graphs (Fig. 2 dictionary size, Fig. 3 seen vs unseen). Single system, so ranking 'no' (variation over dictionary size / seen-unseen is analysis, not system comparison). Code repo found by web search and opened: README says the prototype is 'based on this paper' with an updated SLR model (so the repo may not reproduce the paper's exact numbers). Corpus VGT used for pre-training the classifier (24,967 examples, 292 signs). VGT dictionary subset (500 signs) and the ad-hoc query set (105 executions of 10 signs by 20 hearing non-signers) proposed as new. Area: Retrieval; isolated sign recognition is only the pre-training task. 'top-20 accuracy' not in catalogue -> new metric. Compute sentence is inference runtime only.",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Video-based sign language dictionary search"
+  ],
+  "code_repos": [
+   "https://github.com/m-decoster/VGT-SL-Dictionary"
+  ],
+  "datasets": [
+   "Corpus VGT",
+   "VGT dictionary",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "VGT dictionary",
+    "license": "",
+    "url": [
+     "https://woordenboek.vlaamsegebarentaal.be/"
+    ],
+    "signed_languages": [
+     "vgt"
+    ],
+    "spoken_languages": [
+     "nld"
+    ],
+    "comments": "Woordenboek Nederlands-Vlaamse Gebarentaal / Vlaamse Gebarentaal-Nederlands (Van Herreweghe, Vermeerbergen, De Weerdt, Van Mulders): online Flemish Sign Language dictionary, one video per sign (10,025 signs) with ID glosses and Dutch translations. De Coster & Dambre (SLTAT 2023) use a random 500-sign subset as the searchable dictionary/evaluation set."
+   },
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "vgt"
+    ],
+    "spoken_languages": [
+     "nld"
+    ],
+    "comments": "Query set of 105 webcam videos: 20 hearing inexperienced/first-time signers imitating 10 VGT dictionary signs (5 seen in pre-training, 5 unseen), recorded at the 2022 HRI Winterschool in Ghent. Ad-hoc dataset created for 'Querying a sign language dictionary with videos using dense vector search'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-20 accuracy"
+  ],
+  "new_metrics": [
+   {
+    "name": "top-20 accuracy",
+    "url": [],
+    "comments": "Fraction of queries whose correct item is among the 20 highest-ranked predictions/search results."
+   }
+  ],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 5.1 text: top-1 (30.48%), top-5 (55.24%) and top-20 (63.81%) accuracy of dense vector search over the 500-sign VGT dictionary subset with the 105 query videos; Fig. 2 and Fig. 3 (graph-only) as supporting.",
+  "compute_requirements": "Processing a two-second query sampled at 15 frames per second takes 3656 milliseconds on a laptop CPU (an eight-core i7-8650U clocked at 1.9GHz) on average.",
+  "textual_conclusion": "The proposed algorithm is able to retrieve not only seen signs, but also signs that our model was not trained on (essentially performing one-shot classification).",
+  "comments": "Results reported in text and graphs only (no results table)."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "paper_id": "ab48a6c79735f6ed0ae4131a0d4929a94d2317d1",
+ "decision": "include",
+ "reason": "",
+ "evidence": "This research looks at how well an algorithm can be trained to spot certain mouthing points and output the mouth annotations with a high degree of accuracy.",
+ "notes": "Borderline on criterion 2: classifies mouthing/mouth-gesture annotations (non-manual, meaningful units such as mouth morphemes) from OpenPose mouth keypoints with a Random Forest; included since mouth morphemes are linguistic units. Results only in a tiny Table 1 (validation accuracy and test balanced accuracy, with vs. without SMOTE resampling). Dataset is the BU NCSLGR corpus ('Corpus of American Sign Language (ASL) Video Data from Native Signers', https://www.bu.edu/asllrp/cslgr/), mapped to catalogue entry 'NCSLGR'; the ELAN mouthing annotations were created by DePaul University and are not stated to be released. Sub-area: no listed value fits mouthing classification exactly; chose 'Continuous signing videos' since frames come from a continuous corpus. The list in the paper says '9 annotations' but enumerates 8. Video counts are inconsistent (1,800 vs 2,217). No code found (one web search).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "NCSLGR"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy",
+   "Balanced accuracy"
+  ],
+  "new_metrics": [
+   {
+    "name": "Balanced accuracy",
+    "url": [],
+    "comments": "Mean of per-class recall (accuracy averaged over classes), robust to class imbalance."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: Random Forest Classifier with and without SMOTE resampling; validation accuracy and test balanced accuracy.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Although the dataset used was small, we can see that a model can be trained to be effective in figuring out what mouth gestures are being used on specific facial points.",
+  "comments": "",
+  "notes": ""
+ }
+}

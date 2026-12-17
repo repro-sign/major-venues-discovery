@@ -1,0 +1,47 @@
+{
+ "paper_id": "747a09d3075e056148137fba32e035b2699c56f5",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We demonstrate that both methods perform relatively well, and discuss the practical implications of the methods.",
+ "notes": "Borderline on criterion 2: the task is eye-blink detection in LSF dialogue video, motivated linguistically (blinks as prosodic boundary markers, 'based on a linguistic definition of blinks'), but blinks are a non-manual feature, not signs/glosses. Included because it targets a linguistic unit of sign language with computational methods and F1 scores; checker should confirm. area_of_slp given as free-form 'Non-manual feature detection' (none of the fixed values fits). Main experiment taken as blink detection (Tables 4-6, F1); Table 3 (CNN eye-openness classifier: test loss, accuracy, macro/micro/weighted F1) is a component evaluation, left as secondary. Note the paper selects the best threshold per signer on the evaluated videos ('the best results are reported'). Dicta-Sign-LSF-v2 (Belissen et al. 2020) is not the same as catalogue 'Dicta-Sign' (multilingual lexicon), so proposed as new; paper gives no URL for it (only 'Videos and the partial annotations of the data are available online'), url left empty. OSF link is for the authors' code and blink annotations ('Codes and the data are available on OSF online repository'); it is a view-only link.",
+ "fields": {
+  "area_of_slp": [
+   "Non-manual feature detection"
+  ],
+  "sub_area_of_slp": [
+   "Eye blink detection"
+  ],
+  "code_repos": [
+   "https://osf.io/dth2q/?view_only=79f372c1776849258261c26f0f0b6ca6"
+  ],
+  "datasets": [
+   "Dicta-Sign-LSF-v2"
+  ],
+  "new_datasets": [
+   {
+    "name": "Dicta-Sign-LSF-v2",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "fsl"
+    ],
+    "spoken_languages": [
+     "fra"
+    ],
+    "comments": "Remake of the LSF part of the Dicta-Sign corpus (Belissen, Braffort, Gouiffes, LREC 2020, 'Dicta-Sign-LSF-v2: Remake of a Continuous French Sign Language Dialogue Corpus and a First Baseline for Automatic Sign Language Processing'): loosely elicited dialogues about European travel, 9 dyads / 18 signers, 25 fps video, partial gloss annotations (right/left/two-handed) and loose translations for a subset. Susman & Kimmelman added manual eye-blink annotations for 26 videos (2h59m, 4342 blinks), released with their code on OSF (https://osf.io/dth2q/?view_only=79f372c1776849258261c26f0f0b6ca6); their experiments use 9 videos from 5 signers (1565 blinks)."
+   }
+  ],
+  "metrics": [
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (blink-detection F1 per signer for the 4-signer CNN models: Eyes/Face crops, 100/200 epochs, rules R1/R2, best threshold in brackets) and Table 5 (EAR+R1/R2 vs best CNN per signer); Table 6 (held-out signer A11 across 1-4 signer models) as supporting.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We have demonstrated that both a CNN-based approach and an EAR-based approach (which uses an existing CV solution, MediaPipe), perform the task of eye blink identification in sign language data reasonably well, but only if supplemented by specific rules that take into account the temporal structure of eye blinks.",
+  "comments": "Task is detection of eye blinks (prosodic non-manual markers) in LSF, not sign recognition."
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "0246896d55863a16cdc3b9d33be3c112d38f6a3e",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We discuss plans for developing ASLNet, the large-scale alignment of the Princeton Word- Net (Miller, 1995; Fellbaum, 2010) and Sign- Study (www.signstudy.org), a database of Amer- ican Sign Language (ASL) signs.",
+ "notes": "Plans/position paper for a wordnet for ASL; no experiments, no numbers. Could also be argued as 'not SLP' (lexicographic resource, no computational processing of sign data); chose the quantitative-experiments reason as the clearer one."
+}

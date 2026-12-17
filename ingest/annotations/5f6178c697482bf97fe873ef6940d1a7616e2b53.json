@@ -1,0 +1,8 @@
+{
+ "paper_id": "5f6178c697482bf97fe873ef6940d1a7616e2b53",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "The main contribution of this paper is the specification of the elicitation protocol, explaining the variables that are likely to affect the diagrams collected.",
+ "notes": "Corpus elicitation protocol for hand-drawn LSF discourse diagrams; no computational method and no experiments (would also fail the quantitative-experiments criterion).",
+ "fields": {}
+}

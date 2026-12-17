@@ -1,0 +1,44 @@
+{
+ "paper_id": "8966869996d04deb8a62e72496f28cb4b4199384",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "BORDERLINE include. The input is hand-coded phonological transcriptions of JSL syllables (no video): native signers coded 2,891 syllables into a feature scheme. An L1 logistic regression classifies well-formed vs ill-formed syllables. It uses sign language data (in symbolic notation), has a computational method and a linguistic purpose, and reports Accuracy/F1 (Table 1). It is not recognition of signs from video, so the area is free-form. Rejected alternative: exclude as 'not SLP' (phonology study). Pseudo active learning results are only in figures (secondary). Spoken languages left empty: no spoken-language text is involved; sources are Japanese-JSL dictionaries. No code mentioned; did not web-search because the 2017 paper has no indication of code; set N/A.",
+ "fields": {
+  "area_of_slp": [
+   "Phonological well-formedness classification"
+  ],
+  "sub_area_of_slp": [
+   "Syllable well-formedness classification from hand-coded phonological features"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "jsl"
+    ],
+    "spoken_languages": [],
+    "comments": "2,891 Japanese Sign Language syllables taken from Yonekawa (1997) Japanese-JSL dictionary and the 'Our Sign Language' book series (Japanese Federation of the Deaf). 25 JSL natives hand-coded each syllable with Hara's (2016b) coding scheme (type, handshape, location, movement, contact, palm and wrist direction) and labeled it well-formed or ill-formed. Split: train 2,053 well-formed + 538 ill-formed; test 238 + 52. Ad-hoc dataset created for 'Analyzing Well-Formedness of Syllables in Japanese Sign Language' (Yawata et al., IJCNLP 2017); data must be requested from the authors (last author, Daisuke Hara, Toyota Technological Institute)."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: most-frequent baseline, binary features, binary + combinatorial features; test set; Accuracy and F1 (on ill-formed class).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The results show that our classifier achieves 87.0% in accuracy and that the active learning can reduce the number of annotations.",
+  "comments": "Input is hand-coded phonological feature vectors, not video. Active-learning curves (Figs. 2-3) are secondary."
+ }
+}

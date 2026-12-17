@@ -1,0 +1,7 @@
+{
+ "paper_id": "71a7c4329cf895d231e7b61106e904a134086170",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper has described the collection procedure and the contents of our new ASL-100-RGBD dataset.",
+ "notes": "Dataset description only (ASL-100-RGBD, Kinect v2), no recognition experiments."
+}

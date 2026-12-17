@@ -1,0 +1,35 @@
+{
+ "paper_id": "236636d77a95b1dda141cb4c4df73e96e44c2e13",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as Table 2 (sentence-level translation, the benchmark's primary task); Table 3 discourse-level/timed BLEU is arguably also important but kept secondary, so Timed BLEU not added as metric. copied_scores=yes because the How2Sign human baseline in Table 2 is from Tanzer et al. (2024a). How2Sign listed because Table 2 reports finetuned results on it as a reference point (borderline). Human baseline = human translations scored with BLEU, not human evaluation of outputs. Dataset release link in paper footnote is a hyperlink not in extracted text (web search says Kaggle googleai/fleurs-asl, not opened). No code repo found in paper or one web search.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "FLEURS-ASL",
+   "Youtube-ASL",
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: sentence-level ASL-to-English translation on FLEURS-ASL, rows 'Caption-level' and 'Ours' (sentence-level and context+sentence-level), zero-shot / signer-independent / signer-dependent finetuning, BLEU (BLEURT); How2Sign column as reference point",
+  "compute_requirements": "We train each model on 64 TPUv3s for 200k steps with batch size 128 and Adafactor (Shazeer and Stern, 2018) learning rate 0.001 using the T5X framework (Team, 2022b) (10k steps = ∼1 hour), with validation BLEU as the checkpoint selection criterion.",
+  "textual_conclusion": "This model meets or exceeds the performance of phrase-level baselines while supporting a multitude of new tasks.",
+  "comments": "Models trained on YouTube-ASL (MediaPipe Holistic landmarks + T5v1.1-Base), evaluated on the new FLEURS-ASL benchmark. Discourse-level (Table 3, Timed BLEU), caption alignment (Table 4, frame accuracy) and frontier-model results (Table 5) are secondary."
+ }
+}

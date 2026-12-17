@@ -1,0 +1,7 @@
+{
+ "paper_id": "7f6f81cf42bd9c8690e426e6cac3e6b3d1db185f",
+ "decision": "exclude",
+ "reason": "The paper is not in English",
+ "evidence": "Nous présentons ici de premiers travaux abordant la question de règles de passage entre deux formalismes décrivant la sémantique d’adverbiaux temporels respectivement pour le français et pour la Langue des Signes Française (LSF).",
+ "notes": "The body is in French; only the title and abstract have English versions. It would also probably fail the quantitative-experiment criterion: it is a corpus-based study of formalisms for translation rules covering 95 adverbials."
+}

@@ -1,0 +1,75 @@
+{
+ "paper_id": "bef9e313222d49138f1e360d2765b83fce47e29d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "BORDERLINE include. This is close to a corpus-linguistics study: it compares three ways of segmenting the STS Corpus into utterance units (prosodic units from a 322 ms pause threshold, syntactic units from UD dependency trees, translation-tier units). Computational parts: rule-based automatic segmentation, the Staccato agreement algorithm, MediaPipe movement peaks. The only explicit numbers are Table 2 (overlap percentages) and the peak/segmentation co-occurrence counts in Sec. 4. Staccato scores are shown only as a plot (Fig. 3). Rejected alternative: exclude as 'Paper is not on Sign Language Processing' (no learned system; utterance units are mostly manual annotations being compared). No ML system is ranked. The metric is ad hoc, so I proposed a new metric record. MediaPipe peak-alignment percentages (1.9%/2.7%, 8.1%/9.3%) are a secondary experiment.",
+ "fields": {
+  "area_of_slp": [
+   "Segmentation / tokenization",
+   "Alignment"
+  ],
+  "sub_area_of_slp": [
+   "Utterance segmentation evaluation (prosodic vs syntactic vs translation units)"
+  ],
+  "code_repos": [
+   "https://osf.io/fw825/"
+  ],
+  "datasets": [
+   "Swedish Sign Language Corpus",
+   "UD Swedish Sign Language"
+  ],
+  "new_datasets": [
+   {
+    "name": "Swedish Sign Language Corpus",
+    "license": "",
+    "url": [
+     "https://hdl.handle.net/1839/b9b9c88a-f8df-4fa5-8eb0-53622108764d"
+    ],
+    "signed_languages": [
+     "swl"
+    ],
+    "spoken_languages": [
+     "swe"
+    ],
+    "comments": "Swedish Sign Language (STS) Corpus (Mesch et al. 2012), Sign Language Section, Dept. of Linguistics, Stockholm University, collected 2009-2011. Conversations and narratives annotated in ELAN with sign glosses and idiomatic written-Swedish translations. Also online as STS-korpus (Öqvist et al. 2020). The paper uses 6 ELAN files: 12 signers, 14 min 5 s, 1621 sign tokens."
+   },
+   {
+    "name": "UD Swedish Sign Language",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "swl"
+    ],
+    "spoken_languages": [
+     "swe"
+    ],
+    "comments": "Universal Dependencies treebank for Swedish Sign Language (Östling et al. 2017, NoDaLiDa). A subset of the STS Corpus with dependency annotations: 1610 sign glosses in 203 sentences. Part of the Universal Dependencies collection."
+   }
+  ],
+  "metrics": [
+   "Segment content overlap",
+   "Staccato degree of organization"
+  ],
+  "new_metrics": [
+   {
+    "name": "Segment content overlap",
+    "url": [],
+    "comments": "Share of identical sign-annotation sequences (segments) between two segmentation tiers, given as count/total and a percentage."
+   },
+   {
+    "name": "Staccato degree of organization",
+    "url": [],
+    "comments": "Segmentation agreement score from the Staccato algorithm (Lücking et al. 2011; Thomann's graph-theoretical segment alignment), as implemented in ELAN. Range -1 to 1, where 0 = chance from Monte Carlo simulation."
+   }
+  ],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (number of units per type) and Table 2 (pairwise overlap of sign sequences between prosodic, syntactic and translation utterance units); optionally the Staccato scores in Figure 3 (plot only).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In this study, it was found that the three methods for identifying utterance units arrive at quite different exact sequences of signs, with at most around 30% overlap in the sequences of signs identified through the different segmentation methods. This shows a low degree of content equivalence between the methods, suggesting that the translation segmentations used in some previous work as a proxy for a sentence-like unit (cf. Sjons, 2013; Östling et al., 2015) do not correspond very closely to the clause-like units identified through manual syntactic annotation (Östling et al., 2017).",
+  "comments": "OSF repository https://osf.io/fw825/ holds both data and R code (stated in the paper)."
+ }
+}

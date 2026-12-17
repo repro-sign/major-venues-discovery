@@ -1,0 +1,50 @@
+{
+ "paper_id": "7811df11a75f58646d04b3132d35f0656e50a109",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment: Table 13 (CSL-Daily, stressed in abstract), S2T and S2G2T blocks; PHOENIX-2014-T (Table 12) secondary and not listed. Monolingual Chinese texts used to create synthetic training pairs: Wikipedia (open wikipedia corpus [3], WMT19) and a trivia subset of WebText from CLUE [51]; listed as datasets since they are trained on in the main system. Reused the 'Wikipedia' record (proposed for another paper with eng/deu dumps) - here it is Chinese Wikipedia; checker may prefer a separate record. CLUE WebText URL not given in the paper -> url empty. Baselines in Table 13 (SL-Luong, Joint-SLRT) on the new CSL-Daily dataset appear re-run by the authors (no 'reported in' marks), so copied_scores no; Table 12 (PHOENIX) does copy scores. Paper says 'ROUGE refers to ROUGE-L F1-Score' -> ROUGE-L. Code: none in paper; one web search found no official repo. Dataset URL in paper: http://home.ustc.edu.cn/~zhouh156/dataset/csl-daily (catalogue record has a different URL).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "CSL-Daily",
+   "Wikipedia",
+   "CLUE WebText"
+  ],
+  "new_datasets": [
+   {
+    "name": "CLUE WebText",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [
+     "zho"
+    ],
+    "comments": "Chinese web text corpus released with the CLUE Chinese language understanding benchmark (Xu et al., COLING 2020). Zhou et al. (CVPR 2021) extract a subset about trivia in daily life as monolingual Chinese text for sign back-translation; text-only."
+   }
+  ],
+  "metrics": [
+   "ROUGE-L",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 13 (CSL-Daily, Dev and Test, ROUGE and BLEU-1..4), rows 'BN-TIN-Transf. (baseline)' and 'BN-TIN-Transf.+SignBT (ours)' in the S2T block (plus the S2G2T block and SL-Luong / Joint-SLRT rows).",
+  "compute_requirements": "Experiments are run on 4 Titan RTX GPUs. [sign embedding pre-training] ... Experiments are run on 1 Titan RTX GPU. [transformer SLT]",
+  "textual_conclusion": "Extensive experimental results and analysis of SLT methods are reported on CSL-Daily. With the proposed sign back-translation method, we obtain a substantial improvement over previous state-of-the-art SLT methods.",
+  "comments": "Main results on CSL-Daily (introduced in this paper); PHOENIX-2014-T results in Table 12 are secondary. Monolingual text (Wikipedia, CLUE) used for synthetic back-translated training pairs.",
+  "notes": ""
+ }
+}

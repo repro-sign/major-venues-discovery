@@ -1,0 +1,33 @@
+{
+ "paper_id": "8946a0ad10fb0a97b85c449365fd1860f8adc1a6",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our results show that self-supervised visual embeddings achieve the highest average accuracy 86.12 %, outperforming both multi-modal fusion 84.28 % and pose-based representations 76.74 %.",
+ "notes": "Classification of 55 ISL glosses from ELAN-segmented clips cut out of continuous Signs of Ireland signing (~1,950 instances, 80/20 stratified split), with 3 feature types x 8 classifiers. I classed it as isolated signing videos, because each clip is classified alone even though it comes from continuous signing. Table 4 also lists top-K accuracy, macro/weighted F1 and log loss, but no numbers are given for them. Only Accuracy (Tables 6 and 7) and per-class F1 (Table 8) are reported, so only those are listed. Training times are in Table 7. No code is linked in the paper, and one web search found no repository. Split is random (stratified by gloss), so signers overlap between train and test.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Signs of Ireland"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy",
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 7 (accuracy of 8 classifiers x DINOv2 / MediaPipe / multi-modal features on the 20% test split); Table 6 gives the averages; Table 8 per-class F1 of XGBoost+DINOv2.",
+  "compute_requirements": "Hardware: GPU-accelerated (Google Colab Pro, CUDA-enabled) (Table 5); per-classifier training times are given in Table 7.",
+  "textual_conclusion": "Our results show that self-supervised visual embeddings achieve the highest average accuracy 86.12 %, outperforming both multi-modal fusion 84.28 % and pose-based representations 76.74 %.",
+  "comments": ""
+ }
+}

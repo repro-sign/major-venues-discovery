@@ -1,0 +1,53 @@
+{
+ "paper_id": "ff98c2fd4907b117b62c4688c0f6843e39f0b6a1",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "MeineDGS (Public DGS Corpus, MeineDGS-V split of Saunders et al.) mapped to catalogue entry 'DGS Corpus' - check. Main experiment = Tables 3 and 4 (translation on MeineDGS-V and DGS-20); Table 2 (isolated spotter recognition accuracy) treated as secondary. BOBSL listed because the spotter used in the pipeline was pre-trained on Kinetics+BOBSL (borderline; the paper does not state explicitly which spotter Table 3 uses). Area could additionally include 'Spotting / glossing' since the first stage is a sign spotter; kept to Translation. Code URL is from the paper (spotter code + weights), not opened. ChatGPT gpt-3.5-turbo via API (closed model). DGS-20 has no stated release.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://gitlab.surrey.ac.uk/cogvispublic/sign-spotter"
+  ],
+  "datasets": [
+   "DGS Corpus",
+   "DGS-20",
+   "BOBSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "DGS-20",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "20 German Sign Language videos recorded by a single deaf signer: 10 unique German sentences, each signed twice, using only glosses from the 2,301-class MeineDGS-V spotter vocabulary (Sincan & Bowden, University of Surrey). Ad-hoc dataset created for Spotter+GPT: Turning Sign Spottings into Sentences with LLMs; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (MeineDGS-V test set) and Table 4 (DGS-20): rows Spotter+GPT, Spotter+Transformer, Sub-GT+GPT / GT+GPT; columns B-1..B-4 and BLEURT.",
+  "compute_requirements": "We tested it on two machines: a desktop with an NVIDIA RTX 3090 and a laptop with an NVIDIA RTX 5000.",
+  "textual_conclusion": "Experimental results on MeineDGS-V and a newly collected DGS-20 dataset show that Spotter+GPT produces coherent and semantically accurate sentences, especially when the spotter successfully identifies relevant glosses.",
+  "comments": "Uses the original (not lowercased) MeineDGS spoken sentences rather than the Saunders et al. preprocessed text. Compute sentence refers to real-time inference, not training."
+ }
+}
