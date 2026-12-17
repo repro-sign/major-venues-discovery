@@ -1,0 +1,8 @@
+{
+ "paper_id": "8548375279054e7da8514ce5efc229387dca3004",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We present ongoing work dealing with a Linked Open Data (LOD) compliant representation of Sign Language (SL) data, with the goal of supporting the cross-lingual linking of SL data, also to Spoken Language data.",
+ "notes": "Resource/representation paper: converts the Danish Sign Language dictionary + DanNet links to RDF/OntoLex-Lemon and links Nordic wordnets via OMW IDs. No experiments or metrics at all. 'Paper is not on Sign Language Processing' would also be defensible (lexical data modelling, no recognition/translation etc.); I chose the criterion-3 reason because it clearly applies.",
+ "fields": {}
+}

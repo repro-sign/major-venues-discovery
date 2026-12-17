@@ -1,0 +1,65 @@
+{
+ "paper_id": "4e39e59f41a480f68c934cc38eb874a25ceb5073",
+ "decision": "include",
+ "reason": "",
+ "evidence": "In the case of no additional target annotation besides sentences, the proposed methodology attains 13.25 BLUE-4 and 36.28 ROUGE scores which improves the current state-of-the-art by 4 points in BLUE-4 and 5 points in ROUGE.",
+ "notes": "Main experiment taken as Table III (setting stressed in abstract: no target-domain annotation; 13.25 BLEU-4 / 36.28 ROUGE = Multitask row). Table V (adds PHOENIX-2014 hand-shape data, DeepHand) is secondary, so PHOENIX-2014 not listed; Table I (end-to-end input analysis) copies the full-frame row from Camgoz et al. 2018 but is not the main table. Hand-shape CNN training data: Koller et al. 2016 '1 Million Hands' (Danish + NZSL dictionary parts; PHOENIX-2014 part excluded for Table III) and HospiSign ('Small'); Kinetics only via pretrained I3D (Group 2), ImageNet via pretrained CNNs; both added as borderline. ROUGE is ROUGE-L F1; used catalogue name 'ROUGE' (more used than 'ROUGE-L'). Table IV hand-shape classification Top-1/Top-5 is auxiliary, not included in metrics. Ethics: 'Interpreting the sign language to ordinary people definitely alleviates the burden for the deaf who suffer from the lack of communication in daily life.' ('ordinary people' vs deaf; 'suffer'). No code found in paper or quick web search. [Removed ImageNet, Kinetics: only behind a pre-trained backbone that is fine-tuned or frozen, not used by the main experiment itself.]",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "1 Million Hands",
+   "HospiSign"
+  ],
+  "new_datasets": [
+   {
+    "name": "1 Million Hands",
+    "license": "",
+    "url": [
+     "https://www-i6.informatik.rwth-aachen.de/~koller/1miohands-data/"
+    ],
+    "signed_languages": [
+     "dsl",
+     "nzs",
+     "gsg"
+    ],
+    "spoken_languages": [],
+    "comments": "Koller, Ney & Bowden (CVPR 2016, 'Deep Hand'): over one million weakly labelled hand-shape crops from Danish SL and New Zealand SL dictionary videos and RWTH-PHOENIX-Weather 2014, labelled with 60 hand-shape classes + junk class; 3359 manually labelled test frames from PHOENIX-2014. URL from memory of the RWTH page, please verify."
+   },
+   {
+    "name": "HospiSign",
+    "license": "",
+    "url": [
+     "http://dogasiyli.com/hospisign/"
+    ],
+    "signed_languages": [
+     "tsm"
+    ],
+    "spoken_languages": [],
+    "comments": "Recep Doğa Siyli, Boğaziçi University: frame-wise annotated isolated Turkish Sign Language dataset (hospital domain); used here as 56,100 frames, 30 signs, 7 signers, 45 context-dependent hand-shape classes obtained semi-supervised."
+   }
+  ],
+  "metrics": [
+   "ROUGE",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table III (all four groups of tokenization approaches; key row Group 4 'Multitask'), PHOENIX-2014T test set, ROUGE and BLEU-1 to BLEU-4.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In the case of no additional target annotation besides sentences, the proposed methodology attains 13.25 BLUE-4 and 36.28 ROUGE scores which improves the current state-of-the-art by 4 points in BLUE-4 and 5 points in ROUGE.",
+  "comments": "Main results without target-domain annotations (Table III); Table V results using additional PHOENIX-2014 hand-shape annotations are secondary."
+ }
+}

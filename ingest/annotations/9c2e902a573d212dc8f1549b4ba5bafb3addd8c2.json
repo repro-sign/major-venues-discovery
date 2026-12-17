@@ -1,0 +1,7 @@
+{
+ "paper_id": "9c2e902a573d212dc8f1549b4ba5bafb3addd8c2",
+ "decision": "exclude",
+ "reason": "Requires specialized hardware",
+ "evidence": "Flex sensors mounted on a glove cap- ture finger-bending data, which are processed by a one- dimensional convolutional neural network",
+ "notes": "Flex-sensor glove data for 13 Tamil vowel signs; no data release found in the paper. Also uses 'Deaf & Mute' in title (irrelevant since excluded)."
+}

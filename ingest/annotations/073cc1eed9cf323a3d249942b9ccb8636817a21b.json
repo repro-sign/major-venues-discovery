@@ -1,0 +1,55 @@
+{
+ "paper_id": "073cc1eed9cf323a3d249942b9ccb8636817a21b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Table 2 is garbled in the text extraction (PDF could not be rendered here): BLEU rows are clear (GDT 47.91/39.13/33.31/29.33; Morpheme 45.67/36.77/30.88/26.96; BPE 47.07/38.09/32.23/28.22), but the WER column extracted as '42.36 55.14 56.98' -- assignment to rows should be checked in the PDF (text says GDT best, morpheme worst, which would not match a simple top-down order). ImageNet added only because the EfficientNet backbone is ImageNet-pretrained (borderline). Original NIA 'Disaster Safety Information Sign Language Video Dataset' (AI Hub) is the source of SSL; only the refined SSL is used in experiments, so not listed separately (mentioned in SSL comments). [Removed ImageNet: only behind a pre-trained backbone that is fine-tuned or frozen, not used by the main experiment itself.]",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/SSL-Sign-Language/Korean-Disaster-Safety-Information-Sign-Language-Translation-Benchmark-Dataset"
+  ],
+  "datasets": [
+   "SSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "SSL",
+    "license": "",
+    "url": [
+     "https://github.com/SSL-Sign-Language/Korean-Disaster-Safety-Information-Sign-Language-Translation-Benchmark-Dataset"
+    ],
+    "signed_languages": [
+     "kvk"
+    ],
+    "spoken_languages": [
+     "kor"
+    ],
+    "comments": "SSL: Korean disaster Safety information Sign Language translation benchmark dataset (Kim et al., Yonsei University, LREC-COLING 2024). Refined subset of the NIA (National Information Society Agency, South Korea) 'Disaster Safety Information Sign Language Video Dataset' from AI Hub (https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&aihubDataSe=realm&dataSetSn=636): videos with 25-30 fps and <400 frames, train/test re-split on vocabulary intersection, cropped/resized to 256x256, with MediaPipe Holistic skeletons, Korean text and gloss labels (incl. expert gloss segmentation). 10,170 train / 2,452 test videos. Released via GitHub (access may depend on AI Hub terms)."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, all three rows (GDT, Morpheme, BPE tokenizers): BLEU-1..4 for SLT and WER for SLR on the SSL test set, Joint Learning Sign Language Transformer (Camgoz et al. 2020) baseline.",
+  "compute_requirements": "When using the Transformer architecture with the same structure as Camgoz et al. (2020), training a 400-frame video requires about 21GB of GPU memory.",
+  "textual_conclusion": "We empirically demonstrate that the baseline performance varies depending on the tokenization method applied to gloss sequences. In particular, tokenization based on characteristics of sign language outperforms tokenization considering characteristics of spoken language and tokenization utilizing statistical techniques.",
+  "comments": ""
+ }
+}

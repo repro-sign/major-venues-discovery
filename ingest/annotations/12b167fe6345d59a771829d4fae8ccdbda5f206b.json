@@ -1,0 +1,8 @@
+{
+ "paper_id": "12b167fe6345d59a771829d4fae8ccdbda5f206b",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "we are based on a shallow labelling of only 6 emotions, we don't consider linguistic content/markers and we focus on the face, ignoring spatial and manual elements.",
+ "notes": "Borderline. Uses sign language data (FePh, frames from PHOENIX DGS videos) and CNN fine-tuning with accuracy numbers, but the task is classification of Ekman emotion facial expressions, not of meaningful sign language units (signs, glosses, fingerspelling, utterances) - the authors say explicitly that linguistic markers are not considered. If the survey counts affective facial expression recognition in signing as SLP, it would be included as Recognition with FePh (new dataset), Accuracy + sensitivity, Table 5 (5-fold CV).",
+ "fields": {}
+}

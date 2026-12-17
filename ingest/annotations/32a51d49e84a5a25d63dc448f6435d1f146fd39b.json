@@ -1,0 +1,8 @@
+{
+ "paper_id": "32a51d49e84a5a25d63dc448f6435d1f146fd39b",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "For the user evaluation, a workshop was organized with a small number of future users to evaluate the interface of Signbank 2.0 and its usability. The feedback of the users is overall positive",
+ "notes": "System description of a lexical database / web platform (Signbank 2.0); only informal usability feedback, no automatic metrics. Arguably also not SLP (no computational processing of sign data), but criterion 3 is unambiguous.",
+ "fields": {}
+}

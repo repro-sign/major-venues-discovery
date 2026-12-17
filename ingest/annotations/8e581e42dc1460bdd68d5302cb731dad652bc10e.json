@@ -1,0 +1,8 @@
+{
+ "paper_id": "8e581e42dc1460bdd68d5302cb731dad652bc10e",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper describes the CatFormCompare tool, designed to enable the comparison of phonological content between pairs of signs, especially in larger datasets.",
+ "notes": "BORDERLINE, check first. The paper is a sign-phonology research tool: a rule-based Python script compares hand-coded SL CatForm phonological strings of 1,880 Kenyan Sign Language (KSL) lexicon entries to find minimal pairs, and it is evaluated against 449 'ground truth' minimal pairs (Table 5: 96/449 = 21% found). I excluded it because the input is manual phonological transcription, not sign language video/pose, and the goal (phonological distance / minimal pairs for linguistic research) is sign linguistics rather than recognising/translating/producing signs. Literal reading of the criteria could include it: there is sign language data (a coded KSL lexicon), a computational method, and a quantitative result (match rate vs ground truth, Table 5). If included: area free-form e.g. 'Phonological similarity / minimal pair detection'; dataset: KSL lexical database of 1,880 signs (Morgan 2022; sample released at https://doi.org/10.25592/uhhfdm.18534); metric: % of ground-truth minimal pairs matched (recall-like); what_to_reproduce: Table 5, 'All' row; code: tool in the Hamburg research data repository (same DOI).",
+ "fields": {}
+}

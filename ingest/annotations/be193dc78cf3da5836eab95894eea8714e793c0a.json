@@ -1,0 +1,7 @@
+{
+ "paper_id": "be193dc78cf3da5836eab95894eea8714e793c0a",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Trying (Rust et al., 2024) as an open model did not perform above chance in the final reading comprehension dataset.",
+ "notes": "Dataset paper; all quantitative experiments (Table 2, Table 4) are on speech/text comprehension and ASR. The ASL part is only a data release; the single ASL attempt is reported in one sentence without numbers. Could alternatively be excluded as 'Paper is not on Sign Language Processing' (experiments are speech-only)."
+}

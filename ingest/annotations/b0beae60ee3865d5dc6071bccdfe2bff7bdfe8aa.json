@@ -1,0 +1,38 @@
+{
+ "paper_id": "b0beae60ee3865d5dc6071bccdfe2bff7bdfe8aa",
+ "decision": "include",
+ "reason": "",
+ "evidence": "On the Phoenix-2014T benchmark, our dual encoder architecture consistently outperforms its single-stream variants and achieves the highest BLEU-4 score among existing gloss-free SLT approaches.",
+ "notes": "DGS Corpus listed as borderline: the I3D encoder is initialised with weights pre-trained on MeineDGS (from the authors' earlier work), not trained on it here. Table 1 text extraction is garbled; check PDF. No code found (one web search).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "DGS Corpus"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'DVE-SLT (Ours)', PHOENIX-2014T test set, BLEU-1..4, ROUGE-L, BLEURT (other rows are copied from the literature); single-encoder variants in Table 2 support the main claim.",
+  "compute_requirements": "Our model is implemented using PyTorch [22] and trained on a single NVIDIA A100 GPU.",
+  "textual_conclusion": "On the Phoenix-2014T benchmark, our dual encoder architecture consistently outperforms its single-stream variants and achieves the highest BLEU-4 score among existing gloss-free SLT approaches.",
+  "comments": ""
+ }
+}

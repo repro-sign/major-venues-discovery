@@ -1,0 +1,35 @@
+{
+ "paper_id": "7208c268c068b6139e12986da4c1171916524554",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate our method on the recently re- leased AUTSL dataset for isolated sign recognition and ob- tain 92.92% accuracy on the test set using only RGB data.",
+ "notes": "Main experiment = isolated sign recognition on AUTSL (RGB only). Two parts: (a) validation-set comparison of VTN / VTN-HC / VTN-PF, given as numbers in Section 5 text (82.03 / 90.13 / 91.51%) and in Figure 4; (b) test accuracy of VTN-PF in Table 1 against challenge winners (copied numbers). AUTSL was recorded with Kinect RGB-D, but only RGB is used and Kinect is not specialized hardware anyway. ImageNet only used for pretraining the ResNet-34 backbone, not listed as dataset. Compute not stated.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/m-decoster/ChaLearn-2021-LAP"
+  ],
+  "datasets": [
+   "AUTSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'VTN-PF (Ours)' (AUTSL balanced test set, accuracy 92.92%); plus the AUTSL validation accuracies of VTN, VTN-HC and VTN-PF reported in Section 5 / Figure 4 (82.03%, 90.13%, 91.51%).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our final model, the Video Transformer Network with hand cropping and pose flow (VTN-PF), achieves 92.92% accuracy on the balanced test set of AUTSL.",
+  "comments": "Other rows of Table 1 (SAM-SLR, USTC-SLR, wenbinwuee, baseline) are copied from the ChaLearn 2021 challenge results.",
+  "notes": "Main experiment = isolated sign recognition on AUTSL (RGB only). Two parts: (a) validation-set comparison of VTN / VTN-HC / VTN-PF, given as numbers in Section 5 text (82.03 / 90.13 / 91.51%) and in Figure 4; (b) test accuracy of VTN-PF in Table 1 against challenge winners (copied numbers). AUTSL was recorded with Kinect RGB-D, but only RGB is used and Kinect is not specialized hardware anyway. ImageNet only used for pretraining the ResNet-34 backbone, not listed as dataset. Compute not stated."
+ }
+}

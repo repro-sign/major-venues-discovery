@@ -1,0 +1,34 @@
+{
+ "paper_id": "33a1ded05faa8ddb136fcec3d27551be6717010b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "No code link in paper; one web search found no official repository. Model builds on TwoStream-SLR (Chen et al. 2022), whose own pretraining (e.g. Kinetics/keypoint estimator) is not described in this paper, so not listed. Ablations (Tables 3-7) on SingleStream are secondary; Table 7 (DGS->CSL subsets) secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (Phoenix-2014T) and Table 2 (Phoenix-2014): rows 'CSL-Daily->Phoenix-2014T'/'CSL-Daily+Phoenix-2014->Phoenix-2014T' and 'CSL-Daily->Phoenix-2014'/'CSL-Daily+Phoenix-2014T->Phoenix-2014' plus the TwoStream-SLR baseline, dev and test WER.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "By addressing the data scarcity issue, our approach achieves state-of-the-art results on two CSLR benchmarks.",
+  "comments": "Main results on Phoenix-2014T and Phoenix-2014 (CSL-Daily used as auxiliary training data); prior-work rows in Tables 1/2 are cited results."
+ }
+}

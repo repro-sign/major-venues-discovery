@@ -1,0 +1,8 @@
+{
+ "paper_id": "c6ebca10076a7fc6cbec2bdbe11d0e81787d8441",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this section, we return to this work and focus on the recognition of depicting signs (DS) on Dicta-Sign–LSF– v2, with a finer discussion on the prediction of the trained model.",
+ "notes": "BORDERLINE. Mainly a position paper (reformulating CSLR beyond lexical signs). The only own numbers are frame-wise F1 scores (86%, 62%, 49%) for three hand-picked test excerpts, shown in Figure 2 captions, from the depicting-sign model of Belissen et al. (LREC 2020); Table 2 only lists WERs copied from other papers. No systematic evaluation/results table. If a checker considers the per-excerpt F1 a main experiment: Recognition / Continuous signing videos, dataset Dicta-Sign-LSF-v2, metric F1, no code.",
+ "fields": {}
+}

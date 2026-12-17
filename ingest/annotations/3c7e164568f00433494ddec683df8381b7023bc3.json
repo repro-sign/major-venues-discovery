@@ -1,0 +1,8 @@
+{
+ "paper_id": "3c7e164568f00433494ddec683df8381b7023bc3",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, we present our methods for involving the language community to collect new signs and to gather data on familiarity with and variation within sign synonyms – that is, crowdsourcing to improve our language resources, specifically the SSLD.",
+ "notes": "Lexicography / crowdsourcing report on the Swedish Sign Language Dictionary; no computational method (only descriptive statistics and plots from a 26-signer questionnaire). Would also fail 'Does not have quantitative experiments'.",
+ "fields": {}
+}

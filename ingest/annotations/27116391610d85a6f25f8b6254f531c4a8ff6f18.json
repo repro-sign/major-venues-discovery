@@ -1,0 +1,7 @@
+{
+ "paper_id": "27116391610d85a6f25f8b6254f531c4a8ff6f18",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The primary contribution of this paper is a large- scale, multi-view, child-oriented lexical video database for NGT",
+ "notes": "Pure dataset description (1401 NGT signs, 4 signers, 5 cameras, MediaPipe/HaMeR/SAM 3D derivatives); no experiments or numeric results."
+}

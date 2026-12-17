@@ -1,0 +1,59 @@
+{
+ "paper_id": "6648bbbb7ad41397d315d1c83ac02a39ac875b19",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Empirically, our method achieves state-of-the-art performance on three widely-adopted benchmarks: MSASL, WLASL, and NMFs-CSL.",
+ "notes": "Three benchmarks equally stressed, so main experiment = Tables 1-3. Kinetics-400 added because the S3D backbone is 'first pretrained on Kinetics-400' (borderline, may be off-the-shelf weights). Not listed: COCO-WholeBody (only for the off-the-shelf HRNet keypoint estimator) and Common Crawl (off-the-shelf fastText). NMFs-CSL URL from memory (USTC-SLR dataset page) - please verify. Per-class accuracy proposed as new metric; per-instance top-1/top-5 mapped to catalogue 'top-1 accuracy'/'top-5 accuracy'. Code repo SLRT is a multi-project repo (NLA-SLR subfolder). [Removed Kinetics-400: only behind a pre-trained backbone that is fine-tuned or frozen, not used by the main experiment itself.]",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/FangyunWei/SLRT"
+  ],
+  "datasets": [
+   "MS-ASL",
+   "WLASL",
+   "NMFs-CSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "NMFs-CSL",
+    "license": "",
+    "url": [
+     "https://ustc-slr.github.io/datasets/2020_nmfs_csl/"
+    ],
+    "signed_languages": [
+     "csl"
+    ],
+    "spoken_languages": [
+     "zho"
+    ],
+    "comments": "Isolated Chinese Sign Language dataset focusing on fine-grained non-manual features (Hu et al., ACM TOMM 2021, 'Global-local enhancement network for NMF-aware sign language recognition'), USTC; 1,067 signs, 25,608 training and 6,402 test samples; released with label indexes only (no glosses)."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "Per-class accuracy"
+  ],
+  "new_metrics": [
+   {
+    "name": "Per-class accuracy",
+    "url": [],
+    "comments": "Accuracy averaged over classes (macro-averaged), as opposed to per-instance accuracy averaged over samples; reported at top-1 and top-5."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (MSASL 1000/500/200/100), Table 2 (WLASL 2000/1000/300/100) and Table 3 (NMFs-CSL), rows 'NLA-SLR (Ours)' and 'NLA-SLR (Ours, 3-crop)' plus baselines, test sets, per-instance and per-class top-1/top-5 accuracy (per-instance only for NMFs-CSL).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Empirically, our method achieves state-of-the-art performance on three widely-adopted benchmarks: MSASL, WLASL, and NMFs-CSL.",
+  "comments": "On NMFs-CSL inter-modality mixup is not applied and vanilla label smoothing is used (no glosses released). Ablations (Tables 4-9) on WLASL2000 are secondary."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "paper_id": "cdf1e054087c308d3ffe1a0c90252856939aa12b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "the proposed strategy shows promising results in translation, achieving Bleu-4 scores of 35.81 and 4.65 in signer independent and unseen sentences tasks.",
+ "notes": "Dataset paper + model. Main experiment taken as both Table 3 (NSLT baseline RGB vs optical flow, with size reductions) and Table 4 (proposed SFV/RSFV model); abstract headline numbers come from Table 4, Table 3 is the dataset-validation experiment. No code URL in paper; web search found only the dataset page (bivl2ab.gitlab.io), no official code repo (an ACCV poster page reportedly has a [code] link but its target was not confirmed). Text extraction of Tables 3/4 is garbled; check PDF. Paper says 1020 sentences = 39 sentences x 3 repetitions x 13 signers would be 1521, so the numbers in the paper are not fully consistent; recorded as stated. Spoken language: videos translated into Spanish and also English.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "CoL-SLTD"
+  ],
+  "new_datasets": [
+   {
+    "name": "CoL-SLTD",
+    "license": "",
+    "url": [
+     "https://bivl2ab.gitlab.io/research/2020-juan-colombiansld/lscd/"
+    ],
+    "signed_languages": [
+     "csn"
+    ],
+    "spoken_languages": [
+     "spa",
+     "eng"
+    ],
+    "comments": "Colombian Sign Language Translation Dataset (Rodriguez et al., ACCV 2020, Universidad Industrial de Santander, BivL2ab lab). 1020 RGB videos (448x448, 30/60 fps, green chroma background) of 39 pre-defined sentences (24 affirmative, 4 negative, 11 interrogative), 3 repetitions each, 13 signers aged 21-80 (2 CODA interpreters, rest deaf); ~90 signs, 110 words; Spanish translations plus English equivalents; optical flow provided. Two splits: signer-independent (10/3 signers) and unseen sentences (35/4 sentences). Stated as open to the scientific community; hosted on the lab's GitLab page."
+   }
+  ],
+  "metrics": [
+   "WER",
+   "ROUGE-L",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (NSLT baseline, RGB vs Flow, full and reduced to 75/50/25%) and Table 4 (vanilla, SFV, RSFV, SFV+RSFV), both splits (split 1 signer-independent, split 2 unseen sentences), WER, ROUGE-L, BLEU-1..4",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The results obtained on the CoL-SLTD prove the relevance of kinematic information to complement sign structure and representation, allowing the design of more compact architectures that could be efficient in real-life conditions.",
+  "comments": ""
+ }
+}

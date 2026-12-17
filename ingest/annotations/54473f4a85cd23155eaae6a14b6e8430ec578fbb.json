@@ -1,0 +1,8 @@
+{
+ "paper_id": "54473f4a85cd23155eaae6a14b6e8430ec578fbb",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We present a meta-review of 111 articles on SLMT from the perspective of user involvement.",
+ "notes": "Literature meta-review of user involvement/co-creation in SLMT papers; tables are counts of reviewed articles, no computational method or automatic-metric experiment.",
+ "fields": {}
+}

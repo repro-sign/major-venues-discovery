@@ -1,0 +1,7 @@
+{
+ "paper_id": "dd05622b99f86ac458bfbae75b920a70e6f50ba1",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We conducted a preliminary evaluation of the Animator, where we animated seven Portuguese Sign Language sentences and asked four sign language users to evaluate their quality.",
+ "notes": "Avatar animation tool; the only evaluation is human ratings (4 evaluators, 1-5 scale), no automatic metrics."
+}

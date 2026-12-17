@@ -1,0 +1,59 @@
+{
+ "paper_id": "f792c1c84b189c78a5fe5f1f0c169dc63dd20021",
+ "decision": "include",
+ "reason": "",
+ "evidence": "After anonymization, identity classification accuracy drops from 81.7% to 38.0%, a reduction of 43.7 percentage points, demonstrating that the proposed method effectively disrupts identity-specific features.",
+ "notes": "BORDERLINE include: anonymization of isolated-sign 3D motion (privacy) could be seen as below the linguistic level (analogous to video processing) -> exclude 'Paper is not on Sign Language Processing'. I included because the method transforms sign motion while explicitly preserving the sign's linguistic content (evaluated with a sign recognition GCN) and works on word-level sign units; checker should decide. Area chosen as Generation / production with free-form sub-area 'Anonymization (pose-to-pose)'. Ranking: Table 1 compares only before vs. after anonymization of the same data (no competing systems) -> 'no'. Datasets: 3D joints from SignAvatars (Yu et al., ECCV 2024) reconstructed from WLASL, ASL100 subset, 22 signers; listed 'WLASL' (catalogue also has 'WLASL100', a Kaggle video version of the 100-gloss subset -- could be used instead) plus new 'SignAvatars'. Identity classifier and GCN recognizer are not specified in detail. RMSE (plain) not in catalogue ('RMSE (DTW-aligned)' is a different metric) -> new. No code found by one web search.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Anonymization (pose-to-pose)"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WLASL",
+   "SignAvatars"
+  ],
+  "new_datasets": [
+   {
+    "name": "SignAvatars",
+    "license": "",
+    "url": [
+     "https://signavatars.github.io/"
+    ],
+    "signed_languages": [
+     "ase",
+     "bfi",
+     "gsg"
+    ],
+    "spoken_languages": [
+     "eng",
+     "deu"
+    ],
+    "comments": "SignAvatars (Yu, Huang, Cheng, Birdal, ECCV 2024): large-scale 3D holistic sign language motion dataset, SMPL-X parameters reconstructed automatically from existing sign language videos (incl. WLASL word-level ASL, How2Sign, and others). This paper uses the WLASL-derived 3D joint sequences (65 joints: 25 body, 20 per hand), ASL100 subset, 22 signers (~700 samples, 100 glosses). URL not given in the paper (project page assumed); languages beyond ASL depend on the full SignAvatars release, check."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "Cosine Similarity",
+   "RMSE"
+  ],
+  "new_metrics": [
+   {
+    "name": "RMSE",
+    "url": [],
+    "comments": "Root mean square error between original and transformed 3D joint coordinates (no temporal alignment)."
+   }
+  ],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: before/after anonymization on the 3-signer test split of the 22-signer WLASL ASL100 subset (SignAvatars 3D joints): identity classification accuracy (81.7% -> 38.0%), semantic cosine similarity (0.994), RMSE (0.064).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Through experiments using a subset of the WLASL dataset involving 22 signers, we demonstrate that the proposed approach can achieve a meaningful degree of identity confusion while maintaining high semantic fidelity, confirming the feasibility of diffusion-based sign language motion anonymization.",
+  "comments": ""
+ }
+}

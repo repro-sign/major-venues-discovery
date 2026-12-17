@@ -1,0 +1,8 @@
+{
+ "paper_id": "bc17425f9b0a49d172ee79653d4f704da921e1d9",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper presents an overview of AVASAG; an ongoing applied-research project developing a text-to-sign-language translation system for public services.",
+ "notes": "Short project/system description; no experiments or numbers ('At the moment of writing, the project completed its initial investigation stage and it is at the beginning of its development stage'). Also uses motion capture for corpus creation, but the no-experiments reason applies first.",
+ "fields": {}
+}

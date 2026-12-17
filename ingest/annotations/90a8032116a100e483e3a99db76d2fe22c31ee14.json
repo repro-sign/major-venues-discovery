@@ -1,0 +1,37 @@
+{
+ "paper_id": "90a8032116a100e483e3a99db76d2fe22c31ee14",
+ "decision": "include",
+ "reason": "",
+ "evidence": "for BLEU-1 score, our method achieved 45.2 on the Phoenix-2014-T dev set, 46.1 on Phoenix-2014-T test set and 49.1 on the CSL dataset.",
+ "notes": "Main experiment = translation (Table 2, BLEU-1..4 on PHOENIX-2014-T dev/test and CSL), as title and abstract focus on SLT. Table 1 (gloss WER, captioned 'PHOENIX-2014' but text reports it as PHOENIX-2014-T) is secondary; checker may add Recognition / WER if they see both as equally important (paper claims SOTA 'for sign language recognition and translation'). The model is two-stage video->gloss->text, so sub-area 'Video-to-text' (through predicted glosses). CSL = USTC CSL continuous Split II (100 sentences, 50 signers, 94 train / 6 test sentences) -> mapped to catalogue 'USTC-CSL' (catalogue comment mentions continuous subset). Sec 4.1 also lists PHOENIX-2014, but no result clearly uses it. Table 2 is badly garbled in the text extraction; exact cell values not verified against PDF. Copied scores: NSLT, SLTT, JSL (Camgoz 2020) rows are numbers from the cited papers. No compute stated. No code found (paper and one web search).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "USTC-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, rows 'Ours' and baselines (NSLT, SLTT, JSL), PHOENIX-2014-T dev and test and CSL (Split II) test, BLEU-1 to BLEU-4.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experiments on two widely used dataset including PHOENIX-2014-T and CSL were conducted and the results clearly demonstrated the effectiveness of the proposed HST-GNN.",
+  "comments": "Gloss recognition WER results (Table 1) and ablations (Tables 3-4) are secondary.",
+  "notes": "Main experiment = translation (Table 2, BLEU-1..4 on PHOENIX-2014-T dev/test and CSL), as title and abstract focus on SLT. Table 1 (gloss WER, captioned 'PHOENIX-2014' but text reports it as PHOENIX-2014-T) is secondary; checker may add Recognition / WER if they see both as equally important (paper claims SOTA 'for sign language recognition and translation'). The model is two-stage video->gloss->text, so sub-area 'Video-to-text' (through predicted glosses). CSL = USTC CSL continuous Split II (100 sentences, 50 signers, 94 train / 6 test sentences) -> mapped to catalogue 'USTC-CSL' (catalogue comment mentions continuous subset). Sec 4.1 also lists PHOENIX-2014, but no result clearly uses it. Table 2 is badly garbled in the text extraction; exact cell values not verified against PDF. Copied scores: NSLT, SLTT, JSL (Camgoz 2020) rows are numbers from the cited papers. No compute stated. No code found (paper and one web search)."
+ }
+}

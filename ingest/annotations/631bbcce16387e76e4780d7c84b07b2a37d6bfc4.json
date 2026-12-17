@@ -1,0 +1,66 @@
+{
+ "paper_id": "631bbcce16387e76e4780d7c84b07b2a37d6bfc4",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The focus of this work is sign spotting—given a video of an isolated sign, our task is to identify whether and where it has been signed in a continuous, co-articulated sign language video.",
+ "notes": "BSL-1K is not in the catalogue. BOBSL is its later public successor, not the same dataset, so I proposed BSL-1K as new. WLASL is used only for the qualitative 'faux amis' figure, so I left it out. The paper reports R@5; I mapped it to the catalogue's 'R@K' (please check it is the intended entry). The I3D_BSL-1K row uses the model released by [8], but the authors evaluate it themselves, so copied_scores is no. The BSL-1K closed-vocabulary benchmark result (0.170 vs 0.160 mAP of [8]) appears only in the text and is secondary. Code found by web search (gulvarol/bsldict); the paper links the project page.",
+ "fields": {
+  "area_of_slp": [
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Sign spotting in continuous signing videos using isolated dictionary sign videos as queries"
+  ],
+  "code_repos": [
+   "https://github.com/gulvarol/bsldict"
+  ],
+  "datasets": [
+   "BSL-1K",
+   "BslDict"
+  ],
+  "new_datasets": [
+   {
+    "name": "BSL-1K",
+    "license": "",
+    "url": [
+     "https://www.robots.ox.ac.uk/~vgg/research/bsl1k/"
+    ],
+    "signed_languages": [
+     "bfi"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Albanie et al. (ECCV 2020), Oxford VGG: over 1,000 hours of BSL-interpreted BBC TV broadcasts with English subtitles, 273K sparse sign annotations over a 1,064-sign vocabulary, generated automatically by mouthing-based keyword spotting, about 40 signers. Predecessor of BOBSL; not publicly released in this form (BOBSL is the released version)."
+   },
+   {
+    "name": "BslDict",
+    "license": "",
+    "url": [
+     "https://www.robots.ox.ac.uk/~vgg/research/bsldict/"
+    ],
+    "signed_languages": [
+     "bfi"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "BSL dictionary dataset of isolated signs, introduced by Momeni et al. (ACCV 2020, 'Watch, read and lookup'). 14,210 video clips, vocabulary of 9,283 signs (English words), at least 28 signers, collected from the aggregation site signbsl.com (28 source websites). Metadata and download via the project page / GitHub gulvarol/bsldict."
+   }
+  ],
+  "metrics": [
+   "mAP",
+   "R@K"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all rows (I3D classification baselines, MLP classification, InfoNCE, Watch-Lookup, Watch-Read-Lookup), columns 'Train (1064) Seen (264)' and 'Train (800) Unseen (264)', mAP and R@5 on the BSL-1K test set. Optionally Table 3 (dictionary vocabulary extension).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We have presented an approach to spot signs in continuous sign language videos using visual sign dictionary videos, and have shown the benefits of leveraging multiple supervisory signals available in a realistic setting: (i) sparse annotations in continuous signing, (ii) accompanied with subtitles, and (iii) a few dictionary samples per word from a large vocabulary.",
+  "comments": "",
+  "notes": "BSL-1K is not in the catalogue. BOBSL is its later public successor, not the same dataset, so I proposed BSL-1K as new. WLASL is used only for the qualitative 'faux amis' figure, so I left it out. The paper reports R@5; I mapped it to the catalogue's 'R@K' (please check it is the intended entry). The I3D_BSL-1K row uses the model released by [8], but the authors evaluate it themselves, so copied_scores is no. The BSL-1K closed-vocabulary benchmark result (0.170 vs 0.160 mAP of [8]) appears only in the text and is secondary. Code found by web search (gulvarol/bsldict); the paper links the project page."
+ }
+}

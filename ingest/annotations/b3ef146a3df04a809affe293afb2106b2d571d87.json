@@ -1,0 +1,76 @@
+{
+ "paper_id": "b3ef146a3df04a809affe293afb2106b2d571d87",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We study this confound in low-resource Taiwan Sign Language (TSL) by separating and recombining the visual and mT5 components of Uni-Sign checkpoints trained on Chinese Sign Language (CSL)-to-Chinese and American Sign Language (ASL)-to-English data, then fine-tuning the combinations identically on TSL.",
+ "notes": "Diagnostic study of TSL->Chinese SLT (Uni-Sign, pose input). Main metric is NOT BLEU but a forced-choice content-word diagnostic (4-way, accuracy) plus 'wrong-clip sensitivity' Δsw; BLEU (near floor) only in Sec 3.6 / Appendix Table 4 (fold 0). Area 'Translation' chosen because models are sentence-level sign-to-text translators and BLEU is reported, but the checker may prefer to treat this as a diagnostic/other. CSL-Daily, CSL-News, How2Sign, OpenASL, WLASL are only used via released Uni-Sign checkpoints (pre-training by Li et al.), listed as borderline per instructions; CSL-News not in catalogue, proposed new. Taiwan Sign Language Corpus (Ministry of Culture, beta release, research use) proposed new; ISO tss for Taiwan SL. 3 paragraph-level folds, not signer-disjoint. No hardware stated.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/lopentu/wslp-transfer-artifact"
+  ],
+  "datasets": [
+   "Taiwan Sign Language Corpus",
+   "CSL-Daily",
+   "CSL-News",
+   "How2Sign",
+   "OpenASL",
+   "WLASL"
+  ],
+  "new_datasets": [
+   {
+    "name": "Taiwan Sign Language Corpus",
+    "license": "research use (beta release)",
+    "url": [
+     "https://tslcorpus.moc.gov.tw/"
+    ],
+    "signed_languages": [
+     "tss"
+    ],
+    "spoken_languages": [
+     "zho"
+    ],
+    "comments": "Taiwan Sign Language Corpus by the Ministry of Culture, Taiwan (2025), beta release for research use. 407 filmed paragraphs (207 monologue, 200 dialogue), 5,282 annotated utterances with Chinese translations, 25 signers."
+   },
+   {
+    "name": "CSL-News",
+    "license": "",
+    "url": [
+     "https://github.com/ZechengLi19/Uni-Sign"
+    ],
+    "signed_languages": [
+     "csl"
+    ],
+    "spoken_languages": [
+     "zho"
+    ],
+    "comments": "Large-scale Chinese Sign Language news video-text dataset introduced with Uni-Sign (Li et al., ICLR 2025, 'Uni-Sign: Toward unified sign language understanding at scale'), used for Uni-Sign stage-1 pose pretraining."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "Wrong-clip sensitivity (Δsw)"
+  ],
+  "new_metrics": [
+   {
+    "name": "Wrong-clip sensitivity (Δsw)",
+    "url": [],
+    "comments": "Accuracy on a forced-choice diagnostic with the target clip minus mean accuracy when the clip is replaced by duration-matched clips from other held-out paragraphs (percentage points)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (2x2 component factorial, Acc. and Δsw pooled over 3 folds) and Table 2 (output-projection replacements for How2Sign, OpenASL, WLASL, CSL-Daily recipients; Acc. and Δsw pooled over 3 folds)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The CSL-derived visual initialization improves content-word accuracy by 15.0 points with its released mT5 parameters, but changes accuracy by only −0.5 points with untouched mT5-base, showing that the measured benefit of visual pretraining depends on the text-side initialization.",
+  "comments": "Accuracy is on an author-built 940-item four-way forced-choice content-word diagnostic over TSL test folds, not standard translation accuracy; BLEU results (Table 4, fold 0) are secondary.",
+  "notes": "Diagnostic study of TSL->Chinese SLT (Uni-Sign, pose input). Main metric is NOT BLEU but a forced-choice content-word diagnostic (4-way, accuracy) plus 'wrong-clip sensitivity' Δsw; BLEU (near floor) only in Sec 3.6 / Appendix Table 4 (fold 0). Area 'Translation' chosen because models are sentence-level sign-to-text translators and BLEU is reported, but the checker may prefer to treat this as a diagnostic/other. CSL-Daily, CSL-News, How2Sign, OpenASL, WLASL are only used via released Uni-Sign checkpoints (pre-training by Li et al.), listed as borderline per instructions; CSL-News not in catalogue, proposed new. Taiwan Sign Language Corpus (Ministry of Culture, beta release, research use) proposed new; ISO tss for Taiwan SL. 3 paragraph-level folds, not signer-disjoint. No hardware stated."
+ }
+}

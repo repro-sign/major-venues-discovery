@@ -1,0 +1,7 @@
+{
+ "paper_id": "5152eb0a357756d21ca2e4e7674c13b6ed49871a",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Such low scores are not yet useful for practical tasks, but we emphasize that our primary goal in this work is to explore the possibility of UD annotation for a sign language.",
+ "notes": "Borderline: the paper is a treebank/annotation resource paper; it has a small baseline dependency-parsing experiment (UDPipe, UAS/LAS 36/28 on test, reported in text only) on Swedish Sign Language glosses, which is not the main contribution. If the checker counts that baseline as the main experiment, it would be include (area: parsing of glosses, dataset UD Swedish Sign Language / SSLC, metrics UAS/LAS)."
+}

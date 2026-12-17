@@ -1,0 +1,51 @@
+{
+ "paper_id": "928ea1d8f7cbffcaf4d819bf77999e9dfcbe6df5",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Borderline on criteria 2/3: largely a linguistics/annotation-framework paper with a rule-based (non-learned) pose-feature pipeline; the only quantitative result is Table 1 (Accuracy/Precision/Recall/F1 of top-100 retrieved signs for dominance and symmetry conditions), computed against a manual annotation of the retrieved signs. One could argue this is human judgement rather than an automatic metric; I treated it as metrics against gold labels. Area labels are my choice (retrieval of signs by phonological condition / phonological annotation). No code repo found; Hamburg sign-lang tool page https://www.sign-lang.uni-hamburg.de/lrec/tool/slfe.html may link to one, not checked.",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval",
+   "Transcription"
+  ],
+  "sub_area_of_slp": [
+   "Phonological feature extraction and retrieval of two-handed signs"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "TID Sözlük"
+  ],
+  "new_datasets": [
+   {
+    "name": "TID Sözlük",
+    "license": "",
+    "url": [
+     "https://tidsozluk.aile.gov.tr/"
+    ],
+    "signed_languages": [
+     "tsm"
+    ],
+    "spoken_languages": [
+     "tur"
+    ],
+    "comments": "Güncel Türk İşaret Dili Sözlüğü (Makaroğlu and Dikyuva, 2017): online Turkish Sign Language dictionary with over 3000 isolated lexical items, sentence examples, and handshape/location annotations. URL is my guess; check."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "Precision",
+   "Recall",
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: Accuracy, Precision, Recall, F1 of the top-100 retrieved signs for the Dominance and Symmetric rankings on TID Sözlük.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "A manual annotation process assesses the accuracy of the signs retrieved by our model, resulting in a 0.90 accuracy success rate in identifying dominant-hand signs shown in Table 1. This high degree of accuracy underlines the effectiveness of our phonological complexity formulation in predicting feature dominance within the signs.",
+  "comments": ""
+ }
+}

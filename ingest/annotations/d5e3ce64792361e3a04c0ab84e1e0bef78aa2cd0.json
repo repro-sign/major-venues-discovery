@@ -1,0 +1,34 @@
+{
+ "paper_id": "d5e3ce64792361e3a04c0ab84e1e0bef78aa2cd0",
+ "decision": "include",
+ "reason": "",
+ "evidence": "These ablations as shown in Table 2 is performed using a basic sequence-to-sequence model without attention on the GSL dataset.",
+ "notes": "2-page AAAI student abstract (PhD thesis proposal). Borderline include: only quantitative system result is Table 2 (OpenPose feature ablation, seq2seq without attention, BLEU-1/BLEU-4 val+test). 'GSL dataset' here means German SL = RWTH-PHOENIX-Weather 2014 T (cited Camgoz et al. 2018), not Greek GSL. Table 3 is a 'human as oracle' experiment (ASL signers interpreting RGB vs OpenPose videos from the BU ASLLRP 'American Sign Language Dataset', Neidle & Vogler 2012) scored with BLEU; treated as secondary and its dataset not listed. Very little detail for reproduction (no hyperparameters, no code). Ethics flag: 'suffer from hearing loss'.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 2 (OpenPose feature ablation: Hands, Body, Face, Hands+Body, Hands+Face, Hands+Body+Face; seq2seq without attention; BLEU-1 and BLEU-4 on validation and test of PHOENIX-2014-T)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "From the results in Table 2 it is clear that for the GSL dataset, hands, body, and face points together contribute to the best performance in general, but we are also interested in understanding which of the different features perform well for SLT.",
+  "comments": "",
+  "notes": "2-page AAAI student abstract (PhD thesis proposal). Borderline include: only quantitative system result is Table 2 (OpenPose feature ablation, seq2seq without attention, BLEU-1/BLEU-4 val+test). 'GSL dataset' here means German SL = RWTH-PHOENIX-Weather 2014 T (cited Camgoz et al. 2018), not Greek GSL. Table 3 is a 'human as oracle' experiment (ASL signers interpreting RGB vs OpenPose videos from the BU ASLLRP 'American Sign Language Dataset', Neidle & Vogler 2012) scored with BLEU; treated as secondary and its dataset not listed. Very little detail for reproduction (no hyperparameters, no code). Ethics flag: 'suffer from hearing loss'."
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "paper_id": "ba2c925041b3d351589e327ec8586cacbabcab57",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This article presents two repositories that aim to improve the findability of such information through the implementation of open science best practices.",
+ "notes": "This paper describes two resources (the sign-lang@LREC Anthology and the Sign Language Dataset Compendium) and has no experiments. 'Paper is not on Sign Language Processing' would also apply, since there is no computational method on sign language data. I chose the no-experiments reason because the instructions list dataset/corpus descriptions under it.",
+ "fields": {}
+}

@@ -1,0 +1,42 @@
+{
+ "paper_id": "95f8905f0924d3d4074b571e3674eb34da5bfa38",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Across two American Sign Language (ASL) datasets, we find that hand streams drive content-word prediction, while face and body streams contribute in a more variable, context-dependent way",
+ "notes": "Interpretability analysis of a multi-stream SLT model; included since it uses SL data, computational methods and quantitative metrics (Delta NLL, Delta BLEU/ROUGE-L/METEOR). Main experiment = intervention results Tables 2-4 (stream effects by sentence type, faithfulness of attention/router signals, layer-wise matched/nonmatched). Ranking=yes because conditions (stream ablations, attention vs router) are compared, though no competing systems; arguable. Input is SMPL-X/MANO rotations and RTMPose face landmarks extracted from video -> Video-to-text. Delta NLL proposed as a new metric (catalogue 'Likelihood' seems different). Win rate and probing accuracy appear only in appendix/figures. Sentence-type labels derived automatically from English references. No code link in paper; web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "OpenASL",
+   "ASLing"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "ΔNLL",
+   "BLEU",
+   "ROUGE-L",
+   "METEOR"
+  ],
+  "new_metrics": [
+   {
+    "name": "ΔNLL",
+    "url": [],
+    "comments": "Change in token-level negative log-likelihood of the reference token (teacher-forced) when a model component/input stream is suppressed, averaged over tokens; higher means the component matters more."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (mean ΔNLL per stream and M/NM by sentence type, ASLing and OpenASL), Table 3 (top/bottom ΔNLL and ΔBLEU/ΔROUGE-L/ΔMETEOR for attention vs router rankings) and Table 4 (layer-wise matched/nonmatched ΔNLL); baseline model scores in Table 11",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Across two ASL datasets, the model relies on a distributed mix of manual and non-manual cues rather than a single dominant stream per sentence type. Manual streams clearly drive content-bearing tokens in declaratives, but for questions, the linguistically expected dominance of non-manual cues does not hold cleanly.",
+  "comments": "Analysis paper: the SLT model is trained by the authors and then analysed at inference time; translation quality of the analysed checkpoint is in Table 11."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "paper_id": "13247562760f973b08b81694cf959362e8f6feb7",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We experiment with two NMT architectures with optimization of their hyperparameters, several tokenization methods and two data augmentation techniques (back-translation and paraphrasing).",
+ "notes": "Main experiment spans three sequential result tables (Table 4 architectures, Table 5 tokenization, Table 6 data augmentation), each on both corpora; the paper weights PHOENIX14T and the Public DGS Corpus equally, so both are kept. Metric: SacreBLEU, reported only as 'BLEU' with no signature, mapped to catalogue 'BLEU' (could be BLEU-4 by default). DGS Corpus dev/test splits are the authors' own (15% of extracted pairs, 4,470/5,113 sentences) and the parallel gloss-text corpus was built with their own extraction script (dominant-hand ordering), which matters for reproduction. In-domain back-translation data (1,202 manually collected weather sentences) and DeepL paraphrases are author-made; repo says preprocessing scripts and data are public. Significance test mentioned only in text. No compute info.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/DFKI-SignLanguage/gloss-to-text-sign-language-translation"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "DGS Corpus"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 4, 5 and 6, all rows, PHOENIX14T and Public DGS Corpus, dev and test BLEU (SacreBLEU)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "All above methods allowed an improvement of 5 BLEU points on the test set (22.7 BLEU) for the PHOENIX14T model, and 2.2 BLEU points on the test set (3.8 BLEU) for the DGS one.",
+  "comments": "DGS Corpus results use the authors' own extracted gloss-German parallel data and their own dev/test split (15% of the data)."
+ }
+}

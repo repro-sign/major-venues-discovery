@@ -1,0 +1,72 @@
+{
+ "paper_id": "1ffb51c115fd904f8ca2a080c8247711fe0780a8",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments demonstrate that our SOKE achieves state-of-the-art performance on three challenging benchmarks, How2Sign [10], CSL-Daily [82], and Phoenix-2014T [3], using a single unified model.",
+ "notes": "Main experiment = Table 1 (text-to-3D-sign generation on How2Sign, CSL-Daily, Phoenix-2014T test sets). Area: Generation / production; sub-area 'Text-to-pose' borrowed from the Translation list (output is SMPL-X pose/avatar motion) - checker may prefer free-form 'Text-to-3D avatar motion'. Not tagged Translation because the main metrics are pose-distance metrics (BLEU-4 is only back-translation). Datasets: the retrieval dictionaries built from 'isolated sign language recognition datasets [28, 30, 32, 78, 87] and online sources' are part of the full model; [28]=MS-ASL, [30]=DW-DGS, [32]=WLASL; [78] (MASA) and [87] (NLA-SLR) are method papers, so the CSL dictionary source is unclear (possibly NMFs-CSL or SLR500) and 'online sources' are unnamed - checker should look in the supplementary material. The How2Sign SMPL-X poses come from the NSA paper [2]; CSL-Daily/Phoenix-2014T SMPL-X poses were fitted by the authors. Back-translation BLEU-4 model is not specified in the main text (follows [2]). Copied scores: Table 1 marks reimplementations with *; rows without * (NAR, Adv.Train., NSA) appear copied. Human evaluation: user study with 5 professional ASL and 4 professional CSL signers (Figure 7, ratings only shown in a figure, numbers 5.32/6.45 vs 1.36/2.70 in text); whether they are Deaf is not stated. Metric names DTW-PA-JPE / DTW-JPE added as new (catalogue has DTW-MJE and DTW, which may be the same family - checker decide). 'deaf and hard-of-hearing communities' wording is fine.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/2000ZRL/SOKE"
+  ],
+  "datasets": [
+   "How2Sign",
+   "CSL-Daily",
+   "PHOENIX-2014-T",
+   "MS-ASL",
+   "WLASL",
+   "DW-DGS"
+  ],
+  "new_datasets": [
+   {
+    "name": "DW-DGS",
+    "license": "",
+    "url": [
+     "https://www.sign-lang.uni-hamburg.de/dw-dgs/"
+    ],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Digital dictionary of German Sign Language (DGS) by the DGS-Korpus project, University of Hamburg (Langer et al., sign-lang@LREC-COLING 2024). Word-level DGS sign videos with German lemmas. Used here as a sign dictionary for retrieval. URL not given in the paper; please verify."
+   }
+  ],
+  "metrics": [
+   "DTW-PA-JPE",
+   "DTW-JPE",
+   "BLEU-4"
+  ],
+  "new_metrics": [
+   {
+    "name": "DTW-PA-JPE",
+    "url": [
+     "https://openaccess.thecvf.com/content/CVPR2024/html/Baltatzis_Neural_Sign_Actors_A_Diffusion_Model_for_3D_Sign_Language_CVPR_2024_paper.html"
+    ],
+    "comments": "Dynamic-time-warping-aligned joint position error after Procrustes alignment, between generated and ground-truth 3D sign motion, reported separately for body and hands."
+   },
+   {
+    "name": "DTW-JPE",
+    "url": [
+     "https://openaccess.thecvf.com/content/CVPR2024/html/Baltatzis_Neural_Sign_Actors_A_Diffusion_Model_for_3D_Sign_Language_CVPR_2024_paper.html"
+    ],
+    "comments": "Dynamic-time-warping-aligned joint position error (no Procrustes alignment) between generated and ground-truth 3D sign motion, for body and hands."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'SOKE (ours)' and the baselines, test sets of How2Sign, CSL-Daily and Phoenix-2014T: DTW-PA-JPE (body/hand), DTW-JPE (body/hand), back-translation BLEU-4.",
+  "compute_requirements": "All models are trained using 6 RTX 3090 GPUs.",
+  "textual_conclusion": "In contrast, our method sets a new state-of-the-art across all three benchmarks, achieving significantly lower DTW errors of 2.35, 1.71, and 1.38 on How2Sign, CSL-Daily, and Phoenix-2014T, respectively, using a single unified model.",
+  "comments": "One multilingual model trained on all three datasets jointly; How2Sign SMPL-X poses taken from Baltatzis et al. (2024), CSL-Daily and Phoenix-2014T poses fitted by the authors.",
+  "notes": "Main experiment = Table 1 (text-to-3D-sign generation on How2Sign, CSL-Daily, Phoenix-2014T test sets). Area: Generation / production; sub-area 'Text-to-pose' borrowed from the Translation list (output is SMPL-X pose/avatar motion) - checker may prefer free-form 'Text-to-3D avatar motion'. Not tagged Translation because the main metrics are pose-distance metrics (BLEU-4 is only back-translation). Datasets: the retrieval dictionaries built from 'isolated sign language recognition datasets [28, 30, 32, 78, 87] and online sources' are part of the full model; [28]=MS-ASL, [30]=DW-DGS, [32]=WLASL; [78] (MASA) and [87] (NLA-SLR) are method papers, so the CSL dictionary source is unclear (possibly NMFs-CSL or SLR500) and 'online sources' are unnamed - checker should look in the supplementary material. The How2Sign SMPL-X poses come from the NSA paper [2]; CSL-Daily/Phoenix-2014T SMPL-X poses were fitted by the authors. Back-translation BLEU-4 model is not specified in the main text (follows [2]). Copied scores: Table 1 marks reimplementations with *; rows without * (NAR, Adv.Train., NSA) appear copied. Human evaluation: user study with 5 professional ASL and 4 professional CSL signers (Figure 7, ratings only shown in a figure, numbers 5.32/6.45 vs 1.36/2.70 in text); whether they are Deaf is not stated. Metric names DTW-PA-JPE / DTW-JPE added as new (catalogue has DTW-MJE and DTW, which may be the same family - checker decide). 'deaf and hard-of-hearing communities' wording is fine."
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "paper_id": "fc70ce5adfdd9602a1866cd329684277042b9dff",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experimental results on multiple large-scale sign language datasets show that our proposed GASLT model significantly outperforms existing methods.",
+ "notes": "Main experiment taken as Table 3 (PHOENIX-2014T) plus Table 4 (CSL-Daily, SP-10) since the abstract stresses 'multiple large-scale datasets'; PHOENIX-2014T is clearly the primary dataset (ablations), so Table 4 could be considered secondary. Visual features are pre-extracted with the pre-trained I3D model from TSPNet (trained on Kinetics/WLASL by TSPNet authors); not listed as datasets. SP-10 language list taken from a web search (MLSLT repo / later papers): Chinese, Ukrainian, Russian, Icelandic, German, Italian, Bulgarian, Swedish, Lithuanian, British SL; please verify ISO codes. Joint-SLT was re-run by the authors in gloss-free setting; other baselines copied.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/YinAoXiong/GASLT"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "SP-10"
+  ],
+  "new_datasets": [
+   {
+    "name": "SP-10",
+    "license": "",
+    "url": [
+     "https://github.com/MLSLT/SP-10",
+     "https://mlslt.github.io"
+    ],
+    "signed_languages": [
+     "csl",
+     "ukl",
+     "rsl",
+     "icl",
+     "gsg",
+     "ise",
+     "bqn",
+     "swl",
+     "lls",
+     "bfi"
+    ],
+    "spoken_languages": [
+     "zho",
+     "ukr",
+     "rus",
+     "isl",
+     "deu",
+     "ita",
+     "bul",
+     "swe",
+     "lit",
+     "eng"
+    ],
+    "comments": "Spreadthesign-Ten (Yin et al., CVPR 2022, 'MLSLT: Towards Multilingual Sign Language Translation'): multilingual SLT dataset of sign videos with spoken-language translations in 10 sign languages, collected from the Spreadthesign platform; download scripts on GitHub; copyright held by the European Sign Language Centre, permission needed for use."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (PHOENIX-2014T test, gloss-free), all rows incl. GASLT, and Table 4 (CSL-Daily top, SP-10 bottom), rows Joint-SLT, TSPNet-Joint, GASLT; ROUGE-L and BLEU-1..4.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "As shown in Table 3, the translation performance of our model significantly outperforms the original two state-of-the-art gloss-free SLT models, Tokenization-SLT and TSPNet-Joint, the blue4 score is improved from 13.41 to 15.74 (17.37%), and the ROUGE-L score is improved from 36.28 to 39.86 (9.86%).",
+  "comments": "Main dataset PHOENIX-2014T (Table 3); CSL-Daily and SP-10 in Table 4. Input features are pre-extracted I3D features from TSPNet."
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "8543d55cc05054f09d98d28ff288080db1c4f8a3",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The initial evaluation used 165 sentence pairs and was later expanded to 1,650 pairs (Reverdy et al., 2025)",
+ "notes": "Annotation-formalism paper (PGloss-LSF). The only numbers (18% gloss error rate by Levenshtein distance, F1 97%/98% for parameters) summarise the evaluation of a previous paper (Reverdy et al., 2025); evaluation of the extended ~3,000-pair set 'is ongoing'. Borderline: a checker might count the reported numbers as a (cited) quantitative experiment."
+}

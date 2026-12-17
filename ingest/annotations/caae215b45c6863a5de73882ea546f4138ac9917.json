@@ -1,0 +1,78 @@
+{
+ "paper_id": "caae215b45c6863a5de73882ea546f4138ac9917",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Shared-task paper. Main experiment: Table 2 (official test progression) and Table 3 (2x2 whitening x fine-tuning, leave-one-out over gallery, the title claim). The catalogue record 'WSLP' is the WSLP 2025 shared task data (iSign word presence); this paper uses the WSLP 2026 ISLR shared task data (4,361 ISL word classes, ~1 clip/class), so I proposed a new record with a descriptive name; checker should confirm whether it is a different dataset and what its real name/URL is. CISLR used for gallery enrichment; FDMSE-ISL used for pretraining the HWGAT backbone (weights from Patra et al.). Code 'will be released on acceptance'; none found.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WSLP 2026 ISLR shared task",
+   "CISLR",
+   "FDMSE-ISL"
+  ],
+  "new_datasets": [
+   {
+    "name": "WSLP 2026 ISLR shared task",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Data of the WSLP 2026 Isolated Sign Language Recognition shared task (organisers' findings paper in WSLP 2026 proceedings): ~4,398 training clips over ~4,361 ISL word classes, 109 validation and 526 test clips; one-shot setting. Name is descriptive, not given in the paper."
+   },
+   {
+    "name": "CISLR",
+    "license": "",
+    "url": [
+     "https://aclanthology.org/2022.emnlp-main.707/"
+    ],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Corpus for Indian Sign Language Recognition (Joshi et al., EMNLP 2022), ~4,700 words at ~1.5 videos per word; 3,758 clips added to the retrieval gallery."
+   },
+   {
+    "name": "FDMSE-ISL",
+    "license": "",
+    "url": [
+     "https://arxiv.org/abs/2407.14224"
+    ],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Isolated ISL dataset of 2,002 words by 20 signers (Patra et al., 2024, with HWGAT); used for pretraining the backbone."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (official test split, top-1/top-5/top-10 for each system stage) and Table 3 (leave-one-out top-1 over the 8,156-clip gallery, pretrained vs fine-tuned encoder x whitening).",
+  "compute_requirements": "Training ran on a single RTX 5060, with peak memory of 7.67 GB out of 8.5 GB and 5 to 8 minutes per epoch.",
+  "textual_conclusion": "Whitening a frozen cross-corpus encoder and fine-tuning it end-to-end turn out to be substitutes rather than complements. Each corrects the same embedding anisotropy, and applying either one collapses the marginal value of the other, with an interaction of −18.5 points.",
+  "comments": ""
+ }
+}

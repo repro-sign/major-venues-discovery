@@ -1,0 +1,72 @@
+{
+ "paper_id": "0e112053a93beba08a998d71ba7e27620c43a0d4",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We propose an end-to-end model based on an iterative attention mechanism, without explicit hand detection or segmentation, that dynamically focuses on increasingly high-resolution regions of interest. It outperforms prior work by a large margin.",
+ "notes": "4-page extended abstract of the ICCV 2019 paper (Shi et al.); details (training, compute) are only in the ICCV version. Table 1 does not name the metric; Figure 3 says 'Letter accuracy' (1 - letter edit distance rate in the ICCV paper), proposed as new metric; could alternatively be mapped to CER. Copied scores set to 'no': the 'Hand ROI [6]' baseline is evidently re-run (also trained on new data and evaluated on the new ChicagoFSWild+ test set), but its 41.9 on ChicagoFSWild may be the number reported in [6]; checker please verify. Code repo from web search (chevalierNoir = Bowen Shi).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous fingerspelling videos"
+  ],
+  "code_repos": [
+   "https://github.com/chevalierNoir/asl-iter-attn"
+  ],
+  "datasets": [
+   "ChicagoFSWild",
+   "ChicagoFSWild+"
+  ],
+  "new_datasets": [
+   {
+    "name": "ChicagoFSWild",
+    "license": "",
+    "url": [
+     "https://ttic.edu/livescu/ChicagoFSWild.htm"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Chicago Fingerspelling in the Wild (Shi et al., SLT 2018), TTIC / University of Chicago: ASL fingerspelling sequences clipped from online videos (YouTube, deafvideo.tv), letter-sequence annotations by experts; signer-independent train/dev/test splits."
+   },
+   {
+    "name": "ChicagoFSWild+",
+    "license": "",
+    "url": [
+     "https://ttic.edu/livescu/ChicagoFSWild.htm"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Crowdsourced extension of ChicagoFSWild (Shi et al., ICCV 2019), TTIC / University of Chicago: ASL fingerspelling clips from online videos; 50,402 training sequences (216 signers), 3,115 dev (22 signers), 1,715 test (22 signers), two crowdsourced annotations per training sequence."
+   }
+  ],
+  "metrics": [
+   "Letter accuracy"
+  ],
+  "new_metrics": [
+   {
+    "name": "Letter accuracy",
+    "url": [
+     "https://arxiv.org/abs/1908.10546"
+    ],
+    "comments": "Fingerspelling letter accuracy: 1 - (substitutions + deletions + insertions) / number of reference letters, i.e. 1 - letter error rate, from edit distance between predicted and reference letter sequences."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, all rows (Hand ROI [6], Ours+whole frame, Ours+hand ROI, Ours+face ROI, each trained on ChicagoFSWild only and '+new data'), columns ChicagoFSWild/test and ChicagoFSWild+/test, letter accuracy.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We propose an end-to-end model based on an iterative attention mechanism, without explicit hand detection or segmentation, that dynamically focuses on increasingly high-resolution regions of interest. It outperforms prior work by a large margin.",
+  "comments": "Non-archival extended abstract of Shi et al., ICCV 2019; full method details in the ICCV paper."
+ }
+}

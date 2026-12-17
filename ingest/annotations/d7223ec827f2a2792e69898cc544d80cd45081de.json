@@ -1,0 +1,66 @@
+{
+ "paper_id": "d7223ec827f2a2792e69898cc544d80cd45081de",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our final system achieves 67.11% Top-1, 69.20% Top-5, and 70.34% Top-10 accuracy on the WSLP-2026 test-phase evaluation.",
+ "notes": "Main experiment = final system on the WSLP-2026 ISLR test phase (526 videos), reported only in text (Sec. 5, abstract, conclusion), single system -> ranking 'no'. Tables 2 and 3 are validation-set ablations (109 videos), treated as secondary; if a checker considers Table 3 part of the main experiment, ranking would be 'yes'. Dataset 'WSLP' in the catalogue was created for the WSLP-2025 shared task (iSign word presence); the paper says the 2025 edition was a word-level recognition task 'of matching scale (4,398 videos)', so I reused 'WSLP', but the 2026 ISLR data may be a different release -- check. CISLR test.csv and prototype.csv and Google ASL Signs (GISLR, Kaggle release of PopSign ASL, pretraining only) are not in the catalogue -> proposed as new. No code link in paper; one web search found none. Language: 'deaf and hard-of-hearing communities' only, no concern.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WSLP",
+   "CISLR",
+   "Google ASL Signs (GISLR)"
+  ],
+  "new_datasets": [
+   {
+    "name": "CISLR",
+    "license": "",
+    "url": [
+     "https://aclanthology.org/2022.emnlp-main.707/"
+    ],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "CISLR: Corpus for Indian Sign Language Recognition (Joshi et al., EMNLP 2022, IIT Kanpur Exploration-Lab). Word-level ISL videos with a large vocabulary (~4.7k words), mostly one or few videos per word; this paper uses its test.csv (extra-signer recordings overlapping the WSLP vocabulary) and prototype.csv (4,765 dictionary-style videos, 2,018 vocabulary-matched) as additional training data. Distribution URL not given in this paper (check Exploration-Lab GitHub/HuggingFace)."
+   },
+   {
+    "name": "Google ASL Signs (GISLR)",
+    "license": "",
+    "url": [
+     "https://www.kaggle.com/competitions/asl-signs"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Kaggle 'Google - Isolated Sign Language Recognition' competition training release of the PopSign ASL v1.0 corpus (Starner et al., NeurIPS 2023 Datasets & Benchmarks): 250 isolated ASL signs, 21 signers, ~94,477 clips recorded with smartphones, distributed as MediaPipe landmarks. Used in this paper for pretraining only. Kaggle URL inferred from the name, not given in the paper."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Final system, WSLP-2026 shared task test phase (526 videos): Top-1 67.11%, Top-5 69.20%, Top-10 70.34% (Section 5 text / abstract; no table). Validation ablations in Tables 2-3 are secondary.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "A two-phase encoder, pretrained on a multi-signer American Sign Language corpus and fine-tuned on the target vocabulary combined with real cross-signer recordings, achieves 67.11% Top-1, 69.20% Top-5, and 70.34% Top-10 accuracy on the test-phase evaluation.",
+  "comments": "Main results are WSLP-2026 test-phase scores reported in text only; Tables 2 and 3 are validation-set ablations."
+ }
+}

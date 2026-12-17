@@ -1,0 +1,51 @@
+{
+ "paper_id": "55f0584a1dc28eae66e4cb1e701781a0f12c93e1",
+ "decision": "include",
+ "reason": "",
+ "evidence": "ISLiM achieves a BLEU-4 score of 5.85 on iSign, establishing state-of-the-art results among reported keypoint-based models on the only large-scale ISL dataset.",
+ "notes": "Main experiment = iSign (full) block of Table 1 (title/abstract stress ISL). iSign 10K subset (SpaMo-OF) and Phoenix-2014-T cross-lingual transfer are in the same Table 1 but treated as secondary; PHOENIX-2014-T deliberately NOT listed in datasets (add it if the checker considers the transfer part of the main experiment). iSign is not in the catalogue (the 'WSLP' entry is a different iSign-derived task set). iSign BLEU-4 is the PoseStitch BLEU implementation (add-1 smoothing), not sacreBLEU; baselines GloFE/PoseStitch-SLT were evaluated on different, undisclosed splits (authors call the comparison 'indicative'). Authors use their own 90/5/5 split (seed 42), sample ids released with code. License of iSign unknown to me (HF page may say cc-by-nc-nd-4.0, unverified).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/ahmedshoaib/ISLiM"
+  ],
+  "datasets": [
+   "iSign"
+  ],
+  "new_datasets": [
+   {
+    "name": "iSign",
+    "license": "",
+    "url": [
+     "https://huggingface.co/datasets/Exploration-Lab/iSign",
+     "https://aclanthology.org/2024.findings-acl.643/"
+    ],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "iSign: A benchmark for Indian Sign Language processing (Joshi et al., Findings of ACL 2024). 127,237 parallel ISL video / English sentence pairs from Deaf signers and interpreters across India (news, daily conversation, education). Hosted on Hugging Face by Exploration-Lab (IIT Kanpur)."
+   }
+  ],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, 'iSign (full) Dataset' block, row 'ISLiM (ours)': BLEU-4 5.85 (PoseStitch BLEU) and ROUGE-L 20.12 on the authors' released 90/5/5 test split; GloFE/PoseStitch-SLT rows are copied from Joshi et al. (2025). Full metric matrix in Appendix Table 2.",
+  "compute_requirements": "Under this configuration, training on the full 113K iSign samples requires approximately 90 GPU-hours. [...] the small per-step allocation keeps peak VRAM below 5 GB, making full-dataset training feasible on a single consumer GPU or a small shared cloud instance.",
+  "textual_conclusion": "ISLiM achieves a BLEU-4 score of 5.85 on iSign, establishing state-of-the-art results among reported keypoint-based models on the only large-scale ISL dataset.",
+  "comments": "Main results on iSign (full); iSign 10K subset and Phoenix-2014-T transfer results in Table 1 are secondary."
+ }
+}

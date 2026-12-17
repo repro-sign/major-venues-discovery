@@ -1,0 +1,54 @@
+{
+ "paper_id": "6d8104ed59684849635c792fbba06f19a87966d7",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We train the module on a specifically recorded GSL corpus of multiple signers by a web-cam in non-studio conditions, and conduct both multi-signer and signer-independent recognition experiments, reporting high accuracies.",
+ "notes": "Main experiment = Table 1 MS and SI columns (three tasks: isolated numerals, isolated non-numerals, continuous fingerspelling). 'Eval.' column and the questionnaire (Fig. 4) are a platform user study with GSL students (learners, not Deaf signers judging outputs) -> includes_human_evaluation set 'no', checker may disagree. Ranking 'no': one system per task, MS vs SI are protocols not competing systems. WAcc for isolated tasks = classification Accuracy; WAcc for fingerspelling = fraction of fingerspelled words fully correct, also mapped to 'Accuracy'; LAcc added as new metric. Kinetics (3D CNN pretraining) and ImageNet (MobileNet pretraining) added since pretraining counts. ITI GSL corpus (Adaloglou et al.) RGB stream used for 7 extra signers of the non-numeral task -> catalogue 'GSL' (recorded with RealSense, but existing dataset, so not a hardware issue). Own data: later released as 'SL-REDU GSL' corpus on Zenodo (https://zenodo.org/records/10211112) - possibly a superset; not verified, so kept as unnamed. No code repo found. [Removed Kinetics-600, ImageNet: only behind a pre-trained backbone that is fine-tuned or frozen, not used by the main experiment itself.]",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos",
+   "Continuous fingerspelling videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id",
+   "GSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gss"
+    ],
+    "spoken_languages": [
+     "ell"
+    ],
+    "comments": "Greek Sign Language webcam corpus recorded in the SL-ReDu project (Univ. of Thessaly / Athena RC) with a Logitech C615 (640x480, 30 Hz), non-studio conditions: isolated numerals (18 signs, 20 signers x 5 reps, 1,800 videos), isolated non-numerals (36 signs, 17 signers x 5 reps; combined with 7 ITI GSL signers = 4,320 videos), continuous fingerspelling of the 24 Greek letters (12 signers, 1,071 videos). Paper says it 'will become publicly available in the future'; possibly part of the later SL-REDU GSL corpus on Zenodo (https://zenodo.org/records/10211112), unverified. Ad-hoc dataset created for 'Greek Sign Language Recognition for the SL-ReDu Learning Platform'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "LAcc"
+  ],
+  "new_metrics": [
+   {
+    "name": "LAcc",
+    "url": [],
+    "comments": "Letter accuracy for continuous fingerspelling recognition: letter-level accuracy of the recognized letter sequence (accounts for substitutions, insertions and deletions, i.e. 1 - letter error rate)."
+   }
+  ],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, columns 'MS' and 'SI' (rows: iso. numerals WAcc, iso. non-numerals WAcc, cont. fingerspelling WAcc and LAcc); the 'Eval.' column (user evaluation) is secondary",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We train the module on a specifically recorded GSL corpus of multiple signers by a web-cam in non-studio conditions, and conduct both multi-signer and signer-independent recognition experiments, reporting high accuracies.",
+  "comments": "Paper reports WAcc (word accuracy) and LAcc (letter accuracy); WAcc mapped to Accuracy."
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "paper_id": "3cdfe89755164be33692b197ea58c3b160f41f3c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We experiment with three con- tinual learning methods and compare them to four more naive baseline and fine-tuning ap- proaches.",
+ "notes": "Main experiment = Table 3 (fine-tuning / continual learning on SP-10 BSL->en, CSL->zh, DGS->de, averaged over 6 language orders). Pre-training datasets (How2Sign, CSL-Daily, PHOENIX14T) listed because the MultiBase model of the main experiment is pre-trained on them; Table 2 (pre-training results) is secondary. WLASL and Kinetics-400 listed because the frozen S3D feature extractor is pre-trained on them (borderline). SP-10 is not the catalogue 'Spreadthesign' dictionary record, so proposed as new. BWT/FWT are computed from BLEURT. [Removed Kinetics-400: only behind a pre-trained backbone that is fine-tuned or frozen, not used by the main experiment itself.]",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/shakibyzn/Multilingual-SLT-CL"
+  ],
+  "datasets": [
+   "SP-10",
+   "How2Sign",
+   "CSL-Daily",
+   "PHOENIX-2014-T",
+   "WLASL"
+  ],
+  "new_datasets": [
+   {
+    "name": "SP-10",
+    "license": "",
+    "url": [
+     "https://mlslt.github.io/"
+    ],
+    "signed_languages": [
+     "csl",
+     "ukl",
+     "rsl",
+     "bqn",
+     "icl",
+     "gsg",
+     "ise",
+     "swl",
+     "lls",
+     "bfi"
+    ],
+    "spoken_languages": [
+     "zho",
+     "ukr",
+     "rus",
+     "bul",
+     "isl",
+     "deu",
+     "ita",
+     "swe",
+     "lit",
+     "eng"
+    ],
+    "comments": "Spreadthesign-Ten (SP-10), multilingual sign language translation dataset by Yin et al. (CVPR 2022, 'MLSLT: Towards Multilingual Sign Language Translation'), collected from the Spreadthesign dictionary; videos with spoken-language translations for ten sign/spoken language pairs, no glosses. Distinct from the Spreadthesign dictionary itself."
+   }
+  ],
+  "metrics": [
+   "chrF",
+   "BLEU",
+   "BLEURT",
+   "BWT",
+   "FWT"
+  ],
+  "new_metrics": [
+   {
+    "name": "BWT",
+    "url": [
+     "https://arxiv.org/abs/1706.08840"
+    ],
+    "comments": "Backward transfer (Lopez-Paz and Ranzato, 2017): average change in performance on earlier tasks after learning later tasks, (1/(N-1)) sum_i (R_{N,i} - R_{i,i}); here computed with BLEURT."
+   },
+   {
+    "name": "FWT",
+    "url": [
+     "https://arxiv.org/abs/1706.08840"
+    ],
+    "comments": "Forward transfer (Lopez-Paz and Ranzato, 2017): average influence of previously learned tasks on a new task before training on it, (1/(N-1)) sum_i (R_{i-1,i} - R_{0,i}); here computed with BLEURT."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3, all rows (MultiBase, Bilingual FT, Multilingual FT, Naive FT, Incremental FT, ER, EWC, Adapters), SP-10 test (BSL->en, CSL->zh, DGS->de), chrF, BLEU, BLEURT, BWT, FWT averaged over the six language orders",
+  "compute_requirements": "All experiments are conducted on the same computing infrastructure, utilizing PyTorch version 1.4.0 and a single NVIDIA Quadro RTX 6000 GPU with CUDA version 10.1.",
+  "textual_conclusion": "Our results show that incremental fine-tuning is the best performing approach both in terms of translation quality and transfer capabilities, and that continual learning approaches are not yet fully competitive given the current SOTA in SLT.",
+  "comments": "Main results on SP-10 (Table 3); pre-training results of MultiBase on How2Sign/CSL-Daily/PHOENIX14T (Table 2) are secondary."
+ }
+}

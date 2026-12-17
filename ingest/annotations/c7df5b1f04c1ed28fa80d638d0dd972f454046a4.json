@@ -1,0 +1,7 @@
+{
+ "paper_id": "c7df5b1f04c1ed28fa80d638d0dd972f454046a4",
+ "decision": "exclude",
+ "reason": "The paper is not in English",
+ "evidence": "Nous présentons dans cet article un système de synthèse de mouvement multimodal qui produit de la langue des signes française (LSF) à partir d’énoncés textuels au moyen d’un personnage virtuel 3D appelé avatar signeur.",
+ "notes": "Full text in French (only abstract/keywords also in English). Also likely a system description without quantitative automatic metrics, but language criterion applies first."
+}

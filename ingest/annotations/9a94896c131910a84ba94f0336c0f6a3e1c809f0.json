@@ -1,0 +1,8 @@
+{
+ "paper_id": "9a94896c131910a84ba94f0336c0f6a3e1c809f0",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "The aim of this pa- per is to compare several computer vision tools: MediaPipe, OpenFace, InsightFace, and 3DDFA for the analysis of blink velocity and amplitude, using the same video data from the Dicta-Sign- LSF-v2 corpus",
+ "notes": "Methodological/linguistic study: blink kinematics extracted with off-the-shelf face trackers and analysed with linear mixed-effects models (coefficients, p-values). No recognition/translation/etc. of sign language units and no automatic evaluation metric; could alternatively be excluded as 'Does not have quantitative experiments'.",
+ "fields": {}
+}

@@ -1,0 +1,48 @@
+{
+ "paper_id": "78185ca44944e23c89ae165f5b83d420d5e36661",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We discuss the potentials and pitfalls of these methods based on experiments on the RWTH-PHOENIX-Weather 2014T dataset.",
+ "notes": "Two equally important experiments: hyperparameter search (Table 1, gloss-text and text-gloss) and back-translation (Figure 4 graph only, Table 2 numbers). TED Talks monolingual German data used for back-translation, listed as borderline. Metric reported as 'BLEU' (footnote compares to BLEU-4). No code found (one web search).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text",
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "Multitarget TED Talks"
+  ],
+  "new_datasets": [
+   {
+    "name": "Multitarget TED Talks",
+    "license": "",
+    "url": [
+     "http://www.cs.jhu.edu/~kevinduh/a/multitarget-tedtalks/"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [
+     "deu",
+     "eng"
+    ],
+    "comments": "Multitarget TED Talks Task corpus (Duh, 2018, JHU): TED talk subtitles aligned across many languages. Only spoken languages. The paper uses the German side (151,627 sentences) as monolingual data, filtered with Moore-Lewis selection, for back-translation."
+   }
+  ],
+  "metrics": [
+   "BLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (best/worst/random Transformer from hyperparameter search, gloss-text and text-gloss, PHOENIX14T test, BLEU) and Table 2 (in-domain back-translation: gloss-text part1, text-gloss part1, gloss-text part1+synthetic part2, BLEU). Figure 4 (out-of-domain back-translation) has values only as a plot.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We conclude that hyperparameter search is necessary, whereas back-translation is susceptible to the quality of additional monolingual data. If there is abundant in-domain monolingual data, back-translation is very promising.",
+  "comments": ""
+ }
+}

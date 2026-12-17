@@ -1,0 +1,8 @@
+{
+ "paper_id": "8387cf359303718ce34d6bae54206107f9b1a651",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper details our methodology used for data collection of the FluentSigners-50 dataset, a new large-scale Kazakh-Russian Sign Language dataset",
+ "notes": "Dataset/crowdsourcing methodology paper; no models trained, no numerical results.",
+ "fields": {}
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "5631a206865220d1b025a176ca244f47ff00219d",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "The paper describes the design of corpus building and the collection of data for the Corpus in Swedish Sign Language as a Second Language (SSLC-L2).",
+ "notes": "Learner corpus design and manual annotation scheme; only counts of annotated L2 errors, no computational method."
+}

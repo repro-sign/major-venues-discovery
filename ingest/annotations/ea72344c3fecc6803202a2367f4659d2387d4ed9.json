@@ -1,0 +1,7 @@
+{
+ "paper_id": "ea72344c3fecc6803202a2367f4659d2387d4ed9",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The results of the study, based on votes collected from 5 subjects, are plotted in figure 5.",
+ "notes": "Software/system description of an avatar animation player (MMS-Player); only evaluation is a preliminary user study with Likert ratings shown only as a plot. No automatic metrics."
+}

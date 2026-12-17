@@ -1,0 +1,34 @@
+{
+ "paper_id": "2e0d7289231dc4b1cd822186690b426810da620b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experimental results on WLASL, a standard word-level sign language recognition dataset show that our model significantly outperforms the state-of-the-art on pose-based methods by achieving an improvement in the prediction accuracy by up to 5%.",
+ "notes": "Main experiment = Table 1 (WLASL100 and WLASL300 subsets). Listed as 'WLASL' (catalogue 'WLASL100' is a Kaggle repackaging, used 2x; WLASL used 8x). Pose-GRU/Pose-TGCN rows cite [26] and match the WLASL paper's numbers -> copied. No official repo found (ResearchGate link to a 'sakura/Code' repo seems unrelated; AI4Bharat OpenHands has a GCN-BERT reimplementation config, not by the authors). Ethics: 'hearing and vocally impaired' used as a defining label repeatedly; borderline, set no.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'GCN-BERT(ours)' (and baselines Pose-GRU, Pose-TGCN), WLASL100 and WLASL300 test splits, Top-1/Top-5/Top-10 accuracy",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Further, we showed that modelling spatial and temporal information separately with GCN and BERT provides drastic performance gains over the existing state-of-the-art pose-based models.",
+  "comments": "Uses WLASL100 and WLASL300 subsets with the official split; OpenPose keypoints (13 upper body + 21 per hand)."
+ }
+}

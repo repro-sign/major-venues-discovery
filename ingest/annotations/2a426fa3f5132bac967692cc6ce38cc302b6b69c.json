@@ -1,0 +1,8 @@
+{
+ "paper_id": "2a426fa3f5132bac967692cc6ce38cc302b6b69c",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Best results with maximal test accuracy of ≈ 20% after 2000 training epochs were achieved with 1 hidden unit of 256 LSTM cells (Figure 5).",
+ "notes": "Borderline. Main contribution is a corpus description (Deep JSLC, JSL motion capture corpus). The only experiment is a small 'corpus deployment' check with a Seq2Seq sentence recognizer; results are only shown as training curves (Figures 5, 6) and approximate values in the text (≈20%, ≈40% test accuracy), no table of explicit numbers, and they are secondary to the corpus. If the checker considers the ≈20%/≈40% figures sufficient, it should be included as Recognition (Continuous signing videos, though input is motion-capture data, not video) on the Deep JSLC corpus, metric Accuracy. Hardware: the corpus was recorded with a 48-camera Vicon optical motion capture system (specialized); the paper says the cleaned data 'was made available in C3D and BVH format' but gives no URL/licence, so it is unclear whether it is publicly released -> 'Requires specialized hardware' could also apply.",
+ "fields": {}
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "54e690cf8c68b903d4eea6b1e4165735b5110f23",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This article aims to explain how latency is captured in sign language dialogue via videoconferencing and how recorded data are integrated and annotated using an annotation tool (ELAN).",
+ "notes": "Conversation-analysis / data collection and ELAN annotation methodology for JSL videoconferencing dialogues; no computational model and no quantitative automatic-metric experiment (would also fail criterion 3)."
+}

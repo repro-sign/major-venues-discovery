@@ -1,0 +1,38 @@
+{
+ "paper_id": "212d7af298a4bd9090b834293067d2f091a95cfc",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We set a baseline for text-to-gloss translation, reporting a BLEU-4 score of 16.34/15.26 on dev/test sets.",
+ "notes": "Only quantitative experiment is Text2Gloss translation (Table 1); the video generation part (GAN, LUT+GAN, FULL, trained on SMILE) is evaluated only qualitatively (Table 3 shows frames), so SMILE is not listed as a main-experiment dataset and 'Generation / production' was not added to area_of_slp although the paper is framed as sign language production - checker may want to add it. ROUGE: paper says 'ROUGE (ROGUE-L F1)', so I used catalogue 'ROUGE-L' rather than 'ROUGE' (higher used_by_papers but less specific). Ranking 'yes' is borderline: the only other row is Gloss2Text from [2], which is the opposite task, given 'as a reference'; its scores are copied from Camgoz et al. 2018. Code: github.com/neccam/text2gloss found by web search (repo of co-author N.C. Camgoz; README says it contains the Text2Gloss models of this BMVC 2018 paper); not linked in the paper. Compute: no training hardware/time stated; only 'The system generates sign video from spoken language with a speed of approx. 4 sec/frame of video.' (generation, not main experiment); NVIDIA GPU grant acknowledged.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": [
+   "https://github.com/neccam/text2gloss"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'Text2Gloss (Ours)', PHOENIX-2014T dev and test sets, BLEU-1 to BLEU-4 and ROUGE (ROUGE-L F1); the 'Gloss2Text [2]' row is copied from Camgoz et al. 2018 and is only a reference.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We set a baseline for text-to-gloss translation, reporting a BLEU-4 score of 16.34/15.26 on dev/test sets.",
+  "comments": "Video generation (trained on SMILE DSGS data) is evaluated only qualitatively (Table 3)."
+ }
+}

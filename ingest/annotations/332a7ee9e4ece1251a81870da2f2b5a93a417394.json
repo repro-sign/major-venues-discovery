@@ -1,0 +1,47 @@
+{
+ "paper_id": "332a7ee9e4ece1251a81870da2f2b5a93a417394",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Re-running the model with the remaining nine features using the same 10-fold validation design, we achieved an accuracy ranging between 80%-82%, with a mean accuracy of 81.35%.",
+ "notes": "BORDERLINE on criterion 2: the task is classifying ISL sign tokens as distal vs proximal (a phonetic/articulatory property), not recognising sign identity. I included it because it uses sign language data, a computational method (Random Forest on Kinect skeleton features) and serves a sign-linguistic purpose; a checker may judge it 'not meaningful units' and exclude. Hardware: Microsoft Kinect Azure (depth camera), which the instructions list as not specialized. area 'Recognition' is a stretch; alternative free-form area e.g. 'Phonetic feature classification'. Ranking = yes only because two feature configurations are compared (13 features: 71%, 9 features: 81.35%); there is no results table, numbers are in the text of Section 5. Data: 350 samples from 2 signers; the paper says data with highlighted misses is on OSF, unclear whether the full feature/skeleton data is released. code_repos: the OSF link holds a MatLab script for the elbow twist feature; unclear whether the full classification code is there. Signed language code isr (Israeli SL); no spoken language involved.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://osf.io/q3h6r/"
+  ],
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://osf.io/q3h6r/"
+    ],
+    "signed_languages": [
+     "isr"
+    ],
+    "spoken_languages": [],
+    "comments": "Israeli Sign Language signs known to vary in distalization, each produced in a distal and a proximal version by two adult female signers, recorded with Microsoft Kinect Azure (3D skeleton, 32 joints); segmented into 350 single-sign samples (50% distal, 50% proximal). Some data (with model misses highlighted) is on OSF. Ad-hoc dataset created for 'Capturing Distalization' (Stamp, Khatib, Hel-Or, sign-lang@LREC 2022); data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 5 (Results), text: Random Forest (100 trees, Gini, 10-fold CV) mean accuracy 71% with all 13 features and 81.35% with 9 features after feature ranking; confusion counts in Figure 6.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The model reached an accuracy of over 80% in predicting whether a sign is distal or proximal.",
+  "comments": "No results table; results are stated in the text of Section 5."
+ }
+}

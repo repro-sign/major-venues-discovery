@@ -1,0 +1,7 @@
+{
+ "paper_id": "939e4448bd31324dd4bb3c4d8351e8bb371dccb9",
+ "decision": "exclude",
+ "reason": "Requires specialized hardware",
+ "evidence": "We used the optical-based MoCap system consisting of 18 VICON cameras (8xT-20, 4xT-10, 6xVero) for dataset recording",
+ "notes": "Borderline, please check. Primarily a dataset paper (Czech SL MoCap, weather domain) with a small baseline synthesis experiment (concatenated dictionary signs + spline transitions) evaluated by normalized DTW distance on 2 utterances (Tables 4-5), so criterion 3 is weakly met. The experiment works on Vicon optical MoCap data; the authors only say 'which we would like to share with the community' and a web search found no download, so the hardware exception (released data) is not established. If the dataset is in fact available, this could be an include: area Generation / production, metric normalized DTW (catalogue 'normalized DTW'), no code, dataset new (Czech SL MoCap weather forecasts, cse/ces)."
+}

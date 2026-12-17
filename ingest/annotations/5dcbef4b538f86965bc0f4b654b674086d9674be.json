@@ -1,0 +1,51 @@
+{
+ "paper_id": "5dcbef4b538f86965bc0f4b654b674086d9674be",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The results show an improvement in accuracy during linear evaluation and semi-supervised learning with only 30% of annotations.",
+ "notes": "LSA dataset is cited as Masood et al. (2018) but described as '3,200 videos representing 64 different signs', which matches LSA64 (Ronchetti et al.); mapped to LSA64, checker please confirm. GSL = Adaloglou et al. 2021 isolated GSL (40,785 videos, 310 signs), mapped to catalogue 'GSL'. LSFB = LSFB-ISOL (Fink et al. 2021), not in catalogue. Only 500-class subsets of LSFB and ASL Citizen used; the selection of the 500 classes is not specified. Skeletons extracted with MediaPipe. No code link in paper; one web search found none. Compute sentence is only the acknowledgement of a supercomputer, no GPU type/time.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "LSFB-ISOL",
+   "ASL Citizen",
+   "GSL",
+   "LSA64"
+  ],
+  "new_datasets": [
+   {
+    "name": "LSFB-ISOL",
+    "license": "",
+    "url": [
+     "https://lsfb.info.unamur.be/"
+    ],
+    "signed_languages": [
+     "sfb"
+    ],
+    "spoken_languages": [
+     "fra"
+    ],
+    "comments": "Isolated-sign subset of the LSFB corpus of French Belgian Sign Language (LSFB), University of Namur (Fink et al., IJCNN 2021, 'LSFB-CONT and LSFB-ISOL: Two New Datasets for Vision-Based Sign Language Recognition'). About 47.5k videos of 4,567 distinct signs in this paper's description; extracted from continuous LSFB corpus recordings."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, all rows (SimCLR, MoCo, SimSiam, BYOL, SL-FPN, each with the Madjoukeng et al. (2026) augmentation vs. 'Ours'), both blocks 'Linear Evaluation Results' and 'Partial Fine-tuning' (30% of annotations), columns LSFB, ASL, GSL, LSA, accuracy (mean ± 95% CI over 5 runs).",
+  "compute_requirements": "The present research benefited from computational resources made available on Lucia, the Tier-1 supercomputer of the Walloon Region, infrastructure funded by the Walloon Region under the grant agreement n°1910247.",
+  "textual_conclusion": "The results showed an improvement in terms of accuracy during linear evaluation and semi-supervised learning on various datasets.",
+  "comments": "Experiments use 500-class subsets of LSFB-ISOL and ASL Citizen and all classes of GSL and LSA64; videos converted to MediaPipe skeletons."
+ }
+}

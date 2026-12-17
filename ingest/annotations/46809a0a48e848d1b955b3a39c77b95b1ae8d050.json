@@ -1,0 +1,40 @@
+{
+ "paper_id": "46809a0a48e848d1b955b3a39c77b95b1ae8d050",
+ "decision": "include",
+ "reason": "",
+ "evidence": "In our experiments, we compare the gloss retrieval and cross language retrieval performance on RWTH-PHOENIX-Weather 2014T dataset.",
+ "notes": "Main experiment = cross-lingual keyword search (German text queries in DGS videos) on PHOENIX14T, Tables 1 and 2 (Table 1 also has gloss search). Table 1 text extraction is garbled; check PDF. NSLT baseline comparison is only in Figure 5 (graph). maxF1 proposed as new metric (max over thresholds of F1 of term-averaged precision-recall); could alternatively map to 'F1'. mAP reported at IoU=0. No code found.",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval",
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Cross-lingual keyword search (written-language queries in continuous signing videos)"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "mAP",
+   "maxF1"
+  ],
+  "new_metrics": [
+   {
+    "name": "maxF1",
+    "url": [],
+    "comments": "Maximum over detection thresholds of the F1 score computed from term-averaged (query-averaged) precision and recall in keyword search."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (cross-lingual KWS, three graph layouts x {no context model, statistical, MLP-based context model}, mAP and maxF1, PHOENIX14T test) and Table 1 (gloss vs cross-lingual KWS per layout)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In this paper, we employed a weakly-supervised, end-to-end training strategy for cross-lingual keyword search for sign language and showed that cross-lingual training is a viable option when we do not have the gloss labels. We introduced two context modeling strategies and further improved the cross-lingual keyword prediction results.",
+  "comments": ""
+ }
+}

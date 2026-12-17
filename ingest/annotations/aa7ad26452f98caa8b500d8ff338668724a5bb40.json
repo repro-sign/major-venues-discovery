@@ -1,0 +1,72 @@
+{
+ "paper_id": "aa7ad26452f98caa8b500d8ff338668724a5bb40",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as Table 2 (distance ranks to prediction / to GT, vs Progressive Transformers and resting baseline). Table 1 (validation of nDTW-MJE on AUTSL, metrics mAP and precision@1/5/10) is a second contribution; AUTSL added as borderline. Rank-k metric mapped to 'R@K'; ranks are computed with the proposed nDTW-MJE distance (catalogue has 'DTW-MJE' and 'normalized DTW' -- consider whether nDTW-MJE should be listed too). Ethics: uses 'hearing-impaired communities' (abstract, conclusion) -- borderline, set to no. 'DGS Corpus' catalogue record reused although the paper cites the DGS corpus-based dictionary project (Prillwitz et al. 2008).",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "HamNoSys-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/rotem-shalev/ham2pose"
+  ],
+  "datasets": [
+   "DGS Corpus",
+   "Dicta-Sign",
+   "Corpus-based Dictionary of Polish Sign Language",
+   "AUTSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "Dicta-Sign",
+    "license": "",
+    "url": [
+     "https://www.sign-lang.uni-hamburg.de/dicta-sign/portal/"
+    ],
+    "signed_languages": [
+     "bfi",
+     "gsg",
+     "gss",
+     "fsl"
+    ],
+    "spoken_languages": [
+     "eng",
+     "deu",
+     "ell",
+     "fra"
+    ],
+    "comments": "Dicta-Sign multilingual sign language corpus/lexicon (Matthes et al., sign-lang@LREC 2012; EU FP7 project, Univ. Hamburg et al.): parallel lexicon of signs with HamNoSys transcriptions and videos for BSL, DGS, GSL, LSF. Ham2Pose uses the GSL (887 signs) and LSF (381 signs) entries."
+   },
+   {
+    "name": "Corpus-based Dictionary of Polish Sign Language",
+    "license": "",
+    "url": [
+     "https://www.slownikpjm.uw.edu.pl/"
+    ],
+    "signed_languages": [
+     "pso"
+    ],
+    "spoken_languages": [
+     "pol"
+    ],
+    "comments": "Corpus-based dictionary of Polish Sign Language (PJM) (Linde-Usiekniewicz et al., EURALEX 2014; University of Warsaw): sign videos with HamNoSys transcriptions. Ham2Pose uses 2,560 signs by 2 signers."
+   }
+  ],
+  "metrics": [
+   "R@K"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, rows PT, Resting, Ours, both halves (distance to prediction; distance to GT), Rank 1/5/10 computed with nDTW-MJE on the combined HamNoSys-video dataset (5,754 signs).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "As demonstrated, our model can generate signs even when trained on partial and inaccurate data.",
+  "comments": "Table 1 (metric validation on AUTSL, mAP/precision@k) and Table 3 (leave-one-language-out) are secondary."
+ }
+}

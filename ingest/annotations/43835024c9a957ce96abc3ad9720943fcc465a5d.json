@@ -1,0 +1,73 @@
+{
+ "paper_id": "43835024c9a957ce96abc3ad9720943fcc465a5d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Table 3: Results for all the experiments over the test set.",
+ "notes": "Title stresses Spanish->LSE, but the abstract says 'translating between spoken Spanish and Spanish Sign Language glosses' and Table 3 reports both directions with equal weight, so I covered both (Text-to-gloss and Gloss-to-text). If the checker wants only the title direction, drop Gloss-to-text and the LSE->Spanish rows. Table 3 is garbled in the text extraction; verify column order in the PDF (page 7). Metric mapping: BLEU-word (SacreBLEU word level) -> 'BLEU'; BLEU-char is BLEU at character level (not chrF) -> new metric; 'ROUGE L F1' -> 'ROUGE-L'. AnCora is a Spanish-only text corpus used to create synthetic gloss data for pretraining; I listed it as a dataset because it is used in the main (pretrain+finetune) experiment, but a checker may prefer to list only ID/DL. ID/DL corpus split randomly 266/75/75 by the authors (split not released). No code found in paper or by web search. Paper header has a page-1 line 'Proceedings of the 29th International Conference on Computational Linguistic' (COLING 2022 workshop), consistent with LoResMT.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss",
+   "Gloss-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ID/DL corpus",
+   "AnCora"
+  ],
+  "new_datasets": [
+   {
+    "name": "ID/DL corpus",
+    "license": "",
+    "url": [
+     "https://www.fundacioncnse.org/"
+    ],
+    "signed_languages": [
+     "ssp"
+    ],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "Parallel corpus of 416 Spanish sentences and Spanish Sign Language (LSE) gloss sequences from the domain of identity card (DNI) and driving licence applications; created by San-Segundo et al. (2008), 'Speech to sign language translation system for Spanish', Speech Communication 50(11). Enquiries via Fundación CNSE."
+   },
+   {
+    "name": "AnCora",
+    "license": "",
+    "url": [
+     "https://clic.ub.edu/corpus/en/ancora"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "AnCora multilevel annotated corpus of Catalan and Spanish newspaper text (Taulé et al., LREC 2008). The Spanish part (~17k sentences, ~500k words) was translated into synthetic LSE glosses with a rule-based system for pretraining. URL not given in the paper (added from general knowledge)."
+   }
+  ],
+  "metrics": [
+   "BLEU",
+   "BLEU-char",
+   "METEOR",
+   "TER",
+   "ROUGE-L"
+  ],
+  "new_metrics": [
+   {
+    "name": "BLEU-char",
+    "url": [
+     "https://github.com/mjpost/sacrebleu"
+    ],
+    "comments": "BLEU computed with SacreBLEU at character level instead of word level."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3, all rows (baseline, word+pos, word+dep, word+pos+dep, pretrain, finetuned 'from N' models) for both directions Spanish->LSE and LSE->Spanish, ID/DL test set, BLEU-char, BLEU-word, Meteor, ROUGE-L F1, TER.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We found that pretraining on this synthetic corpus, and then finetuning with the original ID/DL training corpus achieves a marked performance improvement (around 20 points on BLEU-char and 15 points BLEU-word) over training using only the ID/DL training corpus.",
+  "comments": "Both translation directions reported in Table 3; LSE->Spanish linguistic-feature results are described by the authors as an unrealistic upper bound."
+ }
+}

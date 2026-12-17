@@ -1,0 +1,39 @@
+{
+ "paper_id": "9ffa3ed01a471be3dac9476ea52891a2add37592",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Extensive experiments on PHOENIX14T and USTC-CSL demonstrate that FGDM achieves SOTA performance.",
+ "notes": "Gloss-to-pose production; evaluated via back-translation with NSLT (weights from Sign-IDD on PHOENIX14T; retrained on USTC-CSL). Sub-area 'Gloss-to-pose' is free-form (not in the Translation list). Abstract names both datasets; Table 1 (PHOENIX14T) is primary, Table 2 (USTC-CSL Split I/II) included as well. 'ROUGE' as named in paper (likely ROUGE-L). Rows without dagger in Table 1 are copied from original papers -> copied_scores yes. Code: project page https://yuyiheng-eu.github.io/fgdm/ found via web search, but no code repository found -> N/A. USTC-CSL uses the 25 3D keypoints provided with the dataset.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "USTC-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE",
+   "WER",
+   "FID"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14T, DEV and TEST, B1-B4, ROUGE, WER, FID; row 'FGDM (ours)' and baselines) and Table 2 (USTC-CSL, TEST Split-I and Split-II, same metrics).",
+  "compute_requirements": "All experiments are conducted on 1 NVIDIA A6000 GPU.",
+  "textual_conclusion": "Extensive quantitative and qualitative experiments demonstrate that FGDM surpasses existing SOTA methods by a clear margin.",
+  "comments": "Back-translation evaluation with NSLT; on USTC-CSL the evaluator and all compared methods were retrained/reproduced by the authors."
+ }
+}

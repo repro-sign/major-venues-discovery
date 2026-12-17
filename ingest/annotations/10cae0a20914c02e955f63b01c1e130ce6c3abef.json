@@ -1,0 +1,60 @@
+{
+ "paper_id": "10cae0a20914c02e955f63b01c1e130ce6c3abef",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We compare two open-source ISLR frameworks, OpenHands and SPOTER, on three tasks of increasing vocabulary size (22, 117 and 849 classes), and evaluate three pose estimators and two forms of cross-lingual transfer.",
+ "notes": "Main table taken as Table 7 (summary of best baselines, multilingual and ASL-finetuned models); Tables 4-6 give full details. Multilingual OpenHands training uses the OpenHands pose datasets (Table 8: ASLLVD, AUTSL, GSL (Greek), INCLUDE, LSA64, MSASL, RWTH, WLASL) - listed since the multilingual row is in Table 7. 'RWTH' mapped to Phoenix-W-S03 (OpenHands' RWTH-PHOENIX-Weather Signer03 cutout); check. ASL Citizen used for SPOTER pretraining. ÍTM SignWiki proposed new (ISO icl for Icelandic SL); paper says 'the dataset will soon be published'. Table 8 (appendix) contains copied scores from Selvaraj et al. / NC et al., but Table 7 does not.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/ZurichNLP/openhands-itm",
+   "https://github.com/ZurichNLP/spoter-pose"
+  ],
+  "datasets": [
+   "ÍTM SignWiki",
+   "ASL Citizen",
+   "ASLLVD",
+   "AUTSL",
+   "GSL",
+   "INCLUDE",
+   "LSA64",
+   "MS-ASL",
+   "Phoenix-W-S03",
+   "WLASL"
+  ],
+  "new_datasets": [
+   {
+    "name": "ÍTM SignWiki",
+    "license": "",
+    "url": [
+     "https://is.signwiki.org/"
+    ],
+    "signed_languages": [
+     "icl"
+    ],
+    "spoken_languages": [
+     "isl"
+    ],
+    "comments": "Isolated-sign dataset for Icelandic Sign Language derived from the dictionary component of the Icelandic SignWiki (recordings mostly by the Communication Centre for the Deaf and Hard of Hearing in Iceland, SHH, 1990s-present), presented in Ingimundarson (2026, MSc thesis, University of Zurich). 1,845 videos, 849 classes (Icelandic words/phrases), 33 signers, 1h44m; 86% of classes have 2 samples. Used in 'Isolated Sign Language Recognition for Icelandic Sign Language: Experiments in a Low-resource Setting' (WSLP 2026); authors state it will soon be published."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 7 (validation and test accuracy on Minimal/Trimmed/Full ÍTM tasks for OpenHands baseline, SPOTER baseline (MediaPipe), SPOTER ASL-finetuned (frozen) and OpenHands multilingual original vocabulary); full baselines in Tables 4-6",
+  "compute_requirements": "Models were trained on an A100 or H100 GPU (this is true for all models in our experiments). Training times per model are given in Table 7 (e.g. ASL Citizen pretraining took 05:21:11 hours).",
+  "textual_conclusion": "Cross-lingual transfer brings the largest gains: pretraining SPOTER on American Sign Language data before fine-tuning on ÍTM raises accuracy by 14–24 percentage points, to 72.7%, 47.9% and 22.6% on the three tasks, and multilingual training with data from six other sign languages lifts OpenHands from 1.41% to 28.86% on the full task.",
+  "comments": "",
+  "notes": "Main table taken as Table 7 (summary of best baselines, multilingual and ASL-finetuned models); Tables 4-6 give full details. Multilingual OpenHands training uses the OpenHands pose datasets (Table 8: ASLLVD, AUTSL, GSL (Greek), INCLUDE, LSA64, MSASL, RWTH, WLASL) - listed since the multilingual row is in Table 7. 'RWTH' mapped to Phoenix-W-S03 (OpenHands' RWTH-PHOENIX-Weather Signer03 cutout); check. ASL Citizen used for SPOTER pretraining. ÍTM SignWiki proposed new (ISO icl for Icelandic SL); paper says 'the dataset will soon be published'. Table 8 (appendix) contains copied scores from Selvaraj et al. / NC et al., but Table 7 does not."
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "paper_id": "bb5bb214f66b80689ce482a954269ad93e73ba6d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "With all the systems in place, we achieve state of the art top-1 results on the WLASL and LSA64 datasets.",
+ "notes": "Main experiment = Table 4 (WLASL100/WLASL300) and Table 5 (LSA64), both stressed in abstract. Catalogue has both 'WLASL' (8) and 'WLASL100' (2); used 'WLASL' since WLASL100 and WLASL300 subsets are both used. Metric is top-1 macro-average accuracy; mapped to 'top-1 accuracy' (alternatively 'Accuracy'). Pose estimation uses Apple Vision API (macOS only) - a reproduction hurdle, though preprocessed poses are released. Compute sentence refers to the inference performance study, no training hardware stated. Ablation (Table 6) and performance study are secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/matyasbohacek/spoter"
+  ],
+  "datasets": [
+   "WLASL",
+   "LSA64"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4, row 'SPOTER (Ours)' vs other pose-based rows, WLASL100 and WLASL300, top-1 macro accuracy; Table 5, row 'SPOTER (Ours)', LSA64 (80/20 random split), top-1 macro accuracy",
+  "compute_requirements": "The evaluation of SPOTER and I3D has been performed on a single NVIDIA Tesla T4 GPU machine, whereas the Vision API's pose estimation has been examined on a machine with the Apple M1 chip, as the library relies on macOS.",
+  "textual_conclusion": "We validated our approach on two datasets for isolated SLR. We achieved overall state of the art results for the LSA64 and established state of the art results in the pose-based model category for the WLASL.",
+  "comments": "Other systems' scores in Tables 4 and 5 are copied from the respective papers; only SPOTER is run by the authors."
+ }
+}

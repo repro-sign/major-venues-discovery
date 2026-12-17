@@ -1,0 +1,33 @@
+{
+ "paper_id": "4fe56f5f7a7196571e81ec243d86df376269695c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate our approach on the RWTH-PHOENIX-Weather-2014T dataset and report competitive translation performance.",
+ "notes": "Main table: Table 3 (multi-channel transformer with/without anchoring loss vs gloss baseline and SOTA). Tables 1-2 (single-channel baselines, early/late fusion) are supporting. Hand-shape and mouthing features/anchor labels come from pretrained models of Koller et al. TPAMI 2019 (not retrained here; those were trained on PHOENIX data), pose from OpenPose + 2D-to-3D lifting; I did not list those training sets. Copied: rows Orbay et al. [48], Sign2Gloss→Gloss2Text/Sign2Gloss2Text [13], Sign2Text/Sign2(Gloss+Text) [12]. Metrics reported: BLEU-4 and ROUGE (mean±std over 10 runs plus best). No code in paper or quick web search.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: multi-channel transformer rows (H+M, H+P, M+P, H+M+P; 128x256 and 256x512; with and without anchoring loss) and Gloss baseline rows, dev and test sets, BLEU-4 and ROUGE (best and mean±std over 10 runs). Rows from [48], [13], [12] are copied.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experiments on RWTH-PHOENIX-Weather-2014T dataset demonstrate the approach achieves on par or competitive performance against the state-of-the-art. More importantly, we overcome the reliance on gloss information which underpins other state-of-the-art approaches.",
+  "comments": ""
+ }
+}

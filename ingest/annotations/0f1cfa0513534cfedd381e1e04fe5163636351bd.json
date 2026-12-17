@@ -1,0 +1,4 @@
+{"paper_id": "0f1cfa0513534cfedd381e1e04fe5163636351bd", "decision": "exclude", "reason": "Does not have quantitative experiments",
+ "evidence": "This paper presents the findings of a user study conducted with deaf signers. The study is aimed at comparing a state-of-the-art sign language generation system with a skilled sign language interpreter.",
+ "notes": "Only a human-judgement user study (12 deaf K-RSL signers, Godspeed questionnaire / thermometer scale) comparing SignMT stick-figure output with a human interpreter; no automatic metrics.",
+ "fields": {}}

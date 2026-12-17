@@ -1,0 +1,57 @@
+{
+ "paper_id": "af2f08252b09bb2d1fadb564d693fefd1f26ceae",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Borderline include: mainly a system description (Alexa TaskBot with ASL video instructions). The only numeric table (Table 1) compares gpt-3.5-turbo text-to-gloss output against rule-based heuristic glosses used as pseudo-reference (no human ground truth); retrieval results (Hit Rate, Recall@1) are only shown as graphs (Fig. 4); user ratings only as plot (Fig. 7). Exclude as 'Does not have quantitative experiments' if the pseudo-reference evaluation is judged insufficient. Table 1 layout garbled; my reading: BLEU-1..4 = 9.52/1.59/0.42/0.16, ROUGE 0.11, METEOR 0.11, chrF 23.99, WER 2.146, BERTScore F1/P/R = 0.80/0.79/0.81 -- verify in PDF. Human evaluation (public user ratings, one ASL-fluent author's qualitative review) concerns the whole system, not Table 1, so set to no. Sign videos from Lifeprint / ASL Dictionary YouTube are used for retrieval only (not the main experiment).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": [
+   "https://github.com/Merterm/signed-dialogue"
+  ],
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://github.com/Merterm/signed-dialogue"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Task instructions (WholeFoods recipes and wikiHow tasks; cooking, home improvement, arts and crafts, gardening; ~150 tasks) with English steps, ASL glosses from gpt-3.5-turbo and from rule-based heuristics, plus a gloss-to-video dictionary of the top ~200 signs (videos from Lifeprint and ASL Dictionary YouTube channel). Created for 'Generating Signed Language Instructions in Large-Scale Dialogue Systems' (Inan et al., NAACL 2024 Industry); released in the authors' GitHub repository."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE",
+   "METEOR",
+   "chrF",
+   "WER",
+   "BERTScore"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: BLEU-1..4, ROUGE, METEOR, chrF, WER, BERTScore (P/R/F1) of gpt-3.5-turbo text-to-gloss translations against rule-based heuristic glosses.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Additionally, our system demonstrates exceptional performance in retrieval accuracy and text-generation quality, measured by metrics such as BERTScore.",
+  "comments": "Reference glosses are produced by a rule-based heuristic (Appendix B), not by humans; LLM sampling at temperature 1, so exact numbers are not deterministic."
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "paper_id": "2915318dad3f971b5ac728b285aa54ad0b188a98",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We assess 17 state-of-the-art VLMs in zero- and few-shot settings on Sign Language of the Netherlands and compare them to human baselines.",
+ "notes": "Borderline on criterion 2: it is a psycholinguistically motivated benchmark, but it uses NGT sign videos, computational models (VLMs) and evaluates recognition of sign phonological form and sign meaning (transparency = gloss identification) with accuracy, so included. Three equally weighted tasks; all three treated as main experiment. Area: Recognition (isolated signing videos) for phonology + transparency; iconicity rating has no fitting category, added as free-form sub-area. Spearman's rho mapped to catalogue 'correlation' (could alternatively be a new metric 'Spearman correlation'); quadratic-weighted Cohen's kappa added as new metric. Human baselines exist but people do not judge model outputs, so includes_human_evaluation = no. The underlying 96 NGT videos come from Ortega et al. (2019) / Karadöller et al. (2024); recorded as one new dataset under the benchmark's name; availability of the videos themselves in the repo not checked. Main per-feature phonology numbers are in Table 8 (appendix) / Figure 3.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos",
+   "iconicity rating"
+  ],
+  "code_repos": [
+   "https://github.com/kelesonur/Visual_Iconicity_Challenge"
+  ],
+  "datasets": [
+   "Visual Iconicity Challenge"
+  ],
+  "new_datasets": [
+   {
+    "name": "Visual Iconicity Challenge",
+    "license": "",
+    "url": [
+     "https://github.com/kelesonur/Visual_Iconicity_Challenge"
+    ],
+    "signed_languages": [
+     "dse"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Benchmark by Keleş et al. (ACL 2026) built on 96 isolated Sign Language of the Netherlands (NGT) sign videos (64 iconic, 32 arbitrary; 50 fps, ~2.4 s) from the stimulus set of Ortega et al. (2019) and Karadöller et al. (2024), with English glosses and crowdsourced 1-7 iconicity ratings; extended with phonological annotations (handshape, location, path shape, path repetition, handedness), iconicity-type labels and human baselines. Annotations and evaluation code released in the GitHub repository."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "correlation"
+  ],
+  "new_metrics": [
+   {
+    "name": "quadratic-weighted Cohen's kappa",
+    "url": [],
+    "comments": "Cohen's kappa with quadratic weights measuring ordinal agreement between model ratings and (rounded) mean human ratings on a 1-7 scale."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Zero-shot results for the 17 VLMs: Table 8 / Figure 3 (phonological form prediction accuracy per feature and mean), Table 3 (transparency accuracy, 96-option and 10-option), Table 4 (iconicity rating Spearman rho and quadratic-weighted kappa). Few-shot Tables 2 and 5 are secondary.",
+  "compute_requirements": "For inference, smaller models (≤7B) were run on a single NVIDIA A100 GPU, while larger models (≥27B) were distributed across up to four A100 GPUs. Closed-source models were queried via API calls.",
+  "textual_conclusion": "Our evaluations suggest that, compared to human baselines, larger vision large language models mirror human phonological difficulty patterns (e.g., handshape is more difficult than location), can distinguish iconic from arbitrary signs, and correlate moderately to strongly with graded human iconicity ratings. Yet they fail to infer lexical meaning and show a different iconicity-type bias.",
+  "comments": "Zero-shot evaluation only (no training); includes proprietary API models (GPT-4o, GPT-5, GPT-5.4, Gemini 2.5 Pro, Gemini 3 Flash, Gemini 3.1 Pro)."
+ }
+}

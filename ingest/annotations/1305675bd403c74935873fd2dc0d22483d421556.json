@@ -1,0 +1,53 @@
+{
+ "paper_id": "1305675bd403c74935873fd2dc0d22483d421556",
+ "decision": "include",
+ "reason": "",
+ "evidence": "In our experiments, we measure square root of MSE to evaluate SL synthesis quality.",
+ "notes": "Text (Czech ASR transcripts) -> skeletal pose sequences for Czech Sign Language. Not tagged 'Translation' because the metric is a pose error, not a translation metric; sub_area free-form 'Text-to-pose'. Metric: paper says 'square root of MSE' computed after DTW alignment ('we strictly used MSE with DTW to evaluate our results'), while the Table 1 caption says 'MSE'. I created a new metric rather than reusing 'mean squared error (MSE)' (no square root) or 'DTW-MJE' (mean joint error, Saunders et al.); checker may prefer one of those. Dataset: in-house corpus of 947 Czech TV weather forecast videos, no name -> new unnamed record. The encoder-decoder baseline row is the authors' own re-implementation of Camgoz et al. [11] adapted to synthesis, so copied_scores 'no'. 'Oracle' row is an upper-bound analysis, not a system. Code: none in paper, one web search found nothing. Compute: none stated except acknowledgment of MetaCentrum grid computing facilities.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://www.ceskatelevize.cz/ivysilani"
+    ],
+    "signed_languages": [
+     "cse"
+    ],
+    "spoken_languages": [
+     "ces"
+    ],
+    "comments": "Czech Sign Language weather forecasts from the internet archive of Czech TV daily news in CSE (University of West Bohemia, Zelinka & Kanis): 947 videos (Sept 2015 - July 2018, ~30 s each) by five signers; spoken Czech commentary transcribed by ASR (UWebASR) and lemmatized (598 lemmas); OpenPose 2D skeletons corrected with a 3D-model-based method; speaker ID and weekday transcribed manually. Split: 875 train / 36 dev / 36 test videos (three random splits). Ad-hoc dataset created for 'Neural Sign Language Synthesis: Words Are Our Glosses'; data must be requested from the authors (source videos are on the Czech TV archive)."
+   }
+  ],
+  "metrics": [
+   "RMSE (DTW-aligned)"
+  ],
+  "new_metrics": [
+   {
+    "name": "RMSE (DTW-aligned)",
+    "url": [],
+    "comments": "Root mean squared error between generated and reference skeletal pose sequences (bone vectors in pixels) after aligning the two sequences with dynamic time warping."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, all rows (encoder-decoder baseline, ablations without implicit translator, FF/RNN translators with word-level and character-level (CLF) features; Oracle is an upper bound), Dev and Test columns, sqrt(MSE) after DTW alignment, averaged over three splits; best test result 11.72 (FF tr., N=1, Comb.).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We designed a special feed-forward translator that could be trained simultaneously with our SL producer and that is suitable for a small corpus. We combined DTW and soft non-monotonic attention and investigated that this combination is beneficial.",
+  "comments": ""
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "paper_id": "f881f11a80e6911c816d8f4dfc062c039ad0a20d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The BLEU scores for the method was 24.24 using training data of about 130,000 sentence pairs, which outperformed the baseline methods including phrase based statistical machine translation, which had a BLEU score of 23.96.",
+ "notes": "Main experiment = Table 3 (PBSMT, NMT-Base, NMT-BERT across 130K/50K/10K/1K training sizes). Tables 4-5 (Pointing analysis) are secondary. Dataset is the authors' in-house NHK Japanese-JSL news corpus; the paper does not name it or say it is released, hence unnamed. The in-house Japanese BERT (7.1 GB Wikipedia/Twitter/news) is a pretrained model, not listed as a dataset. Only right-hand gloss sequences are used. BLEU variant not specified (mapped to 'BLEU'). No code found in paper or by web search. Wording 'hearing-able interpreters' is not derogatory in my judgement.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "jsl"
+    ],
+    "spoken_languages": [
+     "jpn"
+    ],
+    "comments": "Japanese - Japanese Sign Language news corpus built by NHK Science and Technology Research Laboratories from daily NHK sign language news programs (from April 2009): ~133k sentence pairs of Japanese transcriptions, JSL videos and JSL gloss transcriptions (incl. Nodding, Pointing, Classifier markers) by native JSL transcribers; 18 casters (11 deaf, 7 hearing interpreters). Split 130,215/1,000/2,000 at random. Ad-hoc dataset created for 'Machine Translation from Spoken Language to Sign Language using Pre-trained Language Model as Encoder'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "BLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3, all rows (PBSMT, NMT-Base, NMT-BERT) and columns (130K, 50K, 10K, 1K training data), test set (2,000 pairs), BLEU.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In this paper, we presented a neural machine translation method from Japanese to Japanese Sign Language glosses using a pre-trained model as the initial model of the encoder, and confirmed that the method works well, especially in small-training-data situations.",
+  "comments": ""
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "e1a5a7f38001da10f005ce4de873879d5465710c",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We explore their differences and similarities by looking at the co-dependence of the orientation and location phonological parameters.",
+ "notes": "Proof-of-concept data-mining pipeline (OpenPose filtering + rule-based location/orientation extraction) on 6 YouTube song interpretations (ASL vs Libras); results are frequency tables and chi-square co-dependence analyses, no automatic-metric evaluation of a system. Alternative reason 'Paper is not on Sign Language Processing' (essentially a sign-linguistic comparison) also defensible."
+}

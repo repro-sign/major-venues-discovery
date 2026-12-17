@@ -1,0 +1,8 @@
+{
+ "paper_id": "5a8dd6960f07e85677f96d99401e1ef854aa4107",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This article proposed a linguistic approach to formally describe LSF from corpus data. Using an LSF corpus, we have identified several production rules (semantic function to form links) that allow to juxtapose signed units.",
+ "notes": "Manual corpus study (occurrence counts Nocc/Ngp/Nout) to derive AZee production rules for LSF; no system is run or evaluated with automatic metrics. Could arguably also be excluded as 'not SLP' (mostly sign-linguistic modelling with a formal language), but 'no quantitative experiments' is unambiguous.",
+ "fields": {}
+}

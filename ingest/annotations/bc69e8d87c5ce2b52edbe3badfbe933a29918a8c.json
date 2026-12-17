@@ -1,0 +1,51 @@
+{
+ "paper_id": "bc69e8d87c5ce2b52edbe3badfbe933a29918a8c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Borderline include: mainly a dictionary/platform description, and the only quantitative result is one row in Table 1 (MSG3D joints+bones, top-1 92 / top-5 97 on held-out reference signs). A checker might exclude it as a system description. The training data (≈6K curated donations of 273 signs) is not released in this paper; the later SWL-LSE dataset (Zenodo 13691887, 300 classes, 8000 skeleton sequences) and repo github.com/mvazquezgts/SWL-LSE come from a follow-up paper by the same first author and are likely a superset, not exactly the data here. The repo was found by web search and is not linked in this paper. compute_requirements N/A: only inference latency is stated ('The server responds within 3 to 4 seconds...'). textual_conclusion is generic, because the paper has no conclusion sentence about the accuracy itself. Not using LSE_UVIGO: the paper does not say the model was trained on it.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/mvazquezgts/SWL-LSE"
+  ],
+  "datasets": [
+   "SignaMed"
+  ],
+  "new_datasets": [
+   {
+    "name": "SignaMed",
+    "license": "",
+    "url": [
+     "https://signamed.web.app",
+     "https://www.sign-lang.uni-hamburg.de/lr/compendium/lex/signamed.html"
+    ],
+    "signed_languages": [
+     "ssp"
+    ],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "Isolated LSE (Spanish Sign Language) health-domain signs collected via the SignaMed web platform (University of Vigo): reference signs recorded by FAXPG plus webcam/mobile donations from community users (as of Feb 2024: about 6K curated donations of 273 signs; 7050 donations from 339 users by Dec 2023), curated semi-automatically and by manual review. Videos are not shared for GDPR reasons; Mediapipe keypoints announced for release (later released as SWL-LSE, Zenodo record 13691887)."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'Joints + Bones' (MSG3D on Mediapipe Holistic keypoints, 273 signs), test set of reference signs, Top-1 and Top-5 accuracy",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In short, this project serves the dual purpose of demonstrating a practical use of isolated sign recognition technology while presenting a user-friendly signs collection platform that can be used for new projects.",
+  "comments": ""
+ }
+}

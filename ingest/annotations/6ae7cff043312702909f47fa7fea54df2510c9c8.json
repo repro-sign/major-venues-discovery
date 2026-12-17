@@ -1,0 +1,8 @@
+{
+ "paper_id": "6ae7cff043312702909f47fa7fea54df2510c9c8",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, we primarily focus on the second step, which involves the generation of sign language videos, given the sign poses as inputs. This work is agnostic to the type of sign language",
+ "notes": "BORDERLINE. DiffSign is pose-to-video rendering: it retargets poses from a human signer video onto an SMPL-X avatar and then a diffusion-generated signer. The only quantitative evaluation (Table 1) covers visual quality on one 1380-frame video: SSIM between consecutive frames (jitter), CLIP directional similarity and FID. Nothing checks whether the signs are preserved or intelligible, so I treated it as below the linguistic level (video quality). If annotators count photorealistic sign video generation or anonymization as SLP, include it as: Generation / production; Pose-to-video; metrics SSIM, FID, plus a new 'Directional Similarity (CLIP)'; dataset an unnamed in-house human signer video (stand-up comedy content, sign language unspecified; the authors say the approach is ASL-oriented, from a customer survey); code https://github.com/athenas-lab/DiffSign; no human evaluation ('future work'). Possible ethics flag: 'more accessible to normal users' contrasted with the DHH community (p. 1).",
+ "fields": {}
+}

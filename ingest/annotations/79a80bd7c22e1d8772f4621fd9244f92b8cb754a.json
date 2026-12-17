@@ -1,0 +1,7 @@
+{
+ "paper_id": "79a80bd7c22e1d8772f4621fd9244f92b8cb754a",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "Different extracted motion features are fed into the CNN network to classify a BSL signer as healthy or atypical.",
+ "notes": "Uses BSL Corpus videos and CNNs with accuracy numbers, but the task is clinical classification (healthy vs. mild cognitive impairment) from hand trajectory/facial motion, not recognition/translation of linguistic units. Note also 'Deaf signers' framing is fine; no other issues."
+}

@@ -1,0 +1,76 @@
+{
+ "paper_id": "92ce54389d2ed7412d1b6a11bbbef1b1d7035a5b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "In this work, we explore transfer learning as a means to improve SLR classification performance for the extremely low resource Irish Sign Language (ISL).",
+ "notes": "Main experiment = Table 4 (ISL fine-tuned after pre-training on Google ASL / MS-ASL / Corpus VGT) compared against the no-transfer ISL baseline in Table 3 (row 'ISL'). Table 5 (frozen backbone) is secondary. F1 averaging (macro/weighted) not stated. Pre-training datasets listed since they are part of the main systems. Signs of Ireland / Corpus VGT used as segmented isolated-sign clips cut from continuous corpora via gloss annotations -> sub-area 'Isolated signing videos'. Google ASL Kaggle data has no test split ('N/A' in Table 3). Table extraction garbled; values read from text: Table 4 test F1 0.2508 (Google ASL), 0.2483 (MS-ASL), 0.2736 (VGT) vs ISL baseline 0.2221 - checker should confirm against PDF. No official code repo found via web search.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Signs of Ireland",
+   "Corpus VGT",
+   "MS-ASL",
+   "Google - Isolated Sign Language Recognition"
+  ],
+  "new_datasets": [
+   {
+    "name": "Signs of Ireland",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "isg"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Signs of Ireland (SoI) corpus of Irish Sign Language, collected by Deirdre Byrne-Dunne from Deaf ISL users across Ireland (Leeson 2006, Centre for Deaf Studies, Trinity College Dublin). Continuous signing with gloss annotations. Holmes et al. use the 'Personal Story' and 'Frog Story' activities, cut into word-level clips: 4,013 samples, 224 classes, 37 participants after preprocessing. Not publicly downloadable according to the paper (only ISL-HS is)."
+   },
+   {
+    "name": "Corpus VGT",
+    "license": "",
+    "url": [
+     "https://www.corpusvgt.be"
+    ],
+    "signed_languages": [
+     "vgt"
+    ],
+    "spoken_languages": [
+     "nld"
+    ],
+    "comments": "Corpus VGT (Van Herreweghe et al. 2015), open-access digital corpus of videos and annotations of Flemish Sign Language, Ghent University with KU Leuven; continuous signing for linguistic research with Dutch glosses. Holmes et al. cut it into isolated gloss clips: 24,967 samples, 292 classes, 111 participants."
+   },
+   {
+    "name": "Google - Isolated Sign Language Recognition",
+    "license": "",
+    "url": [
+     "https://www.kaggle.com/competitions/asl-signs"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Google's Isolated Sign Language Recognition Kaggle competition data (2023, 'asl-signs'): isolated ASL signs recorded on smartphones (one-handed signing), distributed only as pre-extracted MediaPipe Holistic landmarks; 250 sign classes, 21 participants, 94,477 samples as used by Holmes et al.; test set not released."
+   }
+  ],
+  "metrics": [
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (all rows: transfer from Google ASL, MS-ASL, VGT with full fine-tuning), test F1 on ISL (Signs of Ireland), compared with the no-transfer baseline Table 3 row 'ISL' (test F1 0.2221).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We show that transfer learning on larger datasets containing secondary sign languages significantly improves performance on our target sign language, ISL.",
+  "comments": "Table 5 (transfer without fine-tuning) and the gloss analysis (Tables 6-8) are secondary."
+ }
+}

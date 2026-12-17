@@ -1,0 +1,46 @@
+{
+ "paper_id": "a6097314e2f5292ebec97f3a61369287b9988613",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "I could not render the PDF (no poppler), so the tables are read from the garbled text extraction. Table 1 (back-translation, Text2Pose) does not name its dataset; it compares with ProTran/MCG/MOMP/FS-NET, so it is most likely PHOENIX-2014-T: check. copied_scores=yes because the Table 1 baselines (ProTran, MCG, MOMP, FS-NET with '-' entries) look taken from the original papers; this is not stated explicitly. The Table 2 baselines might have been re-run. Area: Generation / production with sub_area Text-to-video; 'Translation' could also apply, since sentence-level text→video is scored with back-translation BLEU, but I treated it as production. Ethics: 'experience hearing impairments' in the intro is a borderline label; I answered no. Ablations (Tables 3-4, RWTH-2014) are secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-video"
+  ],
+  "code_repos": [
+   "https://github.com/mingtiannihao/SignGen"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "WLASL",
+   "CSL-Daily",
+   "AUTSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "FVD",
+   "SSIM",
+   "PSNR",
+   "LPIPS"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (back-translation ROUGE-L, BLEU-1..4 on DEV and TEST, row SignGen vs. baselines) and Table 2 (FVD, SSIM, PSNR, LPIPS on AUTSL, RWTH-2014, RWTH-2014T, CSL-Daily, WLASL, row SignGen vs. baselines)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Extensive experiments show that our approach significantly outperforms the state-of-the-art approaches in terms of semantic consistency, naturalness, and expressiveness, presenting benchmark quantitative results on the RWTH-2014, RWTH-2014-T, WLASL, CSL-Daily, and AUTSL.",
+  "comments": "Main results in Tables 1 and 2; ablations in Tables 3-4 (RWTH-2014) are secondary."
+ }
+}

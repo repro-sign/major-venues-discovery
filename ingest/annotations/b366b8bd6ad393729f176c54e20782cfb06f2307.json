@@ -1,0 +1,43 @@
+{
+ "paper_id": "b366b8bd6ad393729f176c54e20782cfb06f2307",
+ "decision": "include",
+ "reason": "",
+ "evidence": "On the DGS dataset the best performing LSTM model achieves an F2-score of 0.45, recall of 0.63.",
+ "notes": "Task is frame-level detection of grammatical (negation) headshakes, a non-manual marker, from MediaPipe yaw trajectories, to support corpus annotation. No area string fits exactly; I chose 'Spotting / glossing' (temporal localisation of a linguistic unit for annotation) - checker may prefer Recognition or Segmentation. Main experiment = Table 2 (DGS). SSLC pilot transfer (Table 3, ~50 min self-annotated Swedish Sign Language) treated as secondary and not listed in datasets. Annotation-burden result (13% review rate for 87% recall) is from Figure 3, given in text only. DGS headshake labels come from Kimmelman et al. (in preparation), 'available upon request' - the labels are not public, only the DGS Corpus videos.",
+ "fields": {
+  "area_of_slp": [
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Non-manual marker (headshake) detection in continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/skogsgren/shakepose"
+  ],
+  "datasets": [
+   "DGS Corpus"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Precision",
+   "Recall",
+   "F1",
+   "F2"
+  ],
+  "new_metrics": [
+   {
+    "name": "F2",
+    "url": [],
+    "comments": "F-beta score with beta=2: (1+4)PR/(4P+R), weighting recall higher than precision."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: precision, recall, F1, F2 for Baseline, LSTMmax, CNNmax, LSTMmean, CNNmean on the DGS test split (threshold 0.9 set on dev).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "This study demonstrates that pose-based models can support the automatic detection of grammatical headshakes in German Sign Language, with neural architectures outperforming a simple baseline and reducing annotation effort. While precision remains limited, error analysis shows that many predicted instances were consistent with headshake movements.",
+  "comments": "Main results on DGS Corpus subset (Table 2); SSLC transfer (Table 3) is a secondary pilot. Headshake annotations by Kimmelman et al. (in preparation) are needed and only available upon request."
+ }
+}

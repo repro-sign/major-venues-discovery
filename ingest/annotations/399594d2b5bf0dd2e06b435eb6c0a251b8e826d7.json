@@ -1,0 +1,59 @@
+{
+ "paper_id": "399594d2b5bf0dd2e06b435eb6c0a251b8e826d7",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The proposed method achieves a Segmental F1-score of 75.43% at IoU = 0.10 and 57.52% at IoU = 0.50",
+ "notes": "Main experiment = full MS-TCN model on PJM Corpus test set (Tables 2/3) plus modality ablation (Table 4), all stressed in abstract. Table 2 (frame-wise per-class P/R/F1) is garbled in text extraction; check PDF. Abstract says fusion gains +13.6 pp, conclusion says +10 pp in F1@50 (inconsistent in paper). Segmental F1@tau is close to the proposed 'mF1S' but not averaged over thresholds, so proposed as a separate metric; merge if preferred. Data: 40-video subset (25 signers) of the PJM Corpus with CLU annotations; unclear whether the CLU tier is in the public Open Repository release. No code found (one web search). Paper mentions LLM-assisted coding.",
+ "fields": {
+  "area_of_slp": [
+   "Segmentation / tokenization"
+  ],
+  "sub_area_of_slp": [
+   "Clause-like unit (sentence) segmentation, BIO tagging of continuous signing video"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PJM Corpus"
+  ],
+  "new_datasets": [
+   {
+    "name": "PJM Corpus",
+    "license": "",
+    "url": [
+     "https://www.korpuspjm.uw.edu.pl/en"
+    ],
+    "signed_languages": [
+     "pso"
+    ],
+    "spoken_languages": [
+     "pol"
+    ],
+    "comments": "Polish Sign Language (PJM) Corpus, compiled at the University of Warsaw 2010-2020 (Rutkowski et al. 2017; Kuder et al. 2022), partially published as the Open Repository of the Polish Sign Language Corpus (Wójcicka et al. 2020). Video recordings of ~150 Deaf PJM signers in monologic and dialogic tasks, glossed and partially annotated with clause-like units (CLUs, Johnston 2019 guidelines). The paper uses a subset of 40 videos (600 min, 25 signers, 15,972 CLUs)."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "F1",
+   "Precision",
+   "Recall",
+   "Segmental F1@IoU"
+  ],
+  "new_metrics": [
+   {
+    "name": "Segmental F1@IoU",
+    "url": [
+     "https://arxiv.org/abs/1903.01945"
+    ],
+    "comments": "Segment-level F1 at a fixed IoU threshold tau (F1@10/25/50, as in MS-TCN action segmentation): a predicted segment is a true positive if its IoU with a ground-truth segment exceeds tau."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (Segmental F1@10/25/50, full model, test set) and Table 4 (modality ablation: Face Only, Hands Only, Full); frame-wise metrics in Table 2 (Accuracy 83.51%, weighted F1 84.95%, per-class P/R/F1).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our experiments demonstrate that a lightweight model operating on skeleton data can effectively localize Clause-Like Units (CLUs). The proposed model achieves a Segmental F1@10 of 75.43% and an F1@50 of 57.52%.",
+  "comments": ""
+ }
+}

@@ -1,0 +1,681 @@
+id	title	reason
+title:ACCV:2026:analyzingskeletalfeaturecontributionsforsigneridentification	Analyzing Skeletal Feature Contributions for Signer Identification	No Semantic Scholar ID
+title:ACCV:2026:coldhandswarmstartwhensignspecificpretrainingpaysforcontinuoussignlanguagerecogn	Cold Hands, Warm Start: When Sign-Specific Pretraining Pays for Continuous Sign Language Recognition	No Semantic Scholar ID
+doi:10.1145/3767308.3835086	Bridging the Gap Between Semantics and Reconstruction: Unifying Sign Language Translation and Production	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3767308.3835454	Disentangling How and Where : Causality-Inspired Spatiotemporal Adaptive Rectification for Sign Language Recognition	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3767308.3835973	Kinematics-Centric Continuous Sign Language Retrieval with Gloss-Guided Boundary-Aware Alignment	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3767308.3834983	Seeing Semantic Shift: Difference-Aware Sentence-Level Temporal Segmentation of Sign Language Videos	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3767308.3835728	SignDPO: Multi-level Direct Preference Optimisation for Skeleton-based Gloss-free Sign Language Translation	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3767308.3835002	SignLlama: Enhancing Gloss-free Sign Language Translation by Prioritizing Visual Features for LLMs	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3767308.3835314	SRPro: Semantic-aware Routing Attention with Prototype Anchored Alignment for Sign Language Production	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3767308.3836586	Toward In-the-Wild Gloss-Free Sign Language Translation via Domain-Adaptive Cross-Modal Alignment	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.5244/c.40.25	SignFML: Gloss-Free Sign Language Production via Multi-Scale Latent Flow Matching	PDF URL does not return a PDF
+title:CVPR:2026:abenchmarkforradarbaseditaliansignlanguagerecognitionusingfrequencydomainrangeti	A Benchmark for Radar-Based Italian Sign Language Recognition using Frequency-Domain Range-Time Maps	No Semantic Scholar ID
+title:CVPR:2026:activelearningforfingerspellingrecognitionwithtemporalinconsistency	Active Learning for Fingerspelling Recognition with Temporal Inconsistency	No public PDF URL
+title:CVPR:2026:ai4goodatsigneval2026mixmeasuremergewithspectrotemporalaugmentationandmultimodel	AI4Good at SignEval 2026: Mix, Measure, Merge with Spectro-Temporal Augmentation and Multi-Model Fusion for Isolated Radar-Based Italian Sign Language Recognition	No Semantic Scholar ID
+title:CVPR:2026:capyatsigneval2026rangeawaretransformerwithkinematicfeatureaugmentationforrobust	CAPY at SignEval 2026: Range-Aware Transformer with Kinematic Feature Augmentation for Robust Radar-Based Sign Language Recognition	No Semantic Scholar ID
+title:CVPR:2026:crossmodalfusionfortamilsignlanguagevowelrecognitionfromrgbvideoandflexsensordat	Cross-Modal Fusion for Tamil Sign Language Vowel Recognition from RGB Video and Flex Sensor Data	No Semantic Scholar ID
+title:CVPR:2026:cslrtransformeraposeonlysystemforcontinuoussignlanguagerecognition	CSLRTransformer: A Pose-Only System for Continuous Sign Language Recognition	No Semantic Scholar ID
+title:CVPR:2026:dynamicrankcompressednetworkanovelapproachforefficientbanglasignlanguagerecognit	Dynamic Rank Compressed Network: A Novel Approach for Efficient Bangla Sign Language Recognition	No Semantic Scholar ID
+title:CVPR:2026:isolatedsignlanguagerecognitionviamediapipelandmarksacasestudyonindiansignlangua	Isolated Sign Language Recognition via MediaPipe Landmarks: A Case Study On Indian Sign Language	No Semantic Scholar ID
+title:CVPR:2026:liftsignatsigneval2026adistilledmultistreamensemblewithtemporalliftpoolingforske	LiftSign at SignEval 2026: A Distilled Multi-Stream Ensemble with Temporal Lift Pooling for Skeleton-Based Sign Language Recognition	No Semantic Scholar ID
+title:CVPR:2026:msbadatsigneval2026multiscalebornagaindistillationensembleforradarbasedsignlangu	MSBAD at SignEval 2026: Multi-Scale Born-Again Distillation Ensemble for Radar-Based Sign Language Recognition	No Semantic Scholar ID
+title:CVPR:2026:prismatsigneval2026privacypreservingradarbaseditaliansignlanguagerecognitionviac	PRISM at SignEval 2026: Privacy-Preserving Radar-Based Italian Sign Language Recognition via ConvNeXt and Ensemble Learning	No Semantic Scholar ID
+title:CVPR:2026:rtmcnnatsigneval2026alightweightconvolutionalbaselineforrtmsequenceclassificatio	RTM-CNN at SignEval 2026: A Lightweight Convolutional Baseline for RTM Sequence Classification	No Semantic Scholar ID
+title:CVPR:2026:signlanguagerecognitionwithvisualstatespacemodel	Sign Language Recognition with Visual State Space Model	No Semantic Scholar ID
+title:CVPR:2026:signeval2026challengeresults	SignEval 2026 Challenge Results	No Semantic Scholar ID
+title:CVPR:2026:targetedlinguisticanalysisofsignlanguagemodelswithminimaltranslationpairsbestpap	Targeted Linguistic Analysis of Sign Language Models with Minimal Translation Pairs Best Paper Award	No Semantic Scholar ID
+title:CVPR:2026:tempoatsigneval2026signerindependenttemporalmodelingandvocabularyconstrainedpost	TEMPO at SignEval 2026: Signer-Independent Temporal Modeling and Vocabulary-Constrained Post-Processing for Arabic CSLR	No Semantic Scholar ID
+title:CVPR:2026:towardsinclusivesignlanguagerecognitiondatasetgapsethicalchallengesanddeployment	Towards Inclusive Sign Language Recognition: Dataset Gaps, Ethical Challenges, and Deployment Barriers in the Indian Context	No Semantic Scholar ID
+title:CVPR:2026:twaselatsigneval2026adaptivemultistreamposefusionforcontinuoussignlanguagerecogn	TWASEL at SignEval 2026: Adaptive Multi-Stream Pose Fusion for Continuous Sign Language Recognition	No Semantic Scholar ID
+doi:10.1109/fg67764.2026.11557028	A Large-Scale 3D Representation Dataset and Benchmark for Continuous Sign Language Understanding	No public PDF URL
+doi:10.1109/fg67764.2026.11556925	Efficient Isolated Sign Language Recognition via MediaPipe Landmarks and Affinity Mixed Attention: A Case Study On American Sign Language	No public PDF URL
+doi:10.1109/fg67764.2026.11556962	EgoSSA: Egocentric Stereo Structure-Aware 3D Hand Reconstruction for American Sign Language Gesture Modeling	No public PDF URL
+doi:10.1109/fg67764.2026.11557030	GlossRefine: Gloss-Conditioned Transformer for Low-Resource Sign Language Motion Generation	No public PDF URL
+doi:10.1109/fg67764.2026.11556935	LBOR: Laplace-Beltrami Operator Regularization for Robust Skeleton-based Isolated Sign Language Recognition	No public PDF URL
+doi:10.1109/fg67764.2026.11556933	PopSign v2.0: Extending an Isolated American Sign Language Dataset to Over 360,000 Examples of 562 Concepts	No public PDF URL
+doi:10.1007/s11263-026-03075-9	LexSign: Learning Sign Language from Lexical Descriptions	No public PDF URL
+doi:10.1007/s11263-026-02978-x	Variational Sign Language Translation	No public PDF URL
+dblp:journals/tmlr/MadjoukengFPKF26	SSL-SLR: Self-Supervised Representation Learning for Sign Language Recognition	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1109/tpami.2026.3698334	SignMoD: Sign Language Video Generation via Mixture of Diffusion	No public PDF URL
+doi:10.1609/aaai.v39i9.33052	OLMD: Orientation-aware Long-term Motion Decoupling for Continuous Sign Language Recognition	Already on the review platform
+doi:10.1609/aaai.v39i7.32781	Sign-IDD: Iconicity Disentangled Diffusion for Sign Language Production	Already on the review platform
+acl:2025.acl-long.1397	SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction	Already on the review platform
+doi:10.1145/3746027.3755319	Gloss Matters: Unlocking the Potential of Non-Autoregressive Sign Language Translation	No public PDF URL
+doi:10.1145/3746027.3755080	Sentence-level Segmentation for Long Sign Language Videos with Captions	No public PDF URL
+acl:2025.emnlp-main.1238	Logos as a Well-Tempered Pre-train for Sign Language Recognition	Already on the review platform
+doi:10.1109/fg61629.2025.11099259	Hand-Aware Masked Graph Convolutional Network for Skeleton-based Sign Language Recognition	No public PDF URL
+doi:10.1109/fg61629.2025.11099406	Interactive Sign Language Question Answering Framework and Dataset for Barrier-Free Exhibition Service	No public PDF URL
+arxiv:2406.12369	A Comparative Study of Continuous Sign Language Recognition Techniques	Already on the review platform
+doi:10.1109/iccvw69036.2025.00510	A Comparative Study of RGB-based Continuous Sign Language Recognition Techniques	No public PDF URL
+doi:10.1109/iccvw69036.2025.00526	A Multimodal Video and Radar Fusion Framework for High-Accuracy Isolated Sign Language Recognition	Already on the review platform
+doi:10.1109/iccvw69036.2025.00516	Point-Supervised Japanese Fingerspelling Localization via HR-Pro and Contrastive Learning	Already on the review platform
+acl:2025.jeptalnrecital-recital.6	Corpus bilingue sous-titrage et Langue des Signes Française : la problématique de l’alignement automatique des données	No Semantic Scholar ID
+title:SLRTP:2025:butidalargescalesignlanguagetranslationdatasetandbenchmarksforturkishsignlanguag	BUTID: A Large-scale Sign Language Translation Dataset and Benchmarks for Turkish Sign Language	No Semantic Scholar ID
+doi:10.1145/3742886.3756740	Combining the user friendliness of SignWriting with the precision of linguistic parameters	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756711	Enhancing Signing Avatar Torso Movement with Linguistic Features Using Interpretable Linear Models	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756714	Involvement of the Deaf Community in Large Scale Projects: Overview of SignON and EASIER Co-Creation Practices	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756724	LLM-Driven Multimodal Video-Text Fusion for Isolated Sign Language Recognition	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756717	Modality Matters: Training and Tokenization Effects in Sign-to-Text Translation	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756726	Motion Capture Driven Avatars for Swedish Sign Language	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756734	Motion-Based Analysis of Personalization and Kinematic Features in Japanese Sign Language Video Data	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756704	Placement Control Method for Sign Language Translation System	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756716	Preprocessing MediaPipe Joint Annotation for Sign Language Similarity Analysis	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756712	Real-World Impacts of Sign Language Technologies	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756729	Sign Language Translation using Skip Connections and Selective Self-transfer Learning	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756732	Text-to-Sign Language Production via Intermediate Skeletal Representations using Transformers and Neural Rendering	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756746	Towards an AI-based Sign Language Video Editing Interface	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756722	Towards Sign Language Motion Generation from Blurred Videos: System Development and Evaluation	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756725	Translating Sentences from Written French into LSF Annotation	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3742886.3756738	User Acceptance of Augmented Remote Sign Language Interpreting	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+acl:2025.wslp-main.10	Pose-Based Sign Language Spotting via an End-to-End Encoder Architecture	Already on the review platform
+doi:10.1145/3664647.3681578	Siformer: Feature-isolated Transformer for Efficient Skeleton-based Sign Language Recognition	Already on the review platform
+doi:10.1109/fg59268.2024.10582020	A Comparative Study of Video-Based Human Representations for American Sign Language Alphabet Generation	No public PDF URL
+doi:10.1109/fg59268.2024.10581980	A Gloss-Free Sign Language Production with Discrete Representation	No public PDF URL
+doi:10.1109/fg59268.2024.10581873	BTVSL: A Novel Sentence-Level Annotated Dataset for Bangla Sign Language Translation	No public PDF URL
+doi:10.1109/fg59268.2024.10581950	Hand Graph Topology Selection for Skeleton-Based Sign Language Recognition	No public PDF URL
+doi:10.1109/fg59268.2024.10581900	Russian Sign Language Learning Simulator - FG 2024 Submission	No public PDF URL
+doi:10.1109/fg59268.2024.10582038	SynthSL: Expressive Humans for Sign Language Image Synthesis	No public PDF URL
+doi:10.1109/fg59268.2024.10582003	Towards Better Communication: Refining Hand Pose Estimation in Low-Resolution Sign Language Videos	No public PDF URL
+acl:2024.loresmt-1.5	Linguistically Informed Transformers for Text to American Sign Language Translation	Already on the review platform
+acl:2023.acl-long.700	Neural Machine Translation Methods for Translating Text to Sign Language Glosses	Already on the review platform
+doi:10.1145/3581783.3611745	AdaBrowse: Adaptive Video Browser for Efficient Continuous Sign Language Recognition	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1145/3581783.3611820	Towards Real-Time Sign Language Recognition and Translation on Edge Devices	PDF not reachable (HTTPError: HTTP Error 403: Forbidden)
+doi:10.1109/cvpr52729.2023.01823	CiCo: Domain-Aware Sign Language Retrieval via Cross-Lingual Contrastive Learning	Already on the review platform
+acl:2023.findings-emnlp.904	Cross-modality Data Augmentation for End-to-End Sign Language Translation	Already on the review platform
+title:ICCV:2023:acrossdatasetstudyonthebraziliansignlanguagetranslation	A Cross-Dataset Study on the Brazilian Sign Language Translation	Already on the review platform
+dblp:conf/iclr/00060S23	SLTUNET: A Simple Unified Model for Sign Language Translation	Already on the review platform
+acl:2023.ranlp-1.71	Sign Language Recognition and Translation: A Multi-Modal Approach Using Computer Vision and Natural Language Processing	Already on the review platform
+doi:10.1109/icasspw59220.2023.10192953	A method for generating a non-manual feature model for sign language processing	PDF URL does not return a PDF
+title:SLTAT:2023:atexttosltranslationandsynthesissystemusing3davatartechnology	A text-to-SL translation and synthesis system using 3D avatar technology	No public PDF URL
+title:SLTAT:2023:asymmetryintransitiontimesinsignlanguages	Asymmetry in transition times in sign languages	No public PDF URL
+doi:10.1109/icasspw59220.2023.10193227	Augmenting glosses with geometrical inflection parameters for the animation of sign language avatars	No public PDF URL
+doi:10.1109/icasspw59220.2023.10193528	Automatic alignment between sign language videos and motion capture data: a motion energy-based approach	No public PDF URL
+doi:10.1109/icasspw59220.2023.10193484	Distractor-based evaluation of sign spotting	Already on the review platform
+doi:10.1109/icasspw59220.2023.10192997	EASIER notation: A proposal for a gloss-based scripting language for sign language generation based on lexical data	No public PDF URL
+doi:10.1109/icasspw59220.2023.10193079	Isolated Korean sign gloss recognition: The phonological base	No public PDF URL
+doi:10.1109/icasspw59220.2023.10193533	Leveraging large language models with vocabulary sharing for sign language translation	No public PDF URL
+doi:10.1109/icasspw59220.2023.10193419	Machine translation to sign language using post-translation replacement without placeholders	No public PDF URL
+doi:10.1109/icasspw59220.2023.10193198	Motion editing tool for reproducing grammatical elements of Japanese Sign Language avatar animation	No public PDF URL
+title:SLTAT:2023:recognizinghighlyvariableamericansignlanguageinvirtualreality	Recognizing highly variable American Sign Language in virtual reality	No public PDF URL
+doi:10.1109/icasspw59220.2023.10193409	Representation matters: The case for diversifying sign language avatars	No public PDF URL
+doi:10.1109/icasspw59220.2023.10193345	Sign language avatar animation search: An Ani2Ani search application	No public PDF URL
+doi:10.1109/icasspw59220.2023.10193306	SL-REDU GSL: A large Greek sign language recognition corpus	PDF URL does not return a PDF
+doi:10.1109/icasspw59220.2023.10193022	The sign language interchange format: Harmonising sign language datasets for computational processing	No public PDF URL
+doi:10.1109/icasspw59220.2023.10193194	Towards incorporating 3D space-awareness into an augmented reality sign language interpreter	No public PDF URL
+doi:10.1109/icasspw59220.2023.10193107	TrueDepth measurements of facial expressions: Sensitivity to the angle between camera and face	PDF URL does not return a PDF
+doi:10.1109/tpami.2022.3232389	SignNet II: A Transformer-Based Two-Way Sign Language Translation Model	No public PDF URL
+doi:10.1145/3503161.3547957	DualSign: Semi-Supervised Sign Language Production with Balanced Multi-Modal Multi-Task Dual Transformation	No public PDF URL
+doi:10.1145/3503161.3547830	Gloss Semantic-Enhanced Network with Online Back-Translation for Sign Language Production	No public PDF URL
+doi:10.1145/3503161.3548069	MC-SLT: Towards Low-Resource Signer-Adaptive Sign Language Translation	No public PDF URL
+doi:10.1145/3503161.3548213	Weakly-supervised Disentanglement Network for Video Fingerspelling Detection	No public PDF URL
+dblp:conf/bmvc/PrajwalBMAVZ22	Weakly-supervised Fingerspelling Recognition in British Sign Language Videos	Already on the review platform
+doi:10.1109/cvprw56347.2022.00273	Cross Transferring Activity Recognition to Word Level Sign Language Detection	Already on the review platform
+doi:10.1007/978-3-031-25085-9_13	ECCV 2022 Sign Spotting Challenge: Dataset, Design and Results	PDF URL does not return a PDF
+doi:10.1007/978-3-031-25085-9_14	Hierarchical I3D for Sign Spotting	PDF URL does not return a PDF
+doi:10.1007/978-3-031-25085-9_15	Multi-modal Sign Language Spotting by Multi/One-shot Learning	PDF URL does not return a PDF
+doi:10.1007/978-3-031-25085-9_16	Sign Spotting via Multi-modal Fusion and Testing Time Transferring	PDF URL does not return a PDF
+doi:10.24963/ijcai.2022/753	Including Signed Languages in Natural Language Processing (Extended Abstract)	No Semantic Scholar ID
+doi:10.24963/ijcai.2022/855	Sign-to-Speech Model for Sign Language Understanding: A Case Study of Nigerian Sign Language	Already on the review platform
+doi:10.52202/068431-2623	Addressing Resource Scarcity across Sign Languages with Multilingual Pretraining and Unified-Vocabulary Datasets	Already on the review platform
+acl:2022.signlang-1.1	PeruSIL: A Framework to Build a Continuous Peruvian Sign Language Interpretation Dataset	Already on the review platform
+doi:10.1145/3474085.3475456	Contrastive Disentangled Meta-Learning for Signer-Independent Sign Language Translation	No public PDF URL
+doi:10.1145/3474085.3475580	Fingerspelling Recognition in the Wild with Fixed-Query based Visual Attention	No public PDF URL
+doi:10.1145/3474085.3475577	Skeleton-Aware Neural Sign Language Translation	No public PDF URL
+doi:10.1145/3474085.3475463	Towards Fast and High-Quality Sign Language Production	No public PDF URL
+doi:10.1109/fg52635.2021.9667027	Dynamic Cross-Feature Fusion for American Sign Language Translation	No public PDF URL
+doi:10.1109/fg52635.2021.9666973	Fusion-based Spatiotemporal Convolutions with Constant Temporal Snapshots for Sign Language Recognition	No public PDF URL
+doi:10.1109/fg52635.2021.9667011	KSL-Guide: A Large-scale Korean Sign Language Dataset Including Interrogative Sentences for Guiding the Deaf and Hard-of-Hearing	No public PDF URL
+doi:10.1109/fg52635.2021.9667007	Masked Batch Normalization to Improve Tracking-Based Sign Language Recognition Using Graph Convolutional Networks	No public PDF URL
+doi:10.1109/fg52635.2021.9666939	Sign, Attend and Tell: Spatial Attention for Sign Language Recognition	No public PDF URL
+acl:2021.mtsummit-up.20	Early-stage development of the SignON application and open framework – challenges and opportunities	PDF not reachable (HTTPError: HTTP Error 404: Not Found)
+doi:10.1145/3394171.3413528	INCLUDE: A Large Scale Dataset for Indian Sign Language Recognition	PDF URL does not return a PDF
+doi:10.1109/fg47880.2020.00069	Introduction and Analysis of an Event-Based Sign Language Dataset	No public PDF URL
+doi:10.1109/fg47880.2020.00027	Sign Language Recognition in Virtual Reality	No public PDF URL
+doi:10.1109/fg47880.2020.00059	SILFA: Sign Language Facial Action Database for the Development of Assistive Technologies for the Deaf	No public PDF URL
+doi:10.1109/fg47880.2020.00099	Towards a visual Sign Language dataset for home care services	No public PDF URL
+acl:2020.icon-demos.17	Automatic Translation of Complex English Sentences to Indian Sign Language Synthetic Video Animations	No Semantic Scholar ID
+acl:2020.jeptalnrecital-jep.48	Représentation phonologique des signes à deux mains en LSF : faut-il reconsidérer l’orientation absolue dans les modèles phonologiques des langues des signes ? (Phonological representation of 2-handed signs in LSF : reconsidering absolute orientation in the phonological models of sign language ?)	No Semantic Scholar ID
+doi:10.1007/978-3-030-66096-3_20	A Multi-modal Machine Learning Approach and Toolkit to Automate Recognition of Early Stages of Dementia among British Sign Language Users	PDF URL does not return a PDF
+doi:10.1007/978-3-030-66096-3_19	A Plan for Developing an Auslan Communication Technologies Pipeline	PDF URL does not return a PDF
+title:SLRTP:2020:attentionisallyousignsignlanguagetranslationwithtransformers	Attention is All You Sign: Sign Language Translation with Transformers	Already on the review platform
+doi:10.1007/978-3-030-66096-3_14	Automatic Segmentation of Sign Language into Subtitle-Units	PDF URL does not return a PDF
+doi:10.1007/978-3-030-66096-3_18	Exploiting 3D Hand Pose Estimation in Deep Learning-Based Sign Language Recognition from RGB Videos	PDF URL does not return a PDF
+doi:10.1007/978-3-030-66096-3_23	Improving Keyword Search Performance in Sign Language with Hand Shape Features	PDF URL does not return a PDF
+doi:10.1007/978-3-030-66096-3_15	Phonologically-meaningful Subunits for Deep Learning-based Sign Language Recognition	PDF URL does not return a PDF
+doi:10.1007/978-3-030-66096-3_17	Real-Time Sign Language Detection using Human Pose Estimation	PDF URL does not return a PDF
+doi:10.1007/978-3-030-66096-3_16	Recognition of affective and grammatical facial expressions: a study for Brazilian sign language	PDF URL does not return a PDF
+doi:10.1007/978-3-030-66096-3_21	Score-level Multi Cue Fusion for Sign Language Recognition	PDF URL does not return a PDF
+doi:10.1007/978-3-030-66096-3_22	Unsupervised Discovery of Sign Terms by K-Nearest Neighbours Approach	PDF URL does not return a PDF
+doi:10.1145/3343031.3352587	Cross-modal Neural Sign Language Translation	PDF not reachable (URLError: <urlopen error [Errno 60] Operation timed out>)
+dblp:conf/bmvc/JozeK19	MS-ASL: A Large-Scale Data Set and Benchmark for Understanding American Sign Language	PDF URL does not return a PDF
+dblp:conf/bmvc/BilgeIC19	Zero-Shot Sign Language Recognition: Can Textual Data Uncover Sign Languages?	PDF URL does not return a PDF
+doi:10.1109/fg.2019.8756506	Large Scale Sign Language Interpretation	No public PDF URL
+doi:10.1109/iccvw.2019.00164	Temporal Accumulative Features for Sign Language Recognition	Already on the review platform
+title:SLTAT:2019:amodelforanimatingadverbsofmannerinamericansignlanguage	A Model for Animating Adverbs of Manner in American Sign Language	No public PDF URL
+title:SLTAT:2019:animprovedavatarforautomaticmouthgesturerecognition	An Improved Avatar for Automatic Mouth Gesture Recognition	No public PDF URL
+title:SLTAT:2019:casestudyavatarsignforemergencyannouncementstemplatebasedavatarsignlanguagetrans	Case Study: Avatar sign for Emergency Announcements: Template-based Avatar Sign Language Translation for In-train and Station Announcements	No public PDF URL
+title:SLTAT:2019:characterisingthephonologicalparametersofirishsignlanguageinalinguisticallymotiv	Characterising the Phonological Parameters of Irish Sign Language in a Linguistically Motivated Computational Model	No public PDF URL
+title:SLTAT:2019:designinganinterfacetosupportthecreationofanimationsofindividualaslsigns	Designing an Interface to Support the Creation of Animations of Individual ASL Signs	No public PDF URL
+title:SLTAT:2019:evolutionofasolutionforhighfidelity3drecordingandavataranimationinsignlanguage	Evolution of a Solution for High-fidelity 3D Recording and Avatar Animation in Sign Language	No public PDF URL
+title:SLTAT:2019:extolautomaticrecognitionofbritishsignlanguageusingthebslcorpus	ExTOL: Automatic Recognition of British Sign Language using the BSL Corpus	No public PDF URL
+title:SLTAT:2019:finetuningdynamicsincontextualizedclassifierconstructsfromlinguisticdescriptions	Fine Tuning Dynamics in Contextualized Classifier Constructs from Linguistic Descriptions	No public PDF URL
+title:SLTAT:2019:gesturerecognitionusingkeypointsdetectioninthecontextofsignlanguagetranslation	Gesture Recognition using Keypoints Detection in the Context of Sign Language Translation	No public PDF URL
+title:SLTAT:2019:signingavatarmotioncombiningnaturalityandanonymity	Signing Avatar Motion: Combining Naturality and Anonymity	No public PDF URL
+title:SLTAT:2019:thecaseforavatarmakeup	The Case for Avatar Makeup	No public PDF URL
+title:SLTAT:2019:towardsautomaticsignlanguagecorpusannotationusingdeeplearning	Towards Automatic Sign Language Corpus Annotation Using Deep Learning	No public PDF URL
+doi:10.1145/3240508.3240671	Connectionist Temporal Fusion for Sign Language Translation	No public PDF URL
+doi:10.1145/3240508.3240530	Self-boosted Gesture Interactive System with ST-Net	No public PDF URL
+title:Sign-Lang@LREC:2018:animatingazeedescriptionsusingofftheshelfiksolvers	Animating AZee Descriptions Using Off-the-Shelf IK Solvers	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:communicationacrosssensorialdividesaproposedcommunitysourcedcorpusofeverydayinte	Communication Across Sensorial Divides – A Proposed Community Sourced Corpus of Everyday Interaction between Deaf Signers and Hearing Nonsigners	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:developmentofanintegrativesystemforkoreansignlanguageresources	Development of an “Integrative System for Korean Sign Language Resources”	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:extendingtheazeepaulashortcutstoenablenaturalproformsynthesis	Extending the AZee-Paula Shortcuts to Enable Natural Proform Synthesis	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:modelingandpredictingthelocationofpausesforthegenerationofanimationsofamericansi	Modeling and Predicting the Location of Pauses for the Generation of Animations of American Sign Language	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:modelingofgeographicallocationinfrenchsignlanguagefromasemanticallycompositional	Modeling of Geographical Location in French Sign Language from a Semantically Compositional Grammar	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:raisingawarenessforakoreansignlanguagecorpusamongthedeafcommunity	Raising Awareness for a Korean Sign Language Corpus among the Deaf Community	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:silorbandsignotateaproposalforlexicographyandcorpusbuildingviathetranscriptionan	SiLOrB and Signotate: A Proposal for Lexicography and Corpus-building via the Transcription, Annotation, and Writing of Signs	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:slaaashandtheasldeafcommunitiesorsomanygifs	SLAAASh and the ASL Deaf Communities (or “so many gifs!”)	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:thecolognecorpusofgermansignlanguageasl2ccsl2currentdevelopmentstand	The Cologne Corpus of German Sign Language as L2 (C/CSL2): Current Development Stand	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:thehongkongsignlanguagebrowser	The Hong Kong Sign Language Browser	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:thelescocorpusdataforthedescriptionofcostaricansignlanguage	The LESCO Corpus. Data for the Description of Costa Rican Sign Language	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:thepolytroponparallelcorpus	The POLYTROPON Parallel Corpus	No Semantic Scholar ID
+title:Sign-Lang@LREC:2018:whichpictureamethodologyfortheevaluationofsignlanguageanimationunderstandability	Which Picture? A Methodology for the Evaluation of Sign Language Animation Understandability	No Semantic Scholar ID
+title:SLTAT:2017:investigationoffeatureelementsandperformanceimprovementforsignlanguagerecognitio	Investigation of Feature Elements and Performance Improvement for Sign Language Recognition by Hidden Markov Model	No public PDF URL
+title:SLTAT:2017:signsearchandsignsynthesismadeeasytoendusertheparadigmofbuildingaslorientedinter	Sign Search and Sign Synthesis Made Easy to End User; the Paradigm of Building a SL Oriented Interface for Accessing and Managing Educational Content	No public PDF URL
+acl:P16-2027	An Open Web Platform for Rule-Based Speech-to-Sign Translation	Not published between 2017 and 2026
+acl:P16-1196	Continuous Profile Models in ASL Syntactic Facial Expression Synthesis	Not published between 2017 and 2026
+acl:2016.amta-users.31	Wearable Devices to Enable Communication via ASL (Sign Language Translation)	Not published between 2017 and 2026
+doi:10.5244/c.30.136	Deep Sign: Hybrid CNN-HMM for Continuous Sign Language Recognition	Not published between 2017 and 2026
+acl:W16-4116	Morphological Complexity Influences Verb-Object Order in Swedish Sign Language	Not published between 2017 and 2026
+acl:2016.eamt-2.2	WiTKoM – virtual sign language translator project	Not published between 2017 and 2026
+doi:10.1007/978-3-319-48881-3_27	Brazilian Sign Language Recognition Using Kinect	Not published between 2017 and 2026
+doi:10.1007/978-3-319-46478-7_27	Iterative Reference Driven Metric Learning for Signer Independent Isolated Sign Language Recognition	Not published between 2017 and 2026
+acl:W16-6319	Automatic Translation of English Text to Indian Sign Language Synthetic Animations	Not published between 2017 and 2026
+acl:2016.jeptalnrecital-poster.13	Description de la juxtaposition en Langue des Signes Française à partir d’une grammaire récursive (The present communication tackles formal grammar developpement of French Sign Language (LSF))	Not published between 2017 and 2026
+acl:2016.jeptalnrecital-jep.84	Variation prosodique et traduction poétique (LSF/français) : Que devient la prosodie lorsqu’elle change de canal ? (Prosodic variation and poetic translation (LSF/French): What happens to prosody with a channel change?)	Not published between 2017 and 2026
+acl:L16-1229	A Web Tool for Building Parallel Corpora of Spoken and Sign Languages	Not published between 2017 and 2026
+acl:L16-1220	BosphorusSign: A Turkish Sign Language Recognition Corpus in Health and Finance Domains	Not published between 2017 and 2026
+acl:L16-1223	CORILSE: a Spanish Sign Language Repository for Linguistic Analysis	Not published between 2017 and 2026
+acl:L16-1490	Detection of Major ASL Sign Types in Continuous Signing For ASL Recognition	Not published between 2017 and 2026
+acl:L16-1670	Modelling a Parallel Corpus of French and French Belgian Sign Language	Not published between 2017 and 2026
+acl:L16-1551	Multimodal Resources for Human-Robot Communication Modelling	Not published between 2017 and 2026
+acl:L16-1526	Using a Language Technology Infrastructure for German in order to Anonymize German Sign Language Corpus Data	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:adigitalmoroccansignlanguagestemthesaurus	A Digital Moroccan Sign Language STEM Thesaurus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:anewtooltofacilitateprosodicanalysisofmotioncapturedataandadatadriventechniquefo	A New Tool to Facilitate Prosodic Analysis of Motion Capture Data and a Datadriven Technique for the Improvement of Avatar Motion	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:annotatedvideocorpusonfinslwithkinectandcomputervisiondata	Annotated video corpus on FinSL with Kinect and computer-vision data	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:automaticalignmentofhamnosyssubunitsforcontinuoussignlanguagerecognition	Automatic Alignment of HamNoSys Subunits for Continuous Sign Language Recognition	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:centroidbasedexemplarselectionofaslnonmanualexpressionsusingmultidimensionaldyna	Centroid-Based Exemplar Selection of ASL Non-Manual Expressions using Multidimensional Dynamic Time Warping and MPEG4 Features	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:collectingandanalysingamotioncapturecorpusoffrenchsignlanguage	Collecting and Analysing a Motion-Capture Corpus of French Sign Language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:communityinputonreconsentingfordatasharing	Community Input on Re-consenting for Data Sharing	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:creatingcorporaoffinlandssignlanguages	Creating Corpora of Finland’s Sign Languages	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:designingalexicaldatabaseforacombineduseofcorpusannotationanddictionaryediting	Designing a Lexical Database for a Combined Use of Corpus Annotation and Dictionary Editing	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:diggingintosignsemergingannotationstandardsforsignlanguagecorpora	Digging into Signs: Emerging Annotation Standards for Sign Language Corpora	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:evaluatinguserexperienceoftheonlinedictionaryofthesloveniansignlanguage	Evaluating User Experience of the Online Dictionary of the Slovenian Sign Language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:examiningvariationintheabsenceofamainaslcorpusthecaseofthephiladelphiasignsproje	Examining Variation in the Absence of a 'Main' ASL Corpus: The Case of the Philadelphia Signs Project	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:fromasignlexicaldatabasetoanslgoldencorpusthepolytroponslresource	From a Sign Lexical Database to an SL Golden Corpus – the POLYTROPON SL Resource	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:juxtapositionasaformfeaturesyntaxcapturedandexplainedratherthanassumedandmodelle	Juxtaposition as a Form Feature - Syntax Captured and Explained rather than Assumed and Modelled	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:linkingaweblexiconofdsgstechnicalsignstoilex	Linking a Web Lexicon of DSGS Technical Signs to iLex	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:linkinglexicalandcorpusdataforsignlanguagesngtsignbankandthecorpusngt	Linking Lexical and Corpus Data for Sign Languages: NGT Signbank and the Corpus NGT	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:methodsforrecognizinginterestingeventswithinsignlanguagemotioncapturedata	Methods for Recognizing Interesting Events within Sign Language Motion Capture Data	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:onlineconcordancerfortheslovenesignlanguagecorpussignor	Online Concordancer for the Slovene Sign Language Corpus SIGNOR	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:preventingtoomanycooksfromspoilingthebrothsomequestionsandsuggestionsforcollabor	Preventing Too Many Cooks from Spoiling the Broth: Some Questions and Suggestions for Collaboration between Projects in iLex	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:recognitionofsignlanguagehandshapeprimitiveswithleapmotion	Recognition of Sign Language Hand Shape Primitives With Leap Motion	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:semiautomaticdataglovecalibrationforsignlanguagecorporabuilding	Semiautomatic Data Glove Calibration for Sign Language Corpora Building	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:signclassificationinsignlanguagecorporawithdeepneuralnetworks	Sign Classification in Sign Language Corpora with Deep Neural Networks	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:slicingyoursldataintobasicdiscourseunitsbdusadaptingthebdumodelsyntaxprosodytosi	Slicing your SL data into Basic Discourse Units (BDUs). Adapting the BDU model (syntax + prosody) to Signed Discourse	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:thefrenchbelgiansignlanguagecorpusauserfriendlycorpussearchableonline	The French Belgian Sign Language Corpus. A User-Friendly Corpus Searchable Online	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:theimportanceof3dmotiontrajectoriesforcomputerbasedsignrecognition	The Importance of 3D Motion Trajectories for Computer-based Sign Recognition	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:thesignificantchanceprojectandthebuildingofthefirsthungariansignlanguagecorpus	The SIGNificant Chance Project and the Building of the First Hungarian Sign Language Corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:theusabilityoftheannotation	The Usability of the Annotation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:towardsavisualsignlanguagecorpuslinguistics	Towards a Visual Sign Language Corpus Linguistics	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:towardsanannotationofsyntacticstructureintheswedishsignlanguagecorpus	Towards an Annotation of Syntactic Structure in the Swedish Sign Language Corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:transitivityinrslacorpusbasedaccount	Transitivity in RSL: a corpus-based account	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:usingsignlanguagecorporaasbilingualcorporafordataminingcontrastivelinguisticsand	Using sign language corpora as bilingual corpora for data mining: Contrastive linguistics and computer-assisted annotation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:visualizinglectsinasignlanguagecorpusmininglexicalvariationdatainlectsofswedishs	Visualizing Lects in a Sign Language Corpus: Mining Lexical Variation Data in Lects of Swedish Sign Language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2016:nontokenswhentokensshouldnotcountasevidenceofsignuse	“Non-tokens”: When Tokens Should not Count as Evidence of Sign Use	Not published between 2017 and 2026
+doi:10.5244/c.29.35	Weakly Supervised Metric Learning towards Signer Adaptation for Sign Language Recognition	Not published between 2017 and 2026
+doi:10.1109/cvprw.2015.7301347	American Sign Language Alphabet Recognition Using Microsoft Kinect	Not published between 2017 and 2026
+acl:W15-4712	Translating Italian to LIS in the Rail Stations	Not published between 2017 and 2026
+doi:10.1109/fg.2015.7163162	A survey on mouth modeling and analysis for Sign Language recognition	Not published between 2017 and 2026
+doi:10.1109/fg.2015.7163092	Fast sign language recognition benefited from low rank approximation	Not published between 2017 and 2026
+doi:10.1109/fg.2015.7163135	Hand detection in American Sign Language depth data using domain-driven random forest regression	Not published between 2017 and 2026
+title:ICCV:2015:deeplearningofmouthshapesforsignlanguage	Deep Learning of Mouth Shapes for Sign Language	Not published between 2017 and 2026
+acl:W15-1834	Enriching the Swedish Sign Language Corpus with Part of Speech Tags Using Joint Bayesian Word Alignment and Annotation Transfer	Not published between 2017 and 2026
+acl:W15-5102	Bridging the gap between sign language machine translation and sign language animation using sequence classification	Not published between 2017 and 2026
+acl:W15-5104	Contour-based Hand Pose Recognition for Sign Language Recognition	Not published between 2017 and 2026
+acl:W15-5106	Evaluating a Dynamic Time Warping Based Scoring Algorithm for Facial Expressions in ASL Animations	Not published between 2017 and 2026
+acl:W15-5124	From European Portuguese to Portuguese Sign Language	Not published between 2017 and 2026
+acl:W15-5105	Synthesizing and Evaluating Animations of American Sign Language Verbs Modeled from Motion-Capture Data	Not published between 2017 and 2026
+acl:W15-5103	Synthesizing the finger alphabet of Swiss German Sign Language and evaluating the comprehensibility of the resulting animations	Not published between 2017 and 2026
+acl:W15-5101	Talking Heads, Signing Avatars and Social Robots	Not published between 2017 and 2026
+title:SLTAT:2015:agrammarknowledgebasedmtsystemforthelanguagepairgreekgsl	A grammar knowledge based MT system for the language pair: Greek GSL	Not published between 2017 and 2026
+title:SLTAT:2015:augmentingembrvirtualhumananimationsystemwithmpeg4controlsforproducingaslfaciale	Augmenting EMBR virtual human animation system with MPEG-4 controls for producing ASL facial expressions	Not published between 2017 and 2026
+title:SLTAT:2015:automatictranslationsystemtojsljapanesesignlanguageaboutweatherinformation	Automatic translation system to JSL (Japanese Sign Language) about weather information	Not published between 2017 and 2026
+title:SLTAT:2015:exploringnovelinteractionmethodsforauthoringsignlanguageanimations	Exploring novel interaction methods for authoring sign language animations	Not published between 2017 and 2026
+title:SLTAT:2015:inferringbiomechanicalkinematicsfromlinguisticdataacasestudyforroleshift	Inferring biomechanical kinematics from linguistic data: a case study for role shift	Not published between 2017 and 2026
+title:SLTAT:2015:learningsignlanguageinaplayfulwaywithsigametheapp	Learning sign language in a playful way with SiGame – The App	Not published between 2017 and 2026
+title:SLTAT:2015:prodeaf3davatarbasedappfortranslationfromportuguesetobraziliansignlanguagelibras	ProDeaf – 3D avatar based app for translation from Portuguese to Brazilian Sign Language (Libras)	Not published between 2017 and 2026
+doi:10.1109/tpami.2015.2481404	Labeled Graph Kernel for Behavior Analysis	Not published between 2017 and 2026
+acl:W15-2815	Coupling Natural Language Processing and Animation Synthesis in Portuguese Sign Language Translation	Not published between 2017 and 2026
+doi:10.1007/978-3-319-16634-6_18	Curve Matching from the View of Manifold for Sign Language Recognition	Not published between 2017 and 2026
+acl:P14-2061	Unsupervised Feature Learning for Visual Sign Language Identification	Not published between 2017 and 2026
+acl:2014.clicit-1.38	Some issues on Italian to LIS automatic translation. The case of train announcements.	Not published between 2017 and 2026
+doi:10.1109/cvpr.2014.248	Sign Spotting using Hierarchical Sequential Patterns with Temporal Intervals	Not published between 2017 and 2026
+doi:10.1007/978-3-319-16178-5_40	Sign Language Recognition Using Convolutional Neural Networks	Not published between 2017 and 2026
+doi:10.1007/s11263-013-0672-6	Automatic and Efficient Human Pose Estimation for Sign Language Videos	Not published between 2017 and 2026
+acl:F14-4007	Description of structures of time (in French sign language) based on a formal grammar (Une description des structures de la durée en Langue des Signes Française à partir d’une grammaire formelle) [in French]	Not published between 2017 and 2026
+acl:F14-2024	Non-linear recursive grammar for Sign languages (Grammaire récursive non linéaire pour les langues des signes) [in French]	Not published between 2017 and 2026
+acl:F14-2025	Supporting Sign Languages Exploratory Linguistics with an Automatization of the Annotation Process (Vers un traitement automatique en soutien d’une linguistique exploratoire des Langues des Signes) [in French]	Not published between 2017 and 2026
+acl:L14-1318	3D Face Tracking and Multi-Scale, Spatio-temporal Analysis of Linguistically Significant Facial Expressions and Head Positions in ASL	Not published between 2017 and 2026
+acl:L14-1253	A Colloquial Corpus of Japanese Sign Language: Linguistic Resources for Observing Sign Language Conversations	Not published between 2017 and 2026
+acl:L14-1096	A New Framework for Sign Language Recognition based on 3D Handshape Identification and Linguistic Modeling	Not published between 2017 and 2026
+acl:L14-1484	Expanding n-gram analytics in ELAN and a case study for sign synthesis	Not published between 2017 and 2026
+acl:L14-1319	Exploring factors that contribute to successful fingerspelling comprehension	Not published between 2017 and 2026
+acl:L14-1472	Extensions of the Sign Language Recognition and Translation Corpus RWTH-PHOENIX-Weather	Not published between 2017 and 2026
+acl:L14-1377	S-pot - a benchmark in spotting signs within continuous signing	Not published between 2017 and 2026
+acl:L14-1208	SLMotion - An extensible sign language oriented video analysis tool	Not published between 2017 and 2026
+acl:L14-1506	The Use of a FileMaker Pro Database in Evaluating Sign Language Notation Systems	Not published between 2017 and 2026
+acl:W14-4209	Proper Name Machine Translation from Japanese to Japanese Sign Language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:ahybridformalismtoparsesignlanguages	A hybrid formalism to parse sign languages	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:addressingthecardinalspuzzlenewinsightsfromnonnanualmarkersinitaliansignlanguage	Addressing the cardinals puzzle: New insights from non-nanual markers in Italian Sign Language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:anannotationschemeformouthactionsinsignlanguages	An annotation scheme for mouth actions in sign languages	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:analysisforsynthesisinvestigatingcorporaforsupportingtheautomaticgenerationofrol	Analysis for synthesis: Investigating corpora for supporting the automatic generation of role shift	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:annotationofmouthactivitieswithilex	Annotation of mouth activities with iLex	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:computerbasedtrackinganalysisandvisualizationoflinguisticallysignificantnonmanua	Computer-based tracking, analysis, and visualization of linguistically significant non-manual events in American Sign Language (ASL)	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:creationofamultipurposesignlanguagelexicalresourcethegsllexicondatabase	Creation of a multipurpose sign language lexical resource: The GSL lexicon database	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:discoursebasedannotationofrelativeclauseconstructionsinturkishsignlanguagetidaca	Discourse-based annotation of relative clause constructions in Turkish Sign Language (TID): A case study	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:estimatingheadposeandstateoffacialelementsforsignlanguagevideo	Estimating head pose and state of facial elements for sign language video	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:eyegazeannotationpracticesdescriptionvsinterpretation	Eye gaze annotation practices: Description vs. interpretation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:howtousedepthsensorsinsignlanguagecorpusrecordings	How to use depth sensors in sign language corpus recordings	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:implementationofanautomaticsignlanguagelexicalannotationframeworkbasedonproposit	Implementation of an automatic sign language lexical annotation framework based on propositional dynamic logic	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:lasttraintorebaudengofossanothecaseofsomenamesinavatartranslation	Last train to “Rebaudengo Fossano”: The case of some names in avatar translation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:mouthfeaturesasnonmanualcuesforthecategorizationoflexicalandproductivesignsinfre	Mouth features as non-manual cues for the categorization of lexical and productive signs in French Sign Language (LSF)	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:mouthbasednonmanualcodingschemausedintheauslancorpusexplanationapplicationandpre	Mouth-based non-manual coding schema used in the Auslan corpus: Explanation, application and preliminary results	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:nonmanualfeaturestherighttoindifference	Non-manual features: The right to indifference	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:nonmanualsasmarkersofdisfluency	Nonmanuals as markers of (dis)fluency	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:releaseofexperimentalstimuliandquestionsforevaluatingfacialexpressionsinanimatio	Release of Experimental stimuli and questions for evaluating facial expressions in animations of American Sign Language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:segmentingtheswedishsignlanguagecorpusonthepossibilitiesofusingvisualcuesasabasi	Segmenting the Swedish Sign Language corpus: On the possibilities of using visual cues as a basis for syntactic segmentation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:signingthoughtsamethodologicalapproachwithinthesemanticfieldworkusedforcodingnon	Signing thoughts! A methodological approach within the semantic field work used for coding nonmanuals which express modality in Austrian Sign Language (ÖGS)	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:synthesizingfacialexpressionsforsignlanguageavatars	Synthesizing facial expressions for sign language avatars	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:takingnonmanualityintoaccountincollectingandanalyzingfinnishsignlanguagevideodat	Taking non-manuality into account in collecting and analyzing Finnish Sign Language video data	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:thehowtoofintegratingfacsandelanforanalysisofnonmanualfeaturesinasl	The “how-to” of integrating FACS and ELAN for analysis of non-manual features in ASL	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:useofnonmanualsinadultl2signersinswedishsignlanguageannotatingthenonmanuals	Use of nonmanuals in adult L2 signers in Swedish Sign Language – Annotating the nonmanuals	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:visualizingthespatialworkingmemoryinmathematicaldiscourseinfinnishsignlanguage	Visualizing the spatial working memory in mathematical discourse in Finnish Sign Language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:weaklysupervisedautomatictranscriptionofmouthingsforglossbasedsignlanguagecorpor	Weakly supervised automatic transcription of mouthings for gloss-based sign language corpora	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2014:whennonmanualsmeetsemanticsandsyntaxtowardsapracticalguideforthesegmentationofsi	When nonmanuals meet semantics and syntax: Towards a practical guide for the segmentation of sign language discourse	Not published between 2017 and 2026
+acl:P13-2059	Sign Language Lexical Recognition With Propositional Dynamic Logic	Not published between 2017 and 2026
+acl:P13-1027	Translating Italian connectives into Italian Sign Language	Not published between 2017 and 2026
+doi:10.5244/c.27.20	Large-scale Learning of Sign Language by Watching TV (Using Co-occurrences)	Not published between 2017 and 2026
+doi:10.1109/cvprw.2013.49	Automatic Signer Diarization - The Mover Is the Signer Approach	Not published between 2017 and 2026
+doi:10.1109/fg.2013.6553777	May the force be with you: Force-aligned signwriting for automatic subunit annotation of corpora	Not published between 2017 and 2026
+doi:10.1109/fg.2013.6553781	Recognizing eyebrow and periodic head gestures using CRFs for non-manual grammatical marker detection in ASL	Not published between 2017 and 2026
+doi:10.1109/iccv.2013.192	Fingerspelling Recognition with Semi-Markov Conditional Random Fields	Not published between 2017 and 2026
+title:ICCV:2013:realtimesignlanguagerecognitionusingaconsumerdepthcamera	Real-Time Sign Language Recognition Using a Consumer Depth Camera	Not published between 2017 and 2026
+acl:2013.iwslt-papers.1	Using viseme recognition to improve a sign language translation system	Not published between 2017 and 2026
+acl:F13-2006	Interactive editing of utterances in French sign language dedicated to signing avatars (Édition interactive d’énoncés en langue des signes française dédiée aux avatars signeurs) [in French]	Not published between 2017 and 2026
+dblp:journals/jmlr/RoussosTPM13	Dynamic affine-invariant shape-appearance handshape features and classification in sign language videos	Not published between 2017 and 2026
+acl:2013.mtsummit-european.18	SIGNSPEAK: Scientific Understanding and Vision-based Technological Development for Continuous Sign Language Recognition and Translation	Not published between 2017 and 2026
+acl:W13-2905	Text Modification for Bulgarian Sign Language Users	Not published between 2017 and 2026
+acl:W13-3908	Improving Continuous Sign Language Recognition: Speech Recognition Techniques and System Design	Not published between 2017 and 2026
+title:SLTAT:2013:aruletriggeringsystemforautomatictexttosigntranslation	A rule triggering system for automatic text-to-Sign translation	Not published between 2017 and 2026
+title:SLTAT:2013:anindiansignlanguageislcorpusofthedomaindisastermessagesusingavatar	An Indian Sign Language (ISL) Corpus of the Domain Disaster Messages Using Avatar	Not published between 2017 and 2026
+title:SLTAT:2013:enhancingglossbasedcorporawithfacialfeaturesusingactiveappearancemodels	Enhancing Gloss-Based Corpora with Facial Features Using Active Appearance Models	Not published between 2017 and 2026
+title:SLTAT:2013:evaluatingaswissgermansignlanguageavataramongthedeafcommunity	Evaluating a Swiss German Sign Language Avatar among the Deaf Community	Not published between 2017 and 2026
+title:SLTAT:2013:exploitingthefullpotentialofjasigningtobuildanavatarsigningtrainannouncements	Exploiting the Full Potential of JASigning to Build an Avatar Signing Train Announcements	Not published between 2017 and 2026
+title:SLTAT:2013:extendingtheesigneditortospecifymoredynamicsigning	Extending the eSIGN Editor to specify more dynamic signing	Not published between 2017 and 2026
+title:SLTAT:2013:fromgrammarbasedmttopostprocessedslrepresentations	From Grammar Based MT to Post-processed SL Representations	Not published between 2017 and 2026
+title:SLTAT:2013:interactiveeditioninfrenchsignlanguagededicatedtovirtualsignersrequirementsandch	Interactive Edition in French Sign Language Dedicated to Virtual Signers: Requirements and Challenges	Not published between 2017 and 2026
+title:SLTAT:2013:kazooasignlanguagegenerationplatformbasedonproductionrules	KAZOO: A Sign Language Generation Platform Based on Production Rules	Not published between 2017 and 2026
+title:SLTAT:2013:overviewofthesign3dprojecthighfidelity3drecordingindexingandeditingoffrenchsignl	Overview of the Sign3D Project : High-fidelity 3D recording, indexing and editing of French Sign Language content	Not published between 2017 and 2026
+title:SLTAT:2013:towardarealtimeaslavatarutilizinglinguisticprinciplesfornonmanualsignals	Toward a Real-Time ASL Avatar Utilizing Linguistic Principles for Nonmanual Signals	Not published between 2017 and 2026
+title:SLTAT:2013:towardlifelikeanimationsofamericansignlanguageachievingnaturalmotionfromthemovem	Toward Lifelike Animations of American Sign Language: Achieving Natural Motion from the Movement-Hold Model	Not published between 2017 and 2026
+title:SLTAT:2013:towardsanintuitivesignlanguageanimationauthoringenvironmentforthedeaf	Towards an Intuitive Sign Language Animation Authoring Environment For the Deaf	Not published between 2017 and 2026
+doi:10.5244/c.26.4	Automatic and Efficient Long Term Arm and Hand Tracking for Continuous Sign Language TV Broadcasts	Not published between 2017 and 2026
+doi:10.1109/cvprw.2012.6239187	Enhanced continuous sign language recognition using PCA and neural network features	Not published between 2017 and 2026
+doi:10.1109/cvprw.2012.6239183	Randomized decision forests for static and dynamic hand shape classification	Not published between 2017 and 2026
+doi:10.1109/cvpr.2012.6247928	Sign Language Recognition using Sequential Pattern Trees	Not published between 2017 and 2026
+acl:2012.eamt-1.23	ATLAS - Automatic Translation into Sign Languages	Not published between 2017 and 2026
+acl:W12-1517	Sign Language Generation with Expert Systems and CCG	Not published between 2017 and 2026
+acl:W12-1201	Défi d’annotation DEGELS2012 : la segmentation (DEGELS2012 annotation challenge: Segmentation) [in French]	Not published between 2017 and 2026
+acl:W12-1206	Influence de la segmentation temporelle sur la caractérisation de signes (Influence of the temporal segmentation on the sign characterization) [in French]	Not published between 2017 and 2026
+acl:W12-1205	Segmenter et annoter le discours d’un locuteur de LSF : permanence formelle et variablité fonctionnelle des unités (Segment and annotate a discourse of a French Sign Language speaker: formal continuity and fonctional variation of units) [in French]	Not published between 2017 and 2026
+acl:W12-1208	Un système de segmentation automatique de gestes appliqué à la Langue des Signes (An automatic gesture segmentation system applied to Sign Language) [in French]	Not published between 2017 and 2026
+acl:F12-3017	Analyse automatique de discours en langue des signes : Représentation et traitement de l’espace de signation (Automatic Analysis of Discourse in Sign Language : Signing Space Representation and Processing) [in French]	Not published between 2017 and 2026
+acl:F12-2030	Méthodologie d’exploration de corpus et de formalisation de règles grammaticales pour les langues des signes (Methodology for corpus exploration and grammatical rule building in Sign Language) [in French]	Not published between 2017 and 2026
+doi:10.5555/2503308.2503325	Finding recurrent patterns from continuous sign language sentences for automated extraction of signs	Not published between 2017 and 2026
+doi:10.5555/2503308.2503313	Sign language recognition using sub-units	Not published between 2017 and 2026
+acl:L12-1541	A platform-independent user-friendly dictionary from Italian to LIS	Not published between 2017 and 2026
+acl:L12-1061	BiBiKit - A Bilingual Bimodal Reading and Writing Tool for Sign Language Users	Not published between 2017 and 2026
+acl:L12-1152	Comparing computer vision analysis of signed language video with motion capture recordings	Not published between 2017 and 2026
+acl:L12-1432	DEGELS1: A comparable corpus of French Sign Language and co-speech gestures	Not published between 2017 and 2026
+acl:L12-1057	Detecting Reduplication in Videos of American Sign Language	Not published between 2017 and 2026
+acl:L12-1123	Recognition of Nonmanual Markers in American Sign Language (ASL) Using Non-Parametric Adaptive 2D-3D Face Tracking	Not published between 2017 and 2026
+acl:L12-1210	Resource production of written forms of Sign Languages by a user-centered editor, SWift (SignWriting improved fast transcriber)	Not published between 2017 and 2026
+acl:L12-1503	RWTH-PHOENIX-Weather: A Large Vocabulary Sign Language Recognition and Translation Corpus	Not published between 2017 and 2026
+acl:L12-1433	Semi-Automatic Sign Language Corpora Annotation using Lexical Representations of Signs	Not published between 2017 and 2026
+acl:L12-1240	Towards Automatic Gesture Stroke Detection	Not published between 2017 and 2026
+acl:W12-2909	Learning a Vector-Based Model of American Sign Language Inflecting Verbs from Motion-Capture Data	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:acolorfulfirstglanceatdataonregionalvariationextractedfromthedgscorpuswithafocus	A colorful first glance at data on regional variation extracted from the DGS-Corpus: With a focus on procedures	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:aconceptualapproachinsignlanguageclassificationforconceptsnetwork	A conceptual approach in sign language classification for concepts network	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:agslcontinuousphrasecorpusdesignandacquisition	A GSL continuous phrase corpus: Design and acquisition	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:anewwebinterfacetofacilitateaccesstocorporadevelopmentoftheasllrpdataaccessinter	A New Web Interface to Facilitate Access to Corpora: Development of the ASLLRP Data Access Interface	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:aproposalformakingcorporamoreaccessibleforsynthesisacasestudyinvolvingpointingan	A Proposal for Making Corpora More Accessible for Synthesis: A Case Study Involving Pointing and Agreement Verbs	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:astudyonqualificationnamingstructuresinsignlanguages	A Study on Qualification/Naming Structures in Sign Languages	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:challengesindevelopmentoftheamericansignlanguagelexiconvideodatasetasllvdcorpus	Challenges in Development of the American Sign Language Lexicon Video Dataset (ASLLVD) Corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:compilingtheslovenesignlanguagecorpus	Compiling the Slovene Sign Language Corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:cunyamericansignlanguagemotioncapturecorpusfirstrelease	CUNY American Sign Language Motion-Capture Corpus: First Release	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:dictasignbuildingamultilingualsignlanguagecorpus	Dicta-Sign – Building a Multilingual Sign Language Corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:englishaslglossparallelcorpus2012aslgpc12	English-ASL Gloss Parallel Corpus 2012: ASLG-PC12	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:experiencescollectingmotioncapturedataoncontinuoussigning	Experiences collecting motion capture data on continuous signing	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:fromcorpustolexicaldatabasetoonlinedictionaryissuesinannotationofthebslcorpusand	From Corpus to Lexical Database to Online Dictionary: Issues in annotation of the BSL Corpus and the Development of BSL SignBank	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:fromcorpustolexiconthecreationofidglossesforthecorpusngt	From corpus to lexicon: the creation of ID-glosses for the Corpus NGT	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:fromformtofunctionadatabaseapproachtohandlelexiconbuildingandspottingtokenformsi	From form to function. A database approach to handle lexicon building and spotting token forms in sign languages	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:frommeaningtosignsandbacklexicographyandtheswedishsignlanguagecorpus	From meaning to signs and back: Lexicography and the Swedish Sign Language Corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:improvementsofthedistributedarchitectureforassistedannotationofvideocorpora	Improvements of the Distributed Architecture for Assisted Annotation of Video Corpora	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:integratingcorporaanddictionariesproblemsandperspectiveswithparticularrespecttot	Integrating corpora and dictionaries: problems and perspectives, with particular respect to the treatment of sign language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:linkinganidglossdatabaseofaslwithchildlanguagecorpora	Linking an ID-gloss database of ASL with child language corpora	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:linkingcorpusngtannotationstoalexicaldatabaseusingopensourcetoolselanandlexus	Linking Corpus NGT annotations to a lexical database using open source tools ELAN and LEXUS	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:semiautomaticannotationofsemanticrelationsinaswissgermansignlanguagelexicon	Semi-Automatic Annotation of Semantic Relations in a Swiss German Sign Language Lexicon	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:signlanguagedocumentationintheasiapacificregionadeafcentredapproach	Sign Language Documentation in the Asia-Pacific Region: A Deaf-centred approach	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:signlanguageresourcesinswedendictionaryandcorpus	Sign Language Resources in Sweden: Dictionary and Corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:signlanguagetechnologiesandresourcesofthedictasignproject	Sign Language technologies and resources of the Dicta-Sign project	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:signspeakprojecttoolsawaytoimprovethecommunicationbridgebetweensignerandhearingc	SIGNSPEAK Project Tools: A way to improve the communication bridge between signer and hearing communities	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:signwikianexperimentincreatingauserbasedcorpus	SignWiki – an experiment in creating a user-based corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:towardsrussiansignlanguagesynthesizerlexicallevel	Towards Russian Sign Language Synthesizer: Lexical Level	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:towardstaggingofmultisignlexemesandothermultiunitstructures	Towards tagging of multi-sign lexemes and other multi-unit structures	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:transcribingandevaluatinglanguageskillsofdeafchildreninamultimodalandbilingualwa	Transcribing and evaluating language skills of deaf children in a multimodal and bilingual way: the sensitive issue of the gesture/signs dynamics	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2012:wheredoesasignstartandendsegmentationofcontinuoussigning	Where Does a Sign Start and End? Segmentation of Continuous Signing	Not published between 2017 and 2026
+doi:10.5244/c.25.124	A Framework for the Recognition of Nonmanual Markers in Segmented Sequences of American Sign Language	Not published between 2017 and 2026
+doi:10.1109/cvprw.2011.5981681	Advances in phonetics-based sub-unit modeling for transcription alignment and sign language recognition	Not published between 2017 and 2026
+doi:10.1109/cvpr.2011.5995718	Exploiting phonological constraints for handshape inference in ASL video	Not published between 2017 and 2026
+doi:10.1109/cvprw.2011.5981695	Segmentation-robust representations, matching, and modeling for sign language	Not published between 2017 and 2026
+acl:W11-2823	Building a Generator for Italian Sign Language	Not published between 2017 and 2026
+doi:10.1109/fg.2011.5771325	CopyCat: An American Sign Language game for deaf children	Not published between 2017 and 2026
+doi:10.1007/s11263-011-0480-9	Upper Body Detection and Tracking in Extended Signing Sequences	Not published between 2017 and 2026
+acl:W11-2311	Arabic Text to Arabic Sign Language Translation System for the Deaf and Hearing-Impaired Community	Not published between 2017 and 2026
+acl:W11-2309	Source Language Categorization for improving a Speech into Sign Language Translation System	Not published between 2017 and 2026
+title:SLTAT:2011:addingsignlanguageanimationtotheechoesmultimodaltechnologyenhancedlearningenviro	Adding Sign Language Animation to the ECHOES Multimodal Technology Enhanced Learning Environment	Not published between 2017 and 2026
+title:SLTAT:2011:developingalinguisticallymotivatedavatarforirishsignlanguagevisualisation	Developing a Linguistically Motivated Avatar for Irish Sign Language Visualisation	Not published between 2017 and 2026
+title:SLTAT:2011:extendingthesigmlnotationaprogressreport	Extending the SiGML Notation - a Progress Report	Not published between 2017 and 2026
+title:SLTAT:2011:revisitingconcatenativevideosynthesiswithrelaxedconstraints	Revisiting Concatenative Video Synthesis with Relaxed Constraints	Not published between 2017 and 2026
+title:SLTAT:2011:searchbyexampleinmultilingualsignlanguagedatabases	Search-By-Example in Multilingual Sign Language Databases	Not published between 2017 and 2026
+title:SLTAT:2011:signingavatarsafeasibilitystudy	Signing Avatars: a Feasibility Study	Not published between 2017 and 2026
+title:SLTAT:2011:signquotearemotetestingfacilityforelicitingsignedqualitativefeedback	SignQUOTE: A Remote Testing Facility for Eliciting Signed Qualitative Feedback	Not published between 2017 and 2026
+title:SLTAT:2011:synthesizingamericansignlanguagespatiallyinflectedverbsfrommotioncapturedata	Synthesizing American Sign Language Spatially Inflected Verbs from Motion-Capture Data	Not published between 2017 and 2026
+title:SLTAT:2011:textparsingforsignlanguagegenerationwithcombinatorycategorialgrammar	Text Parsing for Sign Language Generation with Combinatory Categorial Grammar	Not published between 2017 and 2026
+title:SLTAT:2011:textsignparallelcorpusstudytostartdesigninganautomatictranslationsystem	Text-sign parallel corpus study to start designing an automatic translation system	Not published between 2017 and 2026
+title:SLTAT:2011:towardsrussiansignlanguagescorpora	Towards Russian Sign Languages Corpora	Not published between 2017 and 2026
+title:SLTAT:2011:usingtiminginformationtoimprovetheperformanceofavatars	Using Timing Information to Improve the Performance of Avatars	Not published between 2017 and 2026
+title:SLTAT:2011:websignasignlanguagemachinetranslation	WebSign: a sign language machine translation	Not published between 2017 and 2026
+acl:2011.tc-1.15	Sign language – are we making information accessible?	Not published between 2017 and 2026
+doi:10.1007/978-3-642-19282-1_53	Recognizing Continuous Grammatical Marker Facial Gestures in Sign Language Video	Not published between 2017 and 2026
+doi:10.1109/cvprw.2010.5543268	A novel approach to American Sign Language (ASL) phrase verification using reversed signing	Not published between 2017 and 2026
+doi:10.1007/978-3-642-35749-7_27	A System for Large Vocabulary Sign Search	Not published between 2017 and 2026
+doi:10.1007/978-3-642-35749-7_21	Hand Modeling and Tracking for Video-Based Sign Language Recognition by Robust Principal Component Analysis	Not published between 2017 and 2026
+doi:10.1007/978-3-642-35749-7_20	Hand Tracking and Affine Shape-Appearance Handshape Sub-units in Continuous Sign Language Recognition	Not published between 2017 and 2026
+doi:10.1007/978-3-642-35749-7_18	Head Tracking and Hand Segmentation during Hand over Face Occlusion in Sign Language	Not published between 2017 and 2026
+doi:10.1007/978-3-642-35749-7_25	Invited Talk: Coupling Deformable Models and Learning Methods for Nonverbal Behavior Analysis: Applications to Deception, Multi-cultural Studies and ASL	Not published between 2017 and 2026
+doi:10.1007/978-3-642-35749-7_22	Tracking Benchmark Databases for Video-Based Sign Language Recognition	Not published between 2017 and 2026
+acl:2010.iwslt-papers.17	Sign language machine translation overkill	Not published between 2017 and 2026
+acl:2010.jeptalnrecital-demonstration.7	Traitement automatique des langues des signes : le projet Dicta-Sign, des corpus aux applications	Not published between 2017 and 2026
+acl:L10-1010	A Bilingual Dictionary Mexican Sign Language-Spanish/Spanish-Mexican Sign Language	Not published between 2017 and 2026
+acl:L10-1289	Heterogeneous Data Sources for Signed Language Analysis and Synthesis: The SignCom Project	Not published between 2017 and 2026
+acl:L10-1381	Sign Language Corpora for Analysis, Processing and Evaluation	Not published between 2017 and 2026
+acl:L10-1245	The Creagest Project: a Digitized and Annotated Corpus for French Sign Language (LSF) and Natural Gestural Languages	Not published between 2017 and 2026
+acl:L10-1009	The Sign Linguistics Corpora Network: Towards Standards for Signed Language Resources	Not published between 2017 and 2026
+acl:L10-1238	The SignSpeak Project - Bridging the Gap Between Signers and Speakers	Not published between 2017 and 2026
+acl:L10-1116	Video Retrieval in Sign Language Videos : How to Model and Compare Signs?	Not published between 2017 and 2026
+acl:W10-1312	Collecting a Motion-Capture Corpus of American Sign Language for Data-Driven Generation Research	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:acomparisonoftwolinguisticsignidentificationmethods	A comparison of two linguistic sign identification methods	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:amultilanguagedatabaseforsupportingsignlanguagetranslationandsynthesis	A Multilanguage Database for supporting Sign Language Translation and Synthesis	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:aboutrecognitionofsignlanguagegestures	About Recognition of Sign Language Gestures	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:adaptinganefficiententrysystemforsignlanguages	Adapting an Efficient Entry System for Sign Languages	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:addingvaluetoandextractingofvaluefromasignedlanguagecorpusthroughsecondaryproces	Adding value to, and extracting of value from, a signed language corpus through secondary processing: implications for annotation schemas and corpus creation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:anarabicsignlanguagecorpusforinstructionallanguageinschool	An Arabic Sign Language Corpus for Instructional Language in School	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:atlasprojectforecastinitaliansignlanguageandannotationofcorpora	ATLAS Project: Forecast in Italian Sign Language and Annotation of Corpora	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:automaticsignlanguagerecognitiontranslationasocialapproach	Automatic sign language recognition, translation: a social approach	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:bestpracticeforsignlanguagedatacollectionsregardingtheneedsofdatadrivenrecogniti	Best Practice for Sign Language Data Collections Regarding the Needs of Data-Driven Recognition and Translation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:buildingacorpusforitaliansignlanguagemethodologicalissuesandsomepreliminaryresul	Building a corpus for Italian Sign Language. Methodological issues and some preliminary results	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:buildingadatabasewhileconsideringresearchethicsinsignlanguagecommunities	Building a Database while Considering Research Ethics in Sign Language Communities	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:buildingsignlanguagecorporaforuseinmachinetranslation	Building Sign Language Corpora for Use in Machine Translation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:combiningconstraintbasedmodelsforsignlanguagesynthesis	Combining constraint-based models for Sign Language synthesis	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:computerbasedrecognitionoffacialexpressionsinaslfromfacetrackingtolinguisticinte	Computer-based recognition of facial expressions in ASL: from face tracking to linguistic interpretation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:copycatacorpusforverifyingamericansignlanguageduringgameplaybydeafchildren	CopyCat: A Corpus for Verifying American Sign Language During Game Play by Deaf Children	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:corpusdesignforsigningavatars	Corpus Design for Signing Avatars	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:datadrivensubunitsmodelingstructureofmultiplecuesforcontinuoussignlanguagerecogn	Data-Driven Sub-Units, Modeling Structure of Multiple Cues for Continuous Sign Language Recognition	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:dealingwithsignlanguagemorphemesinstatisticalmachinetranslation	Dealing with Sign Language Morphemes in Statistical Machine Translation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:developmentofamoodlevleplugintosupportsimultaneousvisualisationofacollectionofmu	Development of a Moodle VLE Plug-in to Support Simultaneous Visualisation of a Collection of Multi-Media Sign Language Objects	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:developmentofelearningserviceofcomputerassistedsignlanguagelearningonlineversion	Development of E-Learning Service of Computer Assisted Sign Language Learning: Online Version of CASLL	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:dgscorpusdictasignthehamburgstudiosetup	DGS Corpus & Dicta-Sign: The Hamburg Studio Setup	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:dictasignsignlanguagerecognitiongenerationandmodellingwithapplicationindeafcommu	DICTA-SIGN: Sign Language Recognition, Generation and Modelling with application in Deaf Communication	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:distributedsystemarchitectureforassistedannotationofsignlanguagevideocorpora	Distributed System Architecture for Assisted Annotation of Sign Language Video Corpora	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:elicitationmethodsinthedgsgermansignlanguagecorpusproject	Elicitation methods in the DGS (German Sign Language) Corpus Project	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:elicitationtasksandmaterialsdesignedfordictasignsmultilingualcorpus	Elicitation tasks and materials designed for Dicta-Sign's multi-lingual corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:elicitingspatialreferenceforamotioncapturecorpusofamericansignlanguagediscourse	Eliciting Spatial Reference for a Motion-Capture Corpus of American Sign Language Discourse	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:exploitingsignedtvbroadcastsforautomaticlearningofbritishsignlanguage	Exploiting signed TV broadcasts for automatic learning of British Sign Language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:glossingamultipurposesignlanguagecorpus	Glossing a multi-purpose sign language corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:ilexhandlingmulticamerarecordings	iLex: Handling Multi-Camera Recordings	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:issuesincreatingannotationstandardsforsignlanguagedescription	Issues in creating annotation standards for sign language description	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:issuesunderlyingacommonsignlanguagecorporaannotationscheme	Issues underlying a common Sign Language Corpora annotation scheme	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:languageresourcesforspanishspanishsignlanguagelsetranslation	Language Resources for Spanish - Spanish Sign Language (LSE) Translation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:largelexiconprojectamericansignlanguagevideocorpusandsignlanguageindexingretriev	Large Lexicon Project: American Sign Language Video Corpus and Sign Language Indexing/Retrieval Algorithms	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:mobileaslovercomingthetechnicalchallengesofmobilevideoconversationinsignlanguage	MobileASL: Overcoming the technical challenges of mobile video conversation in sign language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:newfeaturesinsynthesisofsignlanguageaddressingnonmanualcomponent	New features in synthesis of sign language addressing non-manual component	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:onthecreationandtheannotationofalargescaleitalianlisparallelcorpus	On the creation and the annotation of a large-scale Italian-LIS parallel corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:organizingdatainamultilingualobservatorywithwrittenandsignedlanguages	Organizing data in a multilingual observatory with written and signed languages	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:requirementsforasigningavatar	Requirements for a Signing Avatar	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:rwthphoenixanalysisofthegermansignlanguageweatherforecastcorpus	RWTH-Phoenix: Analysis of the German Sign Language Weather Forecast Corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:signlanguagehpsg	Sign Language HPSG	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:signlanguageineurope	Sign Language in Europe	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:signlanguagerecognitionusinglinguisticallyderivedsubunits	Sign Language Recognition using Linguistically Derived Sub-units	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:signspeakunderstandingrecognitionandtranslationofsignlanguages	SignSpeak - Understanding, Recognition, and Translation of Sign Languages	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:signumdatabasevideocorpusforsignerindependentcontinuoussignlanguagerecognition	SIGNUM Database: Video Corpus for Signer-Independent Continuous Sign Language Recognition	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:sisbuilderasignsynthesissupporttool	SiS-Builder: A Sign Synthesis Support Tool	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:syntheticcorporaasynergyoflinguisticsandcomputeranimation	Synthetic Corpora: A Synergy of Linguistics and Computer Animation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:theicelandicsignlanguagedictionaryprojectsometheoreticalissues	The Icelandic sign language dictionary project: some theoretical issues	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:towardsczechonlinesignlanguagedictionarytechnologicaloverviewanddatacollection	Towards Czech on-line sign language dictionary – technological overview and data collection	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:towardsdecodingclassifierfunctioningsl	Towards decoding Classifier function in GSL	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:towardssemiautomaticannotationofvideoandaudiocorpora	Towards semi-automatic annotation of video and audio corpora	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:towardstheintegrationofsyntheticslanimationwithavatarsintocorpusannotationtools	Towards the Integration of Synthetic SL Animation with Avatars into Corpus Annotation Tools	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:usingelanforannotatingsignlanguagecorporainateamsetting	Using ELAN for annotating sign language corpora in a team setting	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:videoanalysisforcontinuoussignlanguagerecognition	Video Analysis for Continuous Sign Language Recognition	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:whyareyouraisingyoureyebrows	Why are you raising your eyebrows?	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2010:yougetoutwhatyouputinthebeginningsofphoneticandphonologicalcodinginthesignsofire	You Get Out What You Put In: The Beginnings of Phonetic and Phonological Coding in the Signs of Ireland Digital Corpus	Not published between 2017 and 2026
+doi:10.1109/tpami.2009.26	Handling Movement Epenthesis and Hand Segmentation Ambiguities in Continuous Sign Language Recognition Using Nested Dynamic Programming	Not published between 2017 and 2026
+doi:10.1007/978-3-642-12297-2_21	Fingerspelling Recognition through Classification of Letter-to-Letter Transitions	Not published between 2017 and 2026
+acl:W09-3111	Toward Categorization of Sign Language Corpora	Not published between 2017 and 2026
+doi:10.1109/cvprw.2009.5204266	An alignment based similarity measure for hand detection in cluttered sign language video	Not published between 2017 and 2026
+doi:10.1109/cvpr.2009.5206599	Automated extraction of signs from continuous sign language sentences using Iterated Conditional Modes	Not published between 2017 and 2026
+doi:10.1109/cvprw.2009.5204291	Automatic recognition of fingerspelled words in British Sign Language	Not published between 2017 and 2026
+doi:10.1109/cvpr.2009.5206523	Learning sign language by watching TV (using weakly aligned subtitles)	Not published between 2017 and 2026
+doi:10.1109/cvpr.2009.5206647	Learning signs from subtitles: A weakly supervised approach to sign language recognition	Not published between 2017 and 2026
+doi:10.1109/tpami.2008.172	Sign Language Spotting with a Threshold Model Based on Conditional Random Fields	Not published between 2017 and 2026
+doi:10.1109/wacv.2009.5403109	Sign language spotting based on semi-Markov Conditional Random Field	Not published between 2017 and 2026
+acl:I08-7008	A Multilingual Multimedia Indian Sign Language Dictionary Tool	Not published between 2017 and 2026
+doi:10.5244/c.22.110	Long Term Arm and Hand Tracking for Continuous Sign Language TV Broadcasts	Not published between 2017 and 2026
+doi:10.1109/cvprw.2008.4563181	The American Sign Language Lexicon Video Dataset	Not published between 2017 and 2026
+doi:10.1109/afgr.2008.4813421	A learning environment for sign language	Not published between 2017 and 2026
+doi:10.1109/afgr.2008.4813350	A system for teaching sign language using live gesture feedback	Not published between 2017 and 2026
+doi:10.1109/afgr.2008.4813347	Acceptability ratings by humans and automatic gesture recognition for variations in sign productions	Not published between 2017 and 2026
+doi:10.1109/afgr.2008.4813363	Activity detection in conversational sign language video for mobile telecommunication	Not published between 2017 and 2026
+doi:10.1109/afgr.2008.4813462	Automatic hand trajectory segmentation and phoneme transcription for sign language	Not published between 2017 and 2026
+doi:10.1109/afgr.2008.4813341	Bi-channel sensor fusion for automatic sign language recognition	Not published between 2017 and 2026
+doi:10.1109/afgr.2008.4813439	Efficient approximations to model-based joint tracking and recognition of continuous sign language	Not published between 2017 and 2026
+doi:10.1109/afgr.2008.4813450	Learning to recognize a sign from a single example	Not published between 2017 and 2026
+doi:10.1109/afgr.2008.4813472	The significance of facial features for automatic sign language recognition	Not published between 2017 and 2026
+doi:10.1109/afgr.2008.4813464	Tracking facial features under occlusions and recognizing facial expressions in sign language	Not published between 2017 and 2026
+acl:I08-3006	Prototype Machine Translation System From Text-To-Indian Sign Language	Not published between 2017 and 2026
+acl:L08-1469	Benchmark Databases for Video-Based Automatic Sign Language Recognition	Not published between 2017 and 2026
+acl:L08-1471	Collection and Preprocessing of Czech Sign Language Corpus for Sign Language Recognition	Not published between 2017 and 2026
+acl:L08-1468	Sign Language Corpus Annotation: toward a new Methodology	Not published between 2017 and 2026
+acl:L08-1470	The ATIS Sign Language Corpus	Not published between 2017 and 2026
+acl:Y08-1002	From archive to corpus: transcription and annotation in the creation of signed language corpora	Not published between 2017 and 2026
+acl:Y08-1046	Sign language and Computing in a Developing Country: A Research Roadmap for the Next Two Decades in the Philippines	Not published between 2017 and 2026
+acl:W08-2213	Analysis of ASL Motion Capture Data towards Identification of Verb Type	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:annotatingrealspacedepiction	Annotating Real-Space Depiction	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:annotationandmaintenanceofthegreeksignlanguagecorpusgslc	Annotation and Maintenance of the Greek Sign Language Corpus (GSLC)	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:annotationofnonmanualgestureseyebrowmovementdescription	Annotation of Non Manual Gestures: Eyebrow movement description	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:annotationofsignandgesturecrosslinguistically	Annotation of Sign and Gesture Cross-linguistically	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:britishsignlanguagecorpusprojectopenaccessarchivesandtheobserversparadox	British Sign Language Corpus Project: Open Access Archives and the Observer’s Paradox	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:building3dfrenchsignlanguagelexicon	Building 3D French Sign Language lexicon	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:buildingupdigitalvideoresourcesforsignlanguageinterpretertraining	Building up Digital Video Resources for Sign Language Interpreter Training	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:constructionofjapanesesignlanguagedialoguecorpuskosign	Construction of Japanese Sign Language Dialogue Corpus: KOSIGN	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:contentbasedvideoanalysisandaccessforfinnishsignlanguageamultidisciplinaryresear	Content-Based Video Analysis and Access for Finnish Sign Language – A Multidisciplinary Research Project	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:corpuslinguisticsandsignedlanguagesnolemmatanocorpus	Corpus linguistics and signed languages: no lemmata, no corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:corpusbasedsigndictionariesoftechnicaltermsdictionaryprojectsattheidgsinhamburg	Corpus-based Sign Dictionaries of Technical Terms – Dictionary Projects at the IDGS in Hamburg	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:developmentofsignlanguageacquisitioncorpora	Development of Sign Language Acquisition Corpora	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:dgscorpusprojectdevelopmentofacorpusbasedelectronicdictionarygermansignlanguageg	DGS Corpus Project – Development of a Corpus Based Electronic Dictionary German Sign Language / German	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:digitaldeploymentofthesignsofirelandcorpusinelearning	Digital Deployment of the Signs of Ireland Corpus in Elearning	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:documentinganendangeredsignlanguageconstructingacorpusoflanguedessignesmaliennec	Documenting an Endangered Sign Language: Constructing a Corpus of Langue des Signes Malienne (CLaSiMa)	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:enhancedelanfunctionalityforsignlanguagecorpora	Enhanced ELAN functionality for sign language corpora	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:establishmentofacorpusofhongkongsignlanguageacquisitiondatafromelantoclan	Establishment of a corpus of Hong Kong Sign Language acquisition data: from ELAN to CLAN	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:ilexadatabasetoolforintegratingsignlanguagecorpuslinguisticsandsignlanguagelexic	iLex – A Database Tool for Integrating Sign Language Corpus Linguistics and Sign Language Lexicography	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:interactivehamnosysnotationeditorforsignedspeechannotation	Interactive HamNoSys Notation Editor for Signed Speech Annotation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:interfacedevelopmentforcomputerassistedsignlanguagelearningcompactversionofcasll	Interface Development for Computer Assisted Sign Language Learning: Compact Version of CASLL	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:lexiquelsf	LexiqueLSF	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:linguisticsociologicalandtechnicaldifficultiesinthedevelopmentofaspanishsignlang	Linguistic, Sociological and Technical Difficulties in the Development of a Spanish Sign Language (LSE) Corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:openaccesstosignlanguagecorpora	Open access to sign language corpora	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:pointingandverbmodificationtheexpressionofsemanticrolesintheauslancorpus	Pointing and verb modification: the expression of semantic roles in the Auslan Corpus	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:semiautomaticannotationofsignlanguagecorpora	Semi-automatic Annotation of Sign Language Corpora	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:signlanguagecorporaandtheproblemswithelanandtheechoannotationconventions	Sign language corpora and the problems with ELAN and the ECHO annotation conventions	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:simultaneityvssequentialitydevelopingatranscriptionsystemofhongkongsignlanguagea	Simultaneity vs. Sequentiality: Developing a transcription system of Hong Kong Sign Language acquisition data	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:tactilesignlanguagecorporacaptureandannotationissues	Tactile sign language corpora: capture and annotation issues	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:thecorpusngtanonlinecorpusforprofessionalsandlaymen	The Corpus NGT: an online corpus for professionals and laymen	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:theklagenfurtlexicondatabaseforsignlanguagesasawebapplicationafreesignlanguageda	The Klagenfurt lexicon database for sign languages as a web application: A free sign language database for international use	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:therepresentationissueanditsmultifacetedaspectsinconstructingsignlanguagecorpora	The Representation Issue and its Multifaceted Aspects in Constructing Sign Language Corpora: Questions, Answers, Further Problems	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:towardancomputeraidedsignsegmentation	Toward an computer-aided sign segmentation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:towardsautomaticsignlanguageannotationfortheelantool	Towards Automatic Sign Language Annotation for the ELAN Tool	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2008:useofsignlanguagematerialsinteaching	Use of sign language materials in teaching	Not published between 2017 and 2026
+doi:10.1109/tpami.2008.123	Sign Language Recognition by Combining Statistical DTW and Independent Classification	Not published between 2017 and 2026
+doi:10.1007/978-3-540-76390-1_4	Sign Recognition Using Constrained Optimization	Not published between 2017 and 2026
+doi:10.1109/cvpr.2007.383347	Enhanced Level Building Algorithm for the Movement Epenthesis Problem in Sign Language Recognition	Not published between 2017 and 2026
+doi:10.1109/cvpr.2007.383346	Transfer Learning in Sign language	Not published between 2017 and 2026
+doi:10.1007/978-3-540-75773-3_10	Large Lexicon Detection of Sign Language	Not published between 2017 and 2026
+dblp:conf/ijcai/SurajG07	Appearance Based Recognition Methodology for Recognising Fingerspelling Alphabets	Not published between 2017 and 2026
+acl:2007.mtsummit-papers.44	Combining data-driven MT systems for improved sign language translation	Not published between 2017 and 2026
+acl:2007.tal-3.4	Comparative Correlatives in Italian Sign Language	Not published between 2017 and 2026
+acl:2007.tal-3.5	Compositionnalité morphophonétique de la langue des signes française (LSF) et exploration des relations structurales entre paramètres [Morphophonetic Compositionality of French Sign Language (LSF) and Exploration of Structural Relationships Between Parameters]	Not published between 2017 and 2026
+acl:2007.tal-3.7	Description lexicale des signes — Intérêts linguistiques d’un modèle géométrique à dépendances [Lexical Description of Signs — Linguistic Benefits of a Geometric Dependency Model]	Not published between 2017 and 2026
+acl:2007.tal-3.6	Formalisme de description des gestes de la langue des signes française pour la génération du mouvement de signeurs virtuels [French Sign Language Gesture Description Formalism for the Generation of Virtual Signer Motion]	Not published between 2017 and 2026
+acl:2007.tal-3.9	Langue des signes et schémas [Sign language and diagrams]	Not published between 2017 and 2026
+acl:2007.tal-3.8	Modèles et méthodes de traitement d’images pour l’analyse de la langue des signes [Image processing models and methods for sign language analysis]	Not published between 2017 and 2026
+acl:2007.tal-3.1	Préface [Foreword]	Not published between 2017 and 2026
+acl:2007.tal-3.2	Research Directions in Sign Language Processing	Not published between 2017 and 2026
+acl:2007.tal-3.3	Vers un système de traduction automatique : français/langue des signes française (TLF) [Towards a French/French Sign Language Machine-Translation System (TLF)]	Not published between 2017 and 2026
+acl:2007.tmi-papers.26	Hand in hand: automatic sign language to English translation	Not published between 2017 and 2026
+doi:10.1109/tpami.2007.250597	Joint Optimization of Word Alignment and Epenthesis Generation for Chinese to Taiwanese Sign Synthesis	Not published between 2017 and 2026
+acl:W07-1907	Design and Evaluation of an American Sign Language Generator	Not published between 2017 and 2026
+doi:10.5244/c.20.104	Geometric Features for Improving Continuous Appearance-based Sign Language Recognition	Not published between 2017 and 2026
+doi:10.1109/cvpr.2006.51	Aligning ASL for Statistical Translation Using a Discriminative Word Model	Not published between 2017 and 2026
+doi:10.1109/cvprw.2006.165	Rapid Signer Adaptation for Isolated Sign Language Recognition	Not published between 2017 and 2026
+doi:10.1109/cvprw.2006.203	Three-Dimensional Shape and Motion Reconstruction for the Analysis of American Sign Language	Not published between 2017 and 2026
+acl:2006.eamt-1.21	Morpho-Syntax Based Statistical Methods for Automatic Sign Language Translation	Not published between 2017 and 2026
+doi:10.1109/fgr.2006.39	Expanding Training Set for Chinese Sign Language Recognition	Not published between 2017 and 2026
+doi:10.1109/fgr.2006.101	Sign Recognition using Depth Image Streams	Not published between 2017 and 2026
+doi:10.1109/fgr.2006.107	Tracking Using Dynamic Programming for Appearance-Based Sign Language Recognition	Not published between 2017 and 2026
+acl:2006.jeptalnrecital-recital.3	Problèmes de représentation de la Langue des Signes Française en vue du traitement automatique	Not published between 2017 and 2026
+acl:L06-1418	A German Sign Language Corpus of the Domain Weather Report	Not published between 2017 and 2026
+acl:L06-1082	ELAN: a Professional Framework for Multimodality Research	Not published between 2017 and 2026
+acl:L06-1146	On the Web Trilingual Sign Language Dictionary to Learn the foreign Sign Language without Learning a Target Spoken Language	Not published between 2017 and 2026
+acl:L06-1347	Sign Language corpus analysis: Synchronisation of linguistic annotation and numerical data	Not published between 2017 and 2026
+acl:Y06-1059	Research on Word Segmentation for Chinese Sign Language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:asequentialapproachtolexicalsigndescription	A Sequential Approach to Lexical Sign Description	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:asoftwaresystemforautomaticsigneditalianrecognition	A Software System for Automatic Signed Italian Recognition	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:ananimatorofgesturesappliedtosignlanguages	An Animator of Gestures Applied to Sign Languages	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:analysisofthedifferentmethodstoencodesignwritinginunicode	Analysis of the Different Methods to Encode SignWriting in Unicode	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:articulatoryanalysisofthemanualparametersofthefrenchsignlanguageconventionalsign	Articulatory Analysis of the Manual Parameters of the French Sign Language Conventional Signs	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:combiningvideoandnumericdataintheanalysisofsignlanguageswithintheelanannotations	Combining Video and Numeric Data in the Analysis of Sign Languages within the ELAN Annotation Software	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:continuoussignlanguagerecognitionapproachesfromspeechrecognitionandavailabledata	Continuous Sign Language Recognition – Approaches from Speech Recognition and Available Data Resources	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:formingsignlanguagelearningenvironmentsincyberspace	Forming Sign Language Learning Environments in Cyberspace	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:glossarycompilationoflspincludingasignedlanguageacorpusbasedapproach	Glossary Compilation of LSP Including a Signed Language: a Corpus-based Approach	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:highlevelmodelsforsignlanguageanalysisbyavisionsystem	High Level Models for Sign Language Analysis by a Vision System	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:italiansignlanguageliscanwewriteitandtranscribeitwithsignwriting	Italian Sign Language (LIS): Can We Write it and Transcribe it with SignWriting?	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:metodovistateachingsignlanguageinitaly	Metodo Vista – Teaching Sign Language in Italy	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:pilotlearningstrategiesinstepwithnewtechnologieslisanditalianinabilingualmultime	Pilot Learning Strategies in Step with New Technologies: LIS and Italian in a Bilingual Multimedia Context ‘Tell Me a Dictionary’	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:processinglinguisticdataforgslstructurerepresentation	Processing Linguistic Data for GSL Structure Representation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:recognizinghandgesturesusingafuzzyrulebasedmethodandrepresentingthemwithhamnosys	Recognizing Hand Gestures Using a Fuzzy Rule-Based Method and Representing them with HamNoSys	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:representingsignedlanguagesinwrittenformquestionsthatneedtobeposed	Representing Signed Languages in Written Form: Questions that Need to be Posed	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:signlanguagelearningthroughasynchronouscomputermediatedcommunication	Sign Language Learning through Asynchronous Computer Mediated Communication	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:themethodologicallinguisticandsemiologicalbasesfortheelaborationofawrittenformof	The Methodological, Linguistic and Semiological Bases for the Elaboration of a Written Form of French Sign Language (LSF)	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:towardsacorpusbasedapproachtosignlanguagedictionaries	Towards a Corpus-based Approach to Sign Language Dictionaries	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2006:translationofnaturalspeechintosignlanguagebasedonsemanticrelations	Translation of Natural Speech into Sign Language Based on Semantic Relations	Not published between 2017 and 2026
+acl:P05-2007	American Sign Language Generation: Multimodal NLG with Multiple Linguistic Channels	Not published between 2017 and 2026
+doi:10.1145/1101149.1101220	Hierarchical voting classification scheme for improving visual sign language recognition	Not published between 2017 and 2026
+doi:10.1109/cvpr.2005.547	Unsupervised Modeling of Signs Embedded in Continuous Sentences	Not published between 2017 and 2026
+acl:2005.mtsummit-ebmt.14	An Example-Based Approach to Translating Sign Language	Not published between 2017 and 2026
+acl:Y05-1006	From Text to Sign Language: Exploiting the Spatial and Motioning Dimension	Not published between 2017 and 2026
+acl:Y05-1030	On the Web Communication Assist Aide based on the Bilingual Sign Language Dictionary	Not published between 2017 and 2026
+doi:10.1109/tpami.2005.112	Automatic Sign Language Analysis: A Survey and the Future beyond Lexical Meaning	Not published between 2017 and 2026
+doi:10.1109/acvmot.2005.30	Automatic Recognition of Colloquial Australian Sign Language	Not published between 2017 and 2026
+doi:10.5244/c.18.96	Minimal Training, Large Lexicon, Unconstrained Sign Language Recognition	Not published between 2017 and 2026
+doi:10.1109/cvpr.2004.336	Exploiting Depth Discontinuities for Vision-Based Fingerspelling Recognition	Not published between 2017 and 2026
+doi:10.1007/978-3-540-24670-1_30	A Linguistic Feature Vector for the Visual Interpretation of Sign Language	Not published between 2017 and 2026
+doi:10.1109/afgr.2004.1301588	3-D Hand Trajectory Recognition for Signing Exact English	Not published between 2017 and 2026
+doi:10.1109/afgr.2004.1301590	A New Instrumented Approach For Translating American Sign Language Into Sound And Text	Not published between 2017 and 2026
+doi:10.1109/afgr.2004.1301592	Deciphering Gestures with Layered Meanings and Signer Adaptation	Not published between 2017 and 2026
+doi:10.1109/afgr.2004.1301597	Hand Shape Estimation under Complex Backgrounds for Sign Language Recognition	Not published between 2017 and 2026
+doi:10.1109/afgr.2004.1301602	Towards a One-Way American Sign Language Translator	Not published between 2017 and 2026
+doi:10.1109/afgr.2004.1301591	Transition Movement Models for Large Vocabulary Continuous Sign Language Recognition	Not published between 2017 and 2026
+acl:L04-1280	Collaborative Annotation of Sign Language Data with Peer-to-Peer Technology	Not published between 2017 and 2026
+acl:L04-1419	Toward an Annotation Software for Video of Sign Language, Including Image Processing Tools and Signing Space Modelling	Not published between 2017 and 2026
+acl:N04-2005	A Multi-Path Architecture for Machine Translation of English Text into American Sign Language Animation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:19thcenturysignsintheonlinespanishsignlanguagelibrarythehistoricaldictionaryproj	19th Century Signs in the Online Spanish Sign Language Library: the Historical Dictionary Project	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:alanguageviatwootherslearningenglishthroughlis	A language via two others: learning English through LIS	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:anewgesturerepresentationforsignlanguageanalysis	A New Gesture Representation for Sign Language Analysis	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:apracticalwritingsystemforsignlanguages	A Practical Writing System for Sign Languages	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:asignmatchingtechniquetosupportsearchesinsignlanguagetexts	A Sign Matching Technique to Support Searches in Sign Language Texts	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:anoverviewofthesigmlnotationandsigmlsigningsoftwaresystem	An Overview of the SiGML Notation and SiGMLSigning Software System	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:chinesesignlanguagesynthesisanditsapplications	Chinese Sign Language Synthesis and Its Applications	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:computersupportforsignwritingwrittenformofsignlanguage	Computer Support for SignWriting Written Form of Sign Language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:developmentofanewsignwriterprogram	Development of a New „SignWriter“ Program	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:fromcomputerassistedlanguagelearningcalltosignlanguageprocessingthedesignofelisa	From Computer Assisted Language Learning (CALL) to Sign Language Processing: the Design of E-LIS, an Electronic Bilingual Dictionary of Italian Sign Language and Italian	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:hamnosysrepresentingsignlanguagedatainlanguageresourcesandlanguageprocessingcont	HamNoSys – Representing Sign Language Data in Language Resources and Language Processing Contexts	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:makingdictionariesoftechnicalsignsfrompaperandgluethroughswdostosignbank	Making Dictionaries of Technical Signs: from Paper and Glue through SW-DOS to SignBank	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:multipurposedesignandcreationofgsldictionaries	Multipurpose Design and Creation of GSL Dictionaries	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:openendedresourcesingreeksignlanguagedevelopmentofanelearningplatform	Open-ended Resources in Greek Sign Language: Development of an e-Learning Platform	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:phoneticmodelforautomaticrecognitionofhandgestures	Phonetic Model for Automatic Recognition of Hand Gestures	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:progettoelis	Progetto e-LIS@	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:searchingsignwritingsigns	Searching SignWriting Signs	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:sharingsignlanguagecorporaonlineproposalsfortranscriptionandmetadatacategories	Sharing sign language corpora online: proposals for transcription and metadata categories	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:signprintingsystemsignps	Sign Printing System – SignPS	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:signwriter	SignWriter	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:spatialrepresentationofclassifierpredicatesformachinetranslationintoamericansign	Spatial Representation of Classifier Predicates for Machine Translation into American Sign Language	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:statisticalsignlanguagetranslation	Statistical Sign Language Translation	Not published between 2017 and 2026
+title:Sign-Lang@LREC:2004:synthesisofvirtualrealityanimationsfromswmlusingmpeg4bodyanimationparameters	Synthesis of Virtual Reality Animations from SWML using MPEG-4 Body Animation Parameters	Not published between 2017 and 2026
+acl:2004.tmi-1.7	Spatial and planning models of ASL classifier predicates for machine translation	Not published between 2017 and 2026
+doi:10.1109/tpami.2004.1265864	Error-Tolerant Sign Retrieval Using Visual Features and Maximum A Posteriori Estimation	Not published between 2017 and 2026
+acl:W04-2212	Bilingual Sign Language Dictionary to Learn the Second Sign Language without Learning a Target Spoken Language	Not published between 2017 and 2026
+acl:P03-2018	A Prototype Text to British Sign Language (BSL) Translation System	Not published between 2017 and 2026
+doi:10.1145/641007.641035	A teaching system of Japanese sign language using sign language recognition and generation	Not published between 2017 and 2026
+doi:10.1145/641007.641137	Video telephony for the deaf: analysis and development of an optimised video compression product	Not published between 2017 and 2026
+doi:10.1109/afgr.2002.1004172	A SRN/HMM System for Signer-Independent Continuous Sign Language Recognition	Not published between 2017 and 2026
+doi:10.1109/afgr.2002.1004188	An Approach Based on Phonemes to Large Vocabulary Chinese Sign Language Recognition	Not published between 2017 and 2026
+acl:2002.jeptalnrecital-recital.5	Problèmes posés par la reconnaissance de gestes en Langue des Signes	Not published between 2017 and 2026
+acl:L02-1318	An Annotated Japanese Sign Language Corpus	Not published between 2017 and 2026
+acl:L02-1330	iLex - A tool for Sign Language Lexicography and Corpus Analysis	Not published between 2017 and 2026
+acl:L02-1332	Japanese and American Sign Language Dictionary System for Japanese and English Users	Not published between 2017 and 2026
+acl:L02-1223	Multimodal Annotations in Gesture and Sign Language Studies	Not published between 2017 and 2026
+acl:2002.tmi-papers.12	Sign language generation using HPSG	Not published between 2017 and 2026
+doi:10.1109/ratfg.2001.938915	Signer-independent sign language recognition based on SOFM/HMM	Not published between 2017 and 2026
+acl:2000.amta-papers.6	A machine translation system from English to American Sign Language	Not published between 2017 and 2026
+doi:10.1109/afgr.2000.840670	A Continuous Chinese Sign Language Recognition System	Not published between 2017 and 2026
+doi:10.1109/afgr.2000.840671	A Method for Recognizing a Sequence of Sign Language Words Represented in a Japanese Sign Language Sentence	Not published between 2017 and 2026
+doi:10.1109/afgr.2000.840672	Relevant Features for Video-Based Continuous Sign Language Recognition	Not published between 2017 and 2026
+acl:O00-1012	PC-Based 台灣手語轉語音溝通輔助系統 (PC-based Taiwanese Sign Language to Speech Communication Aided System)[In Chinese]	Not published between 2017 and 2026
+doi:10.1109/iccv.1999.791206	Parallel Hidden Markov Models for American Sign Language Recognition	Not published between 2017 and 2026
+doi:10.1109/34.784311	A Learning-Based Prediction-and-Verification Segmentation Scheme for Hand Sign Image Sequence	Not published between 2017 and 2026
+doi:10.1007/3-540-63930-6_184	Real-Time Tracking of Human Hands from a Sign-Language Image Sequence	Not published between 2017 and 2026
+doi:10.1109/afgr.1998.671007	A Real-Time Continuous Gesture Recognition System for Sign Language	Not published between 2017 and 2026
+doi:10.1109/afgr.1998.670991	Color-Based Hands Tracking System for Sign Language Recognition	Not published between 2017 and 2026
+doi:10.1109/iccv.1998.710744	ASL Recognition Based on a Coupling Between HMMs and 3D Motion Analysis	Not published between 2017 and 2026
+doi:10.1109/34.735811	Real-Time American Sign Language Recognition Using Desk and Wearable Computer Based Video	Not published between 2017 and 2026
+acl:W97-0508	A Tutor for Teaching English as a Second Language for Deaf Users of American Sign Language	Not published between 2017 and 2026
+acl:1996.amta-1.17	Space, metaphor and schematization in sign: sign language translation in the ZARDOZ system	Not published between 2017 and 2026
+doi:10.1109/cvpr.1996.517058	Hand segmentation using learning-based prediction and verification for hand sign recognition	Not published between 2017 and 2026
+doi:10.1109/afgr.1996.557274	Hand sign recognition from intensity image sequences with complex backgrounds	Not published between 2017 and 2026
+doi:10.5244/c.9.71	Sign Language Recognition: an Application of the Theory of Size Functions.	Not published between 2017 and 2026
+doi:10.1109/iccv.1995.466879	Learning-Based Hand Sign Recognition Using SHOSLIF-M	Not published between 2017 and 2026
+acl:C94-2155	A Classification Method for Japanese Signs Using Manual Motion Descriptions	Not published between 2017 and 2026
+acl:W94-0333	Sign-Language Generation in ZARDOZ: An English to Sign-Language Translation System	Not published between 2017 and 2026
+acl:J76-1002	A Computer Simulation of American Sign Language	Not published between 2017 and 2026
+acl:J75-4035	A Frame Analysis of American Sign Language	Not published between 2017 and 2026

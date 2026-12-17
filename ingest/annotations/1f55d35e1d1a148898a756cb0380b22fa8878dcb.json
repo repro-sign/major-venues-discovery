@@ -1,0 +1,50 @@
+{
+ "paper_id": "1f55d35e1d1a148898a756cb0380b22fa8878dcb",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Remarkably, with few extra computations, SEN achieves new state-of-the-art accuracy on four large-scale datasets, PHOENIX14, PHOENIX14-T, CSL-Daily, and CSL.",
+ "notes": "Abstract stresses all four datasets equally, so the main experiment covers Tables 6, 7 and 8. Table 6 text extraction is garbled; check the PDF page 7 for the column layout (PHOENIX14 del/ins + WER Dev/Test, PHOENIX14-T WER Dev/Test). CSL (Huang et al. 2018, 100 sentences, 178 vocab, 25k videos, 8:2 split) mapped to catalogue 'USTC-CSL' (continuous subset); the catalogue also has '(redundant) CSL-continuous' with 0 uses. del/ins rates are reported only in Table 6 for PHOENIX14; added as new metrics. copied_scores=yes because the comparison rows cite other papers; the paper does not state explicitly that they were copied, but nothing suggests they were re-run. No hardware or training time stated (only FLOPs: 3.64G baseline; the text also says 364G, inconsistent).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/hulianyuyy/SEN_CSLR"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "USTC-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "new_metrics": [
+   {
+    "name": "Deletion rate",
+    "url": [],
+    "comments": "Fraction of reference glosses deleted in the hypothesis (deletion component of WER)."
+   },
+   {
+    "name": "Insertion rate",
+    "url": [],
+    "comments": "Number of inserted glosses in the hypothesis relative to reference length (insertion component of WER)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 6 (PHOENIX14 and PHOENIX14-T, Dev and Test, WER and del/ins), Table 7 (CSL-Daily, Dev and Test WER) and Table 8 (CSL, WER); rows 'Baseline' and 'SEN(Ours)' (other rows are prior work).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Without extra expensive supervision, SEN outperforms existing CSLR methods upon four CSLR datasets.",
+  "comments": ""
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "paper_id": "8749b99fa2eac69bcf733f969c4002c995fdd878",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we introduce RAIDAL (Redundancy-Aware Information Density Active Learning), which repurposes the CTC decoder to restrict representation-based scoring to decoder-aligned gloss regions",
+ "notes": "Main experiment chosen as Section 5.1 'Main Comparison on PHOENIX-2014 and PHOENIX-T' with CorrNet ('our main architecture'), Tables 1-2. Swin-MSTP results (Tables 3-4) and Isharah-1000 (Table 5) are secondary; abstract stresses 'three datasets and two architectures', so a checker might prefer Tables 1-5 and adding 'Isharah CSLR' (catalogue entry; Isharah-1000 is a subset of Isharah). p-values from paired t-tests also reported (not listed as metric). nAULC = normalized area under WER-vs-budget curve, proposed as new metric. Compute sentence only covers the acquisition-step cost measurement, not training.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/verlab/RAIDAL"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "nAULC"
+  ],
+  "new_metrics": [
+   {
+    "name": "nAULC",
+    "url": [],
+    "comments": "Normalized area under the learning curve: area under the WER-versus-annotation-budget curve divided by the budget range (lower is better); used to compare active learning strategies."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 1 and 2 (CorrNet backbone; PHOENIX-2014 and PHOENIX-T): all rows (Random, Entropy, UNCAST, Core-set, Soft-Attn Core-set, CTC-BADGE [Table 1 only], RAIDAL), WER per annotation budget and nAULC, mean +- std over 3 runs.",
+  "compute_requirements": "We used a single RTX 4090 to evaluate the first PHOENIX-2014/CorrNet acquisition cycle, where the unlabeled pool is largest.",
+  "textual_conclusion": "Across PHOENIX-2014, PHOENIX-T, and Isharah-1000, using CNN-based and Transformer-based models, RAIDAL obtains its strongest gains over competing baselines in large-vocabulary, budget-limited settings while remaining competitive when the vocabulary is smaller and annotation budgets are larger.",
+  "comments": "Main results: CorrNet on PHOENIX-2014/PHOENIX-T (Tables 1-2); Swin-MSTP results (Tables 3-4) and Isharah-1000 (Table 5) are secondary."
+ }
+}

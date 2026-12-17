@@ -1,0 +1,46 @@
+{
+ "paper_id": "641e08bb95e802c0020617c90a46137cd642a374",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We conducted an experiment to evaluate the text-to-gloss translation performance utilizing data with different sizes of vocabulary using GPE.",
+ "notes": "Code: none in the paper, and one web search found no repository, so N/A. The dataset is an in-house NHK corpus that the paper names ('Japanese-JSL sign language news corpus'), so I used that name instead of unnamed-*. Only videos/glosses/text are described; the experiment uses only text and glosses. The authors do not say whether it is available. BLEU is reported as median/average/std over 3 seeds; I used the catalogue name 'BLEU' because the paper does not say which n-gram order. Area: the paper calls it translation and evaluates with BLEU at sentence level, so I used Translation / Text-to-gloss.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Japanese-JSL sign language news corpus"
+  ],
+  "new_datasets": [
+   {
+    "name": "Japanese-JSL sign language news corpus",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "jsl"
+    ],
+    "spoken_languages": [
+     "jpn"
+    ],
+    "comments": "In-house corpus of NHK Science and Technology Research Laboratories, built from daily NHK sign language news programmes. About 160,000 Japanese transcriptions (speech-recognition output, revised), JSL gloss transcriptions by native signers (manual signs plus some NMMs such as head-nods and pointing) and JSL videos. Miyazaki et al. (sign-lang@LREC 2024) used 129,950 sentence pairs without classifiers, randomly split 127,950/1,000/1,000. Not publicly released as far as the paper states; data must be requested from the authors (NHK)."
+   }
+  ],
+  "metrics": [
+   "BLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: BLEU (median, average and std over 3 seeds) on the test set for Original (3,717 vocab), OnlyGPE and Original+GPE at vocab sizes 4k-12k, without-NMM-GPE and with-NMM-GPE columns.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We experimentally demonstrated that the translation performance improved when applying GPE with an appropriate number of vocabularies. We also found that by learning together with a corpus to which GPE is not applied, the effects of data augmentation can be obtained and translation performance can be further improved.",
+  "comments": "",
+  "notes": "Code: none in the paper, and one web search found no repository, so N/A. The dataset is an in-house NHK corpus that the paper names ('Japanese-JSL sign language news corpus'), so I used that name instead of unnamed-*. Only videos/glosses/text are described; the experiment uses only text and glosses. The authors do not say whether it is available. BLEU is reported as median/average/std over 3 seeds; I used the catalogue name 'BLEU' because the paper does not say which n-gram order. Area: the paper calls it translation and evaluates with BLEU at sentence level, so I used Translation / Text-to-gloss."
+ }
+}

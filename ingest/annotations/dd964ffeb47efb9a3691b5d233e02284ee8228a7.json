@@ -1,0 +1,42 @@
+{
+ "paper_id": "dd964ffeb47efb9a3691b5d233e02284ee8228a7",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as Table 2 (improved M*/D* spottings) plus Table 4 (adding P, E, N); Table 1 (I3D features) and Table 3 (E ablation) are secondary. Kinetics listed because the I3D backbone is Kinetics-pretrained (borderline). BSL dictionary videos (signbsl.com, BSL SignBank) underlie the D spottings of [44] and are used for synonym queries; not listed as datasets, checker may add. The 'Translation baseline [1]' row uses predictions of the BOBSL paper's model rescored by the authors, so copied_scores=no (borderline). Evaluation is on SENT-TEST (catalogue record with empty fields). Compute details are in the appendix, which is not in the extracted text. No code repo found; project page releases annotations. [Removed Kinetics: only behind a pre-trained backbone that is fine-tuned or frozen, not used by the main experiment itself.]",
+ "fields": {
+  "area_of_slp": [
+   "Spotting / glossing",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "BOBSL",
+   "SENT-TEST"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Recall",
+   "IoU",
+   "Coverage"
+  ],
+  "new_metrics": [
+   {
+    "name": "Coverage",
+    "url": [],
+    "comments": "Temporal coverage: proportion of frames in a subtitle-aligned clip assigned to predicted signs that occur in the subtitle word sequence (each sign given a fixed 16-frame duration)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 and Table 4, SENT-TEST: number of annotations, Spottings (Recall, IoU, Coverage) and MLP predictions (Recall, IoU, Coverage) for each annotation source; final row M*+D*+A+P+E(+N).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In our work, we propose a framework which scales the number of confident automatic annotations from 670K to 5.47M (which we make publicly available).",
+  "comments": "Main evaluation on BOBSL SENT-TEST (manually aligned subtitles)."
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "paper_id": "ed66f0422dd29a85fe649d5a0949ce17cc273084",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our experiments demonstrate that the proposed SignCL can significantly reduce the representation density and improve performance across various translation frameworks.",
+ "notes": "Main experiment chosen = Tables 2 and 3 (GFSLT-VLP + SignCL on PHOENIX-2014T and CSL-Daily). Table 1 (Sign Language Transformer + SignCL, also SDR/WER/B@4) is also a translation experiment; the abstract's 39% figure for the Sign Language Transformer comes from Table 1/Table 12 - checker may want to add Table 1 (would add WER). SDR (Sign Density Ratio) is the paper's own representation-density metric, reported in Tables 2/3. 'individuals with hearing impairments' appears in Broader Impacts (borderline label, not flagged).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/JinhuiYE/SignCL"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "Sign Density Ratio (SDR)"
+  ],
+  "new_metrics": [
+   {
+    "name": "Sign Density Ratio (SDR)",
+    "url": [],
+    "comments": "Per gloss, mean intra-gloss embedding distance divided by mean inter-gloss distance (Fisher-ratio style), averaged over glosses; lower = less dense, more discriminative representations."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (PHOENIX-2014T test) and Table 3 (CSL-Daily test): rows GFSLT-VLP (reproduced) and '+ SignCL into Pretraining / Finetuning / Two States(s)', columns SDR, ROUGE-L, BLEU-1..4; NSLT, GASLT, GFSLT, GFSLT-VLP [52], Sign2GPT rows are copied from the literature.",
+  "compute_requirements": "All experiments are conducted using PyTorch on 8*NVIDIA A800 GPUs for about 12 hours.",
+  "textual_conclusion": "Furthermore, our experiments show that SignCL improves translation performance across various frameworks and datasets by a significant margin, achieving a new state-of-the-art in gloss-free sign language translation.",
+  "comments": "Main results Tables 2-3 (GFSLT-VLP + SignCL); Table 1 (Sign Language Transformer + SignCL on PHOENIX-2014T) is a related secondary experiment."
+ }
+}

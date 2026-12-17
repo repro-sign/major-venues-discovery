@@ -1,0 +1,37 @@
+{
+ "paper_id": "832dd2923e8821bf8c664101a62ffa3ef46e6b47",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We achieve state-of-the-art gloss-free results on two widely-used SLT benchmarks.",
+ "notes": "Both benchmarks equally stressed (abstract/conclusion), so main experiment = Tables 1 and 2. ImageNet added because the ResNet18 visual encoder is 'pre-trained on ImageNet' (borderline: probably off-the-shelf weights). Frozen LLaMA-7B is a model, not listed as dataset. Ethics: 'serve as the primary means of communication within the hearing-impaired community' - 'hearing-impaired' as defining label, borderline, set to 'no'. No code in paper; web search found no official repo. Supplementary (not available) holds more implementation details. [Removed ImageNet: only behind a pre-trained backbone that is fine-tuned or frozen, not used by the main experiment itself.]",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (Phoenix-2014T) and Table 2 (CSL-Daily), row 'Ours' and the gloss-free baselines, dev and test, BLEU-1..4 and ROUGE-L.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We empirically observe that applying our SignLLM leads to state-of-the-art gloss-free results on two popular SLT benchmarks.",
+  "comments": "Main results on PHOENIX-2014T (Table 1) and CSL-Daily (Table 2); ablations (Tables 3-5) on PHOENIX-2014T are secondary."
+ }
+}

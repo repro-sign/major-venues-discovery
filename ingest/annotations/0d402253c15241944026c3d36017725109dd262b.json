@@ -1,0 +1,61 @@
+{
+ "paper_id": "0d402253c15241944026c3d36017725109dd262b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Borderline on criterion 2: the task predicts torso rotation (supporting, largely non-lexical motion) of a signing avatar from wrist positions, not meaningful sign units; included as Avatar systems with RMSE results, but a checker may prefer to exclude as 'below the linguistic level'. Mocap data is an existing LIMSI corpus (Benchiheub et al. 2016), so the hardware criterion does not apply. Dataset name 'MOCAP1' is my identification of the LIMSI LSF mocap corpus; the paper does not name it. Only one signer of four was used for training. 'Loss' in the paper is MSE. Heuristic-model RMSE appears to be computed by the author (\"using identical predictors\"), so copied_scores=no. No code found (one web search).",
+ "fields": {
+  "area_of_slp": [
+   "Avatar systems",
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Torso movement prediction for signing avatar"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "MOCAP1"
+  ],
+  "new_datasets": [
+   {
+    "name": "MOCAP1",
+    "license": "",
+    "url": [
+     "https://www.sign-lang.uni-hamburg.de/lrec/pub/16010.pdf"
+    ],
+    "signed_languages": [
+     "fsl"
+    ],
+    "spoken_languages": [
+     "fra"
+    ],
+    "comments": "LSF motion-capture corpus collected by LIMSI-CNRS (Benchiheub, Berret, Braffort 2016, 'Collecting and analysing a motion-capture corpus of French Sign Language', LREC 2016 sign language workshop): mocap (BVH), video and annotations of picture-elicited scene descriptions. Subset used here: 4 signers, 25 descriptions, 25 fps, ~800 frames per description; model trained on one signer. URL is a guess at the workshop paper; check."
+   }
+  ],
+  "metrics": [
+   "mean squared error (MSE)",
+   "RMSE",
+   "R-squared"
+  ],
+  "new_metrics": [
+   {
+    "name": "RMSE",
+    "url": [],
+    "comments": "Root mean squared error between predicted and reference values (here spine rotation angles in degrees)."
+   },
+   {
+    "name": "R-squared",
+    "url": [],
+    "comments": "Coefficient of determination of a regression model."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 3-5 (Spine Twist / Side / Forward: neural network vs. linear regression vs. heuristic model, R-squared and RMSE on held-out 20% of scene descriptions); Table 2 gives MSE/RMSE/R2 of the neural network.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The results show that the proposed application significantly improves accuracy over linear regression, the baseline, and the companion model. It also improves accuracy over the heuristic model from (McDonald et al., July 8 11 2014), which currently used on the avatar.",
+  "comments": ""
+ }
+}

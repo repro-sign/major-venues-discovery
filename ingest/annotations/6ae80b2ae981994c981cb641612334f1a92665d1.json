@@ -1,0 +1,72 @@
+{
+ "paper_id": "6ae80b2ae981994c981cb641612334f1a92665d1",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we demonstrate that our proposed method outperforms the state-of-the-art models on ChicagoFSWild and ChicagoF- SWild+ achieving more than 10% relative improvement in performance",
+ "notes": "Authors call it 'fingerspelling translation' but output is letter sequences evaluated by letter accuracy, so Recognition (continuous fingerspelling). ChicagoFSWild URL from memory (TTIC Livescu page); verify. Letter accuracy = 1 - letter error rate; could be mapped to CER instead of a new metric.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous fingerspelling videos"
+  ],
+  "code_repos": [
+   "https://github.com/pooyafayyaz/Fingerspelling-PoseNet"
+  ],
+  "datasets": [
+   "ChicagoFSWild",
+   "ChicagoFSWild+"
+  ],
+  "new_datasets": [
+   {
+    "name": "ChicagoFSWild",
+    "license": "",
+    "url": [
+     "https://home.ttic.edu/~klivescu/ChicagoFSWild.htm"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "ASL fingerspelling in the wild (Shi et al., IEEE SLT 2018, TTIC/UChicago): 7,304 fingerspelling sequences from 160 signers, collected from YouTube and Deaf social media, letter-sequence annotations, standard train/dev/test split."
+   },
+   {
+    "name": "ChicagoFSWild+",
+    "license": "",
+    "url": [
+     "https://home.ttic.edu/~klivescu/ChicagoFSWild.htm"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Larger extension of ChicagoFSWild (Shi et al., ICCV 2019): 55,232 ASL fingerspelling sequences from 260 signers, collected from online videos, letter-sequence annotations."
+   }
+  ],
+  "metrics": [
+   "Letter accuracy"
+  ],
+  "new_metrics": [
+   {
+    "name": "Letter accuracy",
+    "url": [
+     "https://arxiv.org/abs/1810.11438"
+    ],
+    "comments": "1 - letter error rate, where letter error rate = (S+D+I)/N from the edit-distance alignment of predicted and reference letter sequences."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, row 'Ours (Enc-Dec Transformers)', test sets of ChicagoFSWild (66.3%) and ChicagoFSWild+ (71.1%), letter accuracy (other rows copied from literature); decoding-strategy comparison in Table 1.",
+  "compute_requirements": "The network is trained on one NVIDIA GeForce GPU for 20 epochs on both ChicagoFSWild and ChicagoFSWild+ datasets, with a batch size of 1.",
+  "textual_conclusion": "Through extensive experiments, we demonstrate that our proposed method outperforms the state-of-the-art models on ChicagoFSWild and ChicagoFSWild+ achieving more than 10% relative improvement in performance.",
+  "comments": ""
+ }
+}

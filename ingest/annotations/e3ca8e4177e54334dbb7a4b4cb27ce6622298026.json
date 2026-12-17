@@ -1,0 +1,7 @@
+{
+ "paper_id": "e3ca8e4177e54334dbb7a4b4cb27ce6622298026",
+ "decision": "exclude",
+ "reason": "The paper is not in English",
+ "evidence": "关键词: 手语数字人 ;手语翻译 ;大语言模型",
+ "notes": "Body in Chinese (CCL24-Eval Task 10 system report); English title/abstract only."
+}

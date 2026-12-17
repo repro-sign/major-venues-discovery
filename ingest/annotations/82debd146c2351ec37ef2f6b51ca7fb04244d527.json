@@ -1,0 +1,46 @@
+{
+ "paper_id": "82debd146c2351ec37ef2f6b51ca7fb04244d527",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments demonstrate that the appli- cation of Skeletor improves performance for downstream tasks such as Sign Language Translation.",
+ "notes": "BORDERLINE inclusion: the core contribution is 3D pose refinement (Tables 1-4, MSE on an unnamed 25M-frame TV broadcast corpus, below the linguistic level), but the only downstream task is sign language translation on PHOENIX14T (Table 5, BLEU/ROUGE), stressed in abstract, contributions and conclusion; venue is the CVPR21 ChaLearn workshop. I took Table 5 as the main SLP experiment; a checker may prefer to exclude ('Paper is not on Sign Language Processing'). The 25M-frame TV broadcast corpus used to train Skeletor is listed as a new unnamed dataset; the paper does not say which sign language (Surrey group, likely BSL interpreted broadcast footage, unverified). Input to SLT is 3D skeletons from video -> sub-area Video-to-text per instructions (alternative: Pose-to-text). Paper says 'ROUGE' (probably ROUGE-L as in Camgoz et al. 2018). Sign2Text row in Table 5 is copied from Camgoz et al. 2018 [3]. No code found.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [],
+    "comments": "Large corpus of TV broadcast footage (~25 million high-quality frames of human motion) used by Jiang, Camgoz and Bowden (University of Surrey) to train the Skeletor pose-refinement model; 2D poses from OpenPose, uplifted to 3D (50 upper-body joints) with Zelinka et al.'s method. Sign language / source not specified in the paper. Ad-hoc dataset created for Skeletor: Skeletal Transformers for Robust Body-Pose Estimation; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 5, rows 'Raw 3D Skeleton Estimates' and 'Skeletor' (Sign2Text row copied from Camgoz et al. 2018), PHOENIX14T dev and test, BLEU-1..4 and ROUGE",
+  "compute_requirements": "The whole training converged within 8 hours after 300,000 iterations.",
+  "textual_conclusion": "Our corrected skeletons achieve improved results on sign language translation, demonstrating that Skeletor can have significant benefits to down stream tasks.",
+  "comments": "Main contribution is 3D pose refinement (Tables 1-4, MSE); the SLP experiment is the downstream SLT evaluation in Table 5."
+ }
+}

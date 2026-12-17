@@ -1,0 +1,52 @@
+{
+ "paper_id": "89a8762ee05ce83d206fd41b1fb3f3398f1fb76b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we evaluate it on datasets covering German (PHOENIX-2014T) and American (How2Sign) sign languages and experiment with mono- and multilingual sentence embeddings and translation systems.",
+ "notes": "Main experiment = Table 1 (both datasets equally stressed in abstract). Table 2 (sem2text reconstruction) is secondary. Wikipedia (26M sentences per language, EN/DE, via Wikitailor) is used to pre-train the sem2text transformers of the main systems -> added as dataset (borderline). Pretrained EfficientNet, sBERT and mBART-25 checkpoints are third-party models; their training data (e.g. ImageNet) not listed. copied_scores='no': all rows of Table 1 are the authors' own runs, but the caption quotes prior SOTA numbers from other papers (Zhou 2023, Tarres 2023, Chen 2022b, Rust 2024). BLEU is sacreBLEU (default 4-gram) -> 'BLEU'.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/yhamidullah/sem-slt"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "How2Sign",
+   "Wikipedia"
+  ],
+  "new_datasets": [
+   {
+    "name": "Wikipedia",
+    "license": "CC BY-SA",
+    "url": [
+     "https://dumps.wikimedia.org/"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [
+     "eng",
+     "deu"
+    ],
+    "comments": "English and German Wikipedia dumps (26 million sentences per language) extracted with Wikitailor (Espana-Bonet et al., 2023); text-only data used to pre-train the sem2text transformers in 'Sign Language Translation with Sentence Embedding Supervision' (ACL 2024)."
+   }
+  ],
+  "metrics": [
+   "BLEU",
+   "chrF",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: all 8 system rows (sign2sem2text and sign2(sem+text), mono/multi, with SLTr and mBART decoders), PHOENIX-2014T and How2Sign, BLEU (val and test), chrF and BLEURT on test.",
+  "compute_requirements": "We run our experiments using 8 A100-80GB GPUs. For sign2sem2text and sign2(sem+text), each experiment runs for 72 hours and the configurations are inherited from the standalone modules sign2sem and sem2text.",
+  "textual_conclusion": "Our approach significantly outperforms other gloss-free approaches, setting the new state-of-the-art for data sets where glosses are not available and when no additional SLT datasets are used for pretraining, diminishing the gap between gloss-free and gloss-dependent systems.",
+  "comments": ""
+ }
+}

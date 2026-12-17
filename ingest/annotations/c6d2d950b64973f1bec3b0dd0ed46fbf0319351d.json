@@ -1,0 +1,72 @@
+{
+ "paper_id": "c6d2d950b64973f1bec3b0dd0ed46fbf0319351d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "This paper tackles the problem of zero-shot sign language recognition (ZSSLR), where the goal is to leverage models learned over the seen sign classes to recognize the instances of unseen sign classes.",
+ "notes": "Main experiment chosen = Table 7 (final ZSSLR model, LLE with bi-LSTM / TSM, text vs attribute vs attribute+text class embeddings) on ASL-Text and MS-ZSSLR-C test sets; Tables 3-6 are the preceding ablations (Table 6 gives the text-only numbers quoted in the paper: 20.9 / 7.01 top-1). GZSL (Tables 9-11) and MS-ZSSLR-W (Table 8) are secondary. Datasets: the paper's own benchmarks ASL-Text (derived from ASLLVD) and MS-ZSSLR-C (derived from MS-ASL); I added them as new datasets rather than listing ASLLVD / MS-ASL, check whether the catalogue should instead (or also) record the source datasets. Metrics: 'top-n accuracy scores normalized by the class sizes' (per-class mean accuracy), mapped to top-1 accuracy and top-5 accuracy; top-2 accuracy added as new. Results are means of 5 runs. Code: the paper points to a project page ('Datasets and source code is available at https://ycbilge.github.io/towardszslsign.html'), not a git repo; I did not verify the page. No compute info stated.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://ycbilge.github.io/towardszslsign.html"
+  ],
+  "datasets": [
+   "ASL-Text",
+   "MS-ZSSLR-C"
+  ],
+  "new_datasets": [
+   {
+    "name": "ASL-Text",
+    "license": "",
+    "url": [
+     "https://ycbilge.github.io/towardszslsign.html"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Zero-shot isolated ASL sign recognition benchmark by Bilge, Cinbis and Ikizler-Cinbis (BMVC 2019 / TPAMI 'Towards Zero-Shot Sign Language Recognition'). Top 250 sign classes of ASLLVD (1,598 videos, ~6.3 per class, lab-recorded), split 170/30/50 classes train/val/test for ZSL; each class augmented with an English textual description from the Random House Webster's ASL Dictionary and 53-dim binary attributes (handshape, orientation, location, movement, repetition, one-hand) from the ASL Handshape Dictionary. Released on the project page."
+   },
+   {
+    "name": "MS-ZSSLR-C",
+    "license": "",
+    "url": [
+     "https://ycbilge.github.io/towardszslsign.html"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "MS-ZSSLR-C(lean), zero-shot ASL recognition benchmark by Bilge, Cinbis and Ikizler-Cinbis (TPAMI 'Towards Zero-Shot Sign Language Recognition'). Largest 200 classes of MS-ASL, manually filtered to keep only samples matching the dictionary sign (dialect variants removed, repetitive sequences split): 10,450 videos, ~52 per class, 120/30/50 classes train/val/test for ZSL; with English dictionary text descriptions and binary attributes as in ASL-Text. Sibling MS-ZSSLR-W(ild) is the unfiltered version (8,861 videos). Released on the project page."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-2 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [
+   {
+    "name": "top-2 accuracy",
+    "url": [],
+    "comments": "Fraction of samples whose correct class is among the two highest-scoring predictions."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 7, all rows (bi-LSTM and TSM x Text / Attr / Attr + Text), ASL-Text and MS-ZSSLR-C test sets, class-normalized top-1/top-2/top-5 accuracy (mean of 5 runs)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "By leveraging the descriptive text and attribute embeddings along with these visual representations within a zero-shot learning framework, we show that textual and attribute based class definitions can provide effective knowledge for the recognition of previously unseen sign classes.",
+  "comments": "ZSL results on ASL-Text and MS-ZSSLR-C (Table 7) are the main experiment; generalized ZSL (Tables 9-11) and MS-ZSSLR-W (Table 8) are secondary."
+ }
+}

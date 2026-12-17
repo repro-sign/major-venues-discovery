@@ -1,0 +1,33 @@
+{
+ "paper_id": "382c11d78cc85ed2f3239bb020273bcdddfa8af9",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we benchmark results with state-of-the-art methods for various multi-modal ISLR settings on MM-WLAuslan, including multi-view, cross-camera, and cross-view",
+ "notes": "Dataset paper with benchmark. Main experiment chosen as single-view RGB ISLR (Table 3), which the paper calls 'a central focus of ISLR research'; Tables 4-8 (RGB-D, multi-view, cross-camera, cross-view) are additional settings named in the abstract; reviewer may want to add them. Kinect-V2/RealSense RGB-D cameras used for collection, dataset released (CC BY-NC-SA 4.0), so not excluded for hardware. Compute is said to be in Appendix C, which is not in the extracted text. No code repo found; the project site uq-cvlab.github.io/MM-WLAuslan-Dataset is data/benchmark docs. Wording: 'individuals with hearing impairments' (borderline); also most signers are volunteers 'imitating' signs rather than Deaf signers (supervised by experts) - possible data-quality/ethics point, marked 'no'.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "MM-WLAuslan"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (single-view RGB ISLR, front Kinect-V2), all model rows, Top-1/Top-5 accuracy on STU, ITW, SYN, TED test subsets and AVG.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experiment results indicate that MM-WLAuslan is a challenging ISLR dataset, and we hope this dataset will contribute to the development of Auslan and the advancement of sign languages worldwide.",
+  "comments": "Main results: Table 3 (single-view RGB). RGB-D, multi-view, cross-camera and cross-view benchmarks in Tables 4-8 treated as secondary."
+ }
+}

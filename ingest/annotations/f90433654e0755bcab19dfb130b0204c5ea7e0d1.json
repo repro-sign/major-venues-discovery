@@ -1,0 +1,7 @@
+{
+ "paper_id": "f90433654e0755bcab19dfb130b0204c5ea7e0d1",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Here we report on the methodological approach adopted for the end-user evaluation studies carried out during the lifecycle of the EASIER project",
+ "notes": "Only human judgement (SUS questionnaire, Likert ratings of avatar, focus groups); the app evaluation explicitly did not test translation quality. No automatic metrics."
+}

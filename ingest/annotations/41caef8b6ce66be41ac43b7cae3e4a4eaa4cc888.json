@@ -1,0 +1,33 @@
+{
+ "paper_id": "41caef8b6ce66be41ac43b7cae3e4a4eaa4cc888",
+ "decision": "include",
+ "reason": "",
+ "evidence": "By learning part-wise motion context, our P3D achieves superior performance on WLASL compared to previous state-of-the-art methods.",
+ "notes": "Main experiment = Table 6 on WLASL100/300/2000 (paper says main target WLASL2000). Listed only 'WLASL' (catalogue also has a separate 'WLASL100' entry - add if subsets are tracked separately). Accuracies reported per-instance and per-class. RGB-based and 2D-pose rows of Table 6 appear copied from prior papers; the 2D+3D block for SPOTER/ST-GCN was re-run by the authors with released code. No code link in paper; one web search found no official repo. Inputs are 2D pose + 3D pose (Hand4Whole) extracted from RGB video, so standard hardware.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 6, rows 'P3D (Ours)' (2D; 2D+3D; 2D+3D+facial expression) and compared methods, WLASL100/300/2000, per-instance and per-class top-1/top-5 accuracy.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "As a result, our P3D outperformed the previous methods by a large margin on WLASL, jointly using 2D and 3D poses.",
+  "comments": "Main target split per paper is WLASL2000; Table 6 also reports WLASL100 and WLASL300."
+ }
+}

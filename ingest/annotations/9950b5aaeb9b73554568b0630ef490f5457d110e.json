@@ -1,0 +1,8 @@
+{
+ "paper_id": "9950b5aaeb9b73554568b0630ef490f5457d110e",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We created the first large-scale database of signs annotated according to various parameters of iconicity.",
+ "notes": "This is a sign-linguistic typology database (manual iconicity annotation of 1,542 Spreadthesign signs) with a visualisation website. It has no computational processing method; the only numbers are inter-annotator Cohen's kappa values. It also fails the quantitative-experiments criterion.",
+ "fields": {}
+}

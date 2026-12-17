@@ -1,0 +1,66 @@
+{
+ "paper_id": "f6f3266e92f508b84bd0e81585215c95bc4c3da9",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Paper only gives the project page; official code found at github.com/gulvarol/sign-segmentation (README states it covers both the ICASSP 2021 and this CVPRW 2021 CMPL paper). Kinetics added only because the I3D backbone is Kinetics-pretrained (borderline; drop if generic backbone pretraining is not counted). copied_scores=yes because prior-work rows in Table 1/3 cite [47]/[18]; they carry +-std so they might be re-runs -- check. Table 3 extraction partly garbled. BSL-1K evaluation uses the small manually annotated subset from Renz et al. ICASSP 2021 [47]; PHOENIX14 boundaries are automatic forced-alignment labels from Koller et al. [35]. [Removed Kinetics: only behind a pre-trained backbone that is fine-tuned or frozen, not used by the main experiment itself.]",
+ "fields": {
+  "area_of_slp": [
+   "Segmentation / tokenization"
+  ],
+  "sub_area_of_slp": [
+   "Sign segmentation (category-agnostic, source-free domain adaptation)"
+  ],
+  "code_repos": [
+   "https://github.com/gulvarol/sign-segmentation"
+  ],
+  "datasets": [
+   "BSL Corpus",
+   "BSL-1K",
+   "PHOENIX-2014"
+  ],
+  "new_datasets": [
+   {
+    "name": "BSL Corpus",
+    "license": "",
+    "url": [
+     "https://bslcorpusproject.org/"
+    ],
+    "signed_languages": [
+     "bfi"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "British Sign Language Corpus (Schembri et al., DCAL, UCL): conversations and narratives by deaf signers across the UK, with fine-grained gloss annotations (start/end times) for a subset. Used as labelled source domain (~6 h, train/test partitions of Renz et al. ICASSP 2021). Access via the BSL Corpus project / CAVA, under its terms."
+   },
+   {
+    "name": "BSL-1K",
+    "license": "Custom (research only)",
+    "url": [
+     "https://www.robots.ox.ac.uk/~vgg/research/bsl1k/"
+    ],
+    "signed_languages": [
+     "bfi"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "BSL-1K (Albanie et al., ECCV 2020, Oxford VGG): BSL-interpreted BBC broadcast footage with sign annotations from mouthing cues; precursor of BOBSL. Here: 3 episodes (3.5 h) unlabelled for adaptation, evaluated on a manually segmented 2-minute subset (177 signs) from Renz et al. ICASSP 2021. Not publicly released as such; BOBSL is the public successor."
+   }
+  ],
+  "metrics": [
+   "mF1B",
+   "mF1S"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14: source-only, pseudo-labels, changepoints, CMPL; inductive and transductive) and Table 3 (BSL-1K: baselines, prior works, CMPL inductive/transductive), mF1B (main) and mF1S, mean+-std over 3 seeds.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We proposed the conceptually simple but powerful Changepoint-Modulated Pseudo-Labelling algorithm and demonstrated its effectiveness through state-of-the-art performance on two sign language datasets.",
+  "comments": "Source-free adaptation from BSLCORPUS (pretraining) to BSL-1K and PHOENIX-2014; Tables 2 and 4 are ablations."
+ }
+}

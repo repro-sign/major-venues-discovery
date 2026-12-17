@@ -1,0 +1,7 @@
+{
+ "paper_id": "250506b79e63c5761859c0096efcaa225455373f",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper is the shared-task report. Here, we present the task designs, document official participation, and compare the submitted system papers.",
+ "notes": "UNSURE. Shared-task findings paper for WSLP 2026 (ISL translation, ISLR, word presence prediction on iSign/CISLR). It does contain numeric leaderboard tables (Tables 2-4: chrF, Top-1 accuracy, macro-F1), but all scores come from participant systems; the organizers run no experiment of their own (no organizer baseline described). Excluded as a report/survey-type paper; a checker may decide to include it instead (then: Translation+Recognition+Spotting, datasets iSign, CISLR, metrics chrF/Accuracy/F1, Tables 2-4, copied_scores yes)."
+}

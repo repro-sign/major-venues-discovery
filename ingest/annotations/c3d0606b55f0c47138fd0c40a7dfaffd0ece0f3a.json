@@ -1,0 +1,37 @@
+{
+ "paper_id": "c3d0606b55f0c47138fd0c40a7dfaffd0ece0f3a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "To enable Spoken2Sign translation, we present a simple baseline consisting of three steps: 1) creating a gloss-video dictionary using existing Sign2Spoken benchmarks; 2) estimating a 3D sign for each sign video in the dictionary; 3) training a Spoken2Sign model",
+ "notes": "Main experiment chosen = Table 1 (back-translation comparison with prior Spoken2Sign work on PHOENIX-2014T), which backs the headline claim 'sets a new state-of-the-art performance in back-translation evaluation'. Alternative: also count Table 2 (3D sign estimators, P-2014T and CSL-Daily, adds metrics 2D KL and TC); I kept it secondary to keep the main experiment to one table, so CSL-Daily is not in datasets; add it if Table 2 is counted. Area: sentence-level text -> sign with BLEU/ROUGE via back-translation, so I put Translation plus Generation / production and Avatar systems; sub-area Text-to-pose because the output is a 3D SMPL-X sign sequence evaluated as re-projected 2D keypoints (rendered avatar video would argue for Text-to-video). Copied scores: prior-work rows in Table 1 carry citations and are not described as re-run (only SignDiff's back translator was re-implemented for 'Ours*'), so assumed copied. Human evaluation: Table 3 user study by four deaf Chinese signers (naturalness/smoothness/similarity, 1-5) on 100 videos per dataset, comparing against SMPLify-X; footnote says they are not native DGS signers. ROUGE is written ROUGE-L in the text, 'ROUGE' in the table. No compute info in the main paper; supplementary material not available to me. Text2Gloss component BLEU-4 29.27/31.88 (dev) is a sub-result.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Generation / production",
+   "Avatar systems"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/FangyunWei/SLRT"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, rows 'Ours' and 'Ours*' (and the prior-work baselines), PHOENIX-2014T dev and test, back-translation BLEU-4 and ROUGE(-L)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In line with the common practice, where back-translation is utilized for evaluation, our approach attains a BLEU-4 score of 24.16 on the P-2014T dev set.",
+  "comments": "Main results on PHOENIX-2014T (Table 1); the 3D-estimator comparison on PHOENIX-2014T and CSL-Daily (Table 2), the user study (Table 3) and the by-product experiments on WLASL/MSASL (Tables 5-6) are secondary."
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "paper_id": "6732a8a5727363352ceee972f01bd031bfd0ce7e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Canonicalized donors trained on Turkish Sign Language transfer to six other sign languages +6.01 accuracy percentage points better than standard donors under full fine-tuning, and +5.19 with frozen features",
+ "notes": "Main experiment = headline 4-vs-4 donor transfer (Table 1). Mechanism variants (Table 2), tracking census (Table 3) and 2x2 decomposition (Table 6) treated as secondary. WLASL is used as the WLASL-300 subset (OpenHands pose release) -> mapped to catalogue 'WLASL'. AUTSL/WLASL/INCLUDE/LSA64 used via OpenHands pose release. Slovo, BdSLW60, SSL400 not in catalogue (Logos is a different Russian SL dataset). New-dataset URLs/licences taken from paper's ethics section only; no URLs given in paper. Signed-language code for Sinhala/Sri Lankan SL set to sqs, Bangla SL to qac (generic) - checker please confirm. Single author, hearing researcher; no ethical issues found.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/Pwindle1/sign-transfer-learning"
+  ],
+  "datasets": [
+   "AUTSL",
+   "WLASL",
+   "INCLUDE",
+   "LSA64",
+   "Slovo",
+   "BdSLW60",
+   "SSL400"
+  ],
+  "new_datasets": [
+   {
+    "name": "Slovo",
+    "license": "Custom (based on, but explicitly not, CC BY-SA 4.0)",
+    "url": [],
+    "signed_languages": [
+     "rsl"
+    ],
+    "spoken_languages": [
+     "rus"
+    ],
+    "comments": "Russian Sign Language isolated-sign dataset by Kapitanov et al. (SberDevices), 'Slovo: Russian sign language dataset', ICVS 2023 (LNCS 14253): 1,000 glosses, 20,000 clips, 194 signers (20 clips per gloss). Publicly available (GitHub release by the authors). Lanza (2026) uses a 120-gloss public subset."
+   },
+   {
+    "name": "BdSLW60",
+    "license": "CC BY-NC-ND 4.0",
+    "url": [],
+    "signed_languages": [
+     "qac"
+    ],
+    "spoken_languages": [
+     "ben"
+    ],
+    "comments": "Word-level Bangla Sign Language dataset by Rubaiyeat, Mahmud, Habib and Hasan, 'BdSLW60: A word-level Bangla sign language dataset', Multimedia Tools and Applications 84(34), 2025: 60 words, 9,307 trials, 18 signers."
+   },
+   {
+    "name": "SSL400",
+    "license": "CC BY-NC-SA 4.0",
+    "url": [],
+    "signed_languages": [
+     "sqs"
+    ],
+    "spoken_languages": [
+     "sin"
+    ],
+    "comments": "SSL400 Sri Lankan (Sinhala) Sign Language word-level dataset by Yohan Abhishek, published on Kaggle (version 6, 2024); paper: Abhishek and Sumanathilaka, 'SSL400 - a comprehensive word level dataset for Sinhala sign language recognition', ICARC 2025. 384 gloss folders; no signer labels."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: per-recipient k-shot transfer accuracy (BdSLW60, INCLUDE, LSA64, Slovo, SSL400, WLASL-300) under full fine-tune for standard vs. canonicalized CTR-GCN donors trained on AUTSL, plus pooled fine-tune (+6.01) and frozen-prototype (+5.19) gains; 90-cell grid (6 recipients x k in {1,5,10} x 5 seeds), 4 vs 4 donors.",
+  "compute_requirements": "All training and evaluation ran on single commodity GPUs (RTX 4090 class), or an Apple M4 series Macbook.",
+  "textual_conclusion": "Applied to a Turkish Sign Language donor (Mercanoglu Sincan and Keles, 2020), this process adds +6.01 points of k-shot transfer to six sign languages under full fine-tune and +5.19 under frozen prototypes, with full separation in both regimes.",
+  "comments": "Main results are cross-lingual few-shot transfer from AUTSL (donor) to six recipient corpora; pose data from OpenHands release (4 corpora) and own MediaPipe extraction (3 corpora). Pose data not released."
+ }
+}

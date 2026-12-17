@@ -1,0 +1,93 @@
+{
+ "paper_id": "43ed968a75b7490e94aa3f0e6e80ec7c00b769a9",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate our method on the ASLLRP corpus and demonstrate significant improvements over previous work.",
+ "notes": "Main experiment chosen = sign boundary detection on ASLLRP-S (Table 4, with Table 1 as the cross-dataset comparison): it is described in most detail and the conclusion says 'our approach significantly outperforms existing baselines in boundary detection, as shown in table 4'. Alternative: also count the downstream recognition experiment (Table 3, top-1 accuracy on correctly segmented signs, thresholds k=6..30) as main; title says 'Continuous Sign Language Recognition', but the paper itself says it is 'not currently carrying out end-to-end sign recognition' and that recognition 'is intended to demonstrate the usefulness of segmentation'. If Table 3 is added: area +Recognition (Continuous signing videos), metric +top-1 accuracy, datasets + WLASL, RIT collection, DSP Sentences (recognition training data). Datasets: ASLLRP-S is the boundary data; ASLLVD, DSP and NCSLGR handshape videos are only used to pretrain the handshape classifier that is part of the full model (Table 4 last row) - checker may want to drop them. Catalogue 'NCSLGR' is the NCSLGR continuous corpus, not the NCSLGR handshape videos, so a new record was made. Split is a random 4:1 split (no official split), which hurts reproducibility. Copied scores: Table 4 row I3D,TCN (71.50/52.78) is Renz et al.'s PHOENIX14 result, copied; MSTCN,HaMeR row (He et al. 2025) probably copied too (not stated). Table 1 compares numbers on different datasets (BSLCorpus, Phoenix14, ASLLRP-S). Table 1 mF1B for 'RFGEO' row garbled in text extraction (68.68 vs 41.71 mF1S). No code found in paper or by web search (arXiv 2511.19907).",
+ "fields": {
+  "area_of_slp": [
+   "Segmentation / tokenization"
+  ],
+  "sub_area_of_slp": [
+   "Sign boundary detection in continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ASLLRP Sentences (ASLLRP-S)",
+   "ASLLVD",
+   "DawnSignPress (DSP) ASL Sign Collection",
+   "NCSLGR Handshapes"
+  ],
+  "new_datasets": [
+   {
+    "name": "ASLLRP Sentences (ASLLRP-S)",
+    "license": "",
+    "url": [
+     "https://dai.cs.rutgers.edu/dai/s/signbank"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "ASLLRP Continuous Signing Corpora (Neidle and Metaxas, 2025, version 3, June 2025), American Sign Language Linguistic Research Project Sign Bank (Boston University / Rutgers). Continuous ASL sentences annotated with SignStream, with start/end frames per sign and consistent English-based ID glosses (~2,000 sign classes, <20,000 annotated sign clips per the paper). Videos and annotations shared via the ASLLRP Sign Bank web site."
+   },
+   {
+    "name": "DawnSignPress (DSP) ASL Sign Collection",
+    "license": "",
+    "url": [
+     "https://dai.cs.rutgers.edu/dai/s/signbank"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "ASLLRP Sign Bank: DawnSignPress (DSP) ASL Sign Collection, version 6 (Neidle and Metaxas, 2024b). Citation-form isolated ASL signs, videos provided by DawnSignPress, glossed with ASLLRP conventions. Availability unclear (paper only says videos provided by DawnSignPress; not listed among the web-shared sets)."
+   },
+   {
+    "name": "NCSLGR Handshapes",
+    "license": "",
+    "url": [
+     "https://www.bu.edu/asllrp/cslgr/pages/ncslgr-handshapes.html"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [],
+    "comments": "Boston University National Center for Sign Language and Gesture Resources (2012): synchronized multi-view videos illustrating the 87 linguistically defined ASL handshapes in motion. Different from the NCSLGR continuous corpus. Used here (with frames sampled from ASLLVD, DSP, ASLLRP-S) to build a merged handshape classification dataset."
+   }
+  ],
+  "metrics": [
+   "mF1B",
+   "mF1S"
+  ],
+  "new_metrics": [
+   {
+    "name": "mF1B",
+    "url": [
+     "https://ieeexplore.ieee.org/document/9413817"
+    ],
+    "comments": "Mean F1 of sign boundary detection (Renz et al., ICASSP 2021): predicted boundary correct if within a distance threshold of a ground-truth boundary, F1 averaged over thresholds."
+   },
+   {
+    "name": "mF1S",
+    "url": [
+     "https://ieeexplore.ieee.org/document/9413817"
+    ],
+    "comments": "Mean F1 of sign segments (Renz et al., ICASSP 2021): predicted segment correct if IoU with a ground-truth segment exceeds a threshold, F1 averaged over IoU thresholds."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (ablation for boundary detection on ASLLRP-S test split, random 4:1 split): rows 'Ours w/o handshape module' and 'Ours with handshape module', mF1B and mF1S; the same full-model numbers (79.40 / 58.26) appear in Table 1 row 'Our MHB'.",
+  "compute_requirements": "All models are trained on 8 NVIDIA RTX 8000 GPUs.",
+  "textual_conclusion": "The results demonstrate that our approach significantly outperforms existing baselines in boundary detection, as shown in table 4.",
+  "comments": "Main results = boundary detection on ASLLRP-S (Tables 1 and 4). Sign recognition on predicted segments (Tables 2-3) is secondary.",
+  "notes": "Main experiment chosen = sign boundary detection on ASLLRP-S (Table 4, with Table 1 as the cross-dataset comparison): it is described in most detail and the conclusion says 'our approach significantly outperforms existing baselines in boundary detection, as shown in table 4'. Alternative: also count the downstream recognition experiment (Table 3, top-1 accuracy on correctly segmented signs, thresholds k=6..30) as main; title says 'Continuous Sign Language Recognition', but the paper itself says it is 'not currently carrying out end-to-end sign recognition' and that recognition 'is intended to demonstrate the usefulness of segmentation'. If Table 3 is added: area +Recognition (Continuous signing videos), metric +top-1 accuracy, datasets + WLASL, RIT collection, DSP Sentences (recognition training data). Datasets: ASLLRP-S is the boundary data; ASLLVD, DSP and NCSLGR handshape videos are only used to pretrain the handshape classifier that is part of the full model (Table 4 last row) - checker may want to drop them. Catalogue 'NCSLGR' is the NCSLGR continuous corpus, not the NCSLGR handshape videos, so a new record was made. Split is a random 4:1 split (no official split), which hurts reproducibility. Copied scores: Table 4 row I3D,TCN (71.50/52.78) is Renz et al.'s PHOENIX14 result, copied; MSTCN,HaMeR row (He et al. 2025) probably copied too (not stated). Table 1 compares numbers on different datasets (BSLCorpus, Phoenix14, ASLLRP-S). Table 1 mF1B for 'RFGEO' row garbled in text extraction (68.68 vs 41.71 mF1S). No code found in paper or by web search (arXiv 2511.19907)."
+ }
+}

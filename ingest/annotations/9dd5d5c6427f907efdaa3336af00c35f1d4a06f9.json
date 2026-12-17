@@ -1,0 +1,50 @@
+{
+ "paper_id": "9dd5d5c6427f907efdaa3336af00c35f1d4a06f9",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We obtain the best results when we oversample from the ASL corpus by a factor of 4, achieving a BLEU increase from 62 to 85 and a TER reduction from 44 to 20.",
+ "notes": "Text-to-gloss only (Spanish text -> MSL glosses), no video; included since Text-to-gloss is a listed sub-area. Inconsistency: abstract says 'oversample by a factor of 4' and BLEU 62->85, but Table 2 shows BLEU-1 0.62 -> 0.84 and the largest augmentation is 3+9k ASL pairs (factor 3); TER 44.2 -> 21.0. Spanish-MSL corpus has no name in the paper (Lara-Ortiz et al., 2025, Scientific Data), so recorded as unnamed; URL not given in paper. ASLG-PC12 subset (<7 gloss tokens, 16,900 pairs) used for augmentation. Code: none in paper; one web search found no repository. No hardware stated.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id",
+   "ASLG-PC12"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "mfs"
+    ],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "Spanish to Mexican Sign Language glosses corpus (Lara-Ortiz, Fuentes-Aguilar and Chairez, 2025, Scientific Data vol. 12): 3,000 aligned Spanish sentence / MSL gloss sequence pairs with simplified gloss annotations; very short sentences (MSL median ~3 tokens). Described as the only publicly available Spanish-MSL parallel corpus; see the Scientific Data article for access."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "TER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, all columns (Base Model 3k, Baseline (Lem), DA Model 3+3k, 3+6k, 3+9k), BLEU-1..4 and TER, mean ± std over cross-validation runs",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Augmenting the training data with a gloss corpus for another (closely related) sign language yields a fair increase in glossing quality, but with diminishing returns for the addition of more data.",
+  "comments": "Abstract numbers (factor 4, BLEU 62->85) do not match Table 2 (max 3+9k; BLEU-1 0.62->0.84)."
+ }
+}

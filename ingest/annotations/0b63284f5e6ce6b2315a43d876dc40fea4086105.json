@@ -1,0 +1,7 @@
+{
+ "paper_id": "0b63284f5e6ce6b2315a43d876dc40fea4086105",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This article presents the fourth release of the Public DGS Corpus, a large corpus of German Sign Language (DGS).",
+ "notes": "Corpus release / portal description; no experiments. Could also be 'not SLP' (no computational method), but the first applicable reason in practice is the lack of experiments; either way excluded."
+}

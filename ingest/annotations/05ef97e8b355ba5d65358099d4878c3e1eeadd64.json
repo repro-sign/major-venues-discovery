@@ -1,0 +1,70 @@
+{
+ "paper_id": "05ef97e8b355ba5d65358099d4878c3e1eeadd64",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Table 3 is garbled in the text extraction; its rows are prior methods (scores taken from original papers) plus three HandReader variants, columns ChicagoFSWild / ChicagoFSWild+. Letter accuracy = 1 - (S+D+I)/N, i.e. 1 - CER; proposed as a new metric rather than mapping to CER. Code repo from the paper.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous fingerspelling videos"
+  ],
+  "code_repos": [
+   "https://github.com/ai-forever/HandReader"
+  ],
+  "datasets": [
+   "ChicagoFSWild",
+   "ChicagoFSWild+"
+  ],
+  "new_datasets": [
+   {
+    "name": "ChicagoFSWild",
+    "license": "",
+    "url": [
+     "https://home.ttic.edu/~klivescu/ChicagoFSWild.htm"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "ASL fingerspelling in the wild from online videos (Shi et al., SLT 2018), ~7K sequences, 38K characters, 160 signers."
+   },
+   {
+    "name": "ChicagoFSWild+",
+    "license": "",
+    "url": [
+     "https://home.ttic.edu/~klivescu/ChicagoFSWild.htm"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Extension of ChicagoFSWild (Shi et al., ICCV 2019), ~55K sequences, 0.3M characters, 260 signers, from web videos."
+   }
+  ],
+  "metrics": [
+   "Letter accuracy"
+  ],
+  "new_metrics": [
+   {
+    "name": "Letter accuracy",
+    "url": [],
+    "comments": "1 - (S+D+I)/N over letters, with substitutions, deletions, insertions and N the reference length (= 1 - CER)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3, HandReader_KP, HandReader_RGB, HandReader_RGB+KP rows, letter accuracy on ChicagoFSWild and ChicagoFSWild+ test sets (other rows copied from prior papers).",
+  "compute_requirements": "A single Nvidia H100 with 80GB RAM was utilized for training.",
+  "textual_conclusion": "We achieved state-of-the-art performance on the ChicagoFSWild+ dataset and the best performance on ChicagoFSWild among models trained solely on its training set.",
+  "comments": ""
+ }
+}

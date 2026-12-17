@@ -1,0 +1,7 @@
+{
+ "paper_id": "a0e7fdeb2571ebcd12ca0f206eefc7f6dc537656",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "The paper describes two approaches to evaluating inter-annotator agreement, the event-based approach and the frame-based approach, and uses a combination of these two approaches to evaluate the annotation guidelines introduced in Oomen et al. (2023).",
+ "notes": "Manual NMM annotation guideline evaluation (Cohen's kappa between two human coders, NGT data); no computational method for processing sign language. Could also be 'Does not have quantitative experiments' (no automatic-metric system evaluation)."
+}

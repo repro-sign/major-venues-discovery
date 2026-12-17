@@ -1,0 +1,8 @@
+{
+ "paper_id": "cfad57dd50f7f91b02140eb720f4cb40100e1d4b",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this paper, we introduce GeoQuery-LSFB as a signed language extension to the multilingual GeoQuery corpus.",
+ "notes": "Corpus/resource paper; only quantitative figure is a pilot inter-annotator Cohen's kappa (0.83), no computational experiment.",
+ "fields": {}
+}

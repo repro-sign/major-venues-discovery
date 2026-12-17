@@ -1,0 +1,50 @@
+{
+ "paper_id": "9b7bddc4a237e0b050f6dc770d26dc36266dc77e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The findings indicate that utilizing multi-view data substantially enhances model accuracy across all models, with a maximum performance improvement of up to 19.75% compared to models trained on single-view data.",
+ "notes": "Main experiment = Table 5 (single-view vs. 3-view for I3D, Swin, MViTv2, VTN-PF on Multi-VSL 200/400/1000). Tables 1, 6, 7, 8 are secondary analyses. Data recorded with three ordinary cameras/phones (left/front/right), not specialized hardware, and the dataset is released. License of Multi-VSL not stated in the paper. No compute info found.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/Etdihatthoc/Multi-VSL"
+  ],
+  "datasets": [
+   "Multi-VSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "Multi-VSL",
+    "license": "",
+    "url": [
+     "https://github.com/Etdihatthoc/Multi-VSL"
+    ],
+    "signed_languages": [
+     "qab"
+    ],
+    "spoken_languages": [
+     "vie"
+    ],
+    "comments": "Large-scale multi-view isolated Vietnamese Sign Language recognition dataset (Dinh et al., WACV 2025, Hanoi University of Science and Technology): 1,000 glosses from the Vietnamese Sign Language Dictionary, 30 signers from Hanoi Nhan Chinh School for the Deaf, 84,764 videos recorded simultaneously from three views (left ~45 deg, front, right ~45 deg), faces blurred; signer-independent splits; subsets Multi-VSL 200/400/1000. Released on GitHub."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 5: all models (I3D, Swin Transformer, MViTv2, VTN-PF), 1-view and 3-view rows, Top-1 and Top-5 accuracy on Multi-VSL 200, 400 and 1000 test sets.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Results showed that multi-view data improved predictive performance by up to 19.75% compared to single-view models.",
+  "comments": ""
+ }
+}

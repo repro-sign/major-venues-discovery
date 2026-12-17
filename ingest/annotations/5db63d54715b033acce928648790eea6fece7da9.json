@@ -1,0 +1,7 @@
+{
+ "paper_id": "5db63d54715b033acce928648790eea6fece7da9",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Figure 2 and 3 show the mean feature importance for the right and left hand respectively as defined in line 9 or Algorithm 1 over 30 random initialisations.",
+ "notes": "Feature-importance analysis of an SLR model on Corpus VGT (Flemish SL). Results are only given as figures/heatmaps (Figs. 1-5); the text reports no numeric scores (not even the baseline macro-F1). Could not render the PDF pages (pdftoppm missing) to check whether the bar charts carry printed values - checker please verify figures; if they show explicit numbers, include as Recognition / Isolated signing videos on Corpus VGT, metric F1 (macro)."
+}

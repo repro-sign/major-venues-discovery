@@ -1,0 +1,35 @@
+{
+ "paper_id": "f07bef10500f55d4d34bac96bbe93f1120a6ca8d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The experimental results on two popular sign language benchmarks, i.e. PHOENIX and USTC-ConSents, demonstrate the effectiveness of our proposed method in terms of various measurements.",
+ "notes": "Authors call the task 'translation', but output is gloss/word sequences decoded with CTC and evaluated only with WER -> classified as continuous Recognition, not Translation. PHOENIX here is RWTH-PHOENIX-Weather 2014 (6841 videos, 9 signers, 1231 vocab) -> 'PHOENIX-2014'. USTC-ConSents = continuous subset of USTC-CSL (100 sentences, 50 signers). 3D-ResNet feature extractor initialised from a model pre-trained on an SLR dataset [Zhang et al., 2016] (likely USTC isolated CSL) - covered by USTC-CSL entry; unclear whether authors trained it. del/ins mapped to proposed 'Deletion rate'/'Insertion rate'. No code found (one web search; only a poster on vut-hfut.github.io). Ethics: 'There is a communication gap between deaf-mutes and normal people.' (Introduction).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "USTC-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 3 (PHOENIX, VAL and TEST, del/ins/WER, row 'Our DenseTCN' and the compared methods), Table 4 (USTC-ConSents Split I, WER) and Table 5 (USTC-ConSents Split II, WER).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "It improves the performance of word-level translation and relieves the over-fitting phenomenon in the limited training dataset. Experiments on two popular SLT benchmarks have shown the effective performance of DenseTCN on different sides.",
+  "comments": "Despite the title, the task is CTC-based continuous sign recognition (WER); baseline rows are copied from earlier papers."
+ }
+}

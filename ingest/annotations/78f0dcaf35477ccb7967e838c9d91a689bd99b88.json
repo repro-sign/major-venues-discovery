@@ -1,0 +1,7 @@
+{
+ "paper_id": "78f0dcaf35477ccb7967e838c9d91a689bd99b88",
+ "decision": "exclude",
+ "reason": "The paper is not in English",
+ "evidence": "La demande pour du contenu traduit en LSF est croissante depuis quelques années, mais l'offre est limitée par le faible nombre de traducteurs professionnels",
+ "notes": "Full paper in French (only title/abstract also given in English). It would also fail criterion 3: prototype CAT software description, evaluation with translators only planned."
+}

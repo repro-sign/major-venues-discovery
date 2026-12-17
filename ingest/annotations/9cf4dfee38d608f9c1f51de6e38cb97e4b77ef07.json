@@ -1,0 +1,7 @@
+{
+ "paper_id": "9cf4dfee38d608f9c1f51de6e38cb97e4b77ef07",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "The proposed scheme is adaptable, i.e., the number of extracted keyframes varies according to the complexity of the signs, while preserving the semantic content. This in turn makes it attractive for applications like video-calling. Its performance in terms of the achieved compression and intelligibility ratios was evaluated",
+ "notes": "BORDERLINE, please check. Keyframe extraction / video summarization of Greek SL videos framed for compression (low-bandwidth video-calling), which the instructions list as below the linguistic level. Arguments for inclusion: keyframes are annotated per gloss, evaluated against expert ground-truth keyframes (Recall/F2, but only as graphs in Fig. 3) and via a downstream GRU gloss classification (Table 2, top-1/2/5/10 accuracy, 387 classes, numbers given). If included: area 'Segmentation / tokenization' or free-form 'Keyframe extraction / summarization', dataset = new Greek SL keyframe dataset (gss, 32 videos, 8 signers, ~5500 signs, https://vagsart.github.io/sl_keyframe_dataset/), main table probably Table 2. Recorded with a Ximea camera (industrial RGB camera, but data released, so not a hardware exclusion)."
+}

@@ -1,0 +1,145 @@
+{
+ "metrics": [
+  {
+   "name": "Letter accuracy",
+   "url": [],
+   "comments": "1 - (S+D+I)/N over letters, with substitutions, deletions, insertions and N the reference length (= 1 - CER)."
+  },
+  {
+   "name": "RMSE",
+   "url": [],
+   "comments": "Root mean squared error between predicted and reference values (here spine rotation angles in degrees)."
+  },
+  {
+   "name": "R-squared",
+   "url": [],
+   "comments": "Coefficient of determination of a regression model."
+  },
+  {
+   "name": "RMSE (DTW-aligned)",
+   "url": [],
+   "comments": "Root mean squared error between generated and reference skeletal pose sequences (bone vectors in pixels) after aligning the two sequences with dynamic time warping."
+  },
+  {
+   "name": "Deletion rate",
+   "url": [],
+   "comments": "Fraction of reference glosses deleted in the hypothesis (deletion component of WER)."
+  },
+  {
+   "name": "Insertion rate",
+   "url": [],
+   "comments": "Number of inserted glosses in the hypothesis relative to reference length (insertion component of WER)."
+  },
+  {
+   "name": "DTW-PA-JPE",
+   "url": [
+    "https://openaccess.thecvf.com/content/CVPR2024/html/Baltatzis_Neural_Sign_Actors_A_Diffusion_Model_for_3D_Sign_Language_CVPR_2024_paper.html"
+   ],
+   "comments": "Dynamic-time-warping-aligned joint position error after Procrustes alignment, between generated and ground-truth 3D sign motion, reported separately for body and hands."
+  },
+  {
+   "name": "DTW-JPE",
+   "url": [
+    "https://openaccess.thecvf.com/content/CVPR2024/html/Baltatzis_Neural_Sign_Actors_A_Diffusion_Model_for_3D_Sign_Language_CVPR_2024_paper.html"
+   ],
+   "comments": "Dynamic-time-warping-aligned joint position error (no Procrustes alignment) between generated and ground-truth 3D sign motion, for body and hands."
+  },
+  {
+   "name": "quadratic-weighted Cohen's kappa",
+   "url": [],
+   "comments": "Cohen's kappa with quadratic weights measuring ordinal agreement between model ratings and (rounded) mean human ratings on a 1-7 scale."
+  },
+  {
+   "name": "Segmental F1@IoU",
+   "url": [
+    "https://arxiv.org/abs/1903.01945"
+   ],
+   "comments": "Segment-level F1 at a fixed IoU threshold tau (F1@10/25/50, as in MS-TCN action segmentation): a predicted segment is a true positive if its IoU with a ground-truth segment exceeds tau."
+  },
+  {
+   "name": "BWT",
+   "url": [
+    "https://arxiv.org/abs/1706.08840"
+   ],
+   "comments": "Backward transfer (Lopez-Paz and Ranzato, 2017): average change in performance on earlier tasks after learning later tasks, (1/(N-1)) sum_i (R_{N,i} - R_{i,i}); here computed with BLEURT."
+  },
+  {
+   "name": "FWT",
+   "url": [
+    "https://arxiv.org/abs/1706.08840"
+   ],
+   "comments": "Forward transfer (Lopez-Paz and Ranzato, 2017): average influence of previously learned tasks on a new task before training on it, (1/(N-1)) sum_i (R_{i-1,i} - R_{0,i}); here computed with BLEURT."
+  },
+  {
+   "name": "BLEU-char",
+   "url": [
+    "https://github.com/mjpost/sacrebleu"
+   ],
+   "comments": "BLEU computed with SacreBLEU at character level instead of word level."
+  },
+  {
+   "name": "mF1B",
+   "url": [
+    "https://ieeexplore.ieee.org/document/9413817"
+   ],
+   "comments": "Mean F1 of sign boundary detection (Renz et al., ICASSP 2021): predicted boundary correct if within a distance threshold of a ground-truth boundary, F1 averaged over thresholds."
+  },
+  {
+   "name": "mF1S",
+   "url": [
+    "https://ieeexplore.ieee.org/document/9413817"
+   ],
+   "comments": "Mean F1 of sign segments (Renz et al., ICASSP 2021): predicted segment correct if IoU with a ground-truth segment exceeds a threshold, F1 averaged over IoU thresholds."
+  },
+  {
+   "name": "maxF1",
+   "url": [],
+   "comments": "Maximum over detection thresholds of the F1 score computed from term-averaged (query-averaged) precision and recall in keyword search."
+  },
+  {
+   "name": "Per-class accuracy",
+   "url": [],
+   "comments": "Accuracy averaged over classes (macro-averaged), as opposed to per-instance accuracy averaged over samples; reported at top-1 and top-5."
+  },
+  {
+   "name": "LAcc",
+   "url": [],
+   "comments": "Letter accuracy for continuous fingerspelling recognition: letter-level accuracy of the recognized letter sequence (accounts for substitutions, insertions and deletions, i.e. 1 - letter error rate)."
+  },
+  {
+   "name": "nAULC",
+   "url": [],
+   "comments": "Normalized area under the learning curve: area under the WER-versus-annotation-budget curve divided by the budget range (lower is better); used to compare active learning strategies."
+  },
+  {
+   "name": "ΔNLL",
+   "url": [],
+   "comments": "Change in token-level negative log-likelihood of the reference token (teacher-forced) when a model component/input stream is suppressed, averaged over tokens; higher means the component matters more."
+  },
+  {
+   "name": "F2",
+   "url": [],
+   "comments": "F-beta score with beta=2: (1+4)PR/(4P+R), weighting recall higher than precision."
+  },
+  {
+   "name": "Wrong-clip sensitivity (Δsw)",
+   "url": [],
+   "comments": "Accuracy on a forced-choice diagnostic with the target clip minus mean accuracy when the clip is replaced by duration-matched clips from other held-out paragraphs (percentage points)."
+  },
+  {
+   "name": "top-2 accuracy",
+   "url": [],
+   "comments": "Fraction of samples whose correct class is among the two highest-scoring predictions."
+  },
+  {
+   "name": "Coverage",
+   "url": [],
+   "comments": "Temporal coverage: proportion of frames in a subtitle-aligned clip assigned to predicted signs that occur in the subtitle word sequence (each sign given a fixed 16-frame duration)."
+  },
+  {
+   "name": "Sign Density Ratio (SDR)",
+   "url": [],
+   "comments": "Per gloss, mean intra-gloss embedding distance divided by mean inter-gloss distance (Fisher-ratio style), averaged over glosses; lower = less dense, more discriminative representations."
+  }
+ ]
+}

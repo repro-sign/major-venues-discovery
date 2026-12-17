@@ -1,0 +1,39 @@
+{
+ "paper_id": "d9c38e7957c10252cc0e66b20c55d5be615db10d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "CorrNet achieves new state-of-the-art accuracy on four large-scale datasets, i.e., PHOENIX14, PHOENIX14-T, CSL-Daily, and CSL.",
+ "notes": "Abstract stresses all four datasets equally, so main experiment = Tables 8, 9, 10 (SOTA comparisons). Ablations (Tables 1-7, PHOENIX14 only) are secondary. 'CSL' = USTC-CSL continuous subset (100 sentences, 50 signers, 25k videos) -> mapped to catalogue 'USTC-CSL'. Table 8 also reports del/ins rates for PHOENIX14 (mapped to the proposed 'Deletion rate'/'Insertion rate').",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/hulianyuyy/CorrNet"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "USTC-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 8 (row 'CorrNet', PHOENIX14 and PHOENIX14-T, Dev and Test WER, plus del/ins on PHOENIX14), Table 9 (row 'CorrNet', CSL-Daily Dev/Test WER) and Table 10 (row 'CorrNet', CSL WER); other rows are prior methods.",
+  "compute_requirements": "Our model is trained and evaluated upon a 3090 graphical card.",
+  "textual_conclusion": "Thanks to its special attention on body trajectories, CorrNet achieves new state-of-the-art accuracy on four large-scale datasets, i.e., PHOENIX14, PHOENIX14-T, CSL-Daily, and CSL.",
+  "comments": "Main results span four datasets (Tables 8-10); ablations in Tables 1-7 are on PHOENIX14 only."
+ }
+}

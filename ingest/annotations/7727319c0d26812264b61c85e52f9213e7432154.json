@@ -1,0 +1,59 @@
+{
+ "paper_id": "7727319c0d26812264b61c85e52f9213e7432154",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments show that both transfer learning and self-training can enhance the performance of the translation between MSL and MWL compared with a baseline model fine-tuned from a small MSL–MWL parallel corpus only.",
+ "notes": "Text-only (gloss) translation MSL<->Myanmar written language; no video. Main table: Table 2 (a) BLEU and (b) WER, both directions, 4 models x 3 segmentations. Table 3 (comparison with prior work, scores copied, different data) is secondary. BLEU here is character-n-gram BLEU computed with bleukit-NTCIR7; mapped to proposed 'BLEU-char' (defined with SacreBLEU) - check if acceptable. MSL–MWL parallel corpus is unnamed (3,136 sentences, from prior work of Moe et al. 2018, source not cited explicitly): I could not determine an ISO 639-3 code for Myanmar Sign Language, signed_languages left empty - please fill. myPOS is a monolingual Burmese text corpus used for self-training (borderline, added). Hearing-impairment phrasing ('deaf or has a hearing impairment') judged not problematic. No code found.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text",
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ASLG-PC12",
+   "unnamed-needs-pocketbase-id",
+   "myPOS"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [
+     "mya"
+    ],
+    "comments": "Myanmar Sign Language (MSL) gloss – Myanmar Written Language parallel corpus, 3,136 sentence pairs of basic daily conversation, collected from 30 sign language trainers and deaf people (apparently the corpus of Moe, Thu et al. 2018, UCSY/NECTEC); split 2,836 train / 300 test in 'Enhancing Translation of Myanmar Sign Language by Transfer Learning and Self-Training' (MT Summit 2023). No URL given; data must be requested from the authors."
+   },
+   {
+    "name": "myPOS",
+    "license": "",
+    "url": [
+     "https://github.com/ye-kyaw-thu/myPOS"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [
+     "mya"
+    ],
+    "comments": "Myanmar POS Tag Corpus (Hlaing et al. 2022): 43,196 manually word-segmented and POS-tagged Burmese sentences; monolingual written text, no sign language. Used to create synthetic MSL–MWL pairs by self-training."
+   }
+  ],
+  "metrics": [
+   "BLEU-char",
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (a) BLEU (character-level, with 95% confidence intervals) and (b) WER, models mT5, mT5+T, mT5+S, mT5+T+S, word/syllable/BPE segmentation, both MSL→MWL and MWL→MSL, 300-sentence test set.",
+  "compute_requirements": "Servers with NVIDIA A40 and A100 GPUs were used for this experiment.",
+  "textual_conclusion": "Combining transfer learning and self-training can further boost MT performance since the model mT5+T+S achieves the best BLEU score for all segmentation schemes and translation directions.",
+  "comments": "Gloss-level (text-to-text) translation only; Table 3 comparison with prior work is not on the same data."
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "paper_id": "8ccb7cc58e17573a4606c20426d96d2b22912f4e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We quantify downstream impact by training a controlled SLT pipeline on RWTH-PHOENIX-Weather 2014 where only the pose representation varies, evaluating with BLEU and BLEURT.",
+ "notes": "Paper says 'RWTH-PHOENIX-Weather 2014 dataset (Forster et al., 2014; Camgoz et al., 2018)' with German transcripts; since it is translation to German text, I mapped it to PHOENIX-2014-T - checker should confirm. Signsuisse (DSGS) used only for secondary jitter/occlusion analyses, not listed. BLEU is sacreBLEU (13a, exp smoothing) -> catalogue 'BLEU'. Compute sentence refers to pose-estimator speed measurement, no training compute given. Main code repo plus pose-estimation repo both listed.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/ZurichNLP/multimodalhugs-pipelines",
+   "https://github.com/ZurichNLP/video-to-pose"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: BLEU and BLEURT (mean +- std over three training runs) on the Phoenix test set for all eight pose estimators (MediaPipe, OpenPose, MMPose Wholebody, OpenPifPaf, SDPose, Sapiens, AlphaPose, SMPLest-X).",
+  "compute_requirements": "speed=frames per second on CPU/GPU measured on a single V100",
+  "textual_conclusion": "SDPose and Sapiens achieve the best translation performance (BLEU ~11.5), outperforming the common MediaPipe baseline (BLEU ~10).",
+  "comments": "Main results Table 2 (Phoenix); temporal stability, occlusion and missing-hand analyses (Tables 3-5, partly on Signsuisse) are secondary."
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "paper_id": "94272b4b82df42004d095391ec8f34047bd915dc",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We find that our efforts in intensification modeling yield better results when evaluated with automatic metrics.",
+ "notes": "Main experiment = Table 3 (gloss-to-pose generation with Progressive Transformer, evaluated by back-translation to German text with a retrained SLT model). The intensity tagger (Table 2) is a preliminary step, treated as secondary. Added the intensity-enhanced PHOENIX-14T (released in the authors' repo) as an unnamed new dataset since the main systems are trained on it; drop it if the checker prefers only PHOENIX-2014-T. Paper reports ROUGE (ROUGE-L F1 per appendix D); mapped to catalogue 'ROUGE'. Human evaluation by deaf signers (Fig. 5) compares baseline vs. best model only.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/Merterm/Modeling-Intensification-for-SLG"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://github.com/Merterm/Modeling-Intensification-for-SLG"
+    ],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Intensity-enhanced version of RWTH-PHOENIX-Weather 2014T (Inan et al., Findings of ACL 2022): glosses tagged with intensity levels (0 none, 1 low, 2 high) of modifiers; 12.8K gloss-token/sentence pairs (1557/132/157 train/dev/test sentences) manually annotated by three annotators, the rest of PHOENIX-14T tagged automatically with a fine-tuned M-BERT tagger; released in four gloss-enhancement variants (Suffixation, End-marking, Delayed release, Suffixation+Reiteration). Released via the authors' GitHub repository. Derived dataset created for 'Modeling Intensification for Sign Language Generation: A Computational Approach'."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE",
+   "BERTScore"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: all rows (Baseline PT, Suffix., Delay.-rel., End-mark., Suff.-reiter., Dynamic, Dynamic_hard), dev and test sets, columns 'with intensification', 'without intensification' and 'full', BLEU-1/BLEU-4/ROUGE/BERTScore on back-translated text.",
+  "compute_requirements": "The model takes 5 hours to train on 1 NVIDIA GeForce 1080Ti GPU. [...] The model takes 8 hours to train on 1 NVIDIA GeForce 1080Ti GPU. [...] The model takes around 1 hour for training and evaluation.",
+  "textual_conclusion": "Despite these limitations, we show that the strategies of intensification, grounded in the linguistics of signed languages, contribute to the improvement of end-to-end sign language generation systems. This modeling effort is supported by our metric-based and human evaluation results.",
+  "comments": "Generated poses are evaluated by back-translation (retrained Sign Language Transformer, Table 8) rather than directly."
+ }
+}

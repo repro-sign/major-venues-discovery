@@ -1,0 +1,8 @@
+{
+ "paper_id": "e8c915792a0b0638b74f7d13ee5229c9bed56394",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper represents the creation of synthetic animations using HamNoSys notation for 61 words for all the Punjabi alphabet. All the synthetic animations are incorporated in the web portal.",
+ "notes": "System description of a web tutorial (HamNoSys -> SiGML -> JASigning avatar animations for 61 ISL words); no evaluation at all. Also uses 'differently abled hearing impaired people' framing (irrelevant since excluded).",
+ "fields": {}
+}

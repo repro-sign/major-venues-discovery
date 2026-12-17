@@ -1,0 +1,35 @@
+{
+ "paper_id": "dba3e83d294e9981d4b1fa086e1ff98403ff2704",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The experimental results using the RWTH-PHOENIX-Weather and USTC-CSL datasets demonstrate the effectiveness of the proposed approach.",
+ "notes": "Called 'translation' by authors, but output is gloss sequences via CTC, evaluated with WER -> continuous Recognition. RWTH-PHOENIX-Weather here = 2014 version (6841 videos, 9 signers) -> 'PHOENIX-2014'. USTC-CSL continuous subset, Split II only. ResNet-18 and ResNet-3D are pre-trained feature extractors (pre-training data not stated) - not listed. del/ins mapped to proposed 'Deletion rate'/'Insertion rate'. No code found (one web search; only poster on vut-hfut.github.io). Tables 2 and 4 are ablations (secondary).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "USTC-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (PHOENIX, VAL and TEST, del/ins/WER, row 'Our Method' and compared methods) and Table 5 (USTC-CSL Split II, TEST WER).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The proposed CTM model represents an end-to-end deep network for online translation and sign labeling. The experimental results demonstrate that the proposed approach achieves results that comparable to state of the art methods.",
+  "comments": "Despite the title, the task is CTC-based continuous sign recognition (WER); baseline rows are copied from earlier papers."
+ }
+}

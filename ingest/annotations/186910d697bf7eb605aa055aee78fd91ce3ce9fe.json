@@ -1,0 +1,36 @@
+{
+ "paper_id": "186910d697bf7eb605aa055aee78fd91ce3ce9fe",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Extensive experiments con- ducted on the PHOENIX14T dataset demon- strate the effectiveness of our proposed method.",
+ "notes": "Main experiment = Table 2 (text-to-sign on PHOENIX14T test, back-translation metrics). PHOENIX-News (new 486h DGS dataset) is only used in the dataset-size experiment (Figure 6, graph only), so not listed; add it if the reviewer considers it part of the main experiment. Text extraction garbled BLEU-3/BLEU-4 columns of Table 2; check the PDF. Baseline rows (PT, NAT-EA, T2M-GPT, MDM) appear re-trained ('We only use the PHOENIX14T dataset to train all models, and the training settings are consistent with those in the original papers'), hence copied_scores=no, but not 100% certain. Back-translation SLT model trained by authors with Camgoz et al. 2020 code. Only a demo homepage (t2sgpt-demo.yinaoxiong.cn) is given; no code repo found.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, all rows (PT, NAT-EA, T2M-GPT, MDM, T2S-GPT (ours); GT as reference), PHOENIX14T test set, back-translation ROUGE-L and BLEU-1..4",
+  "compute_requirements": "We use a 32GB NVIDIA V100 GPU to train our model.",
+  "textual_conclusion": "As shown in Table 2, our T2S-GPT model achieves the best results on all metrics. Specifically, our T2S-GPT model achieves a score of 11.87 on BLEU-4, which is 3.86 points higher than the state-of-the-art T2M-GPT model.",
+  "comments": "Main results on PHOENIX14T (Table 2); PHOENIX-News scaling experiment (Figure 6) is secondary."
+ }
+}

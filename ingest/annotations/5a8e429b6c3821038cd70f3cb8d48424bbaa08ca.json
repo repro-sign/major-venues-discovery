@@ -1,0 +1,7 @@
+{
+ "paper_id": "5a8e429b6c3821038cd70f3cb8d48424bbaa08ca",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The paper presented the annotation system used to manually annotate the fable “The Tortoise and the Hare” signed in LIS.",
+ "notes": "Annotation description plus rule-based (Prolog) gloss-to-Italian generation discussed qualitatively; no numerical evaluation (generation results are in a separate paper, Delmonte and Trolvi 2020)."
+}
