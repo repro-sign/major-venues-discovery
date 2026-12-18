@@ -1,0 +1,49 @@
+{
+ "paper_id": "0f72921da80b8cd8641d4e5e1e84231cd082fc03",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Among standard machine learning approaches, Logistic Regression produced the best results, 78.2% of accuracy for dataset with 20 signs and 77.9% of accuracy for dataset with 2 classes (statement vs question).",
+ "notes": "Abstract numbers (77.9% for 2 classes) do not match Table 1 / Figure 3 (77.36%); flag for reviewer. Table 1 is garbled in text but readable: 2 classes manual 73.9 / manual+non-manual 77.36; 20 classes 73.4 / 77. Table 2 = feature-combination comparison (78.2% best). Classifier comparison (SVM, RF, BayesNet...) is mentioned but no numbers are given; only Logistic Regression results reported. Language code: Kazakh-Russian Sign Language has no ISO 639-3 code; used rsl (Russian SL, closely related) - reviewer should check. Spoken languages: class labels are English; mouthing is Russian/Kazakh, listed rus/kaz/eng. Dataset license unknown. Code: none in paper; one web search found only the dataset page.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "KRSL20"
+  ],
+  "new_datasets": [
+   {
+    "name": "KRSL20",
+    "license": "",
+    "url": [
+     "https://krslproject.github.io/krsl20/"
+    ],
+    "signed_languages": [
+     "rsl"
+    ],
+    "spoken_languages": [
+     "eng",
+     "rus",
+     "kaz"
+    ],
+    "comments": "Kazakh-Russian Sign Language Statement Question Dataset (Sandygulova 2020, K-SLARS project, ISLRN 634-887-032-200-8), Nazarbayev University. 5200 isolated sign samples extracted from sentences signed by 5 native signers (professional interpreters) recorded with a Logitech C920 webcam; 10 question signs each in statement and question form = 20 classes, differing mainly in non-manual components. Introduced in 'Evaluation of Manual and Non-manual Components for Sign Language Recognition' (LREC 2020)."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (mean test accuracy over 10 random 80/20 splits, Logistic Regression on OpenPose keypoints: 2 classes and 20 classes, manual-only vs manual+non-manual) and Table 2 (20 classes, test accuracy for the six feature combinations).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Similarly to related works by Freitas et al. (2017), Yang and Lee (2013) we saw an improvement in 5% for the experiments with the addition of non-manual features.",
+  "comments": ""
+ }
+}

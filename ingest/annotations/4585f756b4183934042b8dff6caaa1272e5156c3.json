@@ -1,0 +1,8 @@
+{
+ "paper_id": "4585f756b4183934042b8dff6caaa1272e5156c3",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper is a brief summary of the First WMT Shared Task on Sign Language Translation (WMT-SLT22), a project partly funded by EAMT.",
+ "notes": "2-page EAMT project report; refers to the findings paper (Mueller et al., WMT 2022) for results, reports no numbers itself.",
+ "fields": {}
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "8b537d363b63d471cb81e4e7b3db940401dcfce4",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The 3 methods have to be perceptually evaluated",
+ "notes": "This is a slide deck (SLTAT 2017), not a full paper. LSF motion-capture concatenative synthesis: segmentation refined from velocity minima, and transition-duration statistics (mean 0.303s, SD 0.098s over 89 transitions). No system is evaluated with automatic metrics; only a visual comparison of duration methods."
+}

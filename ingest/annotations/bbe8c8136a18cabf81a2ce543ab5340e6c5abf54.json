@@ -1,0 +1,8 @@
+{
+ "paper_id": "bbe8c8136a18cabf81a2ce543ab5340e6c5abf54",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, I illustrate this by demonstrating the distribution of words in titles of research papers indexed by Google Scholar.",
+ "notes": "Bibliometric/meta-science study of ableist terms in paper titles; no sign language data processed computationally, no SLP task. Could also be excluded as 'Does not have quantitative experiments'.",
+ "fields": {}
+}

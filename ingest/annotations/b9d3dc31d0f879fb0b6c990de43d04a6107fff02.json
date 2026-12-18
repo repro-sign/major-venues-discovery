@@ -1,0 +1,67 @@
+{
+ "paper_id": "b9d3dc31d0f879fb0b6c990de43d04a6107fff02",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = Table II (ASLLVD-Skeleton and ASLLVD-Skeleton-20, SOTA claim in abstract) plus Table III (cross-dataset: train on ASLLVD or the new UWB-SL-Wild, test on WLASL100), since the title stresses learning from online dictionaries. Table IV ablation secondary. ASLLVD-Skeleton (Amorim et al. 2019, OpenPose keypoints + fixed splits, incl. 20-class subset) added as new record; catalogue has 'ASLLVD-20' (unclear origin, used_by 0) - checker may want to map ASLLVD-Skeleton-20 to it instead. 'ASLLVD' listed for the ASLLVD->WLASL transfer setting (paper does not say whether the raw videos or the Skeleton release were used; they ran HRNet pose estimation themselves). WLASL100 -> 'WLASL' per convention. Code: paper gives only dataset repo; that repo's README (opened) points to the authors' SPOTER repo github.com/maty-bohacek/spoter for reproducing experiments; VSCT code not confirmed there. HF URL for UWB-SL-Wild taken from the opened GitHub README. Copied scores: HOF, BHOF, ST-GCN rows in Table II cite other papers. No compute info.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/maty-bohacek/spoter"
+  ],
+  "datasets": [
+   "ASLLVD-Skeleton",
+   "ASLLVD",
+   "UWB-SL-Wild",
+   "WLASL"
+  ],
+  "new_datasets": [
+   {
+    "name": "ASLLVD-Skeleton",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Pose-based benchmark derived from ASLLVD by Amorim, Macêdo and Zanchettin (ICANN 2019, 'Spatial-temporal graph convolutional networks for sign language recognition'): OpenPose keypoints for the ASLLVD videos with fixed train/test splits; includes the 20-class subset ASLLVD-Skeleton-20. URL not given in this paper."
+   },
+   {
+    "name": "UWB-SL-Wild",
+    "license": "",
+    "url": [
+     "https://github.com/matyasbohacek/uwb-sl-wild",
+     "https://huggingface.co/datasets/matybohacek/uwb-wild"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Few-shot isolated ASL dataset by Boháček & Hrúz (FG 2023) scraped from the SignASL.org online dictionary: 307 videos of 100 classes (WLASL100 vocabulary, 3 classes replaced from full WLASL), 25 signers, in-the-wild settings; with signer and sign-variant annotations, class mappings to WLASL100 and ASLLVD, and pose estimates."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table II (all rows, top-1/top-5 on ASLLVD-Skeleton and ASLLVD-Skeleton-20; headline SPOTER + VSCT 30.97/52.87 and 95.45/100.00) and Table III (cross-dataset top-1 on WLASL100 val/test when training on ASLLVD or UWB-SL-Wild; full-model rows 22.96 and 18.68 test).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We demonstrated VSCT’s merits in several experiments of few-shot learning tasks utilizing the SPOTER model, resulting in a state-of-the-art result on the ASLLVD-Skeleton dataset.",
+  "comments": "Main results: Table II (ASLLVD-Skeleton) and Table III (UWB-SL-Wild/ASLLVD -> WLASL100 transfer); Table IV ablation secondary.",
+  "notes": "Main experiment = Table II (ASLLVD-Skeleton and ASLLVD-Skeleton-20, SOTA claim in abstract) plus Table III (cross-dataset: train on ASLLVD or the new UWB-SL-Wild, test on WLASL100), since the title stresses learning from online dictionaries. Table IV ablation secondary. ASLLVD-Skeleton (Amorim et al. 2019, OpenPose keypoints + fixed splits, incl. 20-class subset) added as new record; catalogue has 'ASLLVD-20' (unclear origin, used_by 0) - checker may want to map ASLLVD-Skeleton-20 to it instead. 'ASLLVD' listed for the ASLLVD->WLASL transfer setting (paper does not say whether the raw videos or the Skeleton release were used; they ran HRNet pose estimation themselves). WLASL100 -> 'WLASL' per convention. Code: paper gives only dataset repo; that repo's README (opened) points to the authors' SPOTER repo github.com/maty-bohacek/spoter for reproducing experiments; VSCT code not confirmed there. HF URL for UWB-SL-Wild taken from the opened GitHub README. Copied scores: HOF, BHOF, ST-GCN rows in Table II cite other papers. No compute info."
+ }
+}

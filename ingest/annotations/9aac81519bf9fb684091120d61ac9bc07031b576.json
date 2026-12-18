@@ -1,0 +1,7 @@
+{
+ "paper_id": "9aac81519bf9fb684091120d61ac9bc07031b576",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "Motion capture data analysis using linear-mixed effects models (LME) indicates that both the endpoint marking in verbs, as well as marking of intensification in adjectives, are expressed by movement modulation in ÖGS.",
+ "notes": "Purely sign-linguistic kinematic study (statistical LME analysis of mocap data from 4 signers); no SLP system. Would also fail on specialized hardware (12-camera infrared mocap) and no automatic-metric experiment."
+}

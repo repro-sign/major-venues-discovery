@@ -1,0 +1,8 @@
+{
+ "paper_id": "59016f135d4caef3da109ccb2be0b76970c94097",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This article presents an initial corpus STK1 and its corresponding dataset developed within the Sign- ToKids project.",
+ "notes": "Motion-capture LSF corpus description (recording setup, post-processing, avatar); no experiments or metrics. Would also involve MoCap hardware.",
+ "fields": {}
+}

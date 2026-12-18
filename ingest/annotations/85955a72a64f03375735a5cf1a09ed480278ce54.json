@@ -1,0 +1,43 @@
+{
+ "paper_id": "85955a72a64f03375735a5cf1a09ed480278ce54",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Through our generalizable baselines, we show that training supervised machine learning classifiers with our dataset achieves competitive performance on metrics relevant for dictionary retrieval, with 63% accuracy and a recall-at-10 of 91%",
+ "notes": "Dataset paper with baselines; main experiment = Table 3 (I3D and ST-GCN trained/tested on ASL Citizen). Table 4 (WLASL-2000 comparison, Kinetics features) and Table 5 (downsampling) treated as secondary, so WLASL not listed. Metrics: Rec@1/5/10 mapped to catalogue 'R@K' (Rec@1 = top-1 accuracy; could alternatively be 'top-1 accuracy'/'top-5'/'top-10 accuracy'); DCG in catalogue; MRR not in catalogue -> new. Code repo https://github.com/microsoft/ASL-citizen-code found by web search (result titled 'ASL citizen code' under the microsoft org; paper only links the Microsoft project page that hosts code links) - I did not open the GitHub page itself, please verify. Area: framed as dictionary retrieval via ISLR classification; listed Recognition + Retrieval. No compute stated in text seen.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/microsoft/ASL-citizen-code"
+  ],
+  "datasets": [
+   "ASL Citizen"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "DCG",
+   "MRR",
+   "R@K"
+  ],
+  "new_metrics": [
+   {
+    "name": "MRR",
+    "url": [],
+    "comments": "Mean Reciprocal Rank: average over queries of 1/i, where i is the rank of the correct sign in the returned ranked list."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: I3D and ST-GCN trained on ASL Citizen train split, evaluated on ASL Citizen test split (unseen signers); DCG, MRR, Rec@1, Rec@5, Rec@10.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Through our generalizable baselines, we show that training supervised machine learning classifiers with our dataset achieves competitive performance on metrics relevant for dictionary retrieval, with 63% accuracy and a recall-at-10 of 91%, evaluated entirely on videos of users who are not present in the training or validation sets.",
+  "comments": "Main results: Table 3 on ASL Citizen; WLASL-2000 cross-dataset comparison (Table 4) is secondary."
+ }
+}

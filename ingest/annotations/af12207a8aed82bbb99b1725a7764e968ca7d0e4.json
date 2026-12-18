@@ -1,0 +1,37 @@
+{
+ "paper_id": "af12207a8aed82bbb99b1725a7764e968ca7d0e4",
+ "decision": "include",
+ "reason": "",
+ "evidence": "In this paper we study the problem of text to SL gloss Machine Translation (MT) using Transformer-based ar- chitectures.",
+ "notes": "German text -> DGS gloss translation on PHOENIX-2014-T text/gloss only. Table 3 reports best scores per metric after convergence on the test set, each at a different epoch (selected on test, not dev) - reproduction caveat. Generation time is only shown in Figure 3 curves, not in Table 3, so not listed as metric. BLEU is SacreBLEU -> 'BLEU'. Code URL from paper footnote 11 (split over lines): https://github.com/LaSTUS-TALN-UPF/Syntax-Aware-Transformer-Text2Gloss - not opened. Ethics: no problematic wording.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": [
+   "https://github.com/LaSTUS-TALN-UPF/Syntax-Aware-Transformer-Text2Gloss"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU",
+   "TER",
+   "ROUGE-L",
+   "METEOR"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3, rows Syntax and No-syntax, PHOENIX-2014-T test set, SacreBLEU, TER, ROUGE-L (F1), METEOR (best values after convergence, epoch in parentheses)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Namely, our syntax-aware model overcame traditional transformers in terms of BLEU, TER and ROUGE-L F1. Meanwhile, the METEOR metric was slightly worse for our model.",
+  "comments": "Only the text and gloss annotations of PHOENIX-2014-T are used (no video). Reported scores are the maximum per metric over training epochs after convergence."
+ }
+}

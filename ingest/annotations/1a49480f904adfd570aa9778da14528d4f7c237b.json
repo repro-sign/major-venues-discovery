@@ -1,0 +1,8 @@
+{
+ "paper_id": "1a49480f904adfd570aa9778da14528d4f7c237b",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This research is reported in Dafnis et al. (2022a), but for present purposes, we offer these examples of the usefulness of the consistent gloss labeling across the ASLLVD and WLASL datasets in enabling sign recognition research on the larger and richer combined dataset.",
+ "notes": "Borderline. Main contribution is a resource/annotation report (ASLLRP Sign Bank, re-glossed WLASL annotations). Section 7 summarises the authors' own ISLR results (e.g. 77.43% top-1 / 94.54% top-5 on 1,449 WLASL signs; 78.54% top-1 on WLASL+ASLLVD), but these experiments are published in Dafnis et al. (2022a,b) and only summarised here (mostly as bar charts, Figs. 7, 9, 10) without method/setup details. A checker may prefer to include it as Recognition / Isolated signing videos with WLASL + ASLLVD and top-1/top-5 accuracy.",
+ "fields": {}
+}

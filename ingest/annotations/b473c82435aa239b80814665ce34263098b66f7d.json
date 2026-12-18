@@ -1,0 +1,40 @@
+{
+ "paper_id": "b473c82435aa239b80814665ce34263098b66f7d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as Table V (ablation vs. Progressive Transformer baselines on mDGS) plus Table VII (SOTA comparison, PHOENIX14T, G2P and T2P). Tables I-IV (vocabulary/window-size sweeps) and VI (cross-corpus codebook) treated as supporting. mDGS = Public DGS Corpus 3rd release (Meine DGS annotated) -> catalogue 'DGS Corpus'. Table VII baseline numbers copied ('Results for comparison are provided by [50]') -> copied_scores yes; Table V baselines (PT, PT+GN) were retrained by the authors. Paper writes 'ROUGE scores [31]' without ROUGE-L -> 'ROUGE'. Area kept as Generation / production only (consistent with other Text-to-pose records), although evaluated with back-translation BLEU. Code: paper only links a demo-video repo https://github.com/walsharry/VQ_SLP_Demos (not code); one web search found no official code repo -> N/A. Compute not stated (only parameter counts: 7.8M translation model, 1.2M codebook model).",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose",
+   "Gloss-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "DGS Corpus"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "DTW-MJE",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table V (mDGS, test and dev sets, all rows: GT, Quantization, PT, PT+GN, Codebook, Codebook+Stitching, Codebook+Contrastive, Codebook+Contrastive+Stitching; DTW-MJE, back-translation BLEU-1..4, ROUGE) and Table VII (PHOENIX14T, rows 'G2P Ours' and 'T2P Ours' vs. copied baselines; DTW-MJE, BLEU-1..4, ROUGE).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We evaluate our approach on the PHOENIX14T and mDGS dataset, showing state-of-the-art back translation and DTW-MJE scores.",
+  "comments": "Back-translation scores come from a Sign Language Transformers model trained by the authors per dataset. Hyperparameter sweeps in Tables I-IV and cross-corpus study in Table VI are secondary.",
+  "notes": ""
+ }
+}

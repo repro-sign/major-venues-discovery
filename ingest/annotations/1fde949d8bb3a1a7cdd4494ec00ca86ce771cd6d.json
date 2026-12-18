@@ -1,0 +1,54 @@
+{
+ "paper_id": "1fde949d8bb3a1a7cdd4494ec00ca86ce771cd6d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We compare the proposed S3LG with the previous text-to-gloss systems on two public benchmarks, i.e., PHOENIX14T (Camgoz et al., 2018) and CSL- Daily (Zhou et al., 2021). The performances are shown in Tab. 1 and Tab. 2, respectively.",
+ "notes": "Text-to-gloss (spoken language glossification), only text/gloss data used, no video. Monolingual data used in training: Wikipedia + 'German weather corpus' (German, for PHOENIX14T) and Wikipedia + CLUE subset + 'Web' (Chinese, for CSL-Daily); counts inconsistent between Sec 4.1 (566,682 PHOENIX / 212,247 CSL) and Table 13 (reversed). Mapped CLUE subset to catalogue 'CLUE WebText' and Wiki to 'Wikipedia' (catalogue entry is eng/deu; here deu/zho). German weather corpus and Chinese 'Web' text not further specified; added one unnamed record for the German weather text; Chinese web text only mentioned here. 'ROUGE' unspecified -> 'ROUGE'. chrF reported only in text as secondary. Table 1 cites prior systems' numbers (Zhu et al. 2023 cited explicitly) -> copied.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": [
+   "https://github.com/yaohj11/S3LG"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "CLUE WebText",
+   "Wikipedia",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "German weather-domain monolingual text ('German weather corpus') collected together with Wikipedia text as unlabeled source-side data for PHOENIX14T in 'Semi-Supervised Spoken Language Glossification' (Yao et al., ACL 2024); text-only, selected for topical closeness to PHOENIX14T following Zhou et al. 2021. Ad-hoc dataset created for 'Semi-Supervised Spoken Language Glossification'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "ROUGE",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14T) and Table 2 (CSL-Daily), rows Baseline and S3LG vs. prior systems, dev and test, ROUGE and BLEU-1..4",
+  "compute_requirements": "The experiment is run on an NVIDIA GeForce RTX 3090 with approximately 40 hours of computational time.",
+  "textual_conclusion": "Through a total of K iterations, the final SLG model achieves significant performance improvement against the baseline.",
+  "comments": "",
+  "notes": ""
+ }
+}

@@ -1,0 +1,23 @@
+{"paper_id": "6329ba7a3de2c301cd9a368cbf574667028c1fbe", "decision": "include", "reason": "", "evidence": "Using the resulting corpus, TikTok-SL-8, we assess the performance of two off-the-shelf SLT models on our filtered dataset for German and American Sign Languages",
+ "notes": "Two equally weighted experiments: (a) evaluation of the VLM curation pipeline against manual annotation (Table 2: Accuracy/Precision/Recall on TikTok-SL-8 DGS/ASL and YouTube-SL-25 DGS gold subset), (b) SLT baselines (Signformer, SEM-SLT) trained/tested on TikTok-SL-8 DGS and ASL (Table 3: BLEURT, chrF, BLEU). Both covered. Area 'Signing detection' with sub-area 'Data filtering' is my tag for the curation pipeline (face visibility + sign activity detection + text/sign alignment judge); checker may prefer a different tag. CNN/Daily Mail and MLSUM[de] are text-only corpora used by the authors to pre-train the SEM-SLT mBART decoder in the main SLT experiment; listed as borderline, drop if text-only pre-training corpora should not be recorded; no URLs given in the paper. TikTok-SL-8 spoken languages: paper only shows German and English examples; the other 6 subsets presumably have captions in other languages (not stated) - only deu/eng listed. Table 2 gold labels were made by the first author (non-native hearing annotator), not a human evaluation of system output. Table 3 Signformer BLEU on ASL is 0.9; values are mean ± std.",
+ "fields": {
+  "area_of_slp": ["Translation", "Signing detection"],
+  "sub_area_of_slp": ["Video-to-text", "Data filtering"],
+  "code_repos": ["https://github.com/shakibyzn/vlm-sign-curator"],
+  "datasets": ["TikTok-SL-8", "YouTube-SL-25", "CNN/Daily Mail", "MLSUM"],
+  "new_datasets": [
+   {"name": "TikTok-SL-8", "license": "", "url": ["https://github.com/shakibyzn/vlm-sign-curator"], "signed_languages": ["ase", "asf", "bfi", "csl", "fsl", "gsg", "ise", "swl"], "spoken_languages": ["eng", "deu"], "comments": "Yazdani, Hamidullah, España-Bonet, van Genabith (DFKI), RANLP 2025 ('Seeing, Signing, and Saying'). ~4,800 TikTok videos, ~49 hours across 8 sign languages (ASL, Auslan, BSL, CSL, LSF, DGS, LIS, Swedish SL), collected via hashtag/user retrieval and filtered/annotated automatically with Qwen2.5-VL and Phi-4-multimodal (on-screen text extracted as translation). Released as TikTok video IDs in the GitHub repo. Spoken-language text of non-German/English subsets not specified in the paper."},
+   {"name": "CNN/Daily Mail", "license": "", "url": [], "signed_languages": [], "spoken_languages": ["eng"], "comments": "English news summarization corpus (See et al., ACL 2017, 'Get to the point'); text only. Used only to pre-train a text decoder."},
+   {"name": "MLSUM", "license": "", "url": [], "signed_languages": [], "spoken_languages": ["deu"], "comments": "Multilingual summarization corpus (Scialom et al., EMNLP 2020); German portion (MLSUM[de]) used here, text only, to pre-train a text decoder."}
+  ],
+  "metrics": ["Accuracy", "Precision", "Recall", "BLEURT", "chrF", "BLEU"],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (pipeline Accuracy/Precision/Recall vs. manual annotation on TikTok-SL-8 DGS and ASL, and YouTube-SL-25 DGS gold subset) and Table 3 (Signformer vs. SEM-SLT on TikTok-SL-8 DGS and ASL test sets; BLEURT, chrF, BLEU)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We release the TikTok-SL-8 dataset, comprising approximately 49 hours of video across 8 sign languages, curated through an automated VLM-assisted pipeline. Our method achieves an accuracy of 0.75 on DGS and 0.82 on ASL, closely matching human annotator performance.",
+  "comments": "Two main experiments: pipeline evaluation (Table 2) and SLT baselines on the curated data (Table 3). Table 5 (caption agreement) is an ablation."
+ }}

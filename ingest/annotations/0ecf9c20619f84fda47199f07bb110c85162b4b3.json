@@ -1,0 +1,7 @@
+{
+ "paper_id": "0ecf9c20619f84fda47199f07bb110c85162b4b3",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "The aim of the study is thus two-fold. First, we describe basic phonetic properties of negative headshake in RSL, which can be a first step towards more detailed research on phonetics of headshakes in this and other sign languages.",
+ "notes": "Sign-linguistic phonetic corpus study; OpenFace used only as a measurement tool, headshake boundaries annotated manually, no system evaluated with automatic metrics. 'Does not have quantitative experiments' would also apply."
+}

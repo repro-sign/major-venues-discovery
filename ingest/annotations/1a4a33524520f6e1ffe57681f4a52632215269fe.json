@@ -1,0 +1,41 @@
+{
+ "paper_id": "1a4a33524520f6e1ffe57681f4a52632215269fe",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We use a collection of popular SLT datasets (RWTH-PHOENIX-14T, SIGNUM, and ASLG-PC12) and evaluate performance using standard machine translation metrics.",
+ "notes": "Bidirectional is in the title, so both Table 2 (G2T) and Table 3 (T2G) are main. Table 3 rows/values are garbled in text extraction (Llama row for ASLG-PC12 T2G displaced); render page 5 before checking numbers. Code: paper says 'anonymized' and promises release; one web search found no repository. No hardware/compute stated (only optimizer settings). 'SIGNUM' used as dataset name (catalogue entry SIGNUM, no URL there). Text uses 'Deaf and Hard-of-Hearing (DHH)' - fine.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text",
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "SIGNUM",
+   "ASLG-PC12"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "METEOR",
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (Gloss-to-Text) and Table 3 (Text-to-Gloss): all rows (Transformer baseline, T5-base, Flan-T5-base, mBART, Llama 8B) on RWTH-PHOENIX-14T, SIGNUM and ASLG-PC12; BLEU-1..4, ROUGE-L, METEOR, WER (mean over 10 runs).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our findings conclusively show that fine-tuning PLMs consistently and substantially outperforms training Transformers from scratch, with relative BLEU-4 gains on the G2T task ranging from roughly 74% (e.g., 13.06 → 22.73 on PHOENIX-14T with T5-base) to about 130% (13.06 → 29.92 with Llama 8B).",
+  "comments": ""
+ }
+}

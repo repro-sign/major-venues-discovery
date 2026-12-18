@@ -1,0 +1,52 @@
+{
+ "paper_id": "c67286df358c5bb64c7ca8993f447114a8acb488",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "BORDERLINE on criterion 2: the task is 2D-to-3D pose lifting (pose estimation) for sign language avatar animation; evaluated with pose metrics on frames, not on sign units. Included because it uses ISL sign data and serves sign language generation/avatar animation of signs; a checker may exclude as 'below the linguistic level'. Main experiment: Table 1 (body, MPJPE/PCK@150mm) and Table 2 (hands, joint error). All competitor numbers are copied from other papers and are on different datasets (Human3.6M, MPI-INF-3DHP, EHF, FreiHAND); only SignPose is evaluated on the authors' own dataset - those datasets are therefore not listed. Hand 'Joint Error' mapped to MPJPE (paper says others are PA-MPJPE). Dataset: authors' augmented 'pseudo-sign' dataset built from the ISL animation dataset of Krishna et al. 2020 ('Virtual Indian Sign Language interpreter'); no name given -> unnamed. Paper says code/models/datasets 'are opensourced' but gives no URL; one web search found no repo. ISLRTC dictionary only used qualitatively (Fig. 3). Wording 'Children born Hearing Impaired (HI)' - not enough for ethics yes.",
+ "fields": {
+  "area_of_slp": [
+   "Avatar systems",
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [],
+    "comments": "2D-3D pose pairs for Indian Sign Language built from the manually animated ISL sign dataset (1300 sign animations on a textured avatar) of Krishna et al. 2020 ('Virtual Indian Sign Language interpreter', ICVISP 2020), augmented with 'pseudo-signs' (hand motion of one sign combined with body motion of another); OpenPose 2D keypoints from Blender-rendered videos paired with ground-truth joint rotation quaternions; 102,582 frames (96,419 train / 6,163 test). Ad-hoc dataset created for 'SignPose: Sign Language Animation Through 3D Pose Lifting' (ICCVW 2021); paper says it is released but gives no URL; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "MPJPE",
+   "PCK@150mm"
+  ],
+  "new_metrics": [
+   {
+    "name": "PCK@150mm",
+    "url": [],
+    "comments": "Percentage of Correct Keypoints: share of predicted 3D joints within 150 mm of the ground truth."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'SignPose (Ours)' (MPJPE 27.09, PCK@150mm 99.0) and Table 2, row 'SignPose (Ours)' (hand joint error L/R 11.7/17.1, both 14.4) on the authors' test split; other rows are copied from the literature on other datasets.",
+  "compute_requirements": "The training is done on a single NVIDIA RTX 2080 Ti GPU with 12 GB RAM, and takes around half a day to run on our dataset.",
+  "textual_conclusion": "We train a model, SignPose, using this architecture on the dataset created and demonstrate it performs competitively, while having a low computational footprint.",
+  "comments": "Competitor scores in Tables 1-2 are copied and computed on other datasets (not directly comparable).",
+  "notes": "BORDERLINE on criterion 2: the task is 2D-to-3D pose lifting (pose estimation) for sign language avatar animation; evaluated with pose metrics on frames, not on sign units. Included because it uses ISL sign data and serves sign language generation/avatar animation of signs; a checker may exclude as 'below the linguistic level'. Main experiment: Table 1 (body, MPJPE/PCK@150mm) and Table 2 (hands, joint error). All competitor numbers are copied from other papers and are on different datasets (Human3.6M, MPI-INF-3DHP, EHF, FreiHAND); only SignPose is evaluated on the authors' own dataset - those datasets are therefore not listed. Hand 'Joint Error' mapped to MPJPE (paper says others are PA-MPJPE). Dataset: authors' augmented 'pseudo-sign' dataset built from the ISL animation dataset of Krishna et al. 2020 ('Virtual Indian Sign Language interpreter'); no name given -> unnamed. Paper says code/models/datasets 'are opensourced' but gives no URL; one web search found no repo. ISLRTC dictionary only used qualitatively (Fig. 3). Wording 'Children born Hearing Impaired (HI)' - not enough for ethics yes."
+ }
+}

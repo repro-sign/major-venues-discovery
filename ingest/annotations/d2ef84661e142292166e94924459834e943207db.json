@@ -1,0 +1,7 @@
+{
+ "paper_id": "d2ef84661e142292166e94924459834e943207db",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Our observations confirm that the avatars can perform a substantial range of recognizable expres- sions.",
+ "notes": "Avatar facial expression synthesis (AZee/FACSHuman); evaluation is qualitative only (videos, observations, Table 1 of limitations), no automatic metrics."
+}

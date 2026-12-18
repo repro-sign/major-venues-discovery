@@ -1,0 +1,45 @@
+{
+ "paper_id": "9a7d07bb7d86ed0fd4825ea97ad18f7ba3bc7a60",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We conducted a series of evaluations in order to investigate whether non-manual components would improve signs’ recognition accuracy.",
+ "notes": "Isolated sign classification (20 classes: 10 question signs x statement/question) on clips extracted from the Question-Statement subset of the new K-RSL corpus. Table 3 (R(2+1)D vs logistic regression manual / manual+non-manual, mean over 10 random splits) and Table 4 (feature combinations) - both included. Signed language: Kazakh-Russian Sign Language has no own ISO 639-3 code; used rsl (Russian SL), paper says KRSL and RSL are mutually intelligible - checker please confirm. Spoken languages left empty: paper only mentions Russian/Kazakh mouthing, label language of the release not stated. R(2+1)D pre-trained on 65M videos (Ghadiyaram et al.) is only a pre-trained starting point, not listed. No code repo in paper; web search found only dataset pages (krslproject.github.io), so code N/A. Logistic regression trained with scikit-learn. Ethics: no problematic wording.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "K-RSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "K-RSL",
+    "license": "",
+    "url": [
+     "https://krslproject.github.io/krsl-corpus"
+    ],
+    "signed_languages": [
+     "rsl"
+    ],
+    "spoken_languages": [],
+    "comments": "Kazakh-Russian Sign Language corpus by Imashev, Mukushev, Kimmelman, Sandygulova (Nazarbayev University / University of Bergen), CoNLL 2020. 28,250 videos of phrases (vocabulary 600 signs) recorded with a Logitech C920 webcam on green background by 5 hearing native-signer interpreters (+5 deaf native signers for one subset); four subsets: question-statement pairs, emotion signs, emotional question-statement pairs, minimal pairs; annotations of manual and non-manual components, OpenPose keypoints, isolated sign clips. Announced as publicly available at the URL."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (R(2+1)D full frame; logistic regression manual vs manual+non-manual, mean and std of accuracy over 10 random train/test splits) and Table 4 (accuracy of logistic regression for feature combinations), Question-Statement subset, 20 classes",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "As expected, non-manual features improved the results by 3.6% on average (from 73.4% accuracy to 77% accuracy). At the same time, improvement was not very high.",
+  "comments": ""
+ }
+}

@@ -1,0 +1,21 @@
+{"paper_id": "a350346d12f2f8b89de4f8b100b41cfdfbf2e095", "decision": "include", "reason": "", "evidence": "We extensively evaluate SIGNLLM, demonstrating that our model achieves state-of-the-art performance on SLP tasks across eight sign languages.",
+ "notes": "Main experiment: back-translation evaluation of Text to Pose on Prompt2Sign: Table 2 (ASL part), Table 3 (6 low-resource languages: DSGS, LSF-CH, LIS-CH, LSA, KSL, TSL), Table 4 (GSL part = PHOENIX14T). Table 5 and Fig. 4 (DTW) are ablations; Table 6 is a rendered-video study (secondary). Datasets: Prompt2Sign is a reprocessed compilation (OpenPose -> compressed 3D pose + prompts) of How2Sign, PHOENIX-2014T, KSL (Yang et al. 2019, matched to catalogue 'Korean Sign Language Dataset' by citation/URL; the split sizes in Table 1 (2,400/400/400) do not obviously match the 1,229 videos in that record - checker verify), Signsuisse (cited via WMT-SLT23; matched to proposed 'SignSuisse', covering DSGS/LSF-CH/LIS-CH), LSA64 and AUTSL; all source datasets listed as borderline because the models are trained/tested on their reprocessed versions. Prompt2Sign spoken languages guessed from the source corpora (English/German/French/Italian/Spanish/Korean/Turkish) - paper only says 120 English templates and 210 templates for other languages. copied_scores=yes: Table 4 baseline rows (Progressive Transformers 11.82/10.51 etc.) are identical to values published on PHOENIX14T in earlier papers, and Table 2 notes NSA/NSLP-G 'have not been tested on the dev set, and there is no source code' (i.e. reported numbers). Several citations are broken ('[? ]' for Fast-SLP Transformers). Code: paper gives only the project page https://signllm.github.io; that page links https://github.com/SignLLM/Prompt2Sign (data-processing tools) and states the project 'will not be open-sourced' (model code not released); license CC BY-NC 4.0 stated in the page FAQ. Societal-impact text says 'assist people with disabilities' - not flagged.",
+ "fields": {
+  "area_of_slp": ["Generation / production", "Translation"],
+  "sub_area_of_slp": ["Text-to-pose"],
+  "code_repos": ["https://github.com/SignLLM/Prompt2Sign"],
+  "datasets": ["Prompt2Sign", "How2Sign", "PHOENIX-2014-T", "Korean Sign Language Dataset", "SignSuisse", "LSA64", "AUTSL"],
+  "new_datasets": [
+   {"name": "Prompt2Sign", "license": "CC BY-NC 4.0", "url": ["https://signllm.github.io/Prompt2Sign/", "https://github.com/SignLLM/Prompt2Sign"], "signed_languages": ["ase", "gsg", "sgg", "slf", "ssr", "aed", "kvk", "tsm"], "spoken_languages": ["eng", "deu", "fra", "ita", "spa", "kor", "tur"], "comments": "Fang et al. (SignLLM, ICCV Workshops 2025): multilingual sign language production dataset built by reprocessing public datasets (How2Sign, PHOENIX-2014T, KSL, Signsuisse (DSGS, LSF-CH, LIS-CH), LSA64, AUTSL) with OpenPose into a compressed 3D upper-body+hand pose format, paired with subtitle text and automatically generated prompt templates. Train/dev/test clips e.g. ASL 31,047/1,739/2,343, GSL 7,096/519/642, TSL 28,142/4,418/3,742. Spoken languages inferred from source corpora."}
+  ],
+  "metrics": ["BLEU-1", "BLEU-2", "BLEU-3", "BLEU-4", "ROUGE"],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (ASL Text to Pose, back-translation BLEU-1..4 and ROUGE, dev/test, baselines and SignLLM M/P variants), Table 3 (multilingual Text to Pose, DSGS/LSF-CH/LIS-CH/LSA/KSL/TSL, 6x40M and 6x120M M-mode) and Table 4 (GSL Text to Pose, BLEU-4 and ROUGE dev/test)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We extensively evaluate SIGNLLM, demonstrating that our model achieves state-of-the-art performance on SLP tasks across eight sign languages.",
+  "comments": "Main results Tables 2-4 (ASL, six low-resource languages, GSL) on Prompt2Sign; Table 5 ablation; Table 6 rendered-video back-translation secondary. Model code not released (project page says it will not be open-sourced)."
+ }}

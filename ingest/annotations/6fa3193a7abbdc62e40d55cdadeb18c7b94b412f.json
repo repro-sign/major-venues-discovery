@@ -1,0 +1,8 @@
+{
+ "paper_id": "6fa3193a7abbdc62e40d55cdadeb18c7b94b412f",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Results showed a high acceptance rate of the presented solution, even though the comprehensibility of the avatar's signing was rather low.",
+ "notes": "System description of a MediaPipe->Blender->HoloLens DGS avatar pipeline; evaluation is only a qualitative user study (8 participants, wizard-of-Oz), no automatic metrics. Also uses HoloLens AR glasses for display (not the reason chosen).",
+ "fields": {}
+}

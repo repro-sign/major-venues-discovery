@@ -1,0 +1,7 @@
+{
+ "paper_id": "7bc24ae75e8680a40dfb487795dade244ae91042",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, we motivate research on this topic and identify open questions and challenges in this space, including DHH users' interests in this technology, the types of commands they may use, and the open design questions in how to structure the conversational interaction in this sign-language modality.",
+ "notes": "HCI position/methods paper (interviews, survey, Wizard-of-Oz); no computational method and no quantitative experiments either."
+}

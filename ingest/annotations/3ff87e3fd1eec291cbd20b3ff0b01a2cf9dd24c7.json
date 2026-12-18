@@ -1,0 +1,42 @@
+{
+ "paper_id": "3ff87e3fd1eec291cbd20b3ff0b01a2cf9dd24c7",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Text-to-gloss glossification on PHOENIX-2014-T and CSL-Daily (both stressed in abstract). PER (program error rate) is not in ref_metrics, proposed as new; it is only reported for the authors' own editing-program models. Table 2 caption: 'We report official results or results from officially released models when possible, and use (†) to denote our reproduced results otherwise' -> copied_scores yes. Human evaluation: two deaf native CSL judges ranked outputs on correctness/adequacy (Table 4, CSL-Daily) -> yes. Paper says 'Code will be made public' but no URL; a web search found no repository -> N/A. Uses pre-trained fastText German/Chinese embeddings (not listed as datasets). 'for the Deaf (hard-of-hearing) community' - no ethics issue.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "ROUGE-L",
+   "BLEU-3",
+   "BLEU-4",
+   "PER"
+  ],
+  "new_metrics": [
+   {
+    "name": "PER",
+    "url": [],
+    "comments": "Program error rate: WER-style edit distance between the predicted editing program and the minimal ground-truth editing program (Li et al., AAAI 2022)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (a) RWTH-PHOENIX-WEATHER-2014T and (b) CSL-Daily: all rows (Text2Sign, Zhang et al, EditNTS, CopyNet, Baseline, Edit-Att, Edit-Att + LRL), test set; PER, ROUGE-L, BLEU-3, BLEU-4.",
+  "compute_requirements": "We train our networks for 150 epochs, which is sufficient for all the models to converge, each taking around 30 hours on a single NVIDIA P100 GPU.",
+  "textual_conclusion": "Results show that our approach outperforms previous glossification models by a large margin, improving the BLEU-4 score from 16.45 to 18.89 on RWTH-PHOENIX-WEATHER-2014T and from 18.38 to 21.30 on CSL-Daily.",
+  "comments": "Human evaluation (Table 4, two deaf CSL judges, CSL-Daily subset) complements the main automatic results."
+ }
+}

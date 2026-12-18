@@ -1,0 +1,44 @@
+{
+ "paper_id": "06c8cdd8c517e45adcbb519d77c897aaa6766282",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment: Table 2 (single best system, val and test). Hyperparameter tables 5-8 are validation rBLEU ablations (secondary). Table 1 BLEU values for other datasets are copied but not the main experiment table. Input I3D features are taken from Duarte et al. 2022 (sign language retrieval, How2Sign) - not re-extracted, so How2Sign is the only dataset; ImageNet/Kinetics only for the I3D backbone pre-training. 'BLEU' = SacreBLEU corpus BLEU (paper says equivalent to BLEU-4). rBLEU (reduced BLEU, from Dey et al. 2022) not in catalogue -> new metric. Code URL from paper footnote; text extraction shows 'slt how2sign wicv2023' (underscores lost) - URL written with underscores, matching the header URL 'slt_how2sign_wicv2023'.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/imatge-upc/slt_how2sign_wicv2023"
+  ],
+  "datasets": [
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "rBLEU"
+  ],
+  "new_metrics": [
+   {
+    "name": "rBLEU",
+    "url": [],
+    "comments": "Reduced BLEU: BLEU computed after removing a blacklist of frequent low-content words (articles, prepositions, pronouns) from reference and hypothesis (Dey et al., WMT 2022)."
+   }
+  ],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, row 'Ours', val and test: rBLEU, BLEU-1, BLEU-2, BLEU-3, BLEU (test BLEU 8.03).",
+  "compute_requirements": "Our training process takes 3.5 hours on a single NVIDIA GeForce RTX 2080 Ti GPU.",
+  "textual_conclusion": "In this work, we made an open-source implementation that serves as a first baseline for sign language translation on the How2Sign dataset, a large and complex dataset. Our approach achieved a BLEU score of 8.03, inidicating a certain level of understanding of the signed utterances, which is on par with results reported for OpenASL [54], a publicly available dataset of comparable complexity.",
+  "comments": "Hyperparameter search results (Tables 5-8, validation rBLEU) are secondary."
+ }
+}

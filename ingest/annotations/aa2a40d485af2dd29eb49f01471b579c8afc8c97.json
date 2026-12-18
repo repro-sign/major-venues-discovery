@@ -1,0 +1,7 @@
+{
+ "paper_id": "aa2a40d485af2dd29eb49f01471b579c8afc8c97",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this paper we describe STS-korpus, a web corpus tool for Swedish Sign Language (STS) which we have built during the past year, and which is now publicly available on the internet.",
+ "notes": "System/tool description of a web corpus interface; no experiments or metrics (only informal teacher feedback)."
+}

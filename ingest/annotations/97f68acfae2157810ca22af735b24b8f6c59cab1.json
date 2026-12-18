@@ -1,0 +1,56 @@
+{
+ "paper_id": "97f68acfae2157810ca22af735b24b8f6c59cab1",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments on four sign language datasets demonstrate state-of-the-art alignment performance",
+ "notes": "Main experiment = subtitle-to-signing alignment, Table 2 (F1@0.50 on BOBSL, How2Sign, WMT-SLT SRF, SwissSLi). Datasets used to fine-tune components that appear as rows of Table 2 are listed (BSL Corpus for Segmentation-BSLCP; BOBSL sign spottings; PopSign/ASL Citizen/Sem-Lex for SignCLIP-ASL; Signsuisse for SignCLIP-Suisse). NOT listed: Public DGS Corpus (training data of the off-the-shelf segmentation model of Moryossef et al. 2023) and Spreadthesign (pretraining of the off-the-shelf SignCLIP-multilingual checkpoint) - add them if pretraining by others should count. SwissSLi is not in the catalogue -> new record; the paper gives no URL for it and it is unclear whether the newly annotated 14 mitenand episodes are released. Sub-area 'Subtitle alignment' is a new free-form tag. copied_scores=yes is uncertain: SAT/SAT+ BOBSL numbers are probably taken from Bull et al. 2021 / Jang et al. 2025a (not stated explicitly); SAT on WMT-SLT was trained by the authors. Annotation by DSGS experts produced ground truth, it is not a human evaluation of system output.",
+ "fields": {
+  "area_of_slp": [
+   "Alignment"
+  ],
+  "sub_area_of_slp": [
+   "Subtitle alignment"
+  ],
+  "code_repos": [
+   "https://github.com/J22Melody/SEA",
+   "https://github.com/J22Melody/fairseq/tree/main/examples/MMPT"
+  ],
+  "datasets": [
+   "BOBSL",
+   "How2Sign",
+   "WMT-SLT 2022 SRF",
+   "SwissSLi",
+   "BSL Corpus",
+   "PopSign ASL v1.0",
+   "ASL Citizen",
+   "Sem-Lex",
+   "SignSuisse"
+  ],
+  "new_datasets": [
+   {
+    "name": "SwissSLi",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "sgg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "SwissSLi: multi-parallel sign language corpus for Switzerland (Jiang, Göhring, Moryossef, Sennrich & Ebling, LREC-COLING 2024, University of Zurich). In 'Segment, Embed, and Align' (ACL 2026) the DSGS/German 'mitenand' program part is used: 14 episodes (~12 h, 554 subtitles, test-only, 7 val/7 test) translated offline by deaf translators, whose subtitle timings were newly manually aligned by DSGS experts for that paper. The corpus covers other Swiss sign languages too; only DSGS is listed here. URL not given in the paper."
+   }
+  ],
+  "metrics": [
+   "Segmental F1@IoU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, all rows (static baselines, SAT/SAT+, Segment and Align, Segment, Embed, and Align variants), F1@0.50 on val and test of BOBSL, How2Sign, WMT-SLT SRF and SwissSLi.",
+  "compute_requirements": "Finetuning takes less than 3 days on an NVIDIA RTX A6000 GPU with 48 GB of GPU memory. (Parameter random search: up to 10 000 iterations, approximately 1 day, running on 128 CPU workers.)",
+  "textual_conclusion": "Splitting the problem into sign segmentation, cross-modal embedding, and global alignment via DP, SEA attains SOTA alignment results across diverse languages and data sources.",
+  "comments": "Metric is F1@0.50 (subtitle counted correct when IoU with ground truth >= 0.5), following Bull et al. (2021). WMT-SLT SRF re-split: 4 episodes each for dev and test taken from the original training set."
+ }
+}

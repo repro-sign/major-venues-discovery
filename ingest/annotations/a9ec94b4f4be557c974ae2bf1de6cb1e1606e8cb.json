@@ -1,0 +1,67 @@
+{
+ "paper_id": "a9ec94b4f4be557c974ae2bf1de6cb1e1606e8cb",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We benchmark state-of-the-art models on the key tasks, including fingerspelling detection, isolated fingerspelling recognition, and fingerspelling recognition in context.",
+ "notes": "Dataset paper with several equally important benchmark tasks (IFSR Table 3, FSD/FSD-R Table 4, FSR-Context in text). Lab data recorded with Kinect-V2/RealSense RGB-D, but only RGB front view used and data released: not specialized hardware. Benchmarks use public models (no own code); project page https://xins0909.github.io/BANZ-FS/ (opened; no code repo, no license listed), so code_repos N/A. Table 3/4 text extraction is garbled; I did not render the page since no numbers were copied into fields. FSR-Context evaluated on the expanded 'Auslan-Daily News V2' (Appendix C.3, extended by the authors); its URL is not given in the paper. MM-WLAuslan added (I3D fine-tuned on it for RGB features; borderline). FSR-Context could also justify area Translation, but it is scored only with letter accuracy (no BLEU in the main text; BLEU/ROUGE only in Appendix Table 10), so left out.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Signing detection"
+  ],
+  "sub_area_of_slp": [
+   "Isolated fingerspelling videos",
+   "Fingerspelling detection"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "BANZ-FS",
+   "Auslan-Daily",
+   "MM-WLAuslan"
+  ],
+  "new_datasets": [
+   {
+    "name": "BANZ-FS",
+    "license": "CC BY-NC-SA 4.0",
+    "url": [
+     "https://xins0909.github.io/BANZ-FS/"
+    ],
+    "signed_languages": [
+     "asf",
+     "bfi",
+     "nzs"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "BANZSL two-handed fingerspelling dataset (Shen et al., Univ. of Queensland, ICLR 2026): >35K fingerspelling instances, 116 signers, from ABC News with Auslan broadcasts, lab recordings (multi-view RGB-D) and BSL/NZSL YouTube videos; temporal FS boundaries, letter sequences, aligned lexicon and English subtitles; tasks IFSR, FSD, FSD-R, FSR-Context. Release of web parts via URLs + annotations under CC BY-NC-SA 4.0 with EULA."
+   },
+   {
+    "name": "Auslan-Daily",
+    "license": "CC BY-NC-SA 4.0",
+    "url": [],
+    "signed_languages": [
+     "asf"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Auslan-Daily (Shen et al., NeurIPS 2023 Datasets & Benchmarks): Auslan translation dataset of daily communication and ABC News with Auslan videos. Used here in its extended 'Auslan-Daily News V2' version (29,669 sentence-aligned segments, 27 signers) released with BANZ-FS (ICLR 2026)."
+   }
+  ],
+  "metrics": [
+   "Letter accuracy",
+   "AP@IoU",
+   "AP@Acc"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (IFSR, Letter Accuracy, train News/Lab/Web/Full x test News/Lab/Web/Full; Iterative-Att, MiCT-RANet, TS-FS-Reg, FS-PoseNet, HandReader); Table 4 (FSD AP@IoU0.5 and FSD-R AP@Acc0.5; Bi-LSTM CTC, Modified R-C3D, TS-FS-Det, MT-FS-Det, SL-Seg); Section 5.2 FSR-Context Letter Accuracy on Auslan-Daily News V2 (GFSLT-VLP 16.4%, T5 10.2%, ByT5 25.8%).",
+  "compute_requirements": "All the training and fine-tuning experiments are run on a machine with four NVIDIA GeForce RTX 3090 GPUs.",
+  "textual_conclusion": "Experimental results show that BANZ-FS presents substantial challenges while offering rich opportunities for BANZSL understanding and broader sign language technology.",
+  "comments": "Several benchmark tasks are equally important (Tables 3, 4 and FSR-Context in Sec. 5.2). Appendix Table 10 (SLT on Auslan-Daily News V1/V2) and Table 11 (window ablation) are secondary."
+ }
+}

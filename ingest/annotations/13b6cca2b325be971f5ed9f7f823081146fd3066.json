@@ -1,0 +1,7 @@
+{
+ "paper_id": "13b6cca2b325be971f5ed9f7f823081146fd3066",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "As result, a professionally created SL data-set via state-of-the-art 3D motion capture technology is introduced.",
+ "notes": "Dataset/recording-protocol paper (MC-TRISLAN, Czech SL mocap, 18 h); no model training or numerical evaluation. Also relies on optical marker-based motion capture, but data is released, so hardware is not the reason."
+}

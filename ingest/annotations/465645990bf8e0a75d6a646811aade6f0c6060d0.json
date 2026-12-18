@@ -1,0 +1,73 @@
+{
+ "paper_id": "465645990bf8e0a75d6a646811aade6f0c6060d0",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "BORDERLINE, check decision first. The paper is mainly a linguistic kinematic analysis (Spearman correlations of spatial/temporal reduction, Table 1; durations), recorded with a Vicon mocap system (18 cameras, 73 markers); the data is only 'made available to researchers upon proper agreements'. Arguments to exclude: (a) main experiment is the kinematic analysis, which has no automatic-metric evaluation of an SLP system; (b) 'Requires specialized hardware' (mocap) without public release. I included it because the paper does run a computational SLP experiment with automatic metrics (sign spotting with pre-trained SignCLIP and I3D encoders, Table 2, MRR and R@10/R@50) listed as contribution 4, and took that as the main experiment for the fields below. Datasets: the pre-trained encoders are used off the shelf (no training by the authors); I still listed their pre-training/fine-tuning data (Spreadthesign, PopSign ASL v1.0, ASL Citizen, Sem-Lex for SignCLIP; BSL-1K for I3D) as borderline per instructions; remove if checker disagrees. Kinetics (I3D initialisation) not listed. The new mocap dialogue dataset has no name. Table 2 is garbled in the text extraction (rows/columns hard to map); render page 8 before reproducing. No code repository found in the paper; no web search result checked beyond the paper (no code mentioned). The embedding-based entrainment metrics (Delta cos, slopes, self-similarity, Sec. 4.3) were not listed as metrics.",
+ "fields": {
+  "area_of_slp": [
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Sign spotting"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id",
+   "ASL STEM Wiki",
+   "Atomic Hands",
+   "Spreadthesign",
+   "PopSign ASL v1.0",
+   "ASL Citizen",
+   "Sem-Lex",
+   "BSL-1K"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "ASL STEM (biology) motion-capture dataset by Imai, Kezar, Aichler, Inan, Walker, Wooten, Quandt, Alikhani (Northeastern Univ., Gallaudet Univ., Univ. of Pittsburgh; LREC 2026): Vicon mocap (120 fps, 18 cameras, 73 markers) plus 2D RGB video of two deaf fluent signers: an 8.52-minute instructor-student biology dialogue and 77 isolated STEM vocabulary signs by the student; ELAN annotation with English sentence translation tier and SLAASH ID-glossed STEM sign tier. Ad-hoc dataset created for 'How Pragmatics Shape Articulation: A Computational Case Study in STEM ASL Discourse'; data must be requested from the authors ('can be made available to researchers upon proper agreements')."
+   },
+   {
+    "name": "Atomic Hands",
+    "license": "",
+    "url": [
+     "https://atomichands.com/"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Atomic Hands (Wooten and Spieker, 2022): website with educational STEM resources in ASL signed by deaf experts. The paper uses one video ('ASL Signs - cell division, mitosis, meiosis', solo lecture) with permission of the creators, re-annotated by the authors."
+   }
+  ],
+  "metrics": [
+   "MRR",
+   "R@K"
+  ],
+  "new_metrics": [
+   {
+    "name": "MRR",
+    "url": [],
+    "comments": "Mean reciprocal rank: average of 1/rank of the correct items in a ranked retrieval list (here windows with IoU >= 0.3 with the ground-truth sign)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (sign spotting): MRR, R@10, R@50 for I3D and SignCLIP over the input contexts (instructor dialogue, instructor dialogue avatar, student dialogue, student dialogue avatar, ASL STEM Wiki monologue, instructor monologue).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our analyses further revealed that current embedding models struggle to generalize to such pragmatic variation due to the limitations of training paradigms that rely predominantly on interpreter or isolated vocabulary data.",
+  "comments": "Most of the paper is a kinematic (motion-capture) analysis of articulatory reduction (Table 1, Figures 3-4); the computational SLP experiment is the sign-spotting evaluation of pre-trained SignCLIP and I3D encoders (Table 2). Encoders are used off the shelf, no training."
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "paper_id": "60adf4789a6768db98aec4a5911cf90e2b659cdf",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "MRR is not in ref_metrics, proposed as new. Datasets: WLASL (WLASL2000 benchmark, train/test) plus ASL-LEX 2.0 phonological labels used as auxiliary training targets (both are part of the main system). Table 3 (phoneme-subset selection on WLASL val) and Figure 3 (phoneme classification accuracy, numbers only in a bar chart) are secondary. Code repo link in paper footnote 3 (released dataset and modified models); not opened. No compute info. Ethics: none found.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/leekezar/ImprovingSignRecognitionWithPhonology"
+  ],
+  "datasets": [
+   "WLASL",
+   "ASL-LEX 2.0"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-3 accuracy",
+   "MRR"
+  ],
+  "new_metrics": [
+   {
+    "name": "MRR",
+    "url": [],
+    "comments": "Mean reciprocal rank of the correct sign in the ranked predictions (1 = top prediction correct, 1/2000 = ranked last)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: SL-GCN and Transformer, each without (✗) and with (✓) auxiliary phoneme predictions (handshape + minor location), WLASL test set columns 'all', 'wP', 'w/oP'; %A@1, %A@3, MRR (mean ± std over four seeds).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "These auxiliary predictions lead to a nearly 9% absolute gain in sign recognition accuracy on the WLASL benchmark, with consistent improvements in ISLR regardless of the underlying prediction model architecture.",
+  "comments": ""
+ }
+}

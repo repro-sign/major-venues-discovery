@@ -1,0 +1,107 @@
+{
+ "paper_id": "4dd8163009e1de1aee0710af48e9dfa07cbe998c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Area: the task is called 'unsupervised speech-to-sign language recognition' but the input is speech, and evaluation is speech<->sign retrieval (R@k) plus unit error rate on sign cluster units; I chose Retrieval + Unsupervised / representation learning; checker may prefer Recognition. Fingerspelling side uses static ASL Alphabet images. Main experiment = Table 2 (character-level, FS LJSpeech) and Table 3 (word-level, ASL LibriSpeech); Tables 4-5 and figures are analyses. Table 2 caption says FS LJSpeech while Sec. 4.1 says the CPC encoder is trained on Fingerspelling LibriSpeech, so both derived corpora listed. The derived corpora (FS LibriSpeech, FS LJSpeech, ASL LibriSpeech) are constructed by the authors; no release URL given. 'Unvoiced dataset (Nagaraj, 2018)' and ASL Alphabet seem to be the same Kaggle image set (87k images, matches Table 1); mapped to catalogue 'ASL Alphabet'. LibriSpeech: no URL in paper, left empty. I3D (ImageNet + Charades) and wav2vec 2.0 (LibriLight) pre-training not listed. Code URL given in the paper as 'cactuswiththoughts/UnsupSpeech2Sign.git'; confirmed via GitHub API that github.com/cactuswiththoughts/UnsupSpeech2Sign exists. Ethics: 'normal-hearing people' / 'a hearing-impaired and a normal hearing' contrast set to yes; borderline (audiological term), checker should decide. Tables 2 and 3 are garbled in the extracted text; render pages 5-6 before reproducing numbers.",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval",
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Speech-to-sign retrieval"
+  ],
+  "code_repos": [
+   "https://github.com/cactuswiththoughts/UnsupSpeech2Sign"
+  ],
+  "datasets": [
+   "ASL Alphabet",
+   "MS-ASL",
+   "LibriSpeech",
+   "LJSpeech",
+   "Fingerspelling LibriSpeech",
+   "Fingerspelling LJSpeech",
+   "ASL LibriSpeech"
+  ],
+  "new_datasets": [
+   {
+    "name": "LibriSpeech",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "960-hour English read-speech corpus from audiobooks (Panayotov et al. 2015). Speech-only; used as the speech side and as transcript source for the derived fingerspelling/ASL corpora in 'Listen, Decipher and Sign' (ACL Findings 2023)."
+   },
+   {
+    "name": "LJSpeech",
+    "license": "",
+    "url": [
+     "https://keithito.com/LJ-Speech-Dataset/"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "LJ Speech dataset (Ito and Johnson, 2017): single-speaker English read speech. Speech-only; used to build the Fingerspelling LJSpeech corpus in 'Listen, Decipher and Sign'."
+   },
+   {
+    "name": "Fingerspelling LibriSpeech",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Synthetic sentence-level fingerspelling corpus built by Wang et al. ('Listen, Decipher and Sign', ACL Findings 2023) by replacing each letter of LibriSpeech transcripts with a randomly chosen ASL Alphabet image (Kaggle, Nagaraj 2018), subsets of 100/300/500/1000 images per letter; dev-clean as validation. No release stated; ad-hoc dataset created for 'Listen, Decipher and Sign: Toward Unsupervised Speech-to-Sign Language Recognition'; data must be requested from the authors."
+   },
+   {
+    "name": "Fingerspelling LJSpeech",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Synthetic sentence-level fingerspelling corpus built by Wang et al. (ACL Findings 2023) from LJSpeech transcripts and ASL Alphabet letter images (13.1k train sentences, 348 valid, 523 test per Table 1). Ad-hoc dataset created for 'Listen, Decipher and Sign: Toward Unsupervised Speech-to-Sign Language Recognition'; data must be requested from the authors."
+   },
+   {
+    "name": "ASL LibriSpeech",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Word-level corpus built by Wang et al. (ACL Findings 2023): LibriSpeech sentences (>=5 words) filtered to words present in MS-ASL, each word mapped to a randomly chosen MS-ASL sign video (11.6k of 25k MS-ASL videos still downloadable); subsets with vocabulary 100/200/500/1000 following MS-ASL splits. Ad-hoc dataset created for 'Listen, Decipher and Sign: Toward Unsupervised Speech-to-Sign Language Recognition'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "UER",
+   "R@K"
+  ],
+  "new_metrics": [
+   {
+    "name": "UER",
+    "url": [],
+    "comments": "Unit error rate: (insertions + deletions + substitutions) / number of reference units x 100, over predicted vs true sign cluster units (character- or word-level)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 2 (character-level, FS LJSpeech: UER and A->V / V->A R@1/5/10 for Harwath et al. supervised topline, wav2vec-U, wav2vec-U 2.0, speech2sign-U with 100/300/500/1000 images per letter) and Table 3 (word-level, ASL LibriSpeech vocab 98/193/468/877: UER and R@1/5/10 for supervised topline, wav2vec-U, speech2text-U, speech2sign-U).",
+  "compute_requirements": "All experiments are done on four 16GB NVIDIA V100 GPUs and all models are implemented using Pytorch (Paszke et al., 2019) and Fairseq (Ott et al., 2019).",
+  "textual_conclusion": "On various unpaired speech and ASL datasets, our models consistently outperform previous unsupervised models such as wav2vec-U. Further, we found our model reliable to train for a variety of vocabulary sizes and robust against various types of noise in both speech and visual modalities.",
+  "comments": "Main results: Table 2 (character-level, fingerspelling images) and Table 3 (word-level, MS-ASL videos); Tables 4-5 and Figures 2-4 are analyses."
+ }
+}

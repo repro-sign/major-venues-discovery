@@ -1,0 +1,37 @@
+{
+ "paper_id": "3e178c96eed01ba574c6f31b007300146c88793f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate our approach on three SLT bench- mark datasets: Phoenix-2014T, CSL-Daily, and How2Sign.",
+ "notes": "Main experiment taken as Table 1 (SAME vs TTA baselines on PHOENIX-2014-T and CSL-Daily) plus Tables 2-3 (SAME plugged into existing SLT models), since the abstract stresses both claims and the paper groups all three under 'Main Results'. How2Sign only appears in Table 3; drop it if the checker restricts to Table 1. Datasets are re-split by signer (source signers vs unseen target signers), not official splits - split details not given in the main text. No code URL in paper; one web search found none. Copied scores: 'all SLT backbones are re-trained and evaluated under the same source/target signer split', so no.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (all rows: Source, TENT, EATA, CoTTA, SAR, BeCoTTA, AEO, SAME; BLEU-1..4 on unseen target signers of PHOENIX-2014-T and CSL-Daily, averaged over 3 runs); secondarily Table 2 (SLT models with/without SAME on PHOENIX-2014-T and CSL-Daily) and Table 3 (How2Sign).",
+  "compute_requirements": "All TTA experiments are conducted on a single NVIDIA RTX 4090 GPU.",
+  "textual_conclusion": "Experiments demonstrate our method outperforms existing TTA methods and achieves consistent improvements on multiple SLT models, offering a practical solution for real-world deployment.",
+  "comments": "Signer-split test-time adaptation setting (pre-train on a signer subset, adapt to unseen signers) on each dataset rather than the standard splits."
+ }
+}

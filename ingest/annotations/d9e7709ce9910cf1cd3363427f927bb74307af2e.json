@@ -1,0 +1,8 @@
+{
+ "paper_id": "d9e7709ce9910cf1cd3363427f927bb74307af2e",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper we focus on the question of design of the prototypes’ interface and its evaluation.",
+ "notes": "Interface design of an educational website (Sign'Maths) with LSF videos, evaluated through user tests; no computational processing of sign language and no automatic metrics (would also fail the quantitative-experiments criterion).",
+ "fields": {}
+}

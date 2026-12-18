@@ -1,0 +1,39 @@
+{
+ "paper_id": "a0cf790c3a650d8cf4d201e17a12ec84812bee60",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our system achieves 0.3 BLEU score and 0.195 Chrf score on the official test set.",
+ "notes": "Main results (Table 2) are on the WMT-SLT 22 development set; test-set scores (0.3 BLEU, 0.195 chrF) appear only in abstract/introduction, chrF not listed in metrics for that reason (add if test result counts). Paper cites 'ROUGE (Lin, 2004)' without specifying variant -> 'ROUGE'. WLASL listed because the main system's I3D is pretrained on it (sign-specific pretraining, part of the system); BSL-1K and Kinetics only in the Table 5 ablation. Dev set is the WMT-SLT 22 dev data, not separately catalogued. Sockeye baselines are taken from the official repo, so copied_scores=yes. No code link in paper; one web search found none, so N/A. Tables 3-5 (hyperparameters, pretraining) are secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WMT-SLT FocusNews",
+   "WMT-SLT 2022 SRF",
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, row 'Ours' (FN,Srf training data) vs. the Sockeye baselines, development set, ROUGE and BLEU-1 to BLEU-4.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our model outperforms Sockeye baselines, which are models based on the pre-extracted human pose. However, the overall values in different metrics are very low.",
+  "comments": "Results in the main table are on the WMT-SLT 2022 development set; official test scores only quoted in the abstract.",
+  "notes": ""
+ }
+}

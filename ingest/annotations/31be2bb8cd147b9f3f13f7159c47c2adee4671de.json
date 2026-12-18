@@ -1,0 +1,7 @@
+{
+ "paper_id": "31be2bb8cd147b9f3f13f7159c47c2adee4671de",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "the empirical analysis is based on a single interactional repair sequence from a Japanese Sign Language (JSL) corpus",
+ "notes": "Critical survey plus a qualitative and kinematic case study of one JSL repair sequence: Pearson correlations of mouth opening and hand energy (Table 2), and an attention-entropy probe of GFSLT-VLP. No SLT system is evaluated with translation or recognition metrics, so there is no main experiment with automatic metrics. Borderline only because of these numbers."
+}

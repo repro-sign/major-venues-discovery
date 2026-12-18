@@ -1,0 +1,35 @@
+{
+ "paper_id": "999d601e4885682b912d328a8732192c3f5c4b7e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment: isolated-sign recognition on a filtered LSFB-ISOL (700 signs, 77,900 instances, signer-independent 70/30 split) with a pose-based ViT-like transformer. The grid searches (Tables 2 and 4, accuracy) form the ranking. Table 5 compares with other papers' scores on other datasets (MS-ASL, WLASL, BSL-1K, DEVISIGN-D), which are copied, so copied_scores=yes; those datasets are not listed because they were not used. The best model's top-1 is given as 54% in the text and 54.4% in Tables 4/5. Precision (51%) and recall (43%) appear only in the text. One web search found no official code repo. The usability test with 4 users (scenario success 87-98%) evaluates the web app, not the model output, so includes_human_evaluation=no. Uses 'deaf community' and 'deaf people' throughout: no ethical issue.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "LSFB-ISOL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-10 accuracy",
+   "Precision",
+   "Recall"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 2 and 4 (train/test accuracy of the grid-searched configurations on filtered LSFB-ISOL, 700 signs) and the LSFB classifier row of Table 5 (top-1 54.4, top-10 83.4); precision 51% / recall 43% from Sec. 5.5 text",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our model is able to classify 700 signs with a top-10 accuracy of 83%, and is light enough to be run on embedded devices if needed. The model achieves competitive results while being 10 times lighter than alternative solutions.",
+  "comments": "Other rows in Table 5 are scores reported by other papers on different datasets (MS-ASL, WLASL, BSL-1K, DEVISIGN-D)."
+ }
+}

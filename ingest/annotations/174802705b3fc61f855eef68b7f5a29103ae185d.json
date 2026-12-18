@@ -1,0 +1,38 @@
+{
+ "paper_id": "174802705b3fc61f855eef68b7f5a29103ae185d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our method achieves state-of-the-art accuracy compared to previous skeleton-aware methods on four large-scale SLR benchmarks.",
+ "notes": "Main experiment = isolated SLR on four benchmarks (Tables 5-8: WLASL, MSASL, SLR500, NMFs-CSL), all equally weighted. SLR500 mapped to 'USTC-CSL' (catalogue record covers the isolated 500-word subset). Tables are garbled in text extraction; values not needed for the record but check row structure on PDF pages 6-7. WLASL/MSASL report per-instance (P-I) and per-class (P-C) accuracy; SLR500/NMFs-CSL report Top-1 -> 'top-1 accuracy' + 'Per-class accuracy'. Baseline rows cite prior papers with '-' for missing values, so copied. No derogatory language found ('deaf individuals', 'hearing people').",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/hulianyuyy/DSTA-SLR"
+  ],
+  "datasets": [
+   "WLASL",
+   "MS-ASL",
+   "USTC-CSL",
+   "NMFs-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "Per-class accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 5 (WLASL100/300/1000/2000, P-I and P-C), Table 6 (MSASL100/200/500/1000, P-I and P-C), Table 7 (SLR500, Top-1) and Table 8 (NMFs-CSL, Top-1); row 'Ours' vs. baselines.",
+  "compute_requirements": "Our model is trained with batch size of 24 with weight decay 0.0001 on a 3090 GPU in PyTorch framework.",
+  "textual_conclusion": "Our method achieves new state-of-the-art results on four widely-used benchmarks and even outperforms RGB-based approaches in terms of both effectiveness and efficiency in most cases.",
+  "comments": "Skeleton input (133 keypoints from HRNet/MMPose, reduced to 27)."
+ }
+}

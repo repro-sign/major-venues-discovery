@@ -1,0 +1,7 @@
+{
+ "paper_id": "f21550098dc11bcc4d1e82e8a9a208341afb68bd",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper introduces the ongoing project of digitizing and phonologically transcribing the The Canadian Dictionary of ASL (Bailey and Dolby, 2002) to be used as a language resource.",
+ "notes": "Resource/annotation report (manual phonological transcription with SLP-AA software); no computational experiments."
+}

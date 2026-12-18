@@ -1,0 +1,63 @@
+{
+ "paper_id": "22e58ff28b2f4b5ddb9dc258a6df7fd3b1d6d6e0",
+ "decision": "include",
+ "reason": "",
+ "evidence": "From experimentations, the best neural model seems to be CONVNET (configured with the specific parameters in Table 4, Appendix B). Indeed, we achieved 100% accuracy (Figure 8) and 100% precision, recall, F1-score on each class.",
+ "notes": "BORDERLINE on criterion 3: the main experiment (800 runs comparing 5 models with/without data augmentation on A3LIS-147) is reported almost only as box plots (Figs 3-7). The only explicit numbers are in the text: best CONVNET 100% accuracy/precision/recall/F1 (with Fig. 8 training curve), the random baselines, and ~33% lemma matches on TGLIS-227. Included because explicit numbers exist; a checker may prefer exclude ('results only as graphs'). The authors themselves note the 100% is likely overfitting. Split: 70/30 stratified initially, later 80/20 via k-fold. TGLIS-227 (new dataset, Sec. 3) is only used for a very rough secondary test (Sec. 3.4); listed under datasets per the 'when borderline, add' rule. https://github.com/BeanRepo/TGLIS-227 holds TGLIS-227 annotations (data), not the ISLR code, so code_repos is N/A (no web search for code beyond the paper). A3LIS-147 URL is not given in the paper (only the citation Fagiani et al. 2012, doi:10.1007/978-3-642-31561-9_18).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "A3LIS-147",
+   "TGLIS-227"
+  ],
+  "new_datasets": [
+   {
+    "name": "A3LIS-147",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ise"
+    ],
+    "spoken_languages": [
+     "ita"
+    ],
+    "comments": "Italian Sign Language (LIS) isolated-sign database by the A3LAB group, Università Politecnica delle Marche, with ENS Ancona (Fagiani, Squartini, Principi, Piazza, 'A new Italian sign language database', 2012, doi:10.1007/978-3-642-31561-9_18). 1480 videos of 147 signs plus a 'silence' sign, each performed by 10 signers."
+   },
+   {
+    "name": "TGLIS-227",
+    "license": "CC BY-NC-SA 4.0",
+    "url": [
+     "https://github.com/BeanRepo/TGLIS-227"
+    ],
+    "signed_languages": [
+     "ise"
+    ],
+    "spoken_languages": [
+     "ita"
+    ],
+    "comments": "227 news items automatically segmented (YOLOv7 silence-sign detection + audio silence) from 20 RAI TG LIS newscasts (2022), with topic (OCR) and automatic Italian transcript (Azure STT); no gloss annotation. Created for 'Introducing Deep Learning with Data Augmentation and Corpus Construction for LIS' (CLiC-it 2023). Only timestamps/annotations are released (CC BY-NC-SA 4.0); videos must be obtained from RAI Teche."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "Precision",
+   "Recall",
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 2.4: ISLR on A3LIS-147 (keypoints via MediaPipe Holistic), 5 models (LSTM, GRU, BiLSTM, BiGRU, CONVNET) with/without data augmentation, Figures 3-6 (box plots of average accuracy), and the best CONVNET result (Table 4 config) of 100% accuracy/precision/recall/F1 (text + Figure 8).",
+  "compute_requirements": "All these models have been developed using the Keras API, using a GPU NVIDIA-GeForce GTX 1650 with 4GB of RAM and a CPU Intel i7-9750H with 6 core and 16GB of RAM.",
+  "textual_conclusion": "We proved with experiments that some of these transformations have a strong impact on the final performance of the classification task.",
+  "comments": "Results of the main experiment are mostly given as box plots; only the best model's score (100%) is stated numerically. TGLIS-227 test (~33% lemma matches, Sec. 3.4) is secondary."
+ }
+}

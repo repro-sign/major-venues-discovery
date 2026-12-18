@@ -1,0 +1,69 @@
+{
+ "paper_id": "cb4f57bac853a6b963a146b4e7a4153e329569a3",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Table 2 was garbled in the text; I read the numbers from the rendered page 8. The asterisks on the mBART row and KD-mBART inference are not explained anywhere in the paper; they could mean best results or something else, so the checker should look. Nothing indicates copied scores. The test set is a mix of real ASLG-PC12 data and artificial pseudo-gloss data built from Kaggle Wikipedia sentences, reported as All/Real columns. 'Wikipedia Sentences' is the Kaggle dataset slug's title (mikeortman); I did not open the page to confirm the name or licence. It is different from the catalogue's 'Wikipedia' entry (Wikitailor dumps). Accuracy here is word-level accuracy; token accuracy and train/inference time were added as new metrics. The abstract claims NAR models beat pre-trained AR models, which does not match Table 2, where mBART is best; the conclusion is copied verbatim anyway.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/louisefz/non-autoregressive_signlang"
+  ],
+  "datasets": [
+   "ASLG-PC12",
+   "Wikipedia Sentences"
+  ],
+  "new_datasets": [
+   {
+    "name": "Wikipedia Sentences",
+    "license": "",
+    "url": [
+     "https://www.kaggle.com/datasets/mikeortman/wikipedia-sentences/data"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Kaggle collection of English Wikipedia sentences (uploader mikeortman). In 'Non-autoregressive Modeling for Sign-gloss to Texts Translation' (Zhou & Van de Cruys, MT Summit 2025) it was used to generate artificial ASL pseudo-gloss/text pairs with the heuristics of Moryossef et al. (2021): lemmatisation, POS-dependent and random word deletion, and random permutation. In total 87,710 sentences together with ASLG-PC12. Text-only."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "Token accuracy",
+   "Levenshtein Distance",
+   "BLEU",
+   "Training time",
+   "Inference time"
+  ],
+  "new_metrics": [
+   {
+    "name": "Token accuracy",
+    "url": [],
+    "comments": "Token-level accuracy of the generated sequence against the reference (finer-grained than word accuracy)."
+   },
+   {
+    "name": "Training time",
+    "url": [],
+    "comments": "Total wall-clock time to train the model across epochs, excluding validation."
+   },
+   {
+    "name": "Inference time",
+    "url": [],
+    "comments": "Wall-clock time a trained model needs to generate outputs for the test inputs."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all rows (mBART, mT5, KD-mBART, LevT, PointerLevT, Vanilla Diffusion, DiffuSeq); Acc, Acc_token, LevD, BLEU on All and Real test sets; Train and Inference time",
+  "compute_requirements": "Both models perform up to 10 decoding iterations during inference; they are each trained on 1 NVIDIA A100 GPU. PointerLevT requires 15.5 hours for training, whereas LevT takes 13.4 hours. DiffuSeq requires 150 hours to train, compared to just 44 hours for vanilla Diffusion. (Table 3 lists the GPU (L4/A100) per model.)",
+  "textual_conclusion": "Our experiments demonstrate that NAR models achieve higher accuracy than pre-trained AR models with less data, while also matching the performance of fine-tuned AR models such as mBART.",
+  "comments": ""
+ }
+}

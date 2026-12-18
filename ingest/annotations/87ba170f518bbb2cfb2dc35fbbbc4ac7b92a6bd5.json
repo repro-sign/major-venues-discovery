@@ -1,0 +1,7 @@
+{
+ "paper_id": "87ba170f518bbb2cfb2dc35fbbbc4ac7b92a6bd5",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper documents the iterative development of a marker-based motion capture setup tailored specifically for sign language data collection.",
+ "notes": "Hardware and workflow description of a Vicon marker-based mocap setup (with StretchSense gloves in setup 2). It is below the linguistic level: the only quantitative result is missing-marker frames per camera group, shown only as a box plot (Fig. 8). 'Requires specialized hardware' and 'Does not have quantitative experiments' would also apply."
+}

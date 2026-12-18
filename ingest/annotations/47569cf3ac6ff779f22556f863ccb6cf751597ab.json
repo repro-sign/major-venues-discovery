@@ -1,0 +1,32 @@
+{
+ "paper_id": "47569cf3ac6ff779f22556f863ccb6cf751597ab",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Although the individual models perform sub-par (60% to 93% accuracy on validation data), the weighted ensemble results in 95.46% accuracy.",
+ "notes": "Paper reports 'recognition rate' = classification accuracy; mapped to 'Accuracy'. No own code link in paper; one web search found no official repo (paper only says I3D implementation is based on https://github.com/IBM/action-recognition-pytorch, a third-party repo, not listed). Kinetics400 (I3D) and ImageNet (MobileNet for VLE) are only pre-training starting points, not listed. VLE hand-pose clusters are mined from AUTSL, not a separate dataset. Table 1 (individual model rec. rates on dev set) could also be considered part of the main experiment; I pointed to Table 2 as main. 'Other experiments' (Sec. 6.2, hard-soft-max 93.56% test) are secondary. No ethical issues found.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "AUTSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: recognition rates (accuracy) of ensembles (all I3D models, + Pose-transformer, + all VLE models; equal vs. CMA-ES optimized weights) on AUTSL development set, and Final Ensemble on dev (0.9556) and test (0.9546); individual model rates in Table 1 (dev set).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Despite the fact, that these two additional models did not provide competitive results on their own, their conjunction with the main model significantly improves the final results.",
+  "comments": "CVPR 2021 ChaLearn LAP challenge (RGB track) entry on AUTSL; 17-model ensemble (13 I3D, 1 Pose-transformer, 3 VLE-transformers)."
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "paper_id": "51a797a0b23a15c291eddacc09fa0a9c3e01a30c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "On the test set, the Encoder Distribution method produces the best translation results, with a BLEU-4 score of 6.61, a ROUGE score of 34.86, and a semantic evaluation benchmark BLEURT score of 34.27.",
+ "notes": "Code link is hidden behind the word 'FamilyCluST' in the abstract; PDF link annotation gives https://github.com/Triver-ac/FamilyCluST (not opened). MLSLT row (Yin et al., 2022) has no BLEURT values -> likely copied from the MLSLT paper, so copied_scores yes (not stated explicitly). 'ROUGE' unspecified. No mention of pre-training data of the MMTLB feature extractor. 'hearing-impaired' used - not flagged. Table 4 (clustering comparison) and Table 6 (zero-shot) secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/Triver-ac/FamilyCluST"
+  ],
+  "datasets": [
+   "SP-10"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (SP-10 validation) and Table 3 (SP-10 test), rows Individual(10), Universal(1), MLSLT(1), Encoder Distribution(6); per-language and MEAN BLEU-4, ROUGE, BLEURT (many-to-one, target English)",
+  "compute_requirements": "The model is trained on four NVIDIA RTX 3090 GPUs with 24 GB of memory each.",
+  "textual_conclusion": "Our approach offers significant advantages over training individual models for each language pair, as it reduces computational costs. Furthermore, compared to training a single model for all language pairs, our method demonstrates superior translation accuracy.",
+  "comments": "",
+  "notes": ""
+ }
+}

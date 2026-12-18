@@ -1,0 +1,34 @@
+{
+ "paper_id": "933c6d3bc6b0fb8f4e15a1dd63d953f2985811b3",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we propose multiple NLP-specific tasks (including Sign- Video2Text, SignPose2Text, Text2Pose, Word Prediction, and Sign Semantics) and bench- mark them with the baseline models",
+ "notes": "Benchmark paper with 5 tasks all in one Table 6. Chose Task 1 (ISL-to-English translation, video and pose input) as main experiment because the paper's central contribution is the 118k ISL-English translation dataset; Task 2 (Text-to-pose, DTW 22.69, single system), Task 3 (CISLR one-shot ISLR, top-1/top-5 acc), Tasks 4-5 (representation probes, Top 5% Acc., avg rank) treated as secondary - checker may want to widen. Text says METEOR is used for Task 1 but Table 6 reports only BLEU-4 and ROUGE-L, so METEOR not listed. Table 4 (BLEU/ROUGE/WER of dataset text vs. signer translations on 593 sentences) is a dataset-quality check, not a system evaluation. Baseline rows citing Camgoz et al. (2020) are re-trained on iSign (not copied). T5(small)+I3D(2000) uses I3D trained on WLASL2000 as feature extractor (pre-trained model only, WLASL not listed). No code repo in paper; project page https://exploration-lab.github.io/iSign/ links only data (HF: https://huggingface.co/datasets/Exploration-Lab/iSign) and the Exploration-Lab GitHub org, no specific code repo found -> N/A. Ethics: no problematic wording.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Pose-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "iSign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 6, 'Neural Machine Translation' block (SignVideo-to-Text and SignPose-to-Text rows: Camgoz et al. (2020), T5(small)+I3D(2000), T5(small/base/large)+Mediapipe(75), SLT+Mediapipe(75)), iSign test set, BLEU-4 and ROUGE-L",
+  "compute_requirements": "We perform all the experiments using the NVIDIA A40 GPU machine.",
+  "textual_conclusion": "The machine translation baselines, which show SOTA performance on datasets like Phoenix-2014T and CSL-Daily, do not perform well for the created dataset.",
+  "comments": "Main experiment = Task 1 (ISL-to-English translation) of Table 6. Tasks 2-5 (Text-to-pose DTW, CISLR isolated recognition, word presence and semantic similarity) in the same table and in App. Table 9 are secondary."
+ }
+}

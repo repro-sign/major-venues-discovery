@@ -1,0 +1,19 @@
+{"paper_id": "5913ecf2e1fae3821e0394a45d58e3ca229a52d8", "decision": "include", "reason": "", "evidence": "Extensive experiments on the PHOENIX14T, USTC- CSL100, and USTC-SLR500 datasets demonstrate the ef- fectiveness of our method in producing continuous, natural sign language videos.",
+ "notes": "Task: generating transition poses between sign segments (masked-frame infilling evaluated on continuous data). Main numerical results: Table 3 and Table 4 (PHOENIX14T, two observation/prediction settings) and Table 5 (USTC-CSL100, split I). USTC-SLR500 (isolated subset of the USTC CSL data, catalogue 'USTC-CSL') is used only for qualitative visualization (Fig. 4), no numbers; it maps to the same catalogue record anyway. The text refers to 'Table 4' for the observation-20/prediction-10 setting whereas the caption of Table 3 says that setting; table text is garbled in extraction, not rendered. Semantic metrics computed by back-translating generated poses with an NSLT model [Camgoz 2018] (back-translation evaluation). Paper says 'ROUGE' without specifying variant -> 'ROUGE'. Baselines (G2P-DDM, VQ-GCDM) were adapted and re-run by the authors -> copied_scores no. No code link in paper; one web search found no official repository.",
+ "fields": {
+  "area_of_slp": ["Generation / production"],
+  "sub_area_of_slp": ["Pose-to-pose"],
+  "code_repos": "N/A",
+  "datasets": ["PHOENIX-2014-T", "USTC-CSL"],
+  "new_datasets": [],
+  "metrics": ["BLEU-1", "BLEU-4", "ROUGE", "WER", "DTW", "FID", "MPJPE"],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 3 and 4 (PHOENIX14T, settings 'observation 20 - prediction 10' and 'observation 10 - prediction 20', DEV and TEST, rows G2P-DDM, VQ-GCDM, Ours; B1, B4, ROUGE, WER, DTW, FID, MPJPE) and Table 5 (USTC-CSL100, both settings)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Extensive experiments demonstrate the effectiveness of leveraging context for natural transitions, advancing sign language synthesis by enabling fluid, continuous sequences.",
+  "comments": "Main results on PHOENIX14T (Tables 3-4) and USTC-CSL100 (Table 5); USTC-SLR500 only qualitative (Fig. 4). Tables 1-2 are ablations."
+ }}

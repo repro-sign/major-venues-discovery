@@ -1,0 +1,44 @@
+{
+ "paper_id": "26a8511fb5cec82ea46ebc456b995f3d4d6cbe48",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = Table 1 (SLT, keypoints-to-text) and Table 2 (SLP, text-to-keypoints) on PHOENIX14T and How2Sign; both tasks are equally stressed. Table 3 (KSL-Guide-Word recognition, 'out-of-domain') and ablations (Tables 4-5) are secondary, so KSL-Guide-Word not listed. Paper defines ROUGE as ROUGE-L -> 'ROUGE-L'. Production BLEU is via back-translation with a Joint-SLT model trained by the authors. Copied scores: Table 1a 'Joint-SLT†' row is 'results reproduced by [30]' (copied from that paper); GloFE-VN row on How2Sign not stated as reproduced (likely copied). Tables read from rendered page 6. Paper refers to appendices (A, B, C) not in this PDF; no compute info in main text. Code URL from abstract, not opened. No ethical issues.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Generation / production",
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-text",
+   "Text-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/eddie-euijun-hwang/UniGloR"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "MPJPE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (a) PHOENIX14T and (b) How2Sign translation results, all rows, BLEU-1..4 and ROUGE; Table 2 (a) PHOENIX14T and (b) How2Sign production results, all rows, BLEU-1..4 (back-translation), ROUGE and MPJPE (headline 'Ours': SLT BLEU-4 12.86 / 2.22, SLP BLEU-4 13.44 / 1.06).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our experimental results demonstrate that UniGloR achieves superior and competitive performance compared to existing SLT and SLP methods on PHOENIX14T and How2Sign.",
+  "comments": "Main results Tables 1-2 (SLT and SLP on PHOENIX14T and How2Sign); KSL-Guide-Word recognition (Table 3) is secondary.",
+  "notes": "Main experiment = Table 1 (SLT, keypoints-to-text) and Table 2 (SLP, text-to-keypoints) on PHOENIX14T and How2Sign; both tasks are equally stressed. Table 3 (KSL-Guide-Word recognition, 'out-of-domain') and ablations (Tables 4-5) are secondary, so KSL-Guide-Word not listed. Paper defines ROUGE as ROUGE-L -> 'ROUGE-L'. Production BLEU is via back-translation with a Joint-SLT model trained by the authors. Copied scores: Table 1a 'Joint-SLT†' row is 'results reproduced by [30]' (copied from that paper); GloFE-VN row on How2Sign not stated as reproduced (likely copied). Tables read from rendered page 6. Paper refers to appendices (A, B, C) not in this PDF; no compute info in main text. Code URL from abstract, not opened. No ethical issues."
+ }
+}

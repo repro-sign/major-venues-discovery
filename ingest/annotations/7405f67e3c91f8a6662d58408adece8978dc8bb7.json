@@ -1,0 +1,7 @@
+{
+ "paper_id": "7405f67e3c91f8a6662d58408adece8978dc8bb7",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, we would like to discuss our current work on negation in Auslan (Australian Sign Language) and PJM (Polish Sign Language, polski język migowy) as an example of experience in using sign language corpus data for research purposes.",
+ "notes": "Corpus-linguistic study of negation/headshakes via manual annotation and counting; no computational method."
+}

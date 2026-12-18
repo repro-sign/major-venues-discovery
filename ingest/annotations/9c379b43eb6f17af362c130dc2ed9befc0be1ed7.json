@@ -1,0 +1,8 @@
+{
+ "paper_id": "9c379b43eb6f17af362c130dc2ed9befc0be1ed7",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This article outlines the dictionary making process of the new online Flemish Sign Language dictionary launched in 2019.",
+ "notes": "Lexicography / dictionary interface report (user research, Signbank data cleaning); no computational SLP method and no quantitative experiments either.",
+ "fields": {}
+}

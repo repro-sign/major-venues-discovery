@@ -1,0 +1,62 @@
+{
+ "paper_id": "f22edeec670c2ccc9bc3497ecca6033d30eeffd0",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate computational methods: Exact Match (EM) and Semantic Similarity (SS) using SBERT embeddings. SS substantially outperforms EM overall 88.52% vs. 71.31%)",
+ "notes": "BORDERLINE on criterion 2: the task maps German word uses to DGS sign IDs (retrieval of signs from the DW-DGS dictionary), but uses only the dictionary's German text (translations + 'Erklärung'), no sign videos/poses. Included because the output units are DGS signs and the data is a sign-language dictionary; checker should decide. area 'Retrieval' and sub-area tag 'Word-to-sign mapping' are my choice. Precision@K (Table 6) is a secondary ranking analysis and not listed; add a new metric if it should count. D-WUG (spoken German word usage graphs: DWUG_DE, DiscoWUG, RefWUG) added as new dataset since word uses come from it; the authors' own annotated 1,404-mapping dataset has no name -> unnamed. Dataset URL = the paper's GitHub repo (paper says 'Our code and dataset are made publicly available'). Annotations not by native signers (limitations).",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Word-to-sign mapping"
+  ],
+  "code_repos": [
+   "https://github.com/C-Melis/Ambiguity_Resolution_Across_German_Words_and_Their_Sign_Correspondents"
+  ],
+  "datasets": [
+   "DW-DGS",
+   "D-WUG",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "D-WUG",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "German Word Usage Graphs (Schlechtweg et al., 2024, 'Sense through time', Language Resources and Evaluation): German word uses with human semantic proximity judgments, clustered into senses; subsets DWUG_DE, DiscoWUG, RefWUG. Spoken-language resource only. URL not given in the paper."
+   },
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://github.com/C-Melis/Ambiguity_Resolution_Across_German_Words_and_Their_Sign_Correspondents"
+    ],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "1,404 manually annotated mappings from German word uses (D-WUG) to DGS sign IDs (DW-DGS), 32 German words and 49 signs, labelled with sense correspondence types (one-to-many, many-to-one, one-to-one, No Match); splits train/val/test_overlap (723/100/150) and test_no_overlap (431). Created for 'How Do Lexical Senses Correspond Between Spoken German and German Sign Language?' (Celikkol & Zhao, EACL SRW 2026); released with the paper's code."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (EM vs. SS accuracy per embedding model on test_overlap) and Table 4 (overall / Match / No Match accuracy, EM vs. SS with all-MiniLM-L6-v2, test_overlap).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our semantic similarity method achieves 88.52% accuracy overall, with dramatic improvements for Type 1 (+52.1 pp over exact matching), revealing which types of correspondence are easy to identify and which are not.",
+  "comments": "Method uses only text (German translations and definitions) of DW-DGS entries, no sign video.",
+  "notes": ""
+ }
+}

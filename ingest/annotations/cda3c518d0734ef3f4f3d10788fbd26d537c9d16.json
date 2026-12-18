@@ -1,0 +1,51 @@
+{
+ "paper_id": "cda3c518d0734ef3f4f3d10788fbd26d537c9d16",
+ "decision": "include",
+ "reason": "",
+ "evidence": "As shown in table 1, 2 and 3, our proposed method surpasses the others, achieving state-of-the-art performance in terms of all metrics on three datasets.",
+ "notes": "Task is pose-guided video reconstruction (source image + driving frames/pose -> video); tagged Pose-to-video. Baselines (DynaST, MRAA, TPSMM) appear re-run by the authors (they describe their settings), so copied_scores=no, but no explicit statement. WER uses CorrNet checkpoints from its authors (PHOENIX-2014T and CSL-Daily only). HRNet pre-trained on COCO-WholeBody not listed (pre-trained only). No code URL in paper; one web search found no official repo. Note the text says 'state-of-the-art ... on three datasets' although there are four; in Table 1 Ours is not best on all WLASL columns.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-video"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "LSA64",
+   "WLASL",
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "L1",
+   "SSIM",
+   "LPIPS",
+   "FVD",
+   "TCD",
+   "WER"
+  ],
+  "new_metrics": [
+   {
+    "name": "L1",
+    "url": [],
+    "comments": "Mean absolute pixel difference between generated and ground-truth frames."
+   },
+   {
+    "name": "TCD",
+    "url": [],
+    "comments": "Temporal Consistency Difference (Shi et al. ECCV 2024): per-frame average proportion of pixels whose difference between the generated frame and the mean of the previous and next ground-truth frames exceeds a threshold T (0.5); lower is better."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Video reconstruction: Table 1 (LSA64, WLASL-2000), Table 2 (PHOENIX-2014T dev/test), Table 3 (CSL-Daily dev/test); all rows (DynaST, MRAA, TPSMM, Ours), metrics L1, SSIM, LPIPS, FVD, TCD, WER (WER only for PHOENIX/CSL-Daily).",
+  "compute_requirements": "We train the entire network for 100 epochs on one NVIDIA GeForce 3090 GPU.",
+  "textual_conclusion": "A large number of qualitative and quantitative experiments demonstrated that our method can generate sign language videos with better details and temporal consistency compared with existing works.",
+  "comments": "Ablation (Table 4, PHOENIX-2014T) and cross-person generation (qualitative only, Fig. 6) are secondary."
+ }
+}

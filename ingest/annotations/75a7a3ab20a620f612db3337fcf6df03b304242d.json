@@ -1,0 +1,42 @@
+{
+ "paper_id": "75a7a3ab20a620f612db3337fcf6df03b304242d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as SignCLIP pretraining/evaluation on Spreadthesign (Table 4, in-domain video-to-text retrieval + zero-shot out-of-domain median rank on asl-signs, ASL Citizen, Sem-Lex) and downstream ISLR (Table 5: asl-signs, PopSign ASL, ASL Citizen, Sem-Lex). FingerCLIP (Table 2, RWTH German Fingerspelling) is a proof of concept and treated as secondary; not listed. 'asl-signs' (Kaggle GISLR) mapped to proposed 'Google ASL Signs (GISLR)'. Table 5 SOTA rows are copied from the literature (copied_scores yes). R@k equals top-k accuracy for ISLR per the paper; kept 'R@K' as the paper reports recall@k. Spreadthesign data cannot be released (licence). Tables 4 and 5 are garbled in the text extraction; render pages 7-8 before reproducing.",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval",
+   "Recognition",
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos",
+   "Sign-text retrieval"
+  ],
+  "code_repos": [
+   "https://github.com/J22Melody/fairseq/tree/main/examples/MMPT"
+  ],
+  "datasets": [
+   "Spreadthesign",
+   "Google ASL Signs (GISLR)",
+   "PopSign ASL v1.0",
+   "ASL Citizen",
+   "Sem-Lex"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "R@K",
+   "MedianRank"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (SignCLIP E4-E8.1 on Spreadthesign test set: in-domain video-to-text R@1/5/10 and MedianR; zero-shot MedianR on asl-signs, ASL Citizen, Sem-Lex) and Table 5 (ISLR on asl-signs, PopSign, ASL Citizen, Sem-Lex: zero-shot, 10-shot, linear probe, train from scratch, fine-tuned, fine-tuned + linear; R@1/5/10, MedianR). SOTA rows in Table 5 are copied.",
+  "compute_requirements": "Both Transformers are initialized with the pretrained bert-base-cased weights and trained on an NVIDIA A100-SXM4-80GB GPU to maximally afford a batch size of 448. (Training times per experiment, 14h-62h, are listed in Table 4.)",
+  "textual_conclusion": "SignCLIP demonstrates excellent in-domain performance but falls short of immediate zero-shot prediction on downstream ISLR tasks.",
+  "comments": "FingerCLIP (Table 2, RWTH German Fingerspelling) is a secondary proof-of-concept experiment."
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "paper_id": "7469638e45923c67a329d11dd66aaebabc4717bf",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We describe a sign language documentation project funded by the Endangered Languages Documentation Project (ELDP) in the province of Kermanshah, a city in west of Iran.",
+ "notes": "Language documentation / corpus report on Iranian Sign Language (ZEI); no computational method and no quantitative experiments either.",
+ "fields": {}
+}

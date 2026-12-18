@@ -1,0 +1,7 @@
+{
+ "paper_id": "0b0d74e41396b48f761a6910357963a6af6af5eb",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "we manually examined the generated text for each prompt, checking the included error information to count the number of true positives",
+ "notes": "GPT-4 turns DSGS learner error annotations (German text) into feedback. Precision/recall/F1 (Table 3) come from manually counting error mentions; second evaluation is Likert ratings by 5 learners, so the evaluation is human judgement only. 'Paper is not on Sign Language Processing' would also be defensible: the input is text annotations, not signing data, and no sign units are recognised or translated. Picked the quantitative reason because the paper is about sign-language annotation and learner feedback."
+}

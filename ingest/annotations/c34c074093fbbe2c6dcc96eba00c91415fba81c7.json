@@ -1,0 +1,38 @@
+{
+ "paper_id": "c34c074093fbbe2c6dcc96eba00c91415fba81c7",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We compare the proposed IP-SLT with the previous SLT systems on two public benchmarks, i.e., PHOENIX14T [5] and CSL-Daily [49], and the performance of our IP-SLT is shown in Tab. 1 and Tab. 2, respectively.",
+ "notes": "Ethical concern: intro says 'facilitate communication between deaf-mute and hearing individuals'. Paper reports 'ROUGE' without specifying the variant -> 'ROUGE'. No code in paper; web search found no official repo (Papers with Code lists 'no code implementations'). Baseline rows in Tables 1/2 cite other papers -> copied. Visual features from STMC (PHOENIX) and BN-TIN-Transf. (CSL-Daily) backbones. No compute stated beyond acknowledgement of USTC GPU cluster.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "ROUGE",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 1 (PHOENIX-2014T) and Table 2 (CSL-Daily), row IP-SLT vs. baselines, dev and test, ROUGE and BLEU-1..4",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In inference, the autoregressive decoding process is required once to generate the translation based on the final prototype, applying IP-SLT does not significantly affect efficiency. The experimental results demonstrate the effectiveness of the IP-SLT.",
+  "comments": "",
+  "notes": ""
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "paper_id": "08e7f4994f58f8862285d73eea53a8102c2a5563",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "The goal of this investigation is to quantify to what extent computer vision methods can correctly classify facial expressions on a sign language dataset.",
+ "notes": "Borderline. Uses sign language data (FePh, 2547 frames from PHOENIX) with MobileNetV2 fine-tuning and accuracy/sensitivity numbers (Table 2), but the task is Ekman emotion classification of faces, not recognition of meaningful sign language units. Excluded for consistency with the sibling FePh paper 12b167fe6345d59a771829d4fae8ccdbda5f206b (Deshpande et al., same group), which was excluded on the same grounds. If affective facial expression recognition counts as SLP: Recognition, datasets FePh (new) + AffectNet, metrics Accuracy, Balanced accuracy, Sensitivity; Table 2 rows 9-15; code https://github.com/DFKI-SignLanguage/EASIER-EkmanClassifier.",
+ "fields": {}
+}

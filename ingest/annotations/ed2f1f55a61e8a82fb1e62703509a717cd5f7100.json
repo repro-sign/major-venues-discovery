@@ -1,0 +1,8 @@
+{
+ "paper_id": "ed2f1f55a61e8a82fb1e62703509a717cd5f7100",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This article focusses on efforts in the EASIER project to allow for new languages to make use of such technologies in the future.",
+ "notes": "Project/position paper (EASIER resource harmonisation, outreach, workflow documents); no experiments or numerical results.",
+ "fields": {}
+}

@@ -1,0 +1,8 @@
+{
+ "paper_id": "b37a378b041113e3939f408e6c62aabe8535e9a8",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We have presented SignGPT’s Visual Language Toolkit project as a transformative step towards genuinely accessible sign language AI",
+ "notes": "Project/toolkit description and position paper; only qualitative figures (segmentation examples, spotting interface), no numerical results.",
+ "fields": {}
+}

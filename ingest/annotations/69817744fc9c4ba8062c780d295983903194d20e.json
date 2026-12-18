@@ -1,0 +1,48 @@
+{
+ "paper_id": "69817744fc9c4ba8062c780d295983903194d20e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "By pre-training on this synthetic data, we improve translation from American Sign Language (ASL) to English and German Sign Language (DGS) to German by up to 3.14 and 2.20 BLEU, respectively.",
+ "notes": "No code URL in paper; one web search found no official repo, so code_repos is N/A. Appendix B gives OpenNMT commands. ASLG-PC12 is listed because it is the pseudo-parallel pre-training data for ASL in the main systems. The crawled tagesschau German monolingual corpus is unnamed, so it is added as a new unnamed dataset. 'Yin and Read Reimpl.' row is a re-implementation (footnote 4 gives original 23.32), so copied_scores=no. Figure 3 and Table 3 (data-size subsets) are secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "NCSLGR",
+   "ASLG-PC12",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Monolingual German corpus crawled by the authors from tagesschau news caption files containing the word 'wetter': 1,506 caption files split into 341,023 German sentences with spaCy; used to generate synthetic DGS glosses for pre-training. Ad-hoc dataset created for 'Data Augmentation for Sign Language Gloss Translation' (Moryossef et al., AT4SSL 2021); data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "BLEU",
+   "COMET"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, all rows (Yin and Read Reimpl., Baseline, General-pre, Specific-pre, BT-tuned, General-tuned, Specific-tuned), BLEU and COMET on PHOENIX and NCSLGR test sets (means over 3 runs, see Table 3 100% column).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "By pre-training on this synthetic data, we improve translation from American Sign Language (ASL) to English and German Sign Language (DGS) to German by up to 3.14 and 2.20 BLEU, respectively.",
+  "comments": "",
+  "notes": ""
+ }
+}

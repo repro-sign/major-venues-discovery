@@ -1,0 +1,49 @@
+{
+ "paper_id": "585d097edde6e077ea336ed053f24406bc0f1844",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Training-free retrieval (OpenPose + soft-DTW). Lexicon: 100 random signs of the >1300-sign Ghanaian SL lexicon (HANDS!Lab 2020 app); mapped to catalogue entry 'Ghanaian Sign Language Lexicon' (Fragkiadakis, Nyst & Nyarko 2021, ~1,200 signs, same HANDS!Lab app) - check it is the same resource; the Zenodo release holds OpenPose keypoints only. Query set = webcam recordings of 10 participants (20 signs each, 4 non-signers, 6 experienced) added as unnamed ad-hoc dataset; also 20 signs of a random participant are added to the search database each run. Table 2 read from rendered page (text extraction garbled). Sub-area tag is free-form ('Dictionary sign search'). Non-experienced Top-5 is 0,67 in table though text says '0.67%'. No code in paper; one web search found none. No compute info. No ethical issues found.",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Dictionary sign search"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Ghanaian Sign Language Lexicon",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gse"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Webcam recordings (MacBook Pro webcam, 1280x720, 30 fps) of 10 participants (4 without sign language experience, 6 experienced signers) each replicating 20 Ghanaian Sign Language signs (ABOUT, BED, BOOK, ... TRUE) after viewing them once from the GSL lexicon; used as dictionary queries. Ad-hoc dataset created for 'Signing as Input for a Dictionary Query: Matching Signs Based on Joint Positions of the Dominant Hand' (Fragkiadakis, Nyst, van der Putten, sign-lang@LREC 2020); data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: Top-1/Top-5/Top-10 retrieval accuracy for dominant hand trajectory, fingers' trajectories and merged trajectories; rows all participants, experienced signers, non-experienced signers (headline: dominant hand, all participants, 0.74 Top-5 / 0.87 Top-10).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The results show that our method can predict the matching sign with 87% and 74% accuracy at the Top-10 and Top-5 ranking level respectively by using only the trajectory of the dominant hand.",
+  "comments": "",
+  "notes": "Training-free retrieval (OpenPose + soft-DTW). Lexicon: 100 random signs of the >1300-sign Ghanaian SL lexicon (HANDS!Lab 2020 app); mapped to catalogue entry 'Ghanaian Sign Language Lexicon' (Fragkiadakis, Nyst & Nyarko 2021, ~1,200 signs, same HANDS!Lab app) - check it is the same resource; the Zenodo release holds OpenPose keypoints only. Query set = webcam recordings of 10 participants (20 signs each, 4 non-signers, 6 experienced) added as unnamed ad-hoc dataset; also 20 signs of a random participant are added to the search database each run. Table 2 read from rendered page (text extraction garbled). Sub-area tag is free-form ('Dictionary sign search'). Non-experienced Top-5 is 0,67 in table though text says '0.67%'. No code in paper; one web search found none. No compute info. No ethical issues found."
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "paper_id": "e1594166c2f65c96e5780ddc0e88f64b2d503def",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment: Tables 2 (PHOENIX 2014T) and 3 (CSL-Daily), both stressed equally in the abstract. Baselines (CMLM, CMLMC, GLAT, DSLP, AR) were reproduced by the authors ('reproduce their results on the two sign language translation datasets') -> copied_scores no. Paper writes 'ROUGE' (footnote links signjoey metrics.py, which computes ROUGE-L, but the paper does not say ROUGE-L) -> 'ROUGE'. 'Speedup' proposed as new metric (ratio of AR latency to model latency); could alternatively be dropped as derived from Latency. Visual features from a pretrained CNN (Hao et al. 2021, SMKD) - no extra dataset listed.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/yp20000921/CND"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE",
+   "Latency",
+   "Speedup"
+  ],
+  "new_metrics": [
+   {
+    "name": "Speedup",
+    "url": [],
+    "comments": "Speed-up ratio: sentence-level inference latency of the autoregressive baseline divided by the latency of the evaluated model."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (PHOENIX 2014T) and Table 3 (CSL-Daily): all rows (AR, CMLM, CMLMC, GLAT, DSLP, CND, CND+Mutual Learning), dev and test BLEU4 and ROUGE, plus latency and speedup.",
+  "compute_requirements": "Our model is developed based on PyTorch and all the experiments are run on 1 Titan RTX GPU.",
+  "textual_conclusion": "The experimental results on PHOENIX2014T and CSL-Daily show that our model consistently outperforms all the competitive baselines and achieves more than 7.92 times speed-up compared to the AR model.",
+  "comments": "Ablations (Table 4) and curriculum-function study (Table 5) are on PHOENIX 2014T dev set and secondary.",
+  "notes": ""
+ }
+}

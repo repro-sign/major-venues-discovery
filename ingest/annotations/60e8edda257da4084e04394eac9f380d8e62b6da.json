@@ -1,0 +1,40 @@
+{
+ "paper_id": "60e8edda257da4084e04394eac9f380d8e62b6da",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments on PHOENIX14T and How2Sign show that HybridSign consistently achieves the best quality–efficiency trade-off among the compared baselines.",
+ "notes": "Main experiment = text-to-pose SLP on PHOENIX14T and How2Sign (Tables 1-2) plus latency/throughput (Table 3, central given 'Real-Time' in title). Input is a spoken-language sentence ('Given a sentence S'), hence Text-to-pose. Back-translation metrics use a pre-trained SLT model (Camgoz et al., 2020b); it is not stated on what it was trained (likely needs retraining for How2Sign). ROUGE defined as ROUGE-L in Appendix D.1. Throughput (FPS) mapped to 'FPS'. copied_scores=yes is a guess: baseline rows (some with '-' on dev) look copied from prior papers, but the paper does not say so explicitly; Table 3 latencies were presumably measured by the authors. No code link in the paper; project page https://hybridsign.github.io (opened) links no code; web search found no repo.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L",
+   "WER",
+   "DTW",
+   "FID",
+   "Latency",
+   "FPS"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14T dev/test: B1, B4, ROUGE, WER, DTW, FID), Table 2 (How2Sign dev/test, same metrics), Table 3 (latency and throughput, 60-frame protocol); row 'HybridSign (Ours)' vs. baselines.",
+  "compute_requirements": "Training is performed separately on the two datasets using a single 80GB NVIDIA A100 GPU. On PHOENIX14T, the model converges in approximately 40 hours; on How2Sign, training requires approximately 45 hours under the same hardware setup.",
+  "textual_conclusion": "Experiments on PHOENIX14T and How2Sign validate the effectiveness of the approach in both generation quality and efficiency under a low-latency evaluation setting.",
+  "comments": "2D OpenPose keypoints (137 per frame) extracted for PHOENIX14T; How2Sign uses its released 2D poses. Evaluation via back-translation with a pre-trained SLT model (Camgoz et al., 2020b)."
+ }
+}

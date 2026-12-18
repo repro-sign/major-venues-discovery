@@ -1,0 +1,8 @@
+{
+ "paper_id": "0718dd8d4a68e6573a05cc09b7cdf979cc7ddd30",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We describe our current work for linking a new ontology for representing constitutive elements of Sign Languages with lexical data encoded within the OntoLex-Lemon framework.",
+ "notes": "Extended abstract on a Linked Data / OntoLex-Lemon ontology for sign languages; no experiments or numbers. Could arguably also be 'not SLP' (no computational method on SL data).",
+ "fields": {}
+}

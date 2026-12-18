@@ -1,0 +1,48 @@
+{
+ "paper_id": "53cbf89d2347267b374b9d9291001602dc100c39",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Although our validation results obtained 66.19% for Top-1 and 89.52% for Top-5, at the production setting, we obtained close to 22% for Top-1 and 50% for Top-5.",
+ "notes": "BORDERLINE include: mainly a 'lessons learned' / system-deployment paper. The only quantitative result is a single sentence in Sec. 4 (SPOTER ISLR on 38 classes, 80/20 split, validation top-1/top-5, plus approximate production numbers). No table, single system, no baselines. A checker may prefer to exclude as 'Does not have quantitative experiments' (system description). Dataset: the 38-class training set comes from the authors' own LSP recordings (144 elicited signs + sentences, annotated in ELAN, 517 dictionary items), derived from Rodriguez-Mondonedo et al. 2023 'Materiales para el Diccionario Anotado de Lengua de Señas Peruana' (hdl link from the paper); it is not clear whether the 38-class set equals that published resource, so it was recorded as unnamed. Not the same as AEC/PeruSIL in the catalogue. No code link in the paper; one web search found no official repository. 'deaf' usage is fine.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://hdl.handle.net/20.500.12534/JU4OLG"
+    ],
+    "signed_languages": [
+     "prl"
+    ],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "Peruvian Sign Language (LSP) isolated-sign videos (keypoints extracted with MediaPipe) from the PUCP dictionary project (Huamani-Malca et al., LREC-COLING 2024): signs elicited from four Deaf participants (144 signs plus example sentences, segmented with ELAN annotations), white background; the recognition model was trained on a 38-class subset split 80/20 train/validation. Built on 'Materiales para el Diccionario Anotado de Lengua de Señas Peruana' (Rodriguez-Mondoñedo et al. 2023, PUCP, hdl 20.500.12534/JU4OLG). Authors state they will share the dataset under research request. ad-hoc dataset created for Lessons from Deploying the First Bilingual Peruvian Sign Language - Spanish Online Dictionary; data must be requested from the authors"
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 4 (Deployment of ML model in the cloud), text only: SPOTER trained on the 38-class LSP dataset, 80/20 split, validation top-1 (66.19%) and top-5 (89.52%) accuracy. No table.",
+  "compute_requirements": "Our machine learning models were trained in Chameleon, supported by the National Science Foundation (Keahey et al., 2020).",
+  "textual_conclusion": "Although our validation results obtained 66.19% for Top-1 and 89.52% for Top-5, at the production setting, we obtained close to 22% for Top-1 and 50% for Top-5.",
+  "comments": "Lessons-learned/system paper; the only experiment is the SPOTER ISLR validation result reported in one sentence in Sec. 4. Production numbers (~22%/~50%) are approximate."
+ }
+}

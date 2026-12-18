@@ -1,0 +1,57 @@
+{
+ "paper_id": "51d911fb9e6a89549a1519e6a0d5e3ffe07e6dc4",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Dataset paper with baselines. Main experiment taken as Table 2 (7 ImageNet-pretrained classifiers fine-tuned on BdSL36v2, validation set). Table 3 (object detection on BdSL36v3, AP@IoU) is equally presented in Sec. 4.3 - checker may want to add it; Table 4 / beta-testing (Fig. 5, users rate predictions, graphs only) is secondary. 'FB' = FBeta, beta not stated (fastai FBeta default is beta=2, but not confirmed in paper) -> new metric 'FBeta' rather than 'F2'. BdSL36 includes the 1,700 images of BdSlImset (Hoque et al. 2018), so BdSlImset not listed separately. Dataset URL is the shortlink given in the paper (rb.gy/mm3yjg), not resolved. No code repo in paper; one web search found none (authors say pre-trained models are released, location not given beyond the dataset link). 'hearing-impaired people' used in abstract - not enough for ethics yes.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated fingerspelling images"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "BdSL36"
+  ],
+  "new_datasets": [
+   {
+    "name": "BdSL36",
+    "license": "",
+    "url": [
+     "https://rb.gy/mm3yjg"
+    ],
+    "signed_languages": [
+     "qac"
+    ],
+    "spoken_languages": [
+     "ben"
+    ],
+    "comments": "Bangladeshi Sign Language letter image dataset (36 classes) by Hoque, Jubair, Akash and Islam (Ahsanullah University of Science and Technology), ACCV 2020 workshop. Raw set BdSL36x: ~1,200 images captured by 10 volunteers with phone cameras/webcams in natural environments, checked by BdSL experts, merged with BdSlImset (1,700 images, 10 classes) to 2,712 images. BdSL36v1: traditional augmentation (~26,713 images; 80:20 train/val). BdSL36v2: background-removed images pasted on internet backgrounds plus augmentation (473,662 images; ~300k train / 20k val / 60k test). BdSL36v3: ~45,000 images with bounding boxes (Pascal VOC / YOLO format). Paper says all versions and pre-trained models are released at rb.gy/mm3yjg."
+   }
+  ],
+  "metrics": [
+   "Precision",
+   "Recall",
+   "FBeta",
+   "Accuracy",
+   "Loss"
+  ],
+  "new_metrics": [
+   {
+    "name": "FBeta",
+    "url": [],
+    "comments": "Weighted harmonic mean of precision and recall (F-beta score); beta not specified in the paper."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all seven classifiers (ResNet34, ResNet50, VGG19 bn, Densenet169, Densenet201, Alexnet, Squeezenet) on BdSL36v2 validation set; Pre, Rec, FB, Acc, Loss.",
+  "compute_requirements": "The in-depth feature-based experiments are implemented using Pytorch, a fastai library, and performed on Kaggle GPU.",
+  "textual_conclusion": "Moreover, we also evaluate several state-of-the-art recognition and detection methods on our dataset. The results demonstrate that it is possible to generate a classifier with a small scale dataset with proper tuning of the datasets.",
+  "comments": "Main results: Table 2 (classification, BdSL36v2 validation). Object detection on BdSL36v3 (Table 3, AP) and v1-vs-v2 test comparison (Table 4) are secondary."
+ }
+}

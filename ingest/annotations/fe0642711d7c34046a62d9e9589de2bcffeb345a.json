@@ -1,0 +1,41 @@
+{
+ "paper_id": "fe0642711d7c34046a62d9e9589de2bcffeb345a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Word-level video generation conditioned on a class label and a still frame (no pose intermediate). Sub-area 'Gloss-to-video' is free-form (input is a sign-class label). Copied scores: Table 1 marks only Text2Sign with '*' = 'results obtained by our implementation'; the other baselines (TFGAN, MoCoGAN-HD, LVT, VideoGPT) have no source cited for numbers and probably were run by the authors (no earlier paper reports them on these datasets), so set 'no', but the asterisk convention is ambiguous; check. R-FVD (FVD on first-stage reconstructions) mapped to 'FVD'. SLR-Acc (accuracy of a pre-trained I3D recogniser on generated videos) added as new metric; could alternatively be mapped to 'Accuracy'. WLASL subset used for training is not stated (I3D SLR evaluated on WLASL300). No code in paper; one web search found no repository.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-video"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WLASL",
+   "NMFs-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "FVD",
+   "LPIPS",
+   "SLR-Acc"
+  ],
+  "new_metrics": [
+   {
+    "name": "SLR-Acc",
+    "url": [],
+    "comments": "Accuracy of a pre-trained sign language recognition model (here I3D) in classifying generated sign videos as their conditioning sign class."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, all rows (Text2Sign, TFGAN, MoCoGAN-HD, LVT, VideoGPT, LMT), WLASL and NMFs-CSL: R-FVD and LPIPS (reconstruction), FVD and SLR-Acc (prediction).",
+  "compute_requirements": "We utilize up to 8 Nvidia GTX 3090 GPUs (24G) to achieve all the experiments.",
+  "textual_conclusion": "Compared with previous state-of-the-art approaches, our model performs consistently better on two word-level sign language datasets, i.e., WLASL and NMFs-CSL.",
+  "comments": ""
+ }
+}

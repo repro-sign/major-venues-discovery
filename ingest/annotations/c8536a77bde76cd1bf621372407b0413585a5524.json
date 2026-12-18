@@ -1,0 +1,34 @@
+{
+ "paper_id": "c8536a77bde76cd1bf621372407b0413585a5524",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We make performance comparisons with all existing CSLR works in Table 7, by the broadly used metric WER.",
+ "notes": "Main experiment Table 7 (WER on PHOENIX14, PHOENIX14-T, CSL-Daily, Dev/Test). PHOENIX14-T used here for recognition, still catalogued as PHOENIX-2014-T. Baseline rows carry citations and many '-' cells -> copied scores. Gloss Accuracy metric only in supplementary, not listed. No code in paper; one web search found none. Training details said to be in supplementary materials (not in this PDF), so compute N/A.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 7, row 'Ours' (and baselines) - WER on Dev and Test of PHOENIX14, PHOENIX14-T and CSL-Daily.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Extensive experiments conducted on three CSLR datasets show that our proposed CSGC significantly boosts the performance of CSLR, surpassing existing state-of-the-art works by large margins (i.e., 1.6% on PHOENIX14, 2.4% on PHOENIX14-T, and 5.7% on CSL-Daily).",
+  "comments": ""
+ }
+}

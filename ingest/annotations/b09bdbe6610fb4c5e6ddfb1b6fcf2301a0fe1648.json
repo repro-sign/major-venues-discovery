@@ -1,0 +1,8 @@
+{
+ "paper_id": "b09bdbe6610fb4c5e6ddfb1b6fcf2301a0fe1648",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this work, our goal is to make pose-controllable digital human genera- tion with high-quality complex hand poses. Towards this goal, we choose the How2Sign dataset [6], a large-scale sign language dataset comprised of videos with rich and complex hand gestures.",
+ "notes": "BORDERLINE. Frame-level pose/depth/normal-to-image diffusion (ControlNet + SDXL) on curated How2Sign frames (signer 5 only), evaluated with hand-PSNR / whole-PSNR / hand-Distance / whole-Distance (Tables 1-2). Sign language is used only as a source of hand-rich images; no sign units are produced or evaluated, so I judged it below the linguistic level. If the reviewer counts photo-realistic signer synthesis as SLP, the alternative is include: Generation / production, sub-area Pose-to-video, dataset How2Sign, metrics PSNR + new hand-PSNR/hand-Distance, code https://github.com/fuqifan/Region-Aware-Cycle-Loss (from abstract), compute 'All training was implemented on two NVIDIA Tesla 80GB-A100 GPUs.'",
+ "fields": {}
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "e709cd30ffc662b0ed08acc546421a4263c8d983",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The Libras-UFPel Corpus is a multimodal, multilayer parallel resource designed for the documentation and computational analysis of Brazilian Sign Language (Libras) in systematic alignment with written Portuguese.",
+ "notes": "Corpus description paper; only corpus statistics (counts, gloss types), no model experiments."
+}

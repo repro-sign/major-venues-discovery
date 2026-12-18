@@ -1,0 +1,23 @@
+{"paper_id": "964e01e605798be2fed3bcda1b8cd6cff4219e17", "decision": "include", "reason": "", "evidence": "On four fingerspelling alpha- bets from typologically diverse sign languages—ASL, LI- BRAS, Arabic SL, and Thai—angle features improve over normalised coordinate baselines by up to 25 percentage points within-domain",
+ "notes": "The CVPRW PDF title says 'Few-Shot Fingerspelling Recognition' while the batch metadata/arXiv title says 'Sign Language Recognition'. Main experiment: 5-way K-shot ProtoNet accuracy, within-domain (Table 3) and cross-lingual transfer (Table 4 ASL pretraining, Table 5 all source-target pairs); Tables 6-7 are ablation/baselines. Within-domain results use untrained (randomly initialised) encoders by design. Code URL is not in the CVPRW PDF; found via web search on the arXiv version (2603.09213) which points to https://github.com/fjkrch/sign_metric_learning; I confirmed the repo exists (GitHub API) but did not inspect contents; owner 'fjkrch' presumably first author. New dataset names taken from the Kaggle titles cited in the paper (refs [1],[12],[15]); I did not open the Kaggle pages. Arabic SL alphabet dataset: specific Arabic sign language not stated -> generic qaa. Catalogue record 'LIBRAS' is the INES dictionary (different), so a new 'LIBRAS Alphabet' record is proposed. ASL Alphabet matched to catalogue (same Kaggle grassknoted URL, 29 classes).",
+ "fields": {
+  "area_of_slp": ["Recognition"],
+  "sub_area_of_slp": ["Isolated fingerspelling images"],
+  "code_repos": ["https://github.com/fjkrch/sign_metric_learning"],
+  "datasets": ["ASL Alphabet", "LIBRAS Alphabet", "RGB Arabic Alphabets Sign Language Dataset", "Thai Letter Sign Language"],
+  "new_datasets": [
+   {"name": "LIBRAS Alphabet", "license": "", "url": ["https://www.kaggle.com/datasets/williansoliveira/libras"], "signed_languages": ["bzs"], "spoken_languages": ["por"], "comments": "Kaggle dataset by Willian Soares de Oliveira (2022), 'LIBRAS: Brazilian Sign Language alphabet dataset': static images of Brazilian Sign Language alphabet handshapes, 21 classes, varied backgrounds (~34k images usable after MediaPipe hand detection in Chamachot & Lertniphonphan, CVPRW 2026)."},
+   {"name": "RGB Arabic Alphabets Sign Language Dataset", "license": "", "url": ["https://www.kaggle.com/datasets/muhammadalbrham/rgb-arabic-alphabets-sign-language-dataset"], "signed_languages": ["qaa"], "spoken_languages": ["ara"], "comments": "Kaggle dataset by Muhammad Al-Brham (2023): RGB images of Arabic sign language alphabet letters, 31 classes, controlled capture (~7k images after MediaPipe filtering in Chamachot & Lertniphonphan, CVPRW 2026)."},
+   {"name": "Thai Letter Sign Language", "license": "", "url": ["https://www.kaggle.com/datasets/nickihartmann/thai-letter-sign-language"], "signed_languages": ["tsq"], "spoken_languages": ["tha"], "comments": "Kaggle dataset by Nicki Hartmann (2023), 'Thai letter sign language dataset': images of Thai fingerspelling letters, 42 classes (~2,860 samples after MediaPipe filtering in Chamachot & Lertniphonphan, CVPRW 2026)."}
+  ],
+  "metrics": ["Accuracy"],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (within-domain 5-way 1/3/5-shot accuracy, raw/angle/raw_angle x MLP/Transformer, 4 datasets), Table 4 (ASL-pretrained encoder, frozen and target-supervised, 5-shot) and Table 5 (frozen cross-lingual transfer, MLP, all source-target pairs)",
+  "compute_requirements": "All experiments run on CPU (AMD Ryzen 7 7840HS; an NVIDIA GeForce RTX 4060 Laptop GPU is available but not required). [...] On this hardware, one training epoch on ASL (∼44 k samples) takes approximately 1.5 minutes with the Transformer encoder and under 30 seconds with the MLP; a 600-episode 5-way 5-shot evaluation completes in ∼7 seconds per dataset.",
+  "textual_conclusion": "We introduced a 20-D SO(3)-invariant joint-angle feature that removes a major source of cross-dataset domain shift and stabilises Prototypical Network classification across four typologically diverse fingerspelling alphabets. Angle features consistently improve over normalised coordinate baselines, particularly under domain shift, and cross-lingual transfer often exceeds within-domain few-shot accuracy.",
+  "comments": "Few-shot episodic accuracy (600 episodes, 95% CI). Tables 6 (normalisation ablation) and 7 (baselines) are secondary."
+ }}

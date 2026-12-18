@@ -6,6 +6,11 @@
    "comments": "1 - (S+D+I)/N over letters, with substitutions, deletions, insertions and N the reference length (= 1 - CER)."
   },
   {
+   "name": "rBLEU",
+   "url": [],
+   "comments": "Reduced BLEU: BLEU computed after removing a blacklist of frequent low-content words (articles, prepositions, pronouns) from reference and hypothesis (Dey et al., WMT 2022)."
+  },
+  {
    "name": "RMSE",
    "url": [],
    "comments": "Root mean squared error between predicted and reference values (here spine rotation angles in degrees)."
@@ -126,6 +131,11 @@
    "comments": "F1 averaged over classes, weighted by the number of true instances (support) of each class."
   },
   {
+   "name": "PER",
+   "url": [],
+   "comments": "Program error rate: WER-style edit distance between the predicted editing program and the minimal ground-truth editing program (Li et al., AAAI 2022)."
+  },
+  {
    "name": "COMET",
    "url": [],
    "comments": "Neural MT evaluation metric (Rei et al. 2020/2022) predicting human judgements of translation quality; here computed on back-translated text."
@@ -139,6 +149,11 @@
    "name": "Identity Similarity (IDS)",
    "url": [],
    "comments": "Cosine similarity of face embeddings (YOLO5Face detection + Arc2Face embeddings) between generated and ground-truth videos; measures signer identity preservation."
+  },
+  {
+   "name": "MAE",
+   "url": [],
+   "comments": "Mean absolute error between predicted and gold sequences of SignWriting (FSW) positional numbers (x, y), zero-padded when lengths differ; lower is better."
   },
   {
    "name": "BLEU-char",
@@ -167,6 +182,11 @@
    "comments": "Expected handshape accuracy: predicted phonological feature vector mapped to the set of target handshapes at minimum composite phonological distance; sample score = 1/|candidate set| if true class in set, else 0, averaged over samples."
   },
   {
+   "name": "MRR",
+   "url": [],
+   "comments": "Mean reciprocal rank: average of 1/rank of the correct items in a ranked retrieval list (here windows with IoU >= 0.3 with the ground-truth sign)."
+  },
+  {
    "name": "maxF1",
    "url": [],
    "comments": "Maximum over detection thresholds of the F1 score computed from term-averaged (query-averaged) precision and recall in keyword search."
@@ -182,6 +202,11 @@
    "comments": "Percentage of minimal pairs where the trained model's t-statistic is significant (p<0.05) and higher than its randomly initialised counterpart (or, head-to-head, than the other trained model)."
   },
   {
+   "name": "UER",
+   "url": [],
+   "comments": "Unit error rate: (insertions + deletions + substitutions) / number of reference units x 100, over predicted vs true sign cluster units (character- or word-level)."
+  },
+  {
    "name": "EXACT MATCH",
    "url": [],
    "comments": "Percentage of ground-truth sign glosses of a sentence that appear (exact string) among the model's predicted signs for that sentence."
@@ -195,6 +220,11 @@
    "name": "MATCH SYNGP",
    "url": [],
    "comments": "Like MATCH SYNG but synonyms of both ground-truth and predicted signs are considered for matching."
+  },
+  {
+   "name": "FBeta",
+   "url": [],
+   "comments": "Weighted harmonic mean of precision and recall (F-beta score); beta not specified in the paper."
   },
   {
    "name": "DCG",
@@ -247,6 +277,11 @@
    "comments": "Letter accuracy for continuous fingerspelling recognition: letter-level accuracy of the recognized letter sequence (accounts for substitutions, insertions and deletions, i.e. 1 - letter error rate)."
   },
   {
+   "name": "Compression ratio",
+   "url": [],
+   "comments": "Ratio of teacher model file size to compressed (student) model file size."
+  },
+  {
    "name": "TR-V2V",
    "url": [],
    "comments": "Translation-aligned mean per-vertex error (mm) between reconstructed and ground-truth SMPL-X meshes, after centering each frame's meshes; computed over chosen body regions (upper body, left hand, right hand)."
@@ -285,6 +320,18 @@
    "name": "Segmentation time",
    "url": [],
    "comments": "Wall-clock time (seconds) needed to segment a video, manually vs. automatically."
+  },
+  {
+   "name": "SignBLEU",
+   "url": [
+    "https://github.com/eq4all-projects/SignBLEU"
+   ],
+   "comments": "BLEU generalisation for multi-channel sign annotations: geometric mean of modified precisions over temporal n-grams (within channel) and channel n-grams (co-occurring signals) with brevity penalty; variants SB-t<n>c<m>."
+  },
+  {
+   "name": "Kendall's Tau-b",
+   "url": [],
+   "comments": "Kendall rank correlation coefficient with tie correction, used to correlate metric scores with reference scores/human judgments."
   },
   {
    "name": "ΔNLL",
@@ -364,6 +411,11 @@
    "comments": "Rank-based correlation between system scores and human ratings (monotonic, not necessarily linear association)."
   },
   {
+   "name": "PCK@150mm",
+   "url": [],
+   "comments": "Percentage of Correct Keypoints: share of predicted 3D joints within 150 mm of the ground truth."
+  },
+  {
    "name": "top-2 accuracy",
    "url": [],
    "comments": "Fraction of samples whose correct class is among the two highest-scoring predictions."
@@ -372,6 +424,31 @@
    "name": "Retention rate",
    "url": [],
    "comments": "Streaming policy BLEU divided by oracle (ground-truth-segmented batch) BLEU, in percent."
+  },
+  {
+   "name": "Token accuracy",
+   "url": [],
+   "comments": "Token-level accuracy of the generated sequence against the reference (finer-grained than word accuracy)."
+  },
+  {
+   "name": "Training time",
+   "url": [],
+   "comments": "Total wall-clock time to train the model across epochs, excluding validation."
+  },
+  {
+   "name": "Inference time",
+   "url": [],
+   "comments": "Wall-clock time a trained model needs to generate outputs for the test inputs."
+  },
+  {
+   "name": "L1",
+   "url": [],
+   "comments": "Mean absolute pixel difference between generated and ground-truth frames."
+  },
+  {
+   "name": "TCD",
+   "url": [],
+   "comments": "Temporal Consistency Difference (Shi et al. ECCV 2024): per-frame average proportion of pixels whose difference between the generated frame and the mean of the previous and next ground-truth frames exceeds a threshold T (0.5); lower is better."
   },
   {
    "name": "Acc-w",
@@ -387,6 +464,11 @@
    "name": "Coverage",
    "url": [],
    "comments": "Temporal coverage: proportion of frames in a subtitle-aligned clip assigned to predicted signs that occur in the subtitle word sequence (each sign given a fixed 16-frame duration)."
+  },
+  {
+   "name": "Speedup",
+   "url": [],
+   "comments": "Speed-up ratio: sentence-level inference latency of the autoregressive baseline divided by the latency of the evaluated model."
   },
   {
    "name": "Bone orientation error (BOE)",
@@ -422,6 +504,16 @@
    "name": "Hand Pose",
    "url": [],
    "comments": "Mean absolute distance between 2D hand keypoints of generated and ground-truth hand images, estimated with a pre-trained hand pose model (Ge et al. 2019); lower is better."
+  },
+  {
+   "name": "SLR-Acc",
+   "url": [],
+   "comments": "Accuracy of a pre-trained sign language recognition model (here I3D) in classifying generated sign videos as their conditioning sign class."
+  },
+  {
+   "name": "Total Distance (TD)",
+   "url": [],
+   "comments": "Ratio of the total 3D distance travelled by the signer's dominant hand in hypothesis vs reference pose sequence (Walsh et al., 2025, SLRTP 2025 SLP challenge); measures expressiveness."
   }
  ]
 }

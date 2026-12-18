@@ -1,0 +1,7 @@
+{
+ "paper_id": "58059cfcffd14c7143ec577fc72acb0c4ba3508a",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Both questions were answered on a 5-point Likert scale ranging from 1 (most negative) to 5 (most positive), as in previous studies.",
+ "notes": "Main evaluation is human-only (4 participants: comprehension 'recognition rate' + Likert accuracy/realism). Also relies on optical MoCap (42 Vicon cameras) for data not stated as released, so 'Requires specialized hardware' could apply too."
+}

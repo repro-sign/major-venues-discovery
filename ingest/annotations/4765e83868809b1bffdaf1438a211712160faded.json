@@ -1,0 +1,7 @@
+{
+ "paper_id": "4765e83868809b1bffdaf1438a211712160faded",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We discuss three case studies on various grammatical phenomena in Russian Sign Language (RSL) and Sign Language of the Netherlands (NGT) in order to compare corpus-based and elicitation-based approaches to sign linguistics.",
+ "notes": "Pure sign-linguistics methodology paper (corpus search vs. elicitation / acceptability judgments); no computational method or automatic metrics."
+}

@@ -1,0 +1,41 @@
+{
+ "paper_id": "714df3e97817ec56b8dbc7217155adadf2a0487f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Two equally stressed benchmarks in abstract (RWTH-PHOENIX-Weather 2014 multi-signer and CSL), so both Table 2 and Table 3 are covered. CSL here = Huang et al. 2018 continuous CSL (Split I/II) -> USTC-CSL; the 3D-ResNet is also pre-trained on the isolated CSL dataset of [43] (Zhang et al., ICME 2016, the USTC isolated subset), which USTC-CSL also covers. The CSL 'Precision' column is defined by the paper as 'the ratio of strictly correct sentences', so I mapped it to 'Sentence Correct Rate' rather than 'Precision' - checker please confirm. Ethics: 'communicate with the deaf-mute' and 'people with hearing or spoken damage' (Introduction). No code found by a web search (paper page, CVF, author page; no repository). Table 1 (iterations) and Figure 4 are ablations.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "USTC-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate",
+   "Sentence Correct Rate",
+   "Acc-w",
+   "BLEU-1",
+   "CIDEr",
+   "ROUGE-L",
+   "METEOR"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 2 (RWTH-PHOENIX-Weather 2014, Dev and Test, del/ins/WER; all rows incl. 'Ours (LSTM)', 'Ours (CTC)', 'Ours (Align-end2end)', 'Ours (Align-iOpt)' and cited baselines) and Table 3 (CSL Split I: Precision, BLEU-1, CIDEr, ROUGE-L, METEOR; Split II: Acc-w, BLEU-1, CIDEr, ROUGE-L, METEOR, WER; row 'Ours' vs baselines).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our method achieves better performance on two public continuous SLR datasets than the existing methods. Experimental results demonstrate the effectiveness and superiority of our approach.",
+  "comments": "Main results on PHOENIX-2014 (Table 2) and CSL/USTC-CSL Split I and II (Table 3); baseline rows are copied from the cited papers."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "paper_id": "61044b5fad55e40e578733c2cbc77f1634bcb163",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Task (predicting HamNoSys edit-distance similarity between sign videos) fits none of the standard areas; I used 'Unsupervised / representation learning' as closest, checker may prefer a free-form area. Main experiment = Table 1 (intra-language) and Table 2 (cross-language; abstract stresses cross-linguistic generalization). Pearson r mapped to catalogue 'correlation'; RMSE and R-squared are catalogue entries proposed in this ingest. Dataset: 'derived from the publicly available Dicta-Sign Language Resources' (1000 signs each BSL/DGS/LSF/GSL), mapped to proposed 'Dicta-Sign'. Paper inconsistencies a checker may note: Table 3 is said to be on 'the DGS subset' but reports all four languages, and some ablation cells beat the full model; Table 7 text describes occlusion but caption describes alignment correlations. No code in paper; one web search found no repository. Ethics: none found.",
+ "fields": {
+  "area_of_slp": [
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Phonological similarity prediction"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Dicta-Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "RMSE",
+   "R-squared",
+   "correlation"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (intra-language similarity prediction, RMSE / R2 / Pearson r for BSL, DGS, LSF, GSL; all baselines and 'Ours (HTMA+Phono.)') and Table 2 (cross-language train->test pairs, DTW / I3D / Ours).",
+  "compute_requirements": "We conducted our experiments on a single Nvidia A100 GPU with 10GB vRAM.",
+  "textual_conclusion": "Experiments across four sign languages show consistent gains over alignment-based and RGB-based baselines, particularly in cross-lingual settings.",
+  "comments": "Ground truth is normalized edit-distance similarity over HamNoSys strings; tables 3-7 are ablations/analyses."
+ }
+}

@@ -120,6 +120,46 @@
    "comments": ""
   },
   {
+   "id": "06c8cdd8c517e45adcbb519d77c897aaa6766282",
+   "pdf_url": "https://openaccess.thecvf.com/content/CVPR2023W/WiCV/papers/Tarres_Sign_Language_Translation_from_Instructional_Videos_CVPRW_2023_paper.pdf",
+   "title": "Sign Language Translation from Instructional Videos",
+   "year": 2023,
+   "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/imatge-upc/slt_how2sign_wicv2023"
+   ],
+   "datasets": [
+    "How2Sign"
+   ],
+   "metrics": [
+    "BLEU",
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "rBLEU"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Video-to-text"
+   ],
+   "main_experiment_has_ranking": "no",
+   "what_to_reproduce": "Table 2, row 'Ours', val and test: rBLEU, BLEU-1, BLEU-2, BLEU-3, BLEU (test BLEU 8.03).",
+   "compute_requirements": "Our training process takes 3.5 hours on a single NVIDIA GeForce RTX 2080 Ti GPU.",
+   "textual_conclusion": "In this work, we made an open-source implementation that serves as a first baseline for sign language translation on the How2Sign dataset, a large and complex dataset. Our approach achieved a BLEU score of 8.03, inidicating a certain level of understanding of the signed utterances, which is on par with results reported for OpenASL [54], a publicly available dataset of comparable complexity.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Hyperparameter search results (Tables 5-8, validation rBLEU) are secondary."
+  },
+  {
    "id": "073cc1eed9cf323a3d249942b9ccb8636817a21b",
    "pdf_url": "https://aclanthology.org/2024.lrec-main.869.pdf",
    "title": "SSL: Korean Disaster Safety Information Sign Language Translation Benchmark Dataset",
@@ -267,6 +307,41 @@
    "comments": ""
   },
   {
+   "id": "0d849a75ca503f3d6404980ab03ddd09c1db6529",
+   "pdf_url": "https://aclanthology.org/2025.wslp-main.6.pdf",
+   "title": "Continuous Fingerspelling Dataset for Indian Sign Language",
+   "year": 2025,
+   "venue": "Workshop on Sign Language Processing (WSLP)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "Continuous ISL Fingerspelling",
+    "iSign"
+   ],
+   "metrics": [
+    "CER"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Continuous fingerspelling videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 3: ByT5-small CER on the test set (204 segments), zero-shot (pretrained on iSign) and fine-tuned on the 1,104 training segments (82.91%).",
+   "compute_requirements": "Training was performed on two RTX 4090 GPUs, completing in approximately 18 hours.",
+   "textual_conclusion": "Our baseline ByT5-small model achieved 82.91% CER after fine-tuning, establishing initial benchmarks while revealing substantial room for improvement.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": ""
+  },
+  {
    "id": "0e112053a93beba08a998d71ba7e27620c43a0d4",
    "pdf_url": "https://openaccess.thecvf.com/content_ICCV_2019/papers/Shi_Fingerspelling_Recognition_in_the_Wild_With_Iterative_Visual_Attention_ICCV_2019_paper.pdf",
    "title": "Fingerspelling Recognition in the Wild With Iterative Visual Attention",
@@ -302,6 +377,40 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": "Non-archival extended abstract of Shi et al., ICCV 2019; full method details in the ICCV paper."
+  },
+  {
+   "id": "0f72921da80b8cd8641d4e5e1e84231cd082fc03",
+   "pdf_url": "https://aclanthology.org/2020.lrec-1.745.pdf",
+   "title": "Evaluation of Manual and Non-manual Components for Sign Language Recognition",
+   "year": 2020,
+   "venue": "International Conference on Language Resources and Evaluation (LREC)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "KRSL20"
+   ],
+   "metrics": [
+    "Accuracy"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1 (mean test accuracy over 10 random 80/20 splits, Logistic Regression on OpenPose keypoints: 2 classes and 20 classes, manual-only vs manual+non-manual) and Table 2 (20 classes, test accuracy for the six feature combinations).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Similarly to related works by Freitas et al. (2017), Yang and Lee (2013) we saw an improvement in 5% for the experiments with the addition of non-manual features.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": ""
   },
   {
    "id": "100af4a2171420ebd6b2d60d189e4115b9b4f1cf",
@@ -572,6 +681,48 @@
    "comments": "Zero-shot method (no training). User study in Table III is supplementary."
   },
   {
+   "id": "16091f0821502b70294ef66671183dadd1afcdc0",
+   "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/8c00dee24c9878fea090ed070b44f1ab-Paper.pdf",
+   "title": "TSPNet: Hierarchical Feature Learning via Temporal Semantic Pyramid for Sign Language Translation",
+   "year": 2020,
+   "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/verashira/TSPNet"
+   ],
+   "datasets": [
+    "PHOENIX-2014-T",
+    "WLASL",
+    "MS-ASL"
+   ],
+   "metrics": [
+    "ROUGE-L",
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Video-to-text"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1 (RWTH-PHOENIX-Weather 2014T test set): all rows (Conv2d-RNN and attention variants, TSPNet-Single widths 8/12/16, TSPNet-Sequential, TSPNet-Joint); ROUGE-L, BLEU-1 to BLEU-4.",
+   "compute_requirements": "Computationally, it costs around two hours to train a TSPNet-Joint model on a single NVIDIA V100 GPU, excluding the time for the one-off offline visual feature extraction.",
+   "textual_conclusion": "Experiments show that our TSPNet outperforms the state-of-the-art with significant improvements on the BLEU score (from 9.58 to 13.41) and ROUGE score (from 31.80 to 34.96) on the largest commonly-used SLT dataset.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": ""
+  },
+  {
    "id": "16da253965c595945938a0ba63e50a2b012801d9",
    "pdf_url": "https://arxiv.org/pdf/2603.23617",
    "title": "M3T: Discrete Multi-Modal Motion Tokens for Sign Language Production",
@@ -616,6 +767,46 @@
    "copied_scores": "yes",
    "potential_ethical_concerns": "no",
    "comments": "Production results (Tables 1-2) on Phoenix14T, CSL-Daily, How2Sign; NMFs-CSL recognition (Table 4) is a probe of token quality. Each SLP system is evaluated against its own pseudo-GT."
+  },
+  {
+   "id": "174802705b3fc61f855eef68b7f5a29103ae185d",
+   "pdf_url": "https://aclanthology.org/2024.lrec-main.484.pdf",
+   "title": "Dynamic Spatial-Temporal Aggregation for Skeleton-Aware Sign Language Recognition",
+   "year": 2024,
+   "venue": "Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/hulianyuyy/DSTA-SLR"
+   ],
+   "datasets": [
+    "WLASL",
+    "MS-ASL",
+    "USTC-CSL",
+    "NMFs-CSL"
+   ],
+   "metrics": [
+    "top-1 accuracy",
+    "Per-class accuracy"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 5 (WLASL100/300/1000/2000, P-I and P-C), Table 6 (MSASL100/200/500/1000, P-I and P-C), Table 7 (SLR500, Top-1) and Table 8 (NMFs-CSL, Top-1); row 'Ours' vs. baselines.",
+   "compute_requirements": "Our model is trained with batch size of 24 with weight decay 0.0001 on a 3090 GPU in PyTorch framework.",
+   "textual_conclusion": "Our method achieves new state-of-the-art results on four widely-used benchmarks and even outperforms RGB-based approaches in terms of both effectiveness and efficiency in most cases.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Skeleton input (133 keypoints from HRNet/MMPose, reduced to 27)."
   },
   {
    "id": "179fc2cd2b992354710ebc533d72d9f7de063c56",
@@ -807,6 +998,96 @@
    "comments": "Output is keypoint (pose) sequences, scored by back-translation BLEU/ROUGE-L; samples with >20 words removed."
   },
   {
+   "id": "19b3152de3f65b9086ea0dc4a64b896d8bd44180",
+   "pdf_url": "https://arxiv.org/pdf/2606.28626",
+   "title": "SIGNET: Motion-Level Knowledge Transfer for Cross-Language Sign Language Translation",
+   "year": 2026,
+   "venue": "European Conference on Computer Vision (ECCV)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/elsobhano/SIGNET"
+   ],
+   "datasets": [
+    "PHOENIX-2014-T",
+    "CSL-Daily",
+    "How2Sign",
+    "DGS Corpus",
+    "CSL-News",
+    "Youtube-ASL",
+    "BSL Corpus",
+    "YouTube-SL-25",
+    "BOBSL"
+   ],
+   "metrics": [
+    "BLEU-1",
+    "BLEU-4",
+    "ROUGE-L",
+    "BLEURT"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Pose-to-text"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1 (Phoenix14T and CSL-Daily, dev+test, B-1/B-4/ROUGE-L, row 'SIGNET' vs. baselines), Table 2 (How2Sign test, B-1/B-4/ROUGE-L/BLEURT) and Table 3 (MeineDGS test).",
+   "compute_requirements": "Stage I pretraining is a one-time cost (576 GPU-hours, 4×RTX 3090); downstream adaptation requires only ∼24 GPU-hours on a single RTX 3090.",
+   "textual_conclusion": "Comprehensive experiments demonstrate state-of-the-art translation performance among gloss-free methods across multiple datasets, while also surpassing prior methods on sign language recognition.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results are SLT on Phoenix14T, CSL-Daily, How2Sign and MeineDGS (Tables 1-3); WLASL recognition (Table 4) is secondary. Input is 2D keypoints extracted with RTMPose."
+  },
+  {
+   "id": "1a4a33524520f6e1ffe57681f4a52632215269fe",
+   "pdf_url": "https://aclanthology.org/2025.wslp-main.11.pdf",
+   "title": "Finetuning Pre-trained Language Models for Bidirectional Sign Language Gloss to Text Translation",
+   "year": 2025,
+   "venue": "Workshop on Sign Language Processing (WSLP)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "PHOENIX-2014-T",
+    "SIGNUM",
+    "ASLG-PC12"
+   ],
+   "metrics": [
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4",
+    "ROUGE-L",
+    "METEOR",
+    "WER"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Gloss-to-text",
+    "Text-to-gloss"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2 (Gloss-to-Text) and Table 3 (Text-to-Gloss): all rows (Transformer baseline, T5-base, Flan-T5-base, mBART, Llama 8B) on RWTH-PHOENIX-14T, SIGNUM and ASLG-PC12; BLEU-1..4, ROUGE-L, METEOR, WER (mean over 10 runs).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Our findings conclusively show that fine-tuning PLMs consistently and substantially outperforms training Transformers from scratch, with relative BLEU-4 gains on the G2T task ranging from roughly 74% (e.g., 13.06 → 22.73 on PHOENIX-14T with T5-base) to about 130% (13.06 → 29.92 with Llama 8B).",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": ""
+  },
+  {
    "id": "1c0b401f9b393a8c0f5d9ecd342e7b577e281ed2",
    "pdf_url": "https://aclanthology.org/2022.lrec-1.163.pdf",
    "title": "Sign Language Production With Avatar Layering: A Critical Use Case over Rare Words",
@@ -964,6 +1245,50 @@
    "comments": ""
   },
   {
+   "id": "1fde949d8bb3a1a7cdd4494ec00ca86ce771cd6d",
+   "pdf_url": "https://aclanthology.org/2024.acl-long.504.pdf",
+   "title": "Semi-Supervised Spoken Language Glossification",
+   "year": 2024,
+   "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/yaohj11/S3LG"
+   ],
+   "datasets": [
+    "PHOENIX-2014-T",
+    "CSL-Daily",
+    "CLUE WebText",
+    "Wikipedia",
+    "unnamed-needs-pocketbase-id-6"
+   ],
+   "metrics": [
+    "ROUGE",
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Text-to-gloss"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1 (PHOENIX14T) and Table 2 (CSL-Daily), rows Baseline and S3LG vs. prior systems, dev and test, ROUGE and BLEU-1..4",
+   "compute_requirements": "The experiment is run on an NVIDIA GeForce RTX 3090 with approximately 40 hours of computational time.",
+   "textual_conclusion": "Through a total of K iterations, the final SLG model achieves significant performance improvement against the baseline.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": ""
+  },
+  {
    "id": "1ffb51c115fd904f8ca2a080c8247711fe0780a8",
    "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zuo_Signs_as_Tokens_A_Retrieval-Enhanced_Multilingual_Sign_Language_Generator_ICCV_2025_paper.pdf",
    "title": "Signs as Tokens: A Retrieval-Enhanced Multilingual Sign Language Generator",
@@ -1083,6 +1408,44 @@
    "copied_scores": "yes",
    "potential_ethical_concerns": "no",
    "comments": "Video generation (trained on SMILE DSGS data) is evaluated only qualitatively (Table 3)."
+  },
+  {
+   "id": "22e58ff28b2f4b5ddb9dc258a6df7fd3b1d6d6e0",
+   "pdf_url": "https://aclanthology.org/2023.clicit-1.33.pdf",
+   "title": "Introducing Deep Learning with Data Augmentation and Corpus Construction for LIS",
+   "year": 2023,
+   "venue": "The Italian Conference on Computational Linguistics (CLiC-it)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "A3LIS-147",
+    "TGLIS-227"
+   ],
+   "metrics": [
+    "Accuracy",
+    "Precision",
+    "Recall",
+    "F1"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Section 2.4: ISLR on A3LIS-147 (keypoints via MediaPipe Holistic), 5 models (LSTM, GRU, BiLSTM, BiGRU, CONVNET) with/without data augmentation, Figures 3-6 (box plots of average accuracy), and the best CONVNET result (Table 4 config) of 100% accuracy/precision/recall/F1 (text + Figure 8).",
+   "compute_requirements": "All these models have been developed using the Keras API, using a GPU NVIDIA-GeForce GTX 1650 with 4GB of RAM and a CPU Intel i7-9750H with 6 core and 16GB of RAM.",
+   "textual_conclusion": "We proved with experiments that some of these transformations have a strong impact on the final performance of the classification task.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Results of the main experiment are mostly given as box plots; only the best model's score (100%) is stated numerically. TGLIS-227 test (~33% lemma matches, Sec. 3.4) is secondary."
   },
   {
    "id": "236636d77a95b1dda141cb4c4df73e96e44c2e13",
@@ -1269,6 +1632,86 @@
    "comments": "Input is radar Range-Doppler maps only (no video); 126 classes (100 medical signs + 26 letters), single signer. Ablations in Tables 2-4 are secondary."
   },
   {
+   "id": "26a8511fb5cec82ea46ebc456b995f3d4d6cbe48",
+   "pdf_url": "https://openaccess.thecvf.com/content/WACV2025/papers/Hwang_A_Spatio-Temporal_Representation_Learning_as_an_Alternative_to_Traditional_Glosses_WACV_2025_paper.pdf",
+   "title": "A Spatio-Temporal Representation Learning as an Alternative to Traditional Glosses in Sign Language Translation and Production",
+   "year": 2025,
+   "venue": "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/eddie-euijun-hwang/UniGloR"
+   ],
+   "datasets": [
+    "PHOENIX-2014-T",
+    "How2Sign"
+   ],
+   "metrics": [
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4",
+    "ROUGE-L",
+    "MPJPE"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation",
+    "Generation / production",
+    "Unsupervised / representation learning"
+   ],
+   "sub_area_of_slp": [
+    "Pose-to-text",
+    "Text-to-pose"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1 (a) PHOENIX14T and (b) How2Sign translation results, all rows, BLEU-1..4 and ROUGE; Table 2 (a) PHOENIX14T and (b) How2Sign production results, all rows, BLEU-1..4 (back-translation), ROUGE and MPJPE (headline 'Ours': SLT BLEU-4 12.86 / 2.22, SLP BLEU-4 13.44 / 1.06).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Our experimental results demonstrate that UniGloR achieves superior and competitive performance compared to existing SLT and SLP methods on PHOENIX14T and How2Sign.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results Tables 1-2 (SLT and SLP on PHOENIX14T and How2Sign); KSL-Guide-Word recognition (Table 3) is secondary."
+  },
+  {
+   "id": "28b85543e8f12c3d2d2227dcc9f5e87c685535ea",
+   "pdf_url": "https://openaccess.thecvf.com/content_cvpr_2017/papers/Koller_Re-Sign_Re-Aligned_End-To-End_CVPR_2017_paper.pdf",
+   "title": "Re-Sign: Re-Aligned End-To-End Sequence Modelling With Deep Recurrent CNN-HMMs",
+   "year": 2017,
+   "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "PHOENIX-2014",
+    "SIGNUM"
+   ],
+   "metrics": [
+    "WER"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Continuous signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 9: own rows 'CNN', 'CNN re-aligned', 'CNN-2BLSTM', 'CNN-2BLSTM re-aligned'; WER on PHOENIX 2014 multisigner Dev and Test, and SIGNUM Test (rows with citations [39],[18],[13],[21],[22],[23] are copied from prior work).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "We evaluate on two challenging publicly available sign recognition benchmark data sets featuring over 1000 classes. We outperform the state-of-the-art by up to 10% absolute and 30% relative.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results: Table 9 (PHOENIX 2014 multisigner and SIGNUM single signer). Ablations in Tables 3-8 and signer-independent PHOENIX 2014 SI5 results (Fig. 3) are secondary."
+  },
+  {
    "id": "2915318dad3f971b5ac728b285aa54ad0b188a98",
    "pdf_url": "https://aclanthology.org/2026.acl-long.1907.pdf",
    "title": "The Visual Iconicity Challenge: Evaluating Vision-Language Models on Sign Language Form–Meaning Mapping",
@@ -1353,7 +1796,7 @@
    "code_repos": "N/A",
    "datasets": [
     "MVSign",
-    "unnamed-needs-pocketbase-id-6"
+    "unnamed-needs-pocketbase-id-7"
    ],
    "metrics": [
     "PSNR",
@@ -1617,7 +2060,7 @@
     "https://osf.io/q3h6r/"
    ],
    "datasets": [
-    "unnamed-needs-pocketbase-id-7"
+    "unnamed-needs-pocketbase-id-8"
    ],
    "metrics": [
     "Accuracy"
@@ -1971,7 +2414,7 @@
    "datasets": [
     "Corpus VGT",
     "VGT dictionary",
-    "unnamed-needs-pocketbase-id-8"
+    "unnamed-needs-pocketbase-id-9"
    ],
    "metrics": [
     "top-1 accuracy",
@@ -2161,6 +2604,45 @@
    "comments": ""
   },
   {
+   "id": "3e178c96eed01ba574c6f31b007300146c88793f",
+   "pdf_url": "https://aclanthology.org/2026.acl-long.973.pdf",
+   "title": "SAME: Signer-Aware Mixture-of-Experts for Test-Time Adaptation in Sign Language Translation",
+   "year": 2026,
+   "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "PHOENIX-2014-T",
+    "CSL-Daily",
+    "How2Sign"
+   ],
+   "metrics": [
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Video-to-text"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1 (all rows: Source, TENT, EATA, CoTTA, SAR, BeCoTTA, AEO, SAME; BLEU-1..4 on unseen target signers of PHOENIX-2014-T and CSL-Daily, averaged over 3 runs); secondarily Table 2 (SLT models with/without SAME on PHOENIX-2014-T and CSL-Daily) and Table 3 (How2Sign).",
+   "compute_requirements": "All TTA experiments are conducted on a single NVIDIA RTX 4090 GPU.",
+   "textual_conclusion": "Experiments demonstrate our method outperforms existing TTA methods and achieves consistent improvements on multiple SLT models, offering a practical solution for real-world deployment.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Signer-split test-time adaptation setting (pre-train on a signer subset, adapt to unseen signers) on each dataset rather than the standard splits."
+  },
+  {
    "id": "3f73332fc9a0752b5024ff4d39c4b4e016e51ece",
    "pdf_url": "https://openaccess.thecvf.com/content/ICCV2023W/ACVR/papers/Sincan_Is_Context_all_you_Need_Scaling_Neural_Sign_Language_Translation_ICCVW_2023_paper.pdf",
    "title": "Is Context all you Need? Scaling Neural Sign Language Translation to Large Domains of Discourse",
@@ -2199,6 +2681,44 @@
    "comments": "Main results on BOBSL (Table 4) and WMT-SLT 2022 SRF (Table 2); Table 3 (text-only models) and Table 1 (feature ablation on dev) are secondary."
   },
   {
+   "id": "3ff87e3fd1eec291cbd20b3ff0b01a2cf9dd24c7",
+   "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/21457/21206",
+   "title": "Transcribing Natural Languages for the Deaf via Neural Editing Programs",
+   "year": 2022,
+   "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "PHOENIX-2014-T",
+    "CSL-Daily"
+   ],
+   "metrics": [
+    "ROUGE-L",
+    "BLEU-3",
+    "BLEU-4",
+    "PER"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Text-to-gloss"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2 (a) RWTH-PHOENIX-WEATHER-2014T and (b) CSL-Daily: all rows (Text2Sign, Zhang et al, EditNTS, CopyNet, Baseline, Edit-Att, Edit-Att + LRL), test set; PER, ROUGE-L, BLEU-3, BLEU-4.",
+   "compute_requirements": "We train our networks for 150 epochs, which is sufficient for all the models to converge, each taking around 30 hours on a single NVIDIA P100 GPU.",
+   "textual_conclusion": "Results show that our approach outperforms previous glossification models by a large margin, improving the BLEU-4 score from 16.45 to 18.89 on RWTH-PHOENIX-WEATHER-2014T and from 18.38 to 21.30 on CSL-Daily.",
+   "includes_human_evaluation": "yes",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Human evaluation (Table 4, two deaf CSL judges, CSL-Daily subset) complements the main automatic results."
+  },
+  {
    "id": "409d618b550406075ed47577191fcb8549b435a6",
    "pdf_url": "https://aclanthology.org/2023.ltedi-1.2.pdf",
    "title": "English2BSL: A Rule-Based System for Translating English into British Sign Language",
@@ -2207,7 +2727,7 @@
    "peer_reviewed": "yes",
    "code_repos": "N/A",
    "datasets": [
-    "unnamed-needs-pocketbase-id-9"
+    "unnamed-needs-pocketbase-id-10"
    ],
    "metrics": [
     "Accuracy"
@@ -2312,6 +2832,48 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": ""
+  },
+  {
+   "id": "42a2b3894bd76fa55df5f8006f5d11da85f8c42c",
+   "pdf_url": "https://aclanthology.org/2023.findings-eacl.127.pdf",
+   "title": "Machine Translation between Spoken Languages and Signed Languages Represented in SignWriting",
+   "year": 2023,
+   "venue": "Findings of the Association for Computational Linguistics: EACL (Findings of EACL)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/J22Melody/signwriting-translation"
+   ],
+   "datasets": [
+    "SignPuddle"
+   ],
+   "metrics": [
+    "BLEU",
+    "chrF",
+    "chrF++",
+    "top-1 accuracy",
+    "top-5 accuracy",
+    "MAE"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "SignWriting-to-text",
+    "Text-to-SignWriting"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 3 (ASL->en-us bilingual, rows E1-E10, test set, BLEU/chrF2); Table 4 (multilingual sign-to-spoken, 4 and 21 language pairs, BLEU/chrF2/top-1/top-5); Table 5 (multilingual spoken-to-sign, rows E1-E7, BLEU/chrF2++ on symbols, MAE x/y) and Table 6 (per-language results of E6, w=0.1).",
+   "compute_requirements": "We performed all our experiments with Python 3.8.11 on an Nvidia Tesla V100 GPU (32GB GPU ram). [Appendix B: bilingual model (~47M parameters) finished training within 1 day; multilingual sign-to-spoken models (~50M) within ~1.5 days and ~3 days; spoken-to-sign models (~60M) within ~0.5 day.]",
+   "textual_conclusion": "As a result, we achieve over 30 BLEU in the bilingual setting and over 20 BLEU for some high-resource language pairs in both directions in the multilingual setting.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Data are SignBank SignPuddles (signbank.org) of SignWriting/text pairs, random 95/3/2 split; three setups (bilingual ASL->English, multilingual sign-to-spoken, multilingual spoken-to-sign) are all part of the main experiment."
   },
   {
    "id": "43835024c9a957ce96abc3ad9720943fcc465a5d",
@@ -2502,6 +3064,48 @@
    "comments": "Results per language pair for other target/source languages are in the appendix."
   },
   {
+   "id": "465645990bf8e0a75d6a646811aade6f0c6060d0",
+   "pdf_url": "https://aclanthology.org/2026.lrec-1.669.pdf",
+   "title": "How Pragmatics Shape Articulation: A Computational Case Study in STEM ASL Discourse",
+   "year": 2026,
+   "venue": "International Conference on Language Resources and Evaluation (LREC)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "ASL STEM Wiki",
+    "Atomic Hands",
+    "Spreadthesign",
+    "PopSign ASL v1.0",
+    "ASL Citizen",
+    "Sem-Lex",
+    "BSL-1K",
+    "unnamed-needs-pocketbase-id-11"
+   ],
+   "metrics": [
+    "MRR",
+    "R@K"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Spotting / glossing"
+   ],
+   "sub_area_of_slp": [
+    "Sign spotting"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2 (sign spotting): MRR, R@10, R@50 for I3D and SignCLIP over the input contexts (instructor dialogue, instructor dialogue avatar, student dialogue, student dialogue avatar, ASL STEM Wiki monologue, instructor monologue).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Our analyses further revealed that current embedding models struggle to generalize to such pragmatic variation due to the limitations of training paradigms that rely predominantly on interpreter or isolated vocabulary data.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Most of the paper is a kinematic (motion-capture) analysis of articulatory reduction (Table 1, Figures 3-4); the computational SLP experiment is the sign-spotting evaluation of pre-trained SignCLIP and I3D encoders (Table 2). Encoders are used off the shelf, no training."
+  },
+  {
    "id": "46809a0a48e848d1b955b3a39c77b95b1ae8d050",
    "pdf_url": "https://aclanthology.org/2020.signlang-1.35.pdf",
    "title": "Cross-Lingual Keyword Search for Sign Language",
@@ -2536,6 +3140,40 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": ""
+  },
+  {
+   "id": "47569cf3ac6ff779f22556f863ccb6cf751597ab",
+   "pdf_url": "https://openaccess.thecvf.com/content/CVPR2021W/ChaLearn/papers/Gruber_Mutual_Support_of_Data_Modalities_in_the_Task_of_Sign_CVPRW_2021_paper.pdf",
+   "title": "Mutual Support of Data Modalities in the Task of Sign Language Recognition",
+   "year": 2021,
+   "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "AUTSL"
+   ],
+   "metrics": [
+    "Accuracy"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2: recognition rates (accuracy) of ensembles (all I3D models, + Pose-transformer, + all VLE models; equal vs. CMA-ES optimized weights) on AUTSL development set, and Final Ensemble on dev (0.9556) and test (0.9546); individual model rates in Table 1 (dev set).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Despite the fact, that these two additional models did not provide competitive results on their own, their conjunction with the main model significantly improves the final results.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "CVPR 2021 ChaLearn LAP challenge (RGB track) entry on AUTSL; 17-model ensemble (13 I3D, 1 Pose-transformer, 3 VLE-transformers)."
   },
   {
    "id": "4a696b409e26dfb337a43c7104bec6165c06d46f",
@@ -2776,6 +3414,50 @@
    "comments": "The automatic PoS-tagging experiment (Table 1, NCRF++ on iSignos glosses) is secondary."
   },
   {
+   "id": "4dd8163009e1de1aee0710af48e9dfa07cbe998c",
+   "pdf_url": "https://aclanthology.org/2023.findings-acl.424.pdf",
+   "title": "Listen, Decipher and Sign: Toward Unsupervised Speech-to-Sign Language Recognition",
+   "year": 2023,
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/cactuswiththoughts/UnsupSpeech2Sign"
+   ],
+   "datasets": [
+    "ASL Alphabet",
+    "MS-ASL",
+    "LibriSpeech",
+    "LJSpeech",
+    "Fingerspelling LibriSpeech",
+    "Fingerspelling LJSpeech",
+    "ASL LibriSpeech"
+   ],
+   "metrics": [
+    "UER",
+    "R@K"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Retrieval",
+    "Unsupervised / representation learning"
+   ],
+   "sub_area_of_slp": [
+    "Speech-to-sign retrieval"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2 (character-level, FS LJSpeech: UER and A->V / V->A R@1/5/10 for Harwath et al. supervised topline, wav2vec-U, wav2vec-U 2.0, speech2sign-U with 100/300/500/1000 images per letter) and Table 3 (word-level, ASL LibriSpeech vocab 98/193/468/877: UER and R@1/5/10 for supervised topline, wav2vec-U, speech2text-U, speech2sign-U).",
+   "compute_requirements": "All experiments are done on four 16GB NVIDIA V100 GPUs and all models are implemented using Pytorch (Paszke et al., 2019) and Fairseq (Ott et al., 2019).",
+   "textual_conclusion": "On various unpaired speech and ASL datasets, our models consistently outperform previous unsupervised models such as wav2vec-U. Further, we found our model reliable to train for a variety of vocabulary sizes and robust against various types of noise in both speech and visual modalities.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "yes",
+   "comments": "Main results: Table 2 (character-level, fingerspelling images) and Table 3 (word-level, MS-ASL videos); Tables 4-5 and Figures 2-4 are analyses."
+  },
+  {
    "id": "4e39e59f41a480f68c934cc38eb874a25ceb5073",
    "pdf_url": "https://arxiv.org/pdf/2002.00479",
    "title": "Neural Sign Language Translation by Learning Tokenization",
@@ -2829,7 +3511,7 @@
     "How2Sign",
     "Auslan Corpus",
     "BSL Corpus",
-    "unnamed-needs-pocketbase-id-10"
+    "unnamed-needs-pocketbase-id-12"
    ],
    "metrics": [
     "EXACT MATCH",
@@ -2979,6 +3661,82 @@
    "comments": "Main results span three tasks (ISLR, CSLR, SLT) in Tables 3-6; full results incl. BLEU-2/3 and MSASL200/WLASL300 in appendix Tables 18-21. Ablations (Tables 7-10) are secondary."
   },
   {
+   "id": "51a797a0b23a15c291eddacc09fa0a9c3e01a30c",
+   "pdf_url": "https://aclanthology.org/2025.coling-main.241.pdf",
+   "title": "Improving Multilingual Sign Language Translation with Automatically Clustered Language Family Information",
+   "year": 2025,
+   "venue": "International Conference on Computational Linguistics (COLING)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/Triver-ac/FamilyCluST"
+   ],
+   "datasets": [
+    "SP-10"
+   ],
+   "metrics": [
+    "BLEU-4",
+    "ROUGE",
+    "BLEURT"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Video-to-text"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2 (SP-10 validation) and Table 3 (SP-10 test), rows Individual(10), Universal(1), MLSLT(1), Encoder Distribution(6); per-language and MEAN BLEU-4, ROUGE, BLEURT (many-to-one, target English)",
+   "compute_requirements": "The model is trained on four NVIDIA RTX 3090 GPUs with 24 GB of memory each.",
+   "textual_conclusion": "Our approach offers significant advantages over training individual models for each language pair, as it reduces computational costs. Furthermore, compared to training a single model for all language pairs, our method demonstrates superior translation accuracy.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": ""
+  },
+  {
+   "id": "51d911fb9e6a89549a1519e6a0d5e3ffe07e6dc4",
+   "pdf_url": "https://openaccess.thecvf.com/content/ACCV2020W/MLCSA/papers/Hoque_BdSL36_A_Dataset_for_Bangladeshi_Sign_Letters_Recognition_ACCVW_2020_paper.pdf",
+   "title": "BdSL36: A Dataset for Bangladeshi Sign Letters Recognition",
+   "year": 2020,
+   "venue": "Asian Conference on Computer Vision Workshops (ACCVW)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "BdSL36"
+   ],
+   "metrics": [
+    "Precision",
+    "Recall",
+    "FBeta",
+    "Accuracy",
+    "Loss"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated fingerspelling images"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2: all seven classifiers (ResNet34, ResNet50, VGG19 bn, Densenet169, Densenet201, Alexnet, Squeezenet) on BdSL36v2 validation set; Pre, Rec, FB, Acc, Loss.",
+   "compute_requirements": "The in-depth feature-based experiments are implemented using Pytorch, a fastai library, and performed on Kaggle GPU.",
+   "textual_conclusion": "Moreover, we also evaluate several state-of-the-art recognition and detection methods on our dataset. The results demonstrate that it is possible to generate a classifier with a small scale dataset with proper tuning of the datasets.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results: Table 2 (classification, BdSL36v2 validation). Object detection on BdSL36v3 (Table 3, AP) and v1-vs-v2 test comparison (Table 4) are secondary."
+  },
+  {
    "id": "522ef67f9c3316c42af569917fe054cd809891a9",
    "pdf_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Jiao_CoSign_Exploring_Co-occurrence_Signals_in_Skeleton-based_Continuous_Sign_Language_Recognition_ICCV_2023_paper.pdf",
    "title": "CoSign: Exploring Co-occurrence Signals in Skeleton-based Continuous Sign Language Recognition",
@@ -3064,6 +3822,41 @@
    "copied_scores": "yes",
    "potential_ethical_concerns": "no",
    "comments": "Three evaluation tasks of equal weight (Tables 5, 6, 7), all zero-shot with the Phase-2 model; Phase 2 training relies on pseudo-labels on BOBSL and YouTube-SL-25 (BSL/ASL subsets)."
+  },
+  {
+   "id": "53cbf89d2347267b374b9d9291001602dc100c39",
+   "pdf_url": "https://aclanthology.org/2024.lrec-main.901.pdf",
+   "title": "Lessons from Deploying the First Bilingual Peruvian Sign Language - Spanish Online Dictionary",
+   "year": 2024,
+   "venue": "Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "unnamed-needs-pocketbase-id-13"
+   ],
+   "metrics": [
+    "top-1 accuracy",
+    "top-5 accuracy"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos"
+   ],
+   "main_experiment_has_ranking": "no",
+   "what_to_reproduce": "Section 4 (Deployment of ML model in the cloud), text only: SPOTER trained on the 38-class LSP dataset, 80/20 split, validation top-1 (66.19%) and top-5 (89.52%) accuracy. No table.",
+   "compute_requirements": "Our machine learning models were trained in Chameleon, supported by the National Science Foundation (Keahey et al., 2020).",
+   "textual_conclusion": "Although our validation results obtained 66.19% for Top-1 and 89.52% for Top-5, at the production setting, we obtained close to 22% for Top-1 and 50% for Top-5.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Lessons-learned/system paper; the only experiment is the SPOTER ISLR validation result reported in one sentence in Sec. 4. Production numbers (~22%/~50%) are approximate."
   },
   {
    "id": "54699062c5bf7eb598f41edf5a7fc1630c663d30",
@@ -3265,6 +4058,43 @@
    "comments": "Main results on BOBSL (Table 3); How2Sign results in Table 4 are secondary."
   },
   {
+   "id": "585d097edde6e077ea336ed053f24406bc0f1844",
+   "pdf_url": "https://aclanthology.org/2020.signlang-1.11.pdf",
+   "title": "Signing as Input for a Dictionary Query: Matching Signs Based on Joint Positions of the Dominant Hand",
+   "year": 2020,
+   "venue": "Workshop on the Representation and Processing of Sign Languages (Sign-Lang@LREC)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "Ghanaian Sign Language Lexicon",
+    "unnamed-needs-pocketbase-id-14"
+   ],
+   "metrics": [
+    "top-1 accuracy",
+    "top-5 accuracy",
+    "top-10 accuracy"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Retrieval"
+   ],
+   "sub_area_of_slp": [
+    "Dictionary sign search"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2: Top-1/Top-5/Top-10 retrieval accuracy for dominant hand trajectory, fingers' trajectories and merged trajectories; rows all participants, experienced signers, non-experienced signers (headline: dominant hand, all participants, 0.74 Top-5 / 0.87 Top-10).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "The results show that our method can predict the matching sign with 87% and 74% accuracy at the Top-10 and Top-5 ranking level respectively by using only the trajectory of the dominant hand.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": ""
+  },
+  {
    "id": "58ee265a5708fcba886827ed46e10f9579632937",
    "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Shen_Cross-View_Isolated_Sign_Language_Recognition_via_View_Synthesis_and_Feature_ICCV_2025_paper.pdf",
    "title": "Cross-View Isolated Sign Language Recognition via View Synthesis and Feature Disentanglement",
@@ -3299,6 +4129,47 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": "Ablations (Tables 3-6, Figure 4) are secondary."
+  },
+  {
+   "id": "5913ecf2e1fae3821e0394a45d58e3ca229a52d8",
+   "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Tang_Discrete_to_Continuous_Generating_Smooth_Transition_Poses_from_Sign_Language_CVPR_2025_paper.pdf",
+   "title": "Discrete to Continuous: Generating Smooth Transition Poses from Sign Language Observations",
+   "year": 2025,
+   "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "PHOENIX-2014-T",
+    "USTC-CSL"
+   ],
+   "metrics": [
+    "BLEU-1",
+    "BLEU-4",
+    "ROUGE",
+    "WER",
+    "DTW",
+    "FID",
+    "MPJPE"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Generation / production"
+   ],
+   "sub_area_of_slp": [
+    "Pose-to-pose"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Tables 3 and 4 (PHOENIX14T, settings 'observation 20 - prediction 10' and 'observation 10 - prediction 20', DEV and TEST, rows G2P-DDM, VQ-GCDM, Ours; B1, B4, ROUGE, WER, DTW, FID, MPJPE) and Table 5 (USTC-CSL100, both settings)",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Extensive experiments demonstrate the effectiveness of leveraging context for natural transitions, advancing sign language synthesis by enabling fluid, continuous sequences.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results on PHOENIX14T (Tables 3-4) and USTC-CSL100 (Table 5); USTC-SLR500 only qualitative (Fig. 4). Tables 1-2 are ablations."
   },
   {
    "id": "5a65e6184d18cd93ccbaa4d940a27749358ef824",
@@ -3581,6 +4452,165 @@
    "comments": "Ablations in Tables 3-5 (G2P only) are secondary."
   },
   {
+   "id": "5fadb52eeebcf45283a87972ffb28b56b22a8cb6",
+   "pdf_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/00799.pdf",
+   "title": "EvSign: Sign Language Recognition and Translation with Streaming Events",
+   "year": 2024,
+   "venue": "European Conference on Computer Vision (ECCV)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "EvSign",
+    "PHOENIX-2014-T"
+   ],
+   "metrics": [
+    "WER",
+    "ROUGE-L",
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition",
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Continuous signing videos",
+    "Video-to-text"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 3 (CSLR, WER on dev/test of EvSign and synthetic-event PHOENIX14T, all rows incl. OursS2G) and Table 5 (SLT on EvSign dev/test, ROUGE-L and BLEU-1..4, all rows incl. OursS2GT)",
+   "compute_requirements": "All the models are trained and tested on a single NVIDIA RTX 3090 GPU with 24G RAM.",
+   "textual_conclusion": "Our method shows favorable performance on the sign language datasets with synthetic and real events with only 0.34% FLOPS and 44.2% network parameters.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Input is event-camera data (EvSign, released) or synthetic events generated from PHOENIX-2014-T with v2e. Table 4 (SLT on synthetic PHOENIX14T) and ablations (Tables 6-7) are secondary."
+  },
+  {
+   "id": "60adf4789a6768db98aec4a5911cf90e2b659cdf",
+   "pdf_url": "https://aclanthology.org/2023.eacl-main.200.pdf",
+   "title": "Improving Sign Recognition with Phonology",
+   "year": 2023,
+   "venue": "European Chapter of the Association for Computational Linguistics (EACL)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/leekezar/ImprovingSignRecognitionWithPhonology"
+   ],
+   "datasets": [
+    "WLASL",
+    "ASL-LEX 2.0"
+   ],
+   "metrics": [
+    "top-1 accuracy",
+    "top-3 accuracy",
+    "MRR"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2: SL-GCN and Transformer, each without (✗) and with (✓) auxiliary phoneme predictions (handshape + minor location), WLASL test set columns 'all', 'wP', 'w/oP'; %A@1, %A@3, MRR (mean ± std over four seeds).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "These auxiliary predictions lead to a nearly 9% absolute gain in sign recognition accuracy on the WLASL benchmark, with consistent improvements in ISLR regardless of the underlying prediction model architecture.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": ""
+  },
+  {
+   "id": "60e8edda257da4084e04394eac9f380d8e62b6da",
+   "pdf_url": "https://aclanthology.org/2026.acl-long.31.pdf",
+   "title": "Hybrid Autoregressive-Diffusion Model for Real-Time Sign Language Production",
+   "year": 2026,
+   "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "PHOENIX-2014-T",
+    "How2Sign"
+   ],
+   "metrics": [
+    "BLEU-1",
+    "BLEU-4",
+    "ROUGE-L",
+    "WER",
+    "DTW",
+    "FID",
+    "Latency",
+    "FPS"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Generation / production"
+   ],
+   "sub_area_of_slp": [
+    "Text-to-pose"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1 (PHOENIX14T dev/test: B1, B4, ROUGE, WER, DTW, FID), Table 2 (How2Sign dev/test, same metrics), Table 3 (latency and throughput, 60-frame protocol); row 'HybridSign (Ours)' vs. baselines.",
+   "compute_requirements": "Training is performed separately on the two datasets using a single 80GB NVIDIA A100 GPU. On PHOENIX14T, the model converges in approximately 40 hours; on How2Sign, training requires approximately 45 hours under the same hardware setup.",
+   "textual_conclusion": "Experiments on PHOENIX14T and How2Sign validate the effectiveness of the approach in both generation quality and efficiency under a low-latency evaluation setting.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "2D OpenPose keypoints (137 per frame) extracted for PHOENIX14T; How2Sign uses its released 2D poses. Evaluation via back-translation with a pre-trained SLT model (Camgoz et al., 2020b)."
+  },
+  {
+   "id": "61044b5fad55e40e578733c2cbc77f1634bcb163",
+   "pdf_url": "https://aclanthology.org/2026.findings-aacl.72.pdf",
+   "title": "SignSim: A Landmark Driven Model for Phonological Sign Similarity Prediction",
+   "year": 2026,
+   "venue": "Findings of the Association for Computational Linguistics: AACL (Findings of AACL)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "Dicta-Sign"
+   ],
+   "metrics": [
+    "RMSE",
+    "R-squared",
+    "correlation"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Unsupervised / representation learning"
+   ],
+   "sub_area_of_slp": [
+    "Phonological similarity prediction"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1 (intra-language similarity prediction, RMSE / R2 / Pearson r for BSL, DGS, LSF, GSL; all baselines and 'Ours (HTMA+Phono.)') and Table 2 (cross-language train->test pairs, DTW / I3D / Ours).",
+   "compute_requirements": "We conducted our experiments on a single Nvidia A100 GPU with 10GB vRAM.",
+   "textual_conclusion": "Experiments across four sign languages show consistent gains over alignment-based and RGB-based baselines, particularly in cross-lingual settings.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Ground truth is normalized edit-distance similarity over HamNoSys strings; tables 3-7 are ablations/analyses."
+  },
+  {
    "id": "6207662635d9a8d9a99f3530ff2662a7591e2e11",
    "pdf_url": "https://aclanthology.org/2025.wslp-main.7.pdf",
    "title": "Enhancing Indian Sign Language Translation via Motion-Aware Modeling",
@@ -3696,6 +4726,52 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": ""
+  },
+  {
+   "id": "6329ba7a3de2c301cd9a368cbf574667028c1fbe",
+   "pdf_url": "https://aclanthology.org/2025.ranlp-1.159.pdf",
+   "title": "Seeing, Signing, and Saying: A Vision-Language Model-Assisted Pipeline for Sign Language Data Acquisition and Curation from Social Media",
+   "year": 2025,
+   "venue": "International Conference Recent Advances in Natural Language Processing (RANLP)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/shakibyzn/vlm-sign-curator"
+   ],
+   "datasets": [
+    "TikTok-SL-8",
+    "YouTube-SL-25",
+    "CNN/Daily Mail",
+    "MLSUM"
+   ],
+   "metrics": [
+    "Accuracy",
+    "Precision",
+    "Recall",
+    "BLEURT",
+    "chrF",
+    "BLEU"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation",
+    "Signing detection"
+   ],
+   "sub_area_of_slp": [
+    "Video-to-text",
+    "Data filtering"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2 (pipeline Accuracy/Precision/Recall vs. manual annotation on TikTok-SL-8 DGS and ASL, and YouTube-SL-25 DGS gold subset) and Table 3 (Signformer vs. SEM-SLT on TikTok-SL-8 DGS and ASL test sets; BLEURT, chrF, BLEU)",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "We release the TikTok-SL-8 dataset, comprising approximately 49 hours of video across 8 sign languages, curated through an automated VLM-assisted pipeline. Our method achieves an accuracy of 0.75 on DGS and 0.82 on ASL, closely matching human annotator performance.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Two main experiments: pipeline evaluation (Table 2) and SLT baselines on the curated data (Table 3). Table 5 (caption agreement) is an ablation."
   },
   {
    "id": "641e08bb95e802c0020617c90a46137cd642a374",
@@ -3924,6 +5000,44 @@
    "comments": ""
   },
   {
+   "id": "69817744fc9c4ba8062c780d295983903194d20e",
+   "pdf_url": "https://aclanthology.org/2021.mtsummit-at4ssl.1.pdf",
+   "title": "Data Augmentation for Sign Language Gloss Translation",
+   "year": 2021,
+   "venue": "Machine Translation Summit (MTSummit)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "PHOENIX-2014-T",
+    "NCSLGR",
+    "ASLG-PC12",
+    "unnamed-needs-pocketbase-id-15"
+   ],
+   "metrics": [
+    "BLEU",
+    "COMET"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Gloss-to-text"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2, all rows (Yin and Read Reimpl., Baseline, General-pre, Specific-pre, BT-tuned, General-tuned, Specific-tuned), BLEU and COMET on PHOENIX and NCSLGR test sets (means over 3 runs, see Table 3 100% column).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "By pre-training on this synthetic data, we improve translation from American Sign Language (ASL) to English and German Sign Language (DGS) to German by up to 3.14 and 2.20 BLEU, respectively.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": ""
+  },
+  {
    "id": "6ae80b2ae981994c981cb641612334f1a92665d1",
    "pdf_url": "https://openaccess.thecvf.com/content/WACV2024W/WVLL/papers/Fayyazsanavi_Fingerspelling_PoseNet_Enhancing_Fingerspelling_Translation_With_Pose-Based_Transformer_Models_WACVW_2024_paper.pdf",
    "title": "Fingerspelling PoseNet: Enhancing Fingerspelling Translation With Pose-Based Transformer Models",
@@ -4005,7 +5119,7 @@
    "peer_reviewed": "yes",
    "code_repos": "N/A",
    "datasets": [
-    "unnamed-needs-pocketbase-id-11"
+    "unnamed-needs-pocketbase-id-16"
    ],
    "metrics": [
     "Accuracy",
@@ -4041,7 +5155,7 @@
    "code_repos": "N/A",
    "datasets": [
     "GSL",
-    "unnamed-needs-pocketbase-id-12"
+    "unnamed-needs-pocketbase-id-17"
    ],
    "metrics": [
     "Accuracy",
@@ -4107,6 +5221,49 @@
    "copied_scores": "yes",
    "potential_ethical_concerns": "no",
    "comments": "Main results on PHOENIX-2014-T (Table 4) and How2Sign (Table 5); CSL-Daily results in Appendix Table 12 are secondary. Pseudo glosses are generated with Gemini 1.5 Pro (closed LLM)."
+  },
+  {
+   "id": "714df3e97817ec56b8dbc7217155adadf2a0487f",
+   "pdf_url": "https://openaccess.thecvf.com/content_CVPR_2019/papers/Pu_Iterative_Alignment_Network_for_Continuous_Sign_Language_Recognition_CVPR_2019_paper.pdf",
+   "title": "Iterative Alignment Network for Continuous Sign Language Recognition",
+   "year": 2019,
+   "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "PHOENIX-2014",
+    "USTC-CSL"
+   ],
+   "metrics": [
+    "WER",
+    "Deletion rate",
+    "Insertion rate",
+    "Sentence Correct Rate",
+    "Acc-w",
+    "BLEU-1",
+    "CIDEr",
+    "ROUGE-L",
+    "METEOR"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Continuous signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2 (RWTH-PHOENIX-Weather 2014, Dev and Test, del/ins/WER; all rows incl. 'Ours (LSTM)', 'Ours (CTC)', 'Ours (Align-end2end)', 'Ours (Align-iOpt)' and cited baselines) and Table 3 (CSL Split I: Precision, BLEU-1, CIDEr, ROUGE-L, METEOR; Split II: Acc-w, BLEU-1, CIDEr, ROUGE-L, METEOR, WER; row 'Ours' vs baselines).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Our method achieves better performance on two public continuous SLR datasets than the existing methods. Experimental results demonstrate the effectiveness and superiority of our approach.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "yes",
+   "comments": "Main results on PHOENIX-2014 (Table 2) and CSL/USTC-CSL Split I and II (Table 3); baseline rows are copied from the cited papers."
   },
   {
    "id": "71fd6acd9a8ab016a2dc7c1725f68acf76834263",
@@ -4334,6 +5491,89 @@
    "comments": "Also covers reconstruction of 3D SMPL-X sign motion from isolated videos (Rec rows in Table I)."
   },
   {
+   "id": "75a7a3ab20a620f612db3337fcf6df03b304242d",
+   "pdf_url": "https://aclanthology.org/2024.emnlp-main.518.pdf",
+   "title": "SignCLIP: Connecting Text and Sign Language by Contrastive Learning",
+   "year": 2024,
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/J22Melody/fairseq/tree/main/examples/MMPT"
+   ],
+   "datasets": [
+    "Spreadthesign",
+    "Google ASL Signs (GISLR)",
+    "PopSign ASL v1.0",
+    "ASL Citizen",
+    "Sem-Lex"
+   ],
+   "metrics": [
+    "R@K",
+    "MedianRank"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Retrieval",
+    "Recognition",
+    "Unsupervised / representation learning"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos",
+    "Sign-text retrieval"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 4 (SignCLIP E4-E8.1 on Spreadthesign test set: in-domain video-to-text R@1/5/10 and MedianR; zero-shot MedianR on asl-signs, ASL Citizen, Sem-Lex) and Table 5 (ISLR on asl-signs, PopSign, ASL Citizen, Sem-Lex: zero-shot, 10-shot, linear probe, train from scratch, fine-tuned, fine-tuned + linear; R@1/5/10, MedianR). SOTA rows in Table 5 are copied.",
+   "compute_requirements": "Both Transformers are initialized with the pretrained bert-base-cased weights and trained on an NVIDIA A100-SXM4-80GB GPU to maximally afford a batch size of 448. (Training times per experiment, 14h-62h, are listed in Table 4.)",
+   "textual_conclusion": "SignCLIP demonstrates excellent in-domain performance but falls short of immediate zero-shot prediction on downstream ISLR tasks.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "FingerCLIP (Table 2, RWTH German Fingerspelling) is a secondary proof-of-concept experiment."
+  },
+  {
+   "id": "75e5b55aa178c7b0b89eb42d8d0a3d00a4bc700a",
+   "pdf_url": "https://aclanthology.org/2024.paclic-1.148.pdf",
+   "title": "TinyFSL: Tiny Machine Learning for Filipino Sign Language",
+   "year": 2024,
+   "venue": "Pacific Asia Conference on Language, Information and Computation (PACLIC)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "FSL-NM Corpus"
+   ],
+   "metrics": [
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4",
+    "ROUGE",
+    "Compression ratio"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Video-to-text"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 3 (teacher and all student T/alpha configurations, DEV and TEST, BLEU-1 to BLEU-4 and ROUGE), plus compression ratio in Sec. 5.2 (teacher 320.98 MB vs. student 59.33 MB).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Through knowledge distillation, the student model achieved 45% higher BLEU-4 score compared to the teacher model, and a 5.4 compression ratio. These results highlight the potential of knowledge distillation techniques on compressing and improving SLT models.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "yes",
+   "comments": ""
+  },
+  {
    "id": "771274ba52488acc75eec34923516e25690f9482",
    "pdf_url": "https://aclanthology.org/2024.signlang-1.22.pdf",
    "title": "Annotation of LSF subtitled videos without a pre-existing dictionary",
@@ -4382,7 +5622,7 @@
    "datasets": [
     "ASLG-PC12",
     "myPOS",
-    "unnamed-needs-pocketbase-id-13"
+    "unnamed-needs-pocketbase-id-18"
    ],
    "metrics": [
     "BLEU-char",
@@ -4499,7 +5739,7 @@
     "ChicagoFSWild",
     "ChicagoFSWild+",
     "FSNeo",
-    "unnamed-needs-pocketbase-id-14"
+    "unnamed-needs-pocketbase-id-19"
    ],
    "metrics": [
     "Letter accuracy"
@@ -4619,7 +5859,7 @@
    ],
    "datasets": [
     "Corpus-based Dictionary of Polish Sign Language",
-    "unnamed-needs-pocketbase-id-15"
+    "unnamed-needs-pocketbase-id-20"
    ],
    "metrics": [
     "TR-V2V"
@@ -4783,7 +6023,7 @@
     "SRF DSGS Daily news broadcast: video and original subtitle data",
     "OpenASL",
     "WLASL",
-    "unnamed-needs-pocketbase-id-16"
+    "unnamed-needs-pocketbase-id-21"
    ],
    "metrics": [
     "BLEU-1",
@@ -4916,7 +6156,7 @@
    "code_repos": "N/A",
    "datasets": [
     "PHOENIX-2014-T",
-    "unnamed-needs-pocketbase-id-17"
+    "unnamed-needs-pocketbase-id-22"
    ],
    "metrics": [
     "BLEU-1",
@@ -4983,6 +6223,45 @@
    "copied_scores": "yes",
    "potential_ethical_concerns": "no",
    "comments": "Main results on PHOENIX-2014T (Table 1) and CSL-Daily (Table 2); ablations (Tables 3-5) on PHOENIX-2014T are secondary."
+  },
+  {
+   "id": "85955a72a64f03375735a5cf1a09ed480278ce54",
+   "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/f29cf8f8b4996a4a453ef366cf496354-Paper-Datasets_and_Benchmarks.pdf",
+   "title": "ASL Citizen: A Community-Sourced Dataset for Advancing Isolated Sign Language Recognition",
+   "year": 2023,
+   "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/microsoft/ASL-citizen-code"
+   ],
+   "datasets": [
+    "ASL Citizen"
+   ],
+   "metrics": [
+    "DCG",
+    "MRR",
+    "R@K"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition",
+    "Retrieval"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 3: I3D and ST-GCN trained on ASL Citizen train split, evaluated on ASL Citizen test split (unseen signers); DCG, MRR, Rec@1, Rec@5, Rec@10.",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Through our generalizable baselines, we show that training supervised machine learning classifiers with our dataset achieves competitive performance on metrics relevant for dictionary retrieval, with 63% accuracy and a recall-at-10 of 91%, evaluated entirely on videos of users who are not present in the training or validation sets.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results: Table 3 on ASL Citizen; WLASL-2000 cross-dataset comparison (Table 4) is secondary."
   },
   {
    "id": "8662341e6e124cf7b207b9c7d7fdbe73fabbf530",
@@ -5145,7 +6424,7 @@
    "peer_reviewed": "yes",
    "code_repos": "N/A",
    "datasets": [
-    "unnamed-needs-pocketbase-id-18"
+    "unnamed-needs-pocketbase-id-23"
    ],
    "metrics": [
     "Accuracy"
@@ -5328,7 +6607,7 @@
    "peer_reviewed": "yes",
    "code_repos": "N/A",
    "datasets": [
-    "unnamed-needs-pocketbase-id-19"
+    "unnamed-needs-pocketbase-id-24"
    ],
    "metrics": [
     "Accuracy",
@@ -5429,6 +6708,44 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": "Tables 2 and 3 compare with results copied from the literature (secondary)."
+  },
+  {
+   "id": "8a515cec1559414759aa3c732fa5f4ceb8972267",
+   "pdf_url": "https://aclanthology.org/2024.emnlp-main.619.pdf",
+   "title": "Towards Online Continuous Sign Language Recognition and Translation",
+   "year": 2024,
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/FangyunWei/SLRT"
+   ],
+   "datasets": [
+    "PHOENIX-2014",
+    "PHOENIX-2014-T",
+    "CSL-Daily"
+   ],
+   "metrics": [
+    "WER"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Continuous signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1: online CSLR, rows FCN (reimplemented), TwoStream-SLR (window sizes 40/32/24/16) and Ours (window 16), dev and test WER% on PHOENIX-2014, PHOENIX-2014-T and CSL-Daily.",
+   "compute_requirements": "All models are trained on 8× Nvidia V100 GPUs. [Latency evaluations: These evaluations are conducted using a single Nvidia V100 GPU.]",
+   "textual_conclusion": "Our approach outperforms online TwoStream-SLR with a window size of 16 by 9.5/17.2/74.0% across the three datasets.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results = online CSLR (Table 1). Online SLT (Table 2, BLEU-4) and offline CSLR with adapter (Table 3) are secondary extensions."
   },
   {
    "id": "8c81b84b904b16aea5324efa8f8c1441a98243e4",
@@ -5801,6 +7118,42 @@
    "comments": "Table 5 (transfer without fine-tuning) and the gloss analysis (Tables 6-8) are secondary."
   },
   {
+   "id": "933c6d3bc6b0fb8f4e15a1dd63d953f2985811b3",
+   "pdf_url": "https://aclanthology.org/2024.findings-acl.643.pdf",
+   "title": "iSign: A Benchmark for Indian Sign Language Processing",
+   "year": 2024,
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "iSign"
+   ],
+   "metrics": [
+    "BLEU-4",
+    "ROUGE-L"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Video-to-text",
+    "Pose-to-text"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 6, 'Neural Machine Translation' block (SignVideo-to-Text and SignPose-to-Text rows: Camgoz et al. (2020), T5(small)+I3D(2000), T5(small/base/large)+Mediapipe(75), SLT+Mediapipe(75)), iSign test set, BLEU-4 and ROUGE-L",
+   "compute_requirements": "We perform all the experiments using the NVIDIA A40 GPU machine.",
+   "textual_conclusion": "The machine translation baselines, which show SOTA performance on datasets like Phoenix-2014T and CSL-Daily, do not perform well for the created dataset.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Main experiment = Task 1 (ISL-to-English translation) of Table 6. Tasks 2-5 (Text-to-pose DTW, CISLR isolated recognition, word presence and semantic similarity) in the same table and in App. Table 9 are secondary."
+  },
+  {
    "id": "94272b4b82df42004d095391ec8f34047bd915dc",
    "pdf_url": "https://aclanthology.org/2022.findings-acl.228.pdf",
    "title": "Modeling Intensification for Sign Language Generation: A Computational Approach",
@@ -5812,7 +7165,7 @@
    ],
    "datasets": [
     "PHOENIX-2014-T",
-    "unnamed-needs-pocketbase-id-20"
+    "unnamed-needs-pocketbase-id-25"
    ],
    "metrics": [
     "BLEU-1",
@@ -5874,6 +7227,55 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": ""
+  },
+  {
+   "id": "94f7b0e15bd7837818f68bc36b194c5a78f48b4a",
+   "pdf_url": "https://aclanthology.org/2024.lrec-main.1289.pdf",
+   "title": "SignBLEU: Automatic Evaluation of Multi-channel Sign Language Translation",
+   "year": 2024,
+   "venue": "Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/eq4all-projects/SignBLEU"
+   ],
+   "datasets": [
+    "DGS Corpus",
+    "NIASL2021",
+    "NCSLGR"
+   ],
+   "metrics": [
+    "SignBLEU",
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4",
+    "chrF",
+    "METEOR",
+    "ROUGE-L",
+    "TER",
+    "Spearman rank correlation coefficient",
+    "Kendall's Tau-b"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Text-to-gloss",
+    "Evaluation metric"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 4 (system-level Spearman rho / Kendall tau-b between text-side BLEU and each sign-side metric, PDC, NS21, NCSLGR, all and manual channels); Figure 5 (segment-level correlations with human similarity rankings and direct assessments on NS21; requires the human judgment data); Table 3 (MCSLT benchmark SignBLEU scores, dev/test).",
+   "compute_requirements": "Each model was fine-tuned and tested on one NVIDIA A100 80GB GPU.",
+   "textual_conclusion": "We found that SignBLEU consistently correlates better with human judgment than competing metrics.",
+   "includes_human_evaluation": "yes",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Metric paper: main result is the correlation analysis (Table 4, Figure 5); Table 3 gives baseline MCSLT translation scores."
   },
   {
    "id": "95f8905f0924d3d4074b571e3674eb34da5bfa38",
@@ -5948,6 +7350,90 @@
    "copied_scores": "yes",
    "potential_ethical_concerns": "no",
    "comments": "Main results: continuous SLR (Tables 3 and 4). Mouth-shape (Table 5) and hand-shape (Table 6) evaluations are secondary. Uses RASR toolkit for HMM alignment."
+  },
+  {
+   "id": "964e01e605798be2fed3bcda1b8cd6cff4219e17",
+   "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026W/MSLR/papers/Chamachot_Geometry-Aware_Metric_Learning_for_Cross-Lingual_Few-Shot_Sign_Language_Recognition_on_CVPRW_2026_paper.pdf",
+   "title": "Geometry-Aware Metric Learning for Cross-Lingual Few-Shot Sign Language Recognition on Static Hand Keypoints",
+   "year": 2026,
+   "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/fjkrch/sign_metric_learning"
+   ],
+   "datasets": [
+    "ASL Alphabet",
+    "LIBRAS Alphabet",
+    "RGB Arabic Alphabets Sign Language Dataset",
+    "Thai Letter Sign Language"
+   ],
+   "metrics": [
+    "Accuracy"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated fingerspelling images"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 3 (within-domain 5-way 1/3/5-shot accuracy, raw/angle/raw_angle x MLP/Transformer, 4 datasets), Table 4 (ASL-pretrained encoder, frozen and target-supervised, 5-shot) and Table 5 (frozen cross-lingual transfer, MLP, all source-target pairs)",
+   "compute_requirements": "All experiments run on CPU (AMD Ryzen 7 7840HS; an NVIDIA GeForce RTX 4060 Laptop GPU is available but not required). [...] On this hardware, one training epoch on ASL (∼44 k samples) takes approximately 1.5 minutes with the Transformer encoder and under 30 seconds with the MLP; a 600-episode 5-way 5-shot evaluation completes in ∼7 seconds per dataset.",
+   "textual_conclusion": "We introduced a 20-D SO(3)-invariant joint-angle feature that removes a major source of cross-dataset domain shift and stabilises Prototypical Network classification across four typologically diverse fingerspelling alphabets. Angle features consistently improve over normalised coordinate baselines, particularly under domain shift, and cross-lingual transfer often exceeds within-domain few-shot accuracy.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Few-shot episodic accuracy (600 episodes, 95% CI). Tables 6 (normalisation ablation) and 7 (baselines) are secondary."
+  },
+  {
+   "id": "97f68acfae2157810ca22af735b24b8f6c59cab1",
+   "pdf_url": "https://aclanthology.org/2026.acl-long.1401.pdf",
+   "title": "Segment, Embed, and Align: A Universal Recipe for Aligning Subtitles to Signing",
+   "year": 2026,
+   "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/J22Melody/SEA",
+    "https://github.com/J22Melody/fairseq/tree/main/examples/MMPT"
+   ],
+   "datasets": [
+    "BOBSL",
+    "How2Sign",
+    "WMT-SLT 2022 SRF",
+    "SwissSLi",
+    "BSL Corpus",
+    "PopSign ASL v1.0",
+    "ASL Citizen",
+    "Sem-Lex",
+    "SignSuisse"
+   ],
+   "metrics": [
+    "Segmental F1@IoU"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Alignment"
+   ],
+   "sub_area_of_slp": [
+    "Subtitle alignment"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2, all rows (static baselines, SAT/SAT+, Segment and Align, Segment, Embed, and Align variants), F1@0.50 on val and test of BOBSL, How2Sign, WMT-SLT SRF and SwissSLi.",
+   "compute_requirements": "Finetuning takes less than 3 days on an NVIDIA RTX A6000 GPU with 48 GB of GPU memory. (Parameter random search: up to 10 000 iterations, approximately 1 day, running on 128 CPU workers.)",
+   "textual_conclusion": "Splitting the problem into sign segmentation, cross-modal embedding, and global alignment via DP, SEA attains SOTA alignment results across diverse languages and data sources.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Metric is F1@0.50 (subtitle counted correct when IoU with ground truth >= 0.5), following Bull et al. (2021). WMT-SLT SRF re-split: 4 episodes each for dev and test taken from the original training set."
   },
   {
    "id": "98f41fed3f2af5a06cae931c430f877672d50a97",
@@ -6104,6 +7590,119 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": "Main results in Table 1; Table 2 (test-time scaling / reasoning effort) and appendix analyses are secondary."
+  },
+  {
+   "id": "997d39b5c2cc3ac485e0c19a561bf0001ee1f0e8",
+   "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Wong_SignRep_Enhancing_Self-Supervised_Sign_Representations_ICCV_2025_paper.pdf",
+   "title": "SignRep: Enhancing Self-Supervised Sign Representations",
+   "year": 2025,
+   "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "WLASL",
+    "ASL Citizen",
+    "NMFs-CSL",
+    "YouTube-SL-25"
+   ],
+   "metrics": [
+    "top-1 accuracy",
+    "top-5 accuracy",
+    "Per-class accuracy",
+    "DCG",
+    "MRR"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition",
+    "Unsupervised / representation learning"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1 (WLASL2000, row 'SignRep (Ours)', per-instance and per-class top-1/top-5 accuracy), Table 2 (NMFs-CSL, 'SignRep (Ours)', top-1/top-5), Table 3 (ASL-Citizen, 'SignRep (Ours)', DCG, MRR, Rec@1, Rec@5).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Our single model achieves state-of-the-art performance on multiple sign recognition benchmarks with a simpler, more efficient design.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results are isolated sign recognition on WLASL2000, NMFs-CSL and ASL-Citizen; retrieval (Table 4) and translation feature-extraction results (Tables 7-8) are secondary."
+  },
+  {
+   "id": "999d601e4885682b912d328a8732192c3f5c4b7e",
+   "pdf_url": "https://ijcai.org/proceedings/2023/0662.pdf",
+   "title": "Sign Language-to-Text Dictionary with Lightweight Transformer Models",
+   "year": 2023,
+   "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "LSFB-ISOL"
+   ],
+   "metrics": [
+    "top-1 accuracy",
+    "top-10 accuracy",
+    "Precision",
+    "Recall"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Tables 2 and 4 (train/test accuracy of the grid-searched configurations on filtered LSFB-ISOL, 700 signs) and the LSFB classifier row of Table 5 (top-1 54.4, top-10 83.4); precision 51% / recall 43% from Sec. 5.5 text",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Our model is able to classify 700 signs with a top-10 accuracy of 83%, and is light enough to be run on embedded devices if needed. The model achieves competitive results while being 10 times lighter than alternative solutions.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Other rows in Table 5 are scores reported by other papers on different datasets (MS-ASL, WLASL, BSL-1K, DEVISIGN-D)."
+  },
+  {
+   "id": "9a7d07bb7d86ed0fd4825ea97ad18f7ba3bc7a60",
+   "pdf_url": "https://aclanthology.org/2020.conll-1.51.pdf",
+   "title": "A Dataset for Linguistic Understanding, Visual Evaluation, and Recognition of Sign Languages: The K-RSL",
+   "year": 2020,
+   "venue": "Conference on Computational Natural Language Learning (CoNLL)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "K-RSL"
+   ],
+   "metrics": [
+    "Accuracy"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 3 (R(2+1)D full frame; logistic regression manual vs manual+non-manual, mean and std of accuracy over 10 random train/test splits) and Table 4 (accuracy of logistic regression for feature combinations), Question-Statement subset, 20 classes",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "As expected, non-manual features improved the results by 3.6% on average (from 73.4% accuracy to 77% accuracy). At the same time, improvement was not very high.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": ""
   },
   {
    "id": "9b234fd1357b552f2a5eeca1bfb5f0cbe6db595d",
@@ -6271,7 +7870,7 @@
    "code_repos": "N/A",
    "datasets": [
     "ASLG-PC12",
-    "unnamed-needs-pocketbase-id-21"
+    "unnamed-needs-pocketbase-id-26"
    ],
    "metrics": [
     "BLEU-1",
@@ -6377,6 +7976,46 @@
    "copied_scores": "yes",
    "potential_ethical_concerns": "no",
    "comments": "Back-translation evaluation with NSLT; on USTC-CSL the evaluator and all compared methods were retrained/reproduced by the authors."
+  },
+  {
+   "id": "a0cf790c3a650d8cf4d201e17a12ec84812bee60",
+   "pdf_url": "https://aclanthology.org/2022.wmt-1.96.pdf",
+   "title": "TTIC’s WMT-SLT 22 Sign Language Translation System",
+   "year": 2022,
+   "venue": "Conference on Machine Translation (WMT)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "WMT-SLT FocusNews",
+    "WMT-SLT 2022 SRF",
+    "WLASL"
+   ],
+   "metrics": [
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4",
+    "ROUGE"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Video-to-text"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2, row 'Ours' (FN,Srf training data) vs. the Sockeye baselines, development set, ROUGE and BLEU-1 to BLEU-4.",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Our model outperforms Sockeye baselines, which are models based on the pre-extracted human pose. However, the overall values in different metrics are very low.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Results in the main table are on the WMT-SLT 2022 development set; official test scores only quoted in the abstract."
   },
   {
    "id": "a10cd29fec9dca66250dbde19db5e831f7ce6406",
@@ -6494,6 +8133,53 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": ""
+  },
+  {
+   "id": "a350346d12f2f8b89de4f8b100b41cfdfbf2e095",
+   "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025W/CV4A11y/papers/Fang_SignLLM_Sign_Language_Production_Large_Language_Models_ICCVW_2025_paper.pdf",
+   "title": "SignLLM: Sign Language Production Large Language Models",
+   "year": 2025,
+   "venue": "IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/SignLLM/Prompt2Sign"
+   ],
+   "datasets": [
+    "Prompt2Sign",
+    "How2Sign",
+    "PHOENIX-2014-T",
+    "Korean Sign Language Dataset",
+    "SignSuisse",
+    "LSA64",
+    "AUTSL"
+   ],
+   "metrics": [
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4",
+    "ROUGE"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Generation / production",
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Text-to-pose"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2 (ASL Text to Pose, back-translation BLEU-1..4 and ROUGE, dev/test, baselines and SignLLM M/P variants), Table 3 (multilingual Text to Pose, DSGS/LSF-CH/LIS-CH/LSA/KSL/TSL, 6x40M and 6x120M M-mode) and Table 4 (GSL Text to Pose, BLEU-4 and ROUGE dev/test)",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "We extensively evaluate SIGNLLM, demonstrating that our model achieves state-of-the-art performance on SLP tasks across eight sign languages.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results Tables 2-4 (ASL, six low-resource languages, GSL) on Prompt2Sign; Table 5 ablation; Table 6 rendered-video back-translation secondary. Model code not released (project page says it will not be open-sourced)."
   },
   {
    "id": "a3c850001340266d4b2e7479f78387b5fda0815c",
@@ -6671,8 +8357,8 @@
    ],
    "datasets": [
     "SignAvatars",
-    "unnamed-needs-pocketbase-id-22",
-    "unnamed-needs-pocketbase-id-23"
+    "unnamed-needs-pocketbase-id-27",
+    "unnamed-needs-pocketbase-id-28"
    ],
    "metrics": [
     "TR-V2V"
@@ -6707,7 +8393,7 @@
    "code_repos": "N/A",
    "datasets": [
     "Ghanaian Sign Language Lexicon",
-    "unnamed-needs-pocketbase-id-24"
+    "unnamed-needs-pocketbase-id-29"
    ],
    "metrics": [
     "top-1 accuracy",
@@ -6768,6 +8454,46 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": "Shared-task system paper (SignEval 2025, ICCV MSLR Track 2); results reported only in running text."
+  },
+  {
+   "id": "a9ec94b4f4be557c974ae2bf1de6cb1e1606e8cb",
+   "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3d4c0a618d0acd7921493e4f30395c22-Paper-Conference.pdf",
+   "title": "BANZ-FS: BANZSL Fingerspelling Dataset",
+   "year": 2026,
+   "venue": "International Conference on Learning Representations (ICLR)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "BANZ-FS",
+    "Auslan-Daily",
+    "MM-WLAuslan"
+   ],
+   "metrics": [
+    "Letter accuracy",
+    "AP@IoU",
+    "AP@Acc"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition",
+    "Signing detection"
+   ],
+   "sub_area_of_slp": [
+    "Isolated fingerspelling videos",
+    "Fingerspelling detection"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 3 (IFSR, Letter Accuracy, train News/Lab/Web/Full x test News/Lab/Web/Full; Iterative-Att, MiCT-RANet, TS-FS-Reg, FS-PoseNet, HandReader); Table 4 (FSD AP@IoU0.5 and FSD-R AP@Acc0.5; Bi-LSTM CTC, Modified R-C3D, TS-FS-Det, MT-FS-Det, SL-Seg); Section 5.2 FSR-Context Letter Accuracy on Auslan-Daily News V2 (GFSLT-VLP 16.4%, T5 10.2%, ByT5 25.8%).",
+   "compute_requirements": "All the training and fine-tuning experiments are run on a machine with four NVIDIA GeForce RTX 3090 GPUs.",
+   "textual_conclusion": "Experimental results show that BANZ-FS presents substantial challenges while offering rich opportunities for BANZSL understanding and broader sign language technology.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Several benchmark tasks are equally important (Tables 3, 4 and FSR-Context in Sec. 5.2). Appendix Table 10 (SLT on Auslan-Daily News V1/V2) and Table 11 (window ablation) are secondary."
   },
   {
    "id": "aa4b9e13c72574b72b43f1226bcdc674c0241bf8",
@@ -7002,6 +8728,45 @@
    "comments": "Classes are 11 religious categories, each containing several different signs."
   },
   {
+   "id": "af12207a8aed82bbb99b1725a7764e968ca7d0e4",
+   "pdf_url": "https://aclanthology.org/2021.bucc-1.4.pdf",
+   "title": "Syntax-aware Transformers for Neural Machine Translation: The Case of Text to Sign Gloss Translation",
+   "year": 2021,
+   "venue": "Workshop on Building and Using Comparable Corpora (BUCC)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/LaSTUS-TALN-UPF/Syntax-Aware-Transformer-Text2Gloss"
+   ],
+   "datasets": [
+    "PHOENIX-2014-T"
+   ],
+   "metrics": [
+    "BLEU",
+    "TER",
+    "ROUGE-L",
+    "METEOR"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Text-to-gloss"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 3, rows Syntax and No-syntax, PHOENIX-2014-T test set, SacreBLEU, TER, ROUGE-L (F1), METEOR (best values after convergence, epoch in parentheses)",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Namely, our syntax-aware model overcame traditional transformers in terms of BLEU, TER and ROUGE-L F1. Meanwhile, the METEOR metric was slightly worse for our model.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Only the text and gloss annotations of PHOENIX-2014-T are used (no video). Reported scores are the maximum per metric over training epochs after convergence."
+  },
+  {
    "id": "af2f08252b09bb2d1fadb564d693fefd1f26ceae",
    "pdf_url": "https://aclanthology.org/2024.naacl-industry.13.pdf",
    "title": "Generating Signed Language Instructions in Large-Scale Dialogue Systems",
@@ -7012,7 +8777,7 @@
     "https://github.com/Merterm/signed-dialogue"
    ],
    "datasets": [
-    "unnamed-needs-pocketbase-id-25"
+    "unnamed-needs-pocketbase-id-30"
    ],
    "metrics": [
     "BLEU-1",
@@ -7084,6 +8849,45 @@
    "copied_scores": "yes",
    "potential_ethical_concerns": "no",
    "comments": ""
+  },
+  {
+   "id": "b2338ade14c4396719ba4f75e5c2654d7ed297f4",
+   "pdf_url": "https://aclanthology.org/2026.lrec-1.820.pdf",
+   "title": "Introducing a Bangla Sentence – Gloss Pair Dataset for Bangla Sign Language Translation and Research",
+   "year": 2026,
+   "venue": "International Conference on Language Resources and Evaluation (LREC)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "Bangla-SGP",
+    "PHOENIX-2014-T"
+   ],
+   "metrics": [
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4",
+    "COMET"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Text-to-gloss"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2: mT5-small, mBART-50 (base 1K and augmented 4K), GPT-4.1-nano (4K), NLLB-200-1.3B (1K), on the 1K human test split; BLEU-1..4 and COMET. Secondary: Table 3 (mBART-50, mT5 on PHOENIX-2014T).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Our findings demonstrate that data augmentation is a very effective and viable solution for expanding gloss resources as well as overcoming the limitations of low-resource settings.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results on Bangla-SGP (Table 2); PHOENIX-2014T results (Table 3) are a secondary reference comparison."
   },
   {
    "id": "b27c30875c3f6e6a422accf57c6e09de7f8400da",
@@ -7276,6 +9080,47 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": "Main results in Table 3; Table 4 ablation (CER and average class accuracy on CSLR test) is secondary. Model input: HaMeR 3D hand keypoints + Auto-AVSR lip features."
+  },
+  {
+   "id": "b473c82435aa239b80814665ce34263098b66f7d",
+   "pdf_url": "https://arxiv.org/pdf/2404.11499",
+   "title": "A Data-Driven Representation for Sign Language Production",
+   "year": 2024,
+   "venue": "IEEE International Conference on Automatic Face and Gesture Recognition (FG)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "PHOENIX-2014-T",
+    "DGS Corpus"
+   ],
+   "metrics": [
+    "DTW-MJE",
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4",
+    "ROUGE"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Generation / production"
+   ],
+   "sub_area_of_slp": [
+    "Text-to-pose",
+    "Gloss-to-pose"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table V (mDGS, test and dev sets, all rows: GT, Quantization, PT, PT+GN, Codebook, Codebook+Stitching, Codebook+Contrastive, Codebook+Contrastive+Stitching; DTW-MJE, back-translation BLEU-1..4, ROUGE) and Table VII (PHOENIX14T, rows 'G2P Ours' and 'T2P Ours' vs. copied baselines; DTW-MJE, BLEU-1..4, ROUGE).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "We evaluate our approach on the PHOENIX14T and mDGS dataset, showing state-of-the-art back translation and DTW-MJE scores.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Back-translation scores come from a Sign Language Transformers model trained by the authors per dataset. Hyperparameter sweeps in Tables I-IV and cross-corpus study in Table VI are secondary."
   },
   {
    "id": "b4ab134d25b081d672c0bd087807efd6f8c6fa43",
@@ -7481,6 +9326,84 @@
    "comments": "Text-only gloss translation (no video); augmented data from Korean sign language gloss dictionary + PORORO LM + Google Translate back-translation."
   },
   {
+   "id": "b9d3dc31d0f879fb0b6c990de43d04a6107fff02",
+   "pdf_url": "https://arxiv.org/pdf/2301.03769",
+   "title": "Learning from What is Already Out There: Few-shot Sign Language Recognition with Online Dictionaries",
+   "year": 2023,
+   "venue": "IEEE International Conference on Automatic Face and Gesture Recognition (FG)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/maty-bohacek/spoter"
+   ],
+   "datasets": [
+    "ASLLVD-Skeleton",
+    "ASLLVD",
+    "UWB-SL-Wild",
+    "WLASL"
+   ],
+   "metrics": [
+    "top-1 accuracy",
+    "top-5 accuracy"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table II (all rows, top-1/top-5 on ASLLVD-Skeleton and ASLLVD-Skeleton-20; headline SPOTER + VSCT 30.97/52.87 and 95.45/100.00) and Table III (cross-dataset top-1 on WLASL100 val/test when training on ASLLVD or UWB-SL-Wild; full-model rows 22.96 and 18.68 test).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "We demonstrated VSCT’s merits in several experiments of few-shot learning tasks utilizing the SPOTER model, resulting in a state-of-the-art result on the ASLLVD-Skeleton dataset.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results: Table II (ASLLVD-Skeleton) and Table III (UWB-SL-Wild/ASLLVD -> WLASL100 transfer); Table IV ablation secondary."
+  },
+  {
+   "id": "ba90363d65408020b56bb14a8eeb3bf66dbf9dc6",
+   "pdf_url": "https://aclanthology.org/2026.signlang-1.48.pdf",
+   "title": "Grounding Sign Language Representation Learning in Phonology",
+   "year": 2026,
+   "venue": "Workshop on the Representation and Processing of Sign Languages (Sign-Lang@LREC)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "ASL Citizen",
+    "Sem-Lex",
+    "ASL-LEX 2.0",
+    "VGT dictionary"
+   ],
+   "metrics": [
+    "Precision",
+    "Recall"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Unsupervised / representation learning"
+   ],
+   "sub_area_of_slp": [
+    "Phonological feature prediction"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Figure 4 (and the values quoted in Section 4.3): cross-validated precision and recall of multi-label KNN handshape and location prediction on the VGT dictionary as a function of K, hierarchy network vs gloss-based baseline.",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Our experiments show that explicit phonological supervision is necessary to reliably recover sub-lexical features from unseen data. More importantly, the results demonstrate that supervision alone is insufficient: explicitly disentangling phonological parameters within the embedding space is critical for preserving phonological structure.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Results are mainly given as curves (Figure 4); only selected values are stated in the text."
+  },
+  {
    "id": "bb5bb214f66b80689ce482a954269ad93e73ba6d",
    "pdf_url": "https://openaccess.thecvf.com/content/WACV2022W/HADCV/papers/Bohacek_Sign_Pose-Based_Transformer_for_Word-Level_Sign_Language_Recognition_WACVW_2022_paper.pdf",
    "title": "Sign Pose-Based Transformer for Word-Level Sign Language Recognition",
@@ -7629,6 +9552,45 @@
    "finalized_by": "",
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
+   "comments": ""
+  },
+  {
+   "id": "c34c074093fbbe2c6dcc96eba00c91415fba81c7",
+   "pdf_url": "https://openaccess.thecvf.com/content/ICCV2023/papers/Yao_Sign_Language_Translation_with_Iterative_Prototype_ICCV_2023_paper.pdf",
+   "title": "Sign Language Translation with Iterative Prototype",
+   "year": 2023,
+   "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "PHOENIX-2014-T",
+    "CSL-Daily"
+   ],
+   "metrics": [
+    "ROUGE",
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Video-to-text"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1 (PHOENIX-2014T) and Table 2 (CSL-Daily), row IP-SLT vs. baselines, dev and test, ROUGE and BLEU-1..4",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "In inference, the autoregressive decoding process is required once to generate the translation based on the final prototype, applying IP-SLT does not significantly affect efficiency. The experimental results demonstrate the effectiveness of the IP-SLT.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "yes",
    "comments": ""
   },
   {
@@ -7843,7 +9805,7 @@
    "peer_reviewed": "yes",
    "code_repos": "N/A",
    "datasets": [
-    "unnamed-needs-pocketbase-id-26"
+    "unnamed-needs-pocketbase-id-31"
    ],
    "metrics": [
     "Standardised beta coefficient",
@@ -7868,6 +9830,42 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": ""
+  },
+  {
+   "id": "c67286df358c5bb64c7ca8993f447114a8acb488",
+   "pdf_url": "https://openaccess.thecvf.com/content/ICCV2021W/XSAnim/papers/Krishna_SignPose_Sign_Language_Animation_Through_3D_Pose_Lifting_ICCVW_2021_paper.pdf",
+   "title": "SignPose: Sign Language Animation Through 3D Pose Lifting",
+   "year": 2021,
+   "venue": "IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "unnamed-needs-pocketbase-id-32"
+   ],
+   "metrics": [
+    "MPJPE",
+    "PCK@150mm"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Avatar systems",
+    "Generation / production"
+   ],
+   "sub_area_of_slp": [
+    "Video-to-pose"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1, row 'SignPose (Ours)' (MPJPE 27.09, PCK@150mm 99.0) and Table 2, row 'SignPose (Ours)' (hand joint error L/R 11.7/17.1, both 14.4) on the authors' test split; other rows are copied from the literature on other datasets.",
+   "compute_requirements": "The training is done on a single NVIDIA RTX 2080 Ti GPU with 12 GB RAM, and takes around half a day to run on our dataset.",
+   "textual_conclusion": "We train a model, SignPose, using this architecture on the dataset created and demonstrate it performs competitively, while having a low computational footprint.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Competitor scores in Tables 1-2 are copied and computed on other datasets (not directly comparable)."
   },
   {
    "id": "c6d2d950b64973f1bec3b0dd0ed46fbf0319351d",
@@ -7909,6 +9907,42 @@
    "comments": "ZSL results on ASL-Text and MS-ZSSLR-C (Table 7) are the main experiment; generalized ZSL (Tables 9-11) and MS-ZSSLR-W (Table 8) are secondary."
   },
   {
+   "id": "c8536a77bde76cd1bf621372407b0413585a5524",
+   "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/28265/28521",
+   "title": "Cross-Sentence Gloss Consistency for Continuous Sign Language Recognition",
+   "year": 2024,
+   "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "PHOENIX-2014",
+    "PHOENIX-2014-T",
+    "CSL-Daily"
+   ],
+   "metrics": [
+    "WER"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Continuous signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 7, row 'Ours' (and baselines) - WER on Dev and Test of PHOENIX14, PHOENIX14-T and CSL-Daily.",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Extensive experiments conducted on three CSLR datasets show that our proposed CSGC significantly boosts the performance of CSLR, surpassing existing state-of-the-art works by large margins (i.e., 1.6% on PHOENIX14, 2.4% on PHOENIX14-T, and 5.7% on CSL-Daily).",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": ""
+  },
+  {
    "id": "ca5cc6dc2345a22b0e150d367ee77f4ae2efac70",
    "pdf_url": "https://aclanthology.org/2026.alvr-main.21.pdf",
    "title": "Temporal-Linguistic Adaptive Streaming for Continuous Sign Language Translation",
@@ -7921,7 +9955,7 @@
    "datasets": [
     "ASLG-PC12",
     "SIGNUM",
-    "unnamed-needs-pocketbase-id-27"
+    "unnamed-needs-pocketbase-id-33"
    ],
    "metrics": [
     "BLEU",
@@ -7989,6 +10023,48 @@
    "comments": ""
   },
   {
+   "id": "cb4f57bac853a6b963a146b4e7a4153e329569a3",
+   "pdf_url": "https://aclanthology.org/2025.mtsummit-1.17.pdf",
+   "title": "Non-autoregressive Modeling for Sign-gloss to Texts Translation",
+   "year": 2025,
+   "venue": "Machine Translation Summit (MTSummit)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/louisefz/non-autoregressive_signlang"
+   ],
+   "datasets": [
+    "ASLG-PC12",
+    "Wikipedia Sentences"
+   ],
+   "metrics": [
+    "Accuracy",
+    "Token accuracy",
+    "Levenshtein Distance",
+    "BLEU",
+    "Training time",
+    "Inference time"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Gloss-to-text"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2: all rows (mBART, mT5, KD-mBART, LevT, PointerLevT, Vanilla Diffusion, DiffuSeq); Acc, Acc_token, LevD, BLEU on All and Real test sets; Train and Inference time",
+   "compute_requirements": "Both models perform up to 10 decoding iterations during inference; they are each trained on 1 NVIDIA A100 GPU. PointerLevT requires 15.5 hours for training, whereas LevT takes 13.4 hours. DiffuSeq requires 150 hours to train, compared to just 44 hours for vanilla Diffusion. (Table 3 lists the GPU (L4/A100) per model.)",
+   "textual_conclusion": "Our experiments demonstrate that NAR models achieve higher accuracy than pre-trained AR models with less data, while also matching the performance of fine-tuned AR models such as mBART.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": ""
+  },
+  {
    "id": "cc21d9c19c987f3ac6f38fdf83943e7d9fde3f47",
    "pdf_url": "https://aclanthology.org/2026.findings-emnlp.1435.pdf",
    "title": "Attention-Steered Vision-Language Models for Sign Language Translation",
@@ -8028,6 +10104,48 @@
    "copied_scores": "yes",
    "potential_ethical_concerns": "no",
    "comments": "Backbone InternVL-2.5-1B. Table 5 generalization results are secondary."
+  },
+  {
+   "id": "cda3c518d0734ef3f4f3d10788fbd26d537c9d16",
+   "pdf_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/09947.pdf",
+   "title": "Pose Guided Fine-Grained Sign Language Video Generation",
+   "year": 2024,
+   "venue": "European Conference on Computer Vision (ECCV)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "LSA64",
+    "WLASL",
+    "PHOENIX-2014-T",
+    "CSL-Daily"
+   ],
+   "metrics": [
+    "L1",
+    "SSIM",
+    "LPIPS",
+    "FVD",
+    "TCD",
+    "WER"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Generation / production"
+   ],
+   "sub_area_of_slp": [
+    "Pose-to-video"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Video reconstruction: Table 1 (LSA64, WLASL-2000), Table 2 (PHOENIX-2014T dev/test), Table 3 (CSL-Daily dev/test); all rows (DynaST, MRAA, TPSMM, Ours), metrics L1, SSIM, LPIPS, FVD, TCD, WER (WER only for PHOENIX/CSL-Daily).",
+   "compute_requirements": "We train the entire network for 100 epochs on one NVIDIA GeForce 3090 GPU.",
+   "textual_conclusion": "A large number of qualitative and quantitative experiments demonstrated that our method can generate sign language videos with better details and temporal consistency compared with existing works.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Ablation (Table 4, PHOENIX-2014T) and cross-person generation (qualitative only, Fig. 6) are secondary."
   },
   {
    "id": "cdf1e054087c308d3ffe1a0c90252856939aa12b",
@@ -8687,6 +10805,42 @@
    "comments": "Ablations (Tables 3-6, Figs. 3-4) are on PHOENIX14 only and are secondary. Training: 100 epochs, batch size 4."
   },
   {
+   "id": "dcadae77753458831f568957e1775b385054dcbb",
+   "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025W/MSLR/papers/Islam_FusionEnsemble-Net_An_Attention-Based_Ensemble_of_Spatiotemporal_Networks_for_Multimodal_Sign_ICCVW_2025_paper.pdf",
+   "title": "FusionEnsemble-Net: An Attention-Based Ensemble of Spatiotemporal Networks for Multimodal Sign Language Recognition",
+   "year": 2025,
+   "venue": "IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/rezwanh001/Multimodal-Isolated-Italian-Sign-Language-Recognition"
+   ],
+   "datasets": [
+    "MultiMeDaLIS"
+   ],
+   "metrics": [
+    "top-1 accuracy"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2, rows 3D ResNet, MC3, R(2+1)D, Swin-B and FusionEnsemble-Net (RGB+3xRDM), validation and test top-1 accuracy on MultiMeDaLIS; other rows are copied baselines.",
+   "compute_requirements": "We used a batch size of 4 and trained the models on two NVIDIA A6000 GPUs. [...] Training each model for 25 epochs required approximately 44 hours (1 hour 45 minutes per epoch).",
+   "textual_conclusion": "Our key finding is that this architecture obtains a new SOTA accuracy of 99.44% on the Multi-MeDaLIS dataset, demonstrating the strength of combining multimodal inputs with a diverse set of feature extractors.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Input modalities are RGB video plus range-Doppler radar maps from the MultiMeDaLIS dataset."
+  },
+  {
    "id": "dce74859a3a8573a2f5f59afae9bfde7b56d20df",
    "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/28441/28860",
    "title": "G2P-DDM: Generating Sign Pose Sequence from Gloss Sequence with Discrete Diffusion Model",
@@ -8841,6 +10995,86 @@
    "copied_scores": "yes",
    "potential_ethical_concerns": "no",
    "comments": "Ablations in Table 2 (Phoenix-2014 only) are secondary."
+  },
+  {
+   "id": "e056206d93c646de4d32041238f44cb16b929a27",
+   "pdf_url": "https://openaccess.thecvf.com/content/ICCV2021/papers/Saunders_Mixed_SIGNals_Sign_Language_Production_via_a_Mixture_of_Motion_ICCV_2021_paper.pdf",
+   "title": "Mixed SIGNals: Sign Language Production via a Mixture of Motion Primitives",
+   "year": 2021,
+   "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "PHOENIX-2014-T"
+   ],
+   "metrics": [
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4",
+    "ROUGE"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Generation / production",
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Text-to-pose",
+    "Gloss-to-pose"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 4 (Gloss to Pose) and Table 5 (Text to Pose): back-translation BLEU-1..4 and ROUGE on PHOENIX14T dev and test, rows Progressive Transformers, Adversarial Training, Mixture Density Networks, MOMP (Ours)",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "We evaluated MOMP on the PHOENIX14T dataset, with perceptual studies showing that MOMP achieves the best animation quality. We achieved state-of-the-art back translation performance, and reported better SLP performance for direct translation from text, i.e. Text to Pose, compared to from gloss intermediaries, i.e. Gloss to Pose.",
+   "includes_human_evaluation": "yes",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results: Tables 4 (G2P) and 5 (T2P) on PHOENIX14T; Tables 1-3 ablations; Table 6 perceptual study."
+  },
+  {
+   "id": "e1594166c2f65c96e5780ddc0e88f64b2d503def",
+   "pdf_url": "https://ijcai.org/proceedings/2023/0584.pdf",
+   "title": "Efficient Sign Language Translation with a Curriculum-based Non-autoregressive Decoder",
+   "year": 2023,
+   "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/yp20000921/CND"
+   ],
+   "datasets": [
+    "PHOENIX-2014-T",
+    "CSL-Daily"
+   ],
+   "metrics": [
+    "BLEU-4",
+    "ROUGE",
+    "Latency",
+    "Speedup"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Translation"
+   ],
+   "sub_area_of_slp": [
+    "Video-to-text"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 2 (PHOENIX 2014T) and Table 3 (CSL-Daily): all rows (AR, CMLM, CMLMC, GLAT, DSLP, CND, CND+Mutual Learning), dev and test BLEU4 and ROUGE, plus latency and speedup.",
+   "compute_requirements": "Our model is developed based on PyTorch and all the experiments are run on 1 Titan RTX GPU.",
+   "textual_conclusion": "The experimental results on PHOENIX2014T and CSL-Daily show that our model consistently outperforms all the competitive baselines and achieves more than 7.92 times speed-up compared to the AR model.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Ablations (Table 4) and curriculum-function study (Table 5) are on PHOENIX 2014T dev set and secondary."
   },
   {
    "id": "e37bf50d39cfe7b27167828f54692fd5f5c22c1c",
@@ -9112,7 +11346,7 @@
     "https://github.com/adilsonmedronha/LERMO"
    ],
    "datasets": [
-    "unnamed-needs-pocketbase-id-28"
+    "unnamed-needs-pocketbase-id-34"
    ],
    "metrics": [
     "Accuracy",
@@ -9313,7 +11547,7 @@
    "datasets": [
     "WLASL",
     "MS-ASL",
-    "unnamed-needs-pocketbase-id-29"
+    "unnamed-needs-pocketbase-id-35"
    ],
    "metrics": [
     "top-1 accuracy",
@@ -9414,6 +11648,44 @@
    "comments": "Despite the title, the task is CTC-based continuous sign recognition (WER); baseline rows are copied from earlier papers."
   },
   {
+   "id": "f22edeec670c2ccc9bc3497ecca6033d30eeffd0",
+   "pdf_url": "https://aclanthology.org/2026.eacl-srw.54.pdf",
+   "title": "How Do Lexical Senses Correspond Between Spoken German and German Sign Language?",
+   "year": 2026,
+   "venue": "EACL Student Research Workshop (SRW)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://github.com/C-Melis/Ambiguity_Resolution_Across_German_Words_and_Their_Sign_Correspondents"
+   ],
+   "datasets": [
+    "DW-DGS",
+    "D-WUG",
+    "unnamed-needs-pocketbase-id-36"
+   ],
+   "metrics": [
+    "Accuracy"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Retrieval"
+   ],
+   "sub_area_of_slp": [
+    "Word-to-sign mapping"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 3 (EM vs. SS accuracy per embedding model on test_overlap) and Table 4 (overall / Match / No Match accuracy, EM vs. SS with all-MiniLM-L6-v2, test_overlap).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Our semantic similarity method achieves 88.52% accuracy overall, with dramatic improvements for Type 1 (+52.1 pp over exact matching), revealing which types of correspondence are easy to identify and which are not.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": "Method uses only text (German translations and definitions) of DW-DGS entries, no sign video."
+  },
+  {
    "id": "f38220c09de1c9a0c57241c0d0373a04cc022c58",
    "pdf_url": "https://arxiv.org/pdf/2505.13784",
    "title": "Transfer Learning from Visual Speech Recognition to Mouthing Recognition in German Sign Language",
@@ -9427,7 +11699,7 @@
     "DGS Corpus",
     "GLips",
     "LRW",
-    "unnamed-needs-pocketbase-id-30"
+    "unnamed-needs-pocketbase-id-37"
    ],
    "metrics": [
     "top-1 accuracy"
@@ -9496,6 +11768,44 @@
    "comments": "Text2pose trained on ~8,000 of the How2Sign training segments. PHOENIX-14T back-translation results (Table IV) and the ablations (Tables II, VI) are secondary."
   },
   {
+   "id": "f4f8366076f10debf56a9af9e4e95bb728a53139",
+   "pdf_url": "https://openaccess.thecvf.com/content/ICCV2023W/ACVR/papers/Wong_Learnt_Contrastive_Concept_Embeddings_for_Sign_Recognition_ICCVW_2023_paper.pdf",
+   "title": "Learnt Contrastive Concept Embeddings for Sign Recognition",
+   "year": 2023,
+   "venue": "IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "WLASL",
+    "BOBSL"
+   ],
+   "metrics": [
+    "top-1 accuracy",
+    "top-5 accuracy",
+    "Per-class accuracy"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Recognition"
+   ],
+   "sub_area_of_slp": [
+    "Isolated signing videos",
+    "Continuous signing videos"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1 (WLASL2000 test: per-instance and per-class top-1/top-5 accuracy; rows SignBERT, BEST, SL-GCN, Ours (CE), Ours (LCC)) and Table 3 (BOBSL test: same metrics; rows 2D Pose → Sign, Ours (CE), Ours (LCC))",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "Our model is able to significantly outperform previous keypoint recognition results on both WLASL and BOBSL datasets.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results Tables 1 (WLASL2000) and 3 (BOBSL); Table 8 (RGB I3D backbone) is secondary."
+  },
+  {
    "id": "f562a5eefc464f979b02da88e869453d0262df1d",
    "pdf_url": "https://arxiv.org/pdf/2606.28673",
    "title": "BackTranslation2.0 - A Linguistically Motivated Metric to Assess Sign Language Production",
@@ -9504,7 +11814,7 @@
    "peer_reviewed": "yes",
    "code_repos": "N/A",
    "datasets": [
-    "unnamed-needs-pocketbase-id-31"
+    "unnamed-needs-pocketbase-id-38"
    ],
    "metrics": [
     "correlation"
@@ -9658,7 +11968,7 @@
    "peer_reviewed": "yes",
    "code_repos": "N/A",
    "datasets": [
-    "unnamed-needs-pocketbase-id-32"
+    "unnamed-needs-pocketbase-id-39"
    ],
    "metrics": [
     "BLEU"
@@ -9682,6 +11992,48 @@
    "copied_scores": "no",
    "potential_ethical_concerns": "no",
    "comments": ""
+  },
+  {
+   "id": "faa4e514e38d47ad25eaf1e2f0fb9448e9a027df",
+   "pdf_url": "https://aclanthology.org/2026.acl-long.659.pdf",
+   "title": "Stable Signer: Hierarchical Sign Language Generative Model",
+   "year": 2026,
+   "venue": "Annual Meeting of the Association for Computational Linguistics (ACL)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "Prompt2Sign",
+    "WLASL",
+    "How2Sign",
+    "OpenVid-1M"
+   ],
+   "metrics": [
+    "BLEU-1",
+    "BLEU-2",
+    "BLEU-3",
+    "BLEU-4",
+    "ROUGE"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Generation / production"
+   ],
+   "sub_area_of_slp": [
+    "Text-to-pose",
+    "Text-to-video"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Back-translation on How2Sign (ASL): Table 1 (pose video generation; NSLP-G, Fast-SLP, Neural Sign Actors, SignLLM, Stable Signer; dev/test BLEU-1..4, ROUGE) and Table 3 (final sign video generation; BLEU-4, ROUGE dev/test).",
+   "compute_requirements": "N/A",
+   "textual_conclusion": "The results show that, in the ASL production process, with the same dataset, it can achieve a significant improvement of approximately 50% in the accuracy of poses compared to the existing traditional methods.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Ablation (Table 2), Prompt2Gloss (Table 4) and video quality (Tables 5-6: SSIM, Hand SSIM, Hand Pose, FID) are secondary."
   },
   {
    "id": "fc70ce5adfdd9602a1866cd329684277042b9dff",
@@ -9724,6 +12076,43 @@
    "copied_scores": "yes",
    "potential_ethical_concerns": "no",
    "comments": "Main dataset PHOENIX-2014T (Table 3); CSL-Daily and SP-10 in Table 4. Input features are pre-extracted I3D features from TSPNet."
+  },
+  {
+   "id": "fe0642711d7c34046a62d9e9589de2bcffeb345a",
+   "pdf_url": "https://openaccess.thecvf.com/content/WACV2024/papers/Xie_Sign_Language_Production_With_Latent_Motion_Transformer_WACV_2024_paper.pdf",
+   "title": "Sign Language Production With Latent Motion Transformer",
+   "year": 2024,
+   "venue": "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+   "peer_reviewed": "yes",
+   "code_repos": "N/A",
+   "datasets": [
+    "WLASL",
+    "NMFs-CSL"
+   ],
+   "metrics": [
+    "FVD",
+    "LPIPS",
+    "SLR-Acc"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Generation / production"
+   ],
+   "sub_area_of_slp": [
+    "Gloss-to-video"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 1, all rows (Text2Sign, TFGAN, MoCoGAN-HD, LVT, VideoGPT, LMT), WLASL and NMFs-CSL: R-FVD and LPIPS (reconstruction), FVD and SLR-Acc (prediction).",
+   "compute_requirements": "We utilize up to 8 Nvidia GTX 3090 GPUs (24G) to achieve all the experiments.",
+   "textual_conclusion": "Compared with previous state-of-the-art approaches, our model performs consistently better on two word-level sign language datasets, i.e., WLASL and NMFs-CSL.",
+   "includes_human_evaluation": "no",
+   "finalized_by": "",
+   "copied_scores": "no",
+   "potential_ethical_concerns": "no",
+   "comments": ""
   },
   {
    "id": "fe6c2b21f6086c375f4e211efb6c4d6479d54f01",
@@ -9804,6 +12193,50 @@
    "copied_scores": "yes",
    "potential_ethical_concerns": "no",
    "comments": ""
+  },
+  {
+   "id": "ff20d742a0eb5240ec5c1c3d6ac7e4502e6a3dbc",
+   "pdf_url": "https://ijcai.org/proceedings/2026/0823.pdf",
+   "title": "A Gloss-driven Indian Sign Language Production System Using Learned Pose Representations",
+   "year": 2026,
+   "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
+   "peer_reviewed": "yes",
+   "code_repos": [
+    "https://cs.rkmvu.ac.in/~isl/sl_gen_vqvae"
+   ],
+   "datasets": [
+    "FDMSE-ISL",
+    "SynICS-20k",
+    "PHOENIX-2014-T"
+   ],
+   "metrics": [
+    "WER",
+    "BLEU-1",
+    "BLEU-4",
+    "ROUGE-L",
+    "BERTScore",
+    "DTW",
+    "Total Distance (TD)"
+   ],
+   "status": "needs_review",
+   "flag_reason": "",
+   "rejection_reason": "",
+   "status_history": [],
+   "area_of_slp": [
+    "Generation / production"
+   ],
+   "sub_area_of_slp": [
+    "Gloss-to-pose"
+   ],
+   "main_experiment_has_ranking": "yes",
+   "what_to_reproduce": "Table 3 (SynICS-20k test set, back-translation with SLT: WER, BLEU-1, BLEU-4, ROUGE-L, BERT-P/R/F1, DTW, TD; rows PT, Sign-IDD, Sign-Pose-VQ-VAE (Ours)) and Table 4 (PHOENIX14T dev/test back-translation, row Sign-Pose-VQ-VAE (Ours) vs baselines: WER, BLEU-1, BLEU-4, ROUGE-L)",
+   "compute_requirements": "All experiments are conducted on an Intel i9-13900K CPU with an NVIDIA RTX 4090 GPU. The model is trained for 7.5k epochs on SynICS-20k and 30k epochs on PHOENIX14T.",
+   "textual_conclusion": "The system achieves state-of-the-art performance on standard translation metrics for both Indian Sign Language (ISL) and German sign language.",
+   "includes_human_evaluation": "yes",
+   "finalized_by": "",
+   "copied_scores": "yes",
+   "potential_ethical_concerns": "no",
+   "comments": "Main results on SynICS-20k (ISL, Table 3); PHOENIX14T (Table 4) used for SOTA benchmarking."
   },
   {
    "id": "ff98c2fd4907b117b62c4688c0f6843e39f0b6a1",

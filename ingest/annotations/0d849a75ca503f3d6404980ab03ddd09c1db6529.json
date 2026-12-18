@@ -1,0 +1,48 @@
+{
+ "paper_id": "0d849a75ca503f3d6404980ab03ddd09c1db6529",
+ "decision": "include",
+ "reason": "",
+ "evidence": "After fine-tuning on the fingerspelling training split, performance improved substantially to 82.91% CER",
+ "notes": "Dataset name: the paper calls it 'Continuous ISL Fingerspelling (Ours)' in Table 1; project page is titled 'Continuous Fingerspelling Dataset for Indian Sign Language' / folder ISL-Fingerspelling. A web search snippet said the dataset is CC BY-NC 4.0, but I did not open the page, so license left empty. No code repository found (paper gives only the dataset page; one web search found none). iSign listed because the ByT5 model is pre-trained on iSign before fine-tuning (part of the main system). Area: paper frames task as 'fingerspelling transcription'; per instructions put under Recognition / Continuous fingerspelling videos (Transcription could be an alternative). Main table is tiny (zero-shot vs fine-tuned, same model) - set ranking 'yes' since two settings are compared; checker may prefer 'no'. 'deaf and hard-of-hearing' only, no ethical wording issues.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous fingerspelling videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Continuous ISL Fingerspelling",
+   "iSign"
+  ],
+  "new_datasets": [
+   {
+    "name": "Continuous ISL Fingerspelling",
+    "license": "",
+    "url": [
+     "https://kirandevraj.github.io/ISL-Fingerspelling/"
+    ],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Continuous Indian Sign Language fingerspelling dataset (Kirandevraj R, Kurmi, Namboodiri, Jawahar; WSLP 2025): 1,308 fingerspelling segments (70.85 min, 14,814 characters, 3 signers) from 499 ISH News YouTube videos, annotated with ELAN using the channel's on-screen letter cues; signer-cropped clips; train 1,104 / test 204 segments split by overlap with iSign. Available from the project page."
+   }
+  ],
+  "metrics": [
+   "CER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: ByT5-small CER on the test set (204 segments), zero-shot (pretrained on iSign) and fine-tuned on the 1,104 training segments (82.91%).",
+  "compute_requirements": "Training was performed on two RTX 4090 GPUs, completing in approximately 18 hours.",
+  "textual_conclusion": "Our baseline ByT5-small model achieved 82.91% CER after fine-tuning, establishing initial benchmarks while revealing substantial room for improvement.",
+  "comments": ""
+ }
+}

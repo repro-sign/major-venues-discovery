@@ -1,0 +1,37 @@
+{
+ "paper_id": "ba90363d65408020b56bb14a8eeb3bf66dbf9dc6",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "BORDERLINE on criterion 3: main results are curves in Figure 4 (precision/recall vs K); explicit numbers are only given in the text of Section 4.3 for selected points (e.g. handshape recall min 0.594 hierarchy vs 0.221 baseline at K=100; location peak recall 0.679 baseline vs 0.668 hierarchy; handshape precision 0.716 at K=2 to 0.831 at K=90). Included because those explicit numbers exist; a checker may exclude as 'results only as graphs'. Task: predicting sub-lexical phonological parameters (handshape, location) of isolated VGT signs from learned pose embeddings via multi-label KNN probing (cross-lingual: pretrain on ASL, evaluate on VGT dictionary, 7-fold CV). Area chosen as representation learning with a free-form sub-area; alternative: Recognition / Isolated signing videos. Datasets: pretraining on ASL Citizen + Sem-Lex with ASL-LEX 2.0 labels; evaluation on VGT dictionary (catalogue entries reused). Baseline is from Vandendriessche et al. 2026. No code URL in paper; one web search found none. No compute info. No ethical issues.",
+ "fields": {
+  "area_of_slp": [
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Phonological feature prediction"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ASL Citizen",
+   "Sem-Lex",
+   "ASL-LEX 2.0",
+   "VGT dictionary"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Precision",
+   "Recall"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Figure 4 (and the values quoted in Section 4.3): cross-validated precision and recall of multi-label KNN handshape and location prediction on the VGT dictionary as a function of K, hierarchy network vs gloss-based baseline.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our experiments show that explicit phonological supervision is necessary to reliably recover sub-lexical features from unseen data. More importantly, the results demonstrate that supervision alone is insufficient: explicitly disentangling phonological parameters within the embedding space is critical for preserving phonological structure.",
+  "comments": "Results are mainly given as curves (Figure 4); only selected values are stated in the text.",
+  "notes": "BORDERLINE on criterion 3: main results are curves in Figure 4 (precision/recall vs K); explicit numbers are only given in the text of Section 4.3 for selected points (e.g. handshape recall min 0.594 hierarchy vs 0.221 baseline at K=100; location peak recall 0.679 baseline vs 0.668 hierarchy; handshape precision 0.716 at K=2 to 0.831 at K=90). Included because those explicit numbers exist; a checker may exclude as 'results only as graphs'. Task: predicting sub-lexical phonological parameters (handshape, location) of isolated VGT signs from learned pose embeddings via multi-label KNN probing (cross-lingual: pretrain on ASL, evaluate on VGT dictionary, 7-fold CV). Area chosen as representation learning with a free-form sub-area; alternative: Recognition / Isolated signing videos. Datasets: pretraining on ASL Citizen + Sem-Lex with ASL-LEX 2.0 labels; evaluation on VGT dictionary (catalogue entries reused). Baseline is from Vandendriessche et al. 2026. No code URL in paper; one web search found none. No compute info. No ethical issues."
+ }
+}

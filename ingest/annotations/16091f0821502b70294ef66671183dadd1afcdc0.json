@@ -1,0 +1,40 @@
+{
+ "paper_id": "16091f0821502b70294ef66671183dadd1afcdc0",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Gloss-free video-to-text SLT on PHOENIX-2014-T. The I3D backbone is fine-tuned on two ASL word-level datasets, MS-ASL [7] and WLASL [8], before feature extraction, so both are listed (part of the main system); Kinetics pre-training not listed. Conv2d-RNN baseline rows are taken from Camgoz et al. 2018 [2] (copied). Code URL is stated in the abstract; not opened. No ethics issue ('disabling hearing loss' in Broader Impact).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/verashira/TSPNet"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "WLASL",
+   "MS-ASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "ROUGE-L",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (RWTH-PHOENIX-Weather 2014T test set): all rows (Conv2d-RNN and attention variants, TSPNet-Single widths 8/12/16, TSPNet-Sequential, TSPNet-Joint); ROUGE-L, BLEU-1 to BLEU-4.",
+  "compute_requirements": "Computationally, it costs around two hours to train a TSPNet-Joint model on a single NVIDIA V100 GPU, excluding the time for the one-off offline visual feature extraction.",
+  "textual_conclusion": "Experiments show that our TSPNet outperforms the state-of-the-art with significant improvements on the BLEU score (from 9.58 to 13.41) and ROUGE score (from 31.80 to 34.96) on the largest commonly-used SLT dataset.",
+  "comments": ""
+ }
+}

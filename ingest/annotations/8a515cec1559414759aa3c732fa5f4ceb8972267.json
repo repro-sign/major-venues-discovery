@@ -1,0 +1,36 @@
+{
+ "paper_id": "8a515cec1559414759aa3c732fa5f4ceb8972267",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our approach outperforms online TwoStream-SLR with a window size of 16 by 9.5/17.2/74.0% across the three datasets.",
+ "notes": "Main experiment = online CSLR (Table 1), as the paper says 'The primary objective of this work is to develop an online CSLR system.' Online SLT (Table 2, BLEU-4, PHOENIX-2014-T/CSL-Daily) and offline CSLR boosting (Table 3) are extensions; treated as secondary, but the abstract claims SOTA 'across various task settings', so a checker could add Table 2 (then also area Translation, sub-area Video-to-text, metric BLEU-4). Table 1 scores are all re-run/re-implemented by the authors (FCN reimplemented, TwoStream-SLR run online), so copied_scores = no (Tables 2 and 3 do contain copied rows). Human evaluation by an expert signer only concerns the sign segmentor (Table 6), not the main output. Pre-trained HRNet on COCO-WholeBody used only for keypoints, so COCO not listed.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/FangyunWei/SLRT"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: online CSLR, rows FCN (reimplemented), TwoStream-SLR (window sizes 40/32/24/16) and Ours (window 16), dev and test WER% on PHOENIX-2014, PHOENIX-2014-T and CSL-Daily.",
+  "compute_requirements": "All models are trained on 8× Nvidia V100 GPUs. [Latency evaluations: These evaluations are conducted using a single Nvidia V100 GPU.]",
+  "textual_conclusion": "Our approach outperforms online TwoStream-SLR with a window size of 16 by 9.5/17.2/74.0% across the three datasets.",
+  "comments": "Main results = online CSLR (Table 1). Online SLT (Table 2, BLEU-4) and offline CSLR with adapter (Table 3) are secondary extensions."
+ }
+}

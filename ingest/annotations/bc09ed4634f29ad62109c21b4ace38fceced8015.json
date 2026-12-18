@@ -1,0 +1,8 @@
+{
+ "paper_id": "bc09ed4634f29ad62109c21b4ace38fceced8015",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "Our coding procedure incorporates the use of the ELAN software. We created a template organized around participants, situations, and modalities, rather than around language forms.",
+ "notes": "LREC 2022 paper describing a manual ELAN annotation template for multimodal French/LSF family-dinner interactions (DINLANG project). Linguistic/annotation methodology, no computational method, no automatic-metric experiments either.",
+ "fields": {}
+}

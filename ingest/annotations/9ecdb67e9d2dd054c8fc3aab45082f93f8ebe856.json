@@ -1,0 +1,7 @@
+{
+ "paper_id": "9ecdb67e9d2dd054c8fc3aab45082f93f8ebe856",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper introduces our filming project; the ways of data collection, translation and annotation.",
+ "notes": "Data-collection/annotation report on Tactile JSL and finger braille with qualitative linguistic observations; no computational method and no quantitative experiments (would also fail criterion 3)."
+}

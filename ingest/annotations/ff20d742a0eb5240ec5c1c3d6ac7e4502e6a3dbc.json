@@ -1,0 +1,62 @@
+{
+ "paper_id": "ff20d742a0eb5240ec5c1c3d6ac7e4502e6a3dbc",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The proposed system is evaluated using a Hindi movie subtitle corpus coupled with an off-the-shelf back-translation model and achieves a gloss BLEU-4 score of 47.20.",
+ "notes": "Main experiment taken as Table 3 (ISL, SynICS-20k, stressed in title) plus Table 4 (PHOENIX14T, also stressed in abstract/contributions as SOTA claim); checker may drop Table 4 if only ISL is main. SynICS-20k is a synthetic dataset built by the authors by concatenating FDMSE-ISL isolated signs for 20k OpenSubtitles hi-en sentences; no download URL given (project page has a 'Dataset' entry without link). Code URL: paper prints 'https://cs.rkmvu.ac.in/∼isl/ sl gen vqvae'; https://cs.rkmvu.ac.in/~isl/sl_gen_vqvae opens and is the project page, but its 'Code' entry had no link when fetched, so actual code availability unconfirmed. Human evaluation by 3 ISLRTC-certified ISL interpreters/experts (Sec 4.7) - set yes, but interpreters may not be Deaf; check. Table 4 baselines cite prior papers and include rows without dev numbers, very likely copied. Total Distance (TD) metric added as new. BERT-P/R/F1 mapped to BERTScore. 'hearing impairments' used once (intro, WHO statistic) - not a concern. Text-to-gloss ablation (Table 1) and codebook ablation (Table 2) secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-pose"
+  ],
+  "code_repos": [
+   "https://cs.rkmvu.ac.in/~isl/sl_gen_vqvae"
+  ],
+  "datasets": [
+   "FDMSE-ISL",
+   "SynICS-20k",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [
+   {
+    "name": "SynICS-20k",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Synthetic Indian Continuous Signs dataset (Patra et al., IJCAI 2026): 20,000 generic English subtitle sentences from Hindi movies (OpenSubtitles hi-en v2024) converted to ISL glosses (rule-based) and to continuous pose sequences by concatenating FDMSE-ISL isolated-sign poses with linear interpolation at sign boundaries; split 70/10/20. Ad-hoc dataset created for 'A Gloss-driven Indian Sign Language Production System Using Learned Pose Representations'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "WER",
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L",
+   "BERTScore",
+   "DTW",
+   "Total Distance (TD)"
+  ],
+  "new_metrics": [
+   {
+    "name": "Total Distance (TD)",
+    "url": [],
+    "comments": "Ratio of the total 3D distance travelled by the signer's dominant hand in hypothesis vs reference pose sequence (Walsh et al., 2025, SLRTP 2025 SLP challenge); measures expressiveness."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (SynICS-20k test set, back-translation with SLT: WER, BLEU-1, BLEU-4, ROUGE-L, BERT-P/R/F1, DTW, TD; rows PT, Sign-IDD, Sign-Pose-VQ-VAE (Ours)) and Table 4 (PHOENIX14T dev/test back-translation, row Sign-Pose-VQ-VAE (Ours) vs baselines: WER, BLEU-1, BLEU-4, ROUGE-L)",
+  "compute_requirements": "All experiments are conducted on an Intel i9-13900K CPU with an NVIDIA RTX 4090 GPU. The model is trained for 7.5k epochs on SynICS-20k and 30k epochs on PHOENIX14T.",
+  "textual_conclusion": "The system achieves state-of-the-art performance on standard translation metrics for both Indian Sign Language (ISL) and German sign language.",
+  "comments": "Main results on SynICS-20k (ISL, Table 3); PHOENIX14T (Table 4) used for SOTA benchmarking.",
+  "notes": ""
+ }
+}

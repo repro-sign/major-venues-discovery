@@ -1,0 +1,7 @@
+{
+ "paper_id": "a9d5ff25bad36ff6fa865e843cf98ed2fc4d67f3",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Per sign raw recognition improved over 10% in initial testing",
+ "notes": "Slide deck (AMTA 2020 user/government track) describing the DragonFly ASL-English system; no results table or metric scores beyond this vague claim."
+}

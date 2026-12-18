@@ -1,0 +1,19 @@
+{"paper_id": "f4f8366076f10debf56a9af9e4e95bb728a53139", "decision": "include", "reason": "", "evidence": "Our approach achieves state-of-the-art keypoint-based sign recognition performance on the WLASL and BOBSL datasets.",
+ "notes": "Main experiment: Table 1 (WLASL2000 test, keypoint models) and Table 3 (BOBSL test); Tables 2/4 are per-stream breakdowns, 5-7 ablations on WLASL validation, Table 8 RGB I3D variant (secondary). Sub-area 'Continuous signing videos' added for BOBSL (recognition of co-articulated signs in continuous footage, still one label per clip); checker may prefer only 'Isolated signing videos'. copied_scores=yes: Table 1 rows SignBERT [16], BEST [41], SL-GCN [18] and Table 3 row '2D Pose → Sign [2]' carry citations and appear taken from the original papers (not explicitly stated). 'Per-class accuracy' (proposed in this ingest) used for class-averaged top-1/top-5. fastText word embeddings used in the loss are pretrained vectors, not a dataset. No code link in the paper; one web search found none.",
+ "fields": {
+  "area_of_slp": ["Recognition"],
+  "sub_area_of_slp": ["Isolated signing videos", "Continuous signing videos"],
+  "code_repos": "N/A",
+  "datasets": ["WLASL", "BOBSL"],
+  "new_datasets": [],
+  "metrics": ["top-1 accuracy", "top-5 accuracy", "Per-class accuracy"],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (WLASL2000 test: per-instance and per-class top-1/top-5 accuracy; rows SignBERT, BEST, SL-GCN, Ours (CE), Ours (LCC)) and Table 3 (BOBSL test: same metrics; rows 2D Pose → Sign, Ours (CE), Ours (LCC))",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our model is able to significantly outperform previous keypoint recognition results on both WLASL and BOBSL datasets.",
+  "comments": "Main results Tables 1 (WLASL2000) and 3 (BOBSL); Table 8 (RGB I3D backbone) is secondary."
+ }}

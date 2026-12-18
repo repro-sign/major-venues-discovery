@@ -1,0 +1,35 @@
+{
+ "paper_id": "dcadae77753458831f568957e1775b385054dcbb",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments demonstrate that FusionEnsemble-Net outperforms state-of-the-art approaches with a test accuracy of 99.44% on the large-scale MultiMeDaLIS dataset for Italian Sign Language.",
+ "notes": "Hardware check: the system uses RGB + range-Doppler radar (RDM), but the radar data come from an existing released dataset (MultiMeDaLIS, SignEval 2025 / Kaggle challenge), so included under the existing-dataset exception; checker may want to confirm. Kinetics-400/ImageNet only used for pretrained weights, not listed. Baseline rows SL-GCN, SSTCN, ResNet(2+1)D variants [1] and AutoTrans-RDMNet [11] are cited from other papers (validation '-'), so copied_scores=yes. Metric described as 'standard top-1 accuracy'.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/rezwanh001/Multimodal-Isolated-Italian-Sign-Language-Recognition"
+  ],
+  "datasets": [
+   "MultiMeDaLIS"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, rows 3D ResNet, MC3, R(2+1)D, Swin-B and FusionEnsemble-Net (RGB+3xRDM), validation and test top-1 accuracy on MultiMeDaLIS; other rows are copied baselines.",
+  "compute_requirements": "We used a batch size of 4 and trained the models on two NVIDIA A6000 GPUs. [...] Training each model for 25 epochs required approximately 44 hours (1 hour 45 minutes per epoch).",
+  "textual_conclusion": "Our key finding is that this architecture obtains a new SOTA accuracy of 99.44% on the Multi-MeDaLIS dataset, demonstrating the strength of combining multimodal inputs with a diverse set of feature extractors.",
+  "comments": "Input modalities are RGB video plus range-Doppler radar maps from the MultiMeDaLIS dataset.",
+  "notes": ""
+ }
+}

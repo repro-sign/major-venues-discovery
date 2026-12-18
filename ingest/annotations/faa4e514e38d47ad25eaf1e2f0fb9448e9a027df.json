@@ -1,0 +1,67 @@
+{
+ "paper_id": "faa4e514e38d47ad25eaf1e2f0fb9448e9a027df",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate Stable Signer on the How2Sign dataset and establish baselines for ASL video production, as shown in Table 1.",
+ "notes": "Project page https://stablesigner.github.io/ (opened) states 'The code will be commercialized and will not be made public', so code_repos N/A. Prompt2Sign data link from that page: https://github.com/SignLLM/Prompt2Sign/tree/main/tools-new-2025. Evaluation via back-translation (BLEU/ROUGE); back-translation model not specified. Baseline rows with '-' ('relevant data of the work has not been made public') indicate copied numbers. Training on Prompt2Sign + WLASL, evaluation on How2Sign (Prompt2Sign itself includes How2Sign-derived data, unclear). OpenVid-1M (OpenVidHD) is a generic text-to-video set used to pre-train the Pose2Vid renderer; listed since the system is trained on it (borderline). Figure 5 caption mentions 'User Study' but no human evaluation is described: set no. Table 4 (Prompt2Gloss) and Table 5/6 (video quality: SSIM, Hand SSIM, Hand Pose, FID) also exist; main taken as Tables 1 and 3. Several numbers inconsistent (e.g. Table 1 Ours dev BLEU-4 23.24 equals ablation row 'SLUL + SAGM'; Table 3 uses 25.55).",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose",
+   "Text-to-video"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Prompt2Sign",
+   "WLASL",
+   "How2Sign",
+   "OpenVid-1M"
+  ],
+  "new_datasets": [
+   {
+    "name": "Prompt2Sign",
+    "license": "",
+    "url": [
+     "https://github.com/SignLLM/Prompt2Sign"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Multilingual sign language production dataset from SignLLM (Fang et al., ICCV Workshops 2025): videos from existing datasets and online sign videos segmented into tens of thousands of clips, with pose, LLM-generated prompts, texts and glosses; ASL portion (~30k clips) used here. Repo link taken from the Stable Signer project page."
+   },
+   {
+    "name": "OpenVid-1M",
+    "license": "",
+    "url": [
+     "https://github.com/NJU-PCALab/OpenVid-1M"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Generic large-scale high-quality text-to-video dataset (Nan et al., 2025, NJU); its HD subset (OpenVidHD) is used to pre-train the pose-to-video renderer. Not a sign language dataset."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Back-translation on How2Sign (ASL): Table 1 (pose video generation; NSLP-G, Fast-SLP, Neural Sign Actors, SignLLM, Stable Signer; dev/test BLEU-1..4, ROUGE) and Table 3 (final sign video generation; BLEU-4, ROUGE dev/test).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The results show that, in the ASL production process, with the same dataset, it can achieve a significant improvement of approximately 50% in the accuracy of poses compared to the existing traditional methods.",
+  "comments": "Ablation (Table 2), Prompt2Gloss (Table 4) and video quality (Tables 5-6: SSIM, Hand SSIM, Hand Pose, FID) are secondary."
+ }
+}

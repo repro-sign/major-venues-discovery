@@ -1,0 +1,8 @@
+{
+ "paper_id": "05e163fe3913bfb59499298bc639a1cc3c3bd427",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "These proceedings include ten accepted papers, covering a wide spectrum of themes",
+ "notes": "Extracted text contains only the WSLP 2025 proceedings front matter (preface, committee, table of contents); no experiments or shared-task result numbers present. If the real overview paper (pp. 1-9) reports shared-task leaderboard numbers, a checker may want to re-examine, but as an overview/report it would still not have its own main experiment.",
+ "fields": {}
+}

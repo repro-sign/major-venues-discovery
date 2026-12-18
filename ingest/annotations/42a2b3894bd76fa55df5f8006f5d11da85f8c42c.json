@@ -1,0 +1,46 @@
+{
+ "paper_id": "42a2b3894bd76fa55df5f8006f5d11da85f8c42c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "In a bilingual setup—translating from American Sign Language to (American) English—our method achieves over 30 BLEU, while in two multilingual setups— translating in both directions between spoken languages and signed languages—we achieve over 20 BLEU.",
+ "notes": "Abstract stresses three setups equally (bilingual ASL->en Table 3; multilingual sign-to-spoken Table 4; multilingual spoken-to-sign Tables 5/6), so all are covered. Dataset: the paper uses 'SignBank' (signbank.org, the repository of SignPuddles, loaded via the sign-language-datasets TFDS library). The catalogue entry named 'SignBank' is the Libras SignBank (signbank.libras.ufsc.br), a different resource, so I reused the proposed 'SignPuddle' record (signbank.org/signpuddle2.0) as the same SignWriting resource; checker should confirm or create a separate 'SignBank (SignWriting)' record. Languages in the data: ASL, Libras, DGS, LSQ and many more (21 pairs). chrF2 mapped to 'chrF', chrF2++ to 'chrF++'. Sub-area tags are free-form (SignWriting is neither gloss nor pose). Human evaluation set to no: Sec 5.5 only has one ASL user back-translating a single example (qualitative). Copied scores: no (all rows are the authors' own systems). Sign-to-spoken direction treated as 'Translation' because BLEU on sentences; dictionary entries evaluated with top-n accuracy.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "SignWriting-to-text",
+   "Text-to-SignWriting"
+  ],
+  "code_repos": [
+   "https://github.com/J22Melody/signwriting-translation"
+  ],
+  "datasets": [
+   "SignPuddle"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU",
+   "chrF",
+   "chrF++",
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "MAE"
+  ],
+  "new_metrics": [
+   {
+    "name": "MAE",
+    "url": [],
+    "comments": "Mean absolute error between predicted and gold sequences of SignWriting (FSW) positional numbers (x, y), zero-padded when lengths differ; lower is better."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (ASL->en-us bilingual, rows E1-E10, test set, BLEU/chrF2); Table 4 (multilingual sign-to-spoken, 4 and 21 language pairs, BLEU/chrF2/top-1/top-5); Table 5 (multilingual spoken-to-sign, rows E1-E7, BLEU/chrF2++ on symbols, MAE x/y) and Table 6 (per-language results of E6, w=0.1).",
+  "compute_requirements": "We performed all our experiments with Python 3.8.11 on an Nvidia Tesla V100 GPU (32GB GPU ram). [Appendix B: bilingual model (~47M parameters) finished training within 1 day; multilingual sign-to-spoken models (~50M) within ~1.5 days and ~3 days; spoken-to-sign models (~60M) within ~0.5 day.]",
+  "textual_conclusion": "As a result, we achieve over 30 BLEU in the bilingual setting and over 20 BLEU for some high-resource language pairs in both directions in the multilingual setting.",
+  "comments": "Data are SignBank SignPuddles (signbank.org) of SignWriting/text pairs, random 95/3/2 split; three setups (bilingual ASL->English, multilingual sign-to-spoken, multilingual spoken-to-sign) are all part of the main experiment."
+ }
+}

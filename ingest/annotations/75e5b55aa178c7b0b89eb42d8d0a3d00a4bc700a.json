@@ -1,0 +1,43 @@
+{
+ "paper_id": "75e5b55aa178c7b0b89eb42d8d0a3d00a4bc700a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Table 3 read from rendered page 7 image. Dataset FSL-NMS (Rivera and Ong 2018b) matched to catalogue 'FSL-NM Corpus' (same LREC 2018 sign-lang workshop paper, 5 signers x 50 sentences); originally Kinect v2 recordings but only video used here, and Kinect is not specialised hardware. Authors added their own gloss annotations (Appendix A) and augmentations; gloss/augmented data not stated as released. Conclusion text says student ROUGE is 24.46, but Table 3 gives 24.46 for the teacher TEST and 25.69 for the best student TEST - inconsistency in paper. Compression ratio (5.4, teacher 320.98 MB vs. student 59.33 MB) is in Sec. 5.2 text, added as new metric. Ethics: 'approximately 15% of Filipinos suffer from moderate to severe hearing impairment' - 'suffer from' framing; set yes per the 'suffering from deafness' rule but borderline (refers to a hearing-loss statistic). Sentence-level Video-to-text with BLEU so Translation (model also has gloss recognition part, but no WER reported). No code in paper; one web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "FSL-NM Corpus"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE",
+   "Compression ratio"
+  ],
+  "new_metrics": [
+   {
+    "name": "Compression ratio",
+    "url": [],
+    "comments": "Ratio of teacher model file size to compressed (student) model file size."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 3 (teacher and all student T/alpha configurations, DEV and TEST, BLEU-1 to BLEU-4 and ROUGE), plus compression ratio in Sec. 5.2 (teacher 320.98 MB vs. student 59.33 MB).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Through knowledge distillation, the student model achieved 45% higher BLEU-4 score compared to the teacher model, and a 5.4 compression ratio. These results highlight the potential of knowledge distillation techniques on compressing and improving SLT models.",
+  "comments": ""
+ }
+}

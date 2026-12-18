@@ -1,0 +1,73 @@
+{
+ "paper_id": "94f7b0e15bd7837818f68bc36b194c5a78f48b4a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We validated SignBLEU on a system-level task using three sign language corpora with varied linguistic structures and transcription methodologies and examined its correlation with human judgment through two segment-level tasks.",
+ "notes": "Metric paper. Main experiment = validation of SignBLEU: system-level rank correlation with text-side BLEU (Table 4, automatic) and segment-level correlation with native-signer judgments (Figure 5, values printed in heatmap cells); plus benchmark scores of LLM text-to-multichannel-gloss translation (Table 3). Area chosen as Translation with sub-areas Text-to-gloss + Evaluation metric; reviewer may prefer only 'Evaluation metric'. Copied scores: none. NIASL2021 not in catalogue (NIA-2020 there is a different AI-Hub KSL set); paper gives no URL for NIASL2021, so url left empty. 'Public DGS Corpus' mapped to catalogue 'DGS Corpus' (3rd release). NCSLGR used in ELAN version. 'ROUGE (specifically ROUGE-L F1)' -> ROUGE-L. Correlations: Spearman (catalogue) and Kendall's Tau-b (new). SignBLEU itself is a new metric. 'hearing impaired' appears only in a funding-project title in acknowledgments.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss",
+   "Evaluation metric"
+  ],
+  "code_repos": [
+   "https://github.com/eq4all-projects/SignBLEU"
+  ],
+  "datasets": [
+   "DGS Corpus",
+   "NIASL2021",
+   "NCSLGR"
+  ],
+  "new_datasets": [
+   {
+    "name": "NIASL2021",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "kvk"
+    ],
+    "spoken_languages": [
+     "kor"
+    ],
+    "comments": "Large-scale Korean-Korean Sign Language parallel corpus for SLT introduced by Huerta-Enochian et al. (2022), 'KoSign sign language translation project: Introducing the NIASL2021 dataset' (SLTAT 2022), EQ4ALL. Emergency alerts and weather forecasts; multi-channel annotations (both hands, head, eyebrows, cheeks, mouth). Splits used in SignBLEU: 29,980 train / 1,397 dev / 1,398 test."
+   }
+  ],
+  "metrics": [
+   "SignBLEU",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "chrF",
+   "METEOR",
+   "ROUGE-L",
+   "TER",
+   "Spearman rank correlation coefficient",
+   "Kendall's Tau-b"
+  ],
+  "new_metrics": [
+   {
+    "name": "SignBLEU",
+    "url": [
+     "https://github.com/eq4all-projects/SignBLEU"
+    ],
+    "comments": "BLEU generalisation for multi-channel sign annotations: geometric mean of modified precisions over temporal n-grams (within channel) and channel n-grams (co-occurring signals) with brevity penalty; variants SB-t<n>c<m>."
+   },
+   {
+    "name": "Kendall's Tau-b",
+    "url": [],
+    "comments": "Kendall rank correlation coefficient with tie correction, used to correlate metric scores with reference scores/human judgments."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (system-level Spearman rho / Kendall tau-b between text-side BLEU and each sign-side metric, PDC, NS21, NCSLGR, all and manual channels); Figure 5 (segment-level correlations with human similarity rankings and direct assessments on NS21; requires the human judgment data); Table 3 (MCSLT benchmark SignBLEU scores, dev/test).",
+  "compute_requirements": "Each model was fine-tuned and tested on one NVIDIA A100 80GB GPU.",
+  "textual_conclusion": "We found that SignBLEU consistently correlates better with human judgment than competing metrics.",
+  "comments": "Metric paper: main result is the correlation analysis (Table 4, Figure 5); Table 3 gives baseline MCSLT translation scores."
+ }
+}

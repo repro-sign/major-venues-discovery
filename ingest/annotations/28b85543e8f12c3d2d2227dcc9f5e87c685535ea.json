@@ -1,0 +1,33 @@
+{
+ "paper_id": "28b85543e8f12c3d2d2227dcc9f5e87c685535ea",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as Table 9 (overview vs. SOTA), since the abstract stresses both benchmarks (PHOENIX 2014 multisigner and SIGNUM); Tables 3-8 are ablations on PHOENIX 2014 dev, signer-independent SI5 (Fig. 3, numbers only in text) is secondary. Table 9 (checked on rendered page 8): PHOENIX dev/test CNN 33.7/33.3, CNN re-aligned 29.0/29.4, CNN-2BLSTM 32.7/32.9, CNN-2BLSTM re-aligned 27.1/26.8; SIGNUM CNN 5.7, CNN re-aligned 5.0, CNN-2BLSTM 6.5, re-aligned 4.8. Abstract claims 'up to 10% absolute' while Sec. 4.8 says 12.0 points absolute. No code repo found in paper or via one web search; only the best alignments are released at http://www-i6.informatik.rwth-aachen.de/~koller/RWTH-PHOENIX/. SIGNUM reuses the name proposed earlier in this ingest. ImageNet used only for GoogLeNet pre-training (not listed). Pre-HMM language models (4-gram/3-gram) are trained on the corpora' training text.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "SIGNUM"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 9: own rows 'CNN', 'CNN re-aligned', 'CNN-2BLSTM', 'CNN-2BLSTM re-aligned'; WER on PHOENIX 2014 multisigner Dev and Test, and SIGNUM Test (rows with citations [39],[18],[13],[21],[22],[23] are copied from prior work).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We evaluate on two challenging publicly available sign recognition benchmark data sets featuring over 1000 classes. We outperform the state-of-the-art by up to 10% absolute and 30% relative.",
+  "comments": "Main results: Table 9 (PHOENIX 2014 multisigner and SIGNUM single signer). Ablations in Tables 3-8 and signer-independent PHOENIX 2014 SI5 results (Fig. 3) are secondary."
+ }
+}

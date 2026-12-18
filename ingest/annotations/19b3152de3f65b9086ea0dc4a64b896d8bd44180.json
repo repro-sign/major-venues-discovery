@@ -1,0 +1,45 @@
+{
+ "paper_id": "19b3152de3f65b9086ea0dc4a64b896d8bd44180",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Comprehensive experiments on four benchmarks (How2Sign, Phoenix14T, CSL-Daily, and MeineDGS) demonstrate state-of-the-art translation performance",
+ "notes": "Main experiment = gloss-free SLT on four benchmarks (Tables 1-3); WLASL ISLR (Table 4) treated as secondary and not listed. Pretraining datasets (CSL-News, YT-ASL, BSL Corpus + BSL subset of YouTube-SL-25 + BOBSL) listed because Stage I backbones are trained by the authors. 'MeineDGS' is cited as Hanke et al. 'MEINE DGS. Öffentliches Korpus der Deutschen Gebärdensprache, 3. Release' (doi 10.25592/dgs.meinedgs-3.0), i.e. the Public DGS Corpus -> mapped to catalogue 'DGS Corpus'; check whether a separate MeineDGS record (specific SLT split) is preferred. Catalogue 'YouTube-SL-25' record lists only JSL/jpn; here the BSL/English subset is used (record's languages may need extending). Code repo https://github.com/elsobhano/SIGNET taken from the project page linked in the paper (https://cogvis-cvssp.github.io/papers/signet), not from the paper itself. Baseline rows are cited prior work, apparently copied (dashes for missing values). No 'deaf' wording at all in the paper.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/elsobhano/SIGNET"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "How2Sign",
+   "DGS Corpus",
+   "CSL-News",
+   "Youtube-ASL",
+   "BSL Corpus",
+   "YouTube-SL-25",
+   "BOBSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (Phoenix14T and CSL-Daily, dev+test, B-1/B-4/ROUGE-L, row 'SIGNET' vs. baselines), Table 2 (How2Sign test, B-1/B-4/ROUGE-L/BLEURT) and Table 3 (MeineDGS test).",
+  "compute_requirements": "Stage I pretraining is a one-time cost (576 GPU-hours, 4×RTX 3090); downstream adaptation requires only ∼24 GPU-hours on a single RTX 3090.",
+  "textual_conclusion": "Comprehensive experiments demonstrate state-of-the-art translation performance among gloss-free methods across multiple datasets, while also surpassing prior methods on sign language recognition.",
+  "comments": "Main results are SLT on Phoenix14T, CSL-Daily, How2Sign and MeineDGS (Tables 1-3); WLASL recognition (Table 4) is secondary. Input is 2D keypoints extracted with RTMPose."
+ }
+}

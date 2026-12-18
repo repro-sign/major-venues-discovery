@@ -1,0 +1,7 @@
+{
+ "paper_id": "2ddcdecc162c35b404697c76c3516d93eb105ada",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper provides an overview of the collected components of the Kazakh-Russian Sign Language Corpus and the resulting outcomes derived from them.",
+ "notes": "Retrospective corpus overview. Only an in-passing mention of an earlier result ('basic CNNs and the Weka tool ... recognition rate of approximately 53%') and pointers to results in other papers; no main experiment."
+}

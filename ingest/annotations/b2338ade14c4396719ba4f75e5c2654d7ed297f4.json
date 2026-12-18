@@ -1,0 +1,50 @@
+{
+ "paper_id": "b2338ade14c4396719ba4f75e5c2654d7ed297f4",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Table 2: Model performance comparison using BLEU and COMET metrics on base (1K) and augmented (4K) datasets.",
+ "notes": "Text-to-gloss only (no video); glosses count as sign language data. Bangla-SGP is NOT the catalogue's 'bangla-gloss' (that is Abdullah et al., Univ. of Dhaka); different authors (BRAC University). Bangla-SGP repo URL not given in paper ('will be made publicly available upon publication through our official repository at GitHub'); web search found none. License: paper says CC BY-4.0, sign-lang@LREC page reportedly says CC BY-NC 4.0 (from search snippet, not opened). PHOENIX-2014-T comparison (Table 3) is secondary but stressed in abstract; added per borderline rule. Augmentation also drew sentences from the 'Bangla Corpus by Nuhash Afnan' (not listed; used only to create synthetic data). Human validation of augmented glosses (Table 1, Cohen's kappa) concerns the dataset, not the model outputs, so includes_human_evaluation=no. Intro framing 'Deaf people, unable to hear, lack this phonological skill' is not derogatory terminology; set no. NLLB-200 only on 1K base set.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Bangla-SGP",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [
+   {
+    "name": "Bangla-SGP",
+    "license": "CC BY 4.0",
+    "url": [],
+    "signed_languages": [
+     "qac"
+    ],
+    "spoken_languages": [
+     "ben"
+    ],
+    "comments": "Bangla sentence-gloss pair dataset (Saha et al., BRAC University, LREC 2026): 1,000 Bangla sentences (newspapers, literature, BdSL book) glossed by a professional BdSL presenter at BTV, plus ~3,000 synthetic pairs (rule-based tense transformation, Bangla-BERT masked-token substitution, RAG + GPT-4.1-nano). 80/10/10 split of the 1K human set. Announced for release on GitHub under CC BY 4.0."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "COMET"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: mT5-small, mBART-50 (base 1K and augmented 4K), GPT-4.1-nano (4K), NLLB-200-1.3B (1K), on the 1K human test split; BLEU-1..4 and COMET. Secondary: Table 3 (mBART-50, mT5 on PHOENIX-2014T).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our findings demonstrate that data augmentation is a very effective and viable solution for expanding gloss resources as well as overcoming the limitations of low-resource settings.",
+  "comments": "Main results on Bangla-SGP (Table 2); PHOENIX-2014T results (Table 3) are a secondary reference comparison."
+ }
+}

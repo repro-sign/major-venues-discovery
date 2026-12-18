@@ -1,0 +1,56 @@
+{
+ "paper_id": "5fadb52eeebcf45283a87972ffb28b56b22a8cb6",
+ "decision": "include",
+ "reason": "",
+ "evidence": "To promote the research, we first collect an event-based benchmark EvSign for those tasks with both gloss and spoken language annotations.",
+ "notes": "Event camera (DVXplorer-S-Duo) = specialized hardware, but it only served to collect the EvSign dataset, which the authors release: project page (opened, redirects to https://pengyuzhang.me/EVSign) says 'The EvSign dataset is released at Google drive and Baidu disk' (raw events, voxel grids, annotations; RGB 'coming soon'). Hence included; checker please confirm this reading of criterion 4. Experiments also on PHOENIX-2014-T converted to synthetic events with v2e (no hardware). Main experiment covers CSLR (Table 3, WER) and SLT (Table 5, EvSign); title/abstract stress both. PHOENIX-2014-T listed because it is in the same Table 3 (borderline; Table 4 SLT on synthetic PHOENIX is secondary). Competitors re-trained by authors ('All the methods are trained from scratch'), so no copied scores. FLOPS/params also reported but not listed as metrics. No code repository found on project page or via web search -> N/A. Ethics: 'people with hearing difficulties' - fine.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos",
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "EvSign",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [
+   {
+    "name": "EvSign",
+    "license": "",
+    "url": [
+     "https://zhang-pengyu.github.io/EVSign",
+     "https://pengyuzhang.me/EVSign"
+    ],
+    "signed_languages": [
+     "csl"
+    ],
+    "spoken_languages": [
+     "zho"
+    ],
+    "comments": "Event-camera Chinese Sign Language benchmark for CSLR and SLT by Zhang et al. (Dalian University of Technology), ECCV 2024. 6,773 event streams (640x480, DVXplorer-S-Duo, plus 480x320 RGB at 25 fps) by 9 deaf signers, daily-life domain; gloss vocabulary ~1.3K (sampled from the Chinese national sign language dictionary and CSL-Daily) and ~1.8K Chinese words; splits 5,570 / 553 / 650. Raw events, voxel grids and annotations released via Google Drive / Baidu disk from the project page; RGB announced as coming soon."
+   }
+  ],
+  "metrics": [
+   "WER",
+   "ROUGE-L",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (CSLR, WER on dev/test of EvSign and synthetic-event PHOENIX14T, all rows incl. OursS2G) and Table 5 (SLT on EvSign dev/test, ROUGE-L and BLEU-1..4, all rows incl. OursS2GT)",
+  "compute_requirements": "All the models are trained and tested on a single NVIDIA RTX 3090 GPU with 24G RAM.",
+  "textual_conclusion": "Our method shows favorable performance on the sign language datasets with synthetic and real events with only 0.34% FLOPS and 44.2% network parameters.",
+  "comments": "Input is event-camera data (EvSign, released) or synthetic events generated from PHOENIX-2014-T with v2e. Table 4 (SLT on synthetic PHOENIX14T) and ablations (Tables 6-7) are secondary."
+ }
+}
