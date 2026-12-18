@@ -1,0 +1,55 @@
+{
+ "paper_id": "30ecfc2290e2dcfcd63e13c457214128c6cae47c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We further quantitatively study the quality of the videos generated using the EDN method via the percentage of keypoints one can re-estimate on the generated frames.",
+ "notes": "Borderline on criterion 3: the paper's focus is a human understandability study (4 native ASL signers, Table 2: accuracy/MOS/BLEU are computed on the subjects' answers, i.e. human judgement). Included because Table 1 gives automatic metrics (PDK, PCK) for the generated videos. If the checker considers the human study the only main experiment, exclude with 'Does not have quantitative experiments'. Table 1 is a single-system table (only confidence thresholds vary) -> ranking 'no'; Table 2 compares skeleton vs generated video (human eval). Exact How2Sign subset (two interpreters, >28h) not specified further. Code: only web search found sign-language-processing/everybody-sign-now, which is NOT by these authors, so N/A. No compute stated.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-video"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "PDK",
+   "PCK",
+   "Accuracy",
+   "Mean Opinion Score",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [
+   {
+    "name": "PDK",
+    "url": [],
+    "comments": "Percentage of Detected Keypoints: fraction of OpenPose keypoints detected in the source frame that are also detected in the synthesized frame."
+   },
+   {
+    "name": "PCK",
+    "url": [],
+    "comments": "Percentage of Correct Keypoints (Yang & Ramanan 2013): a detected keypoint is correct if its distance to the source keypoint is below a threshold (here 20% of torso diameter)."
+   },
+   {
+    "name": "Mean Opinion Score",
+    "url": [],
+    "comments": "Average of human ratings on a five-level scale (Bad, Poor, Fair, Good, Excellent)."
+   }
+  ],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PDK and PCK for all keypoints and hands, at detection confidence thresholds 0/0.2/0.5) for the EDN model trained on the How2Sign subset; Table 2 is the human study (skeleton vs generated video).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Through our study, we show that subjects prefer synthesized realistic videos over skeleton visualizations; we also show that out-of-the-box synthesis methods are not really effective enough and that subjects struggled to understand the signing videos.",
+  "comments": "Automatic evaluation in Table 1; Table 2 metrics are computed on answers of 4 native ASL signers (human evaluation)."
+ }
+}

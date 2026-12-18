@@ -1,0 +1,8 @@
+{
+ "paper_id": "8a7be2f8cee29c7bc2198bcc6064ed16a4e6925b",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "A prototyping implementation of the system has been made and tested on some examples, thus providing a proof of concept.",
+ "notes": "Text-to-AZee EBMT system on Rosetta-LSF; 15-sentence test set discussed qualitatively only (only number: 1-12 candidate translations per query, avg 4; ~3 fallbacks per result). No automatic-metric evaluation; authors say evaluation is future work.",
+ "fields": {}
+}

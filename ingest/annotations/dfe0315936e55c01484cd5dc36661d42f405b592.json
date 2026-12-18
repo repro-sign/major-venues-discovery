@@ -1,0 +1,38 @@
+{
+ "paper_id": "dfe0315936e55c01484cd5dc36661d42f405b592",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = Table 4 (one-shot prototype retrieval on three CISLR versions, single system -> ranking 'no'); Table 3 (I3D on WLASL2000) is the feature-extractor training. Task is formulated as one-shot recognition via nearest-prototype retrieval; I chose Recognition, 'Retrieval' would also be defensible. Repo Exploration-Lab/CISLR (from paper) currently only holds README/LICENSE (MIT) per GitHub API. Ethics statement ('people in the videos are of Indian ethnicity... aimed for the Indian population only, so we do not see any biases') is weak but not derogatory; set no.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/Exploration-Lab/CISLR"
+  ],
+  "datasets": [
+   "CISLR",
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4, CISLR_v1.0-a, -b and -ab, Top-1/Top-5/Top-10 accuracy (prototype features from I3D trained on WLASL2000, Table 3).",
+  "compute_requirements": "Our architecture trained on the WLASL dataset has 14,337,264 trainable parameters and takes around 30 minutes to train for 1 epoch on the NVIDIA A40 GPU.",
+  "textual_conclusion": "Overall, the Top-1 classification performance of the model trained on WLASL is 30.2% on WLASL’s test set, and the same classifier features, when used for the one-shot task in CISLR, perform with 16.81%.",
+  "comments": "",
+  "notes": "Main experiment = Table 4 (one-shot prototype retrieval on three CISLR versions, single system -> ranking 'no'); Table 3 (I3D on WLASL2000) is the feature-extractor training. Task is formulated as one-shot recognition via nearest-prototype retrieval; I chose Recognition, 'Retrieval' would also be defensible. Repo Exploration-Lab/CISLR (from paper) currently only holds README/LICENSE (MIT) per GitHub API. Ethics statement ('people in the videos are of Indian ethnicity... aimed for the Indian population only, so we do not see any biases') is weak but not derogatory; set no."
+ }
+}

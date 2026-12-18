@@ -1,0 +1,7 @@
+{
+ "paper_id": "51360215e1d3050874f91d10e42eb89de927a703",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We wrote the corresponding AZee discourse expressions for the entire video content",
+ "notes": "Manually built annotation corpus (AZee expressions for 40 breves, LSF). Only 'evaluation' is a manually measured coverage of 94% of video duration, not an automatic metric of a computational system. 'Paper is not on Sign Language Processing' (no computational method) would also fit."
+}

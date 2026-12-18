@@ -1,0 +1,41 @@
+{
+ "paper_id": "6140abf6acd1a3594a69c24edf1cbe448489e6ef",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Borderline: shared-task findings paper; the OFFICIAL ranking is human evaluation (Table 5, DA+SQM by 4 hearing DSGS interpreters), but an automatic evaluation (Table 7: BLEU, chrF, BLEURT with bootstrap CIs) of all submissions is also reported by the organisers, so I included. Systems are by participants; only the UZH baseline is the organisers' own (code linked). Datasets: training/dev/test all come from the two new corpora (FocusNews, SRF) -> reused proposed names 'WMT-SLT FocusNews' and 'WMT-SLT 2022 SRF'. WLASL and BSL-1K added because the two winning unconstrained systems (LATTIC, MSMUNICH) pretrain on them (borderline; remove if only organisers' systems count). UPC tried PHOENIX pretraining but primary submission did not use it -> not listed. Human DA scores not listed as a metric (not automatic). Ethical: no issues; paper explicitly distances itself from deficit framing. Compute sentence refers to the baseline only.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Pose-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/bricksdont/sign-sockeye-baselines",
+   "https://github.com/WMT-SLT/wmt-slt22"
+  ],
+  "datasets": [
+   "WMT-SLT FocusNews",
+   "WMT-SLT 2022 SRF",
+   "WLASL",
+   "BSL-1K"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU",
+   "chrF",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 7 (automatic evaluation, DSGS-to-German test set: all / SRF / FocusNews; BLEU, chrF, BLEURT), primarily row 'UZH (baseline)' (only system with organiser code); official human ranking in Table 5.",
+  "compute_requirements": "For training and translation we used one Tesla V100-32GB GPU and the training took between two and four hours.",
+  "textual_conclusion": "Overall, we observed low system performance with an average human evaluation score of about 4 out of 100 (for the best-performing system), which is not usable in practice. The main reasons for this outcome are a lack of usable training data, a modality gap (considering that most existing work in MT is based on text) and a lack of basic NLP tools specifically for sign languages.",
+  "comments": "Shared-task overview: official ranking by human evaluation (Table 5); automatic metrics in Table 7. No submissions to the German-to-DSGS track."
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "paper_id": "443241e5e0c4c2f9518ec16c2a1df7a6794c5d9f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "evaluate the ability of two large language models to resolve coreference",
+ "notes": "Borderline inclusion: task is coreference resolution on DGS glosses (text, from the Public DGS Corpus) with prompted LLMs (GPT-4o, DeepSeek-v3), no video processing; included because it uses sign language data (glosses), computational methods and automatic metrics (Table 4). area_of_slp is free-form ('Coreference resolution') since no listed area fits. Annotated data repo (github.com/orcastimulatee/Coref_GLS_GSL, MIT) contains only data.json + README, no code -> code_repos N/A; README says statistics were recalculated after 'extended annotations and several adjustments', so released data differs from the paper's Table 3 (reproduction risk). Results are macro-averaged over 20 prompts via an API platform (aimlapi.com); temperature 0, max tokens 5,025. Precision/Recall/F1 listed because R/P/F1 are reported per coreference metric. Uses 'deaf and hearing impaired individuals' (not derogatory per rules). Figure 2 (genre analysis) is a graph, secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Coreference resolution"
+  ],
+  "sub_area_of_slp": [
+   "Gloss coreference resolution"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "DGS Corpus",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "MIT",
+    "url": [
+     "https://github.com/orcastimulatee/Coref_GLS_GSL"
+    ],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu",
+     "eng"
+    ],
+    "comments": "Entity coreference annotations (singletons excluded) on the glosses of three videos (990 seconds total) from the Public DGS Corpus (MY DGS), by Bao & Chai (University of Aberdeen), two annotators, Krippendorff's alpha 0.93; released as a JSON file on GitHub (MIT licence on the repository). ad-hoc dataset created for Exploring Coreference Resolution in Glosses of German Sign Language; released at the URL above (repository README reports updated statistics after further adjustments)."
+   }
+  ],
+  "metrics": [
+   "MUC",
+   "B3",
+   "CEAFe",
+   "CoNLL F1",
+   "Precision",
+   "Recall",
+   "F1"
+  ],
+  "new_metrics": [
+   {
+    "name": "MUC",
+    "url": [],
+    "comments": "Link-based coreference scoring metric (Vilain et al., 1995): recall/precision/F1 over the minimum number of links needed to connect mentions of each entity."
+   },
+   {
+    "name": "B3",
+    "url": [],
+    "comments": "Mention-based coreference metric B-cubed (Bagga and Baldwin, 1998): per-mention precision/recall of the overlap between predicted and gold clusters containing the mention, averaged."
+   },
+   {
+    "name": "CEAFe",
+    "url": [],
+    "comments": "Entity-based Constrained Entity-Alignment F-measure (Luo, 2005): optimal one-to-one alignment of predicted and gold entities with entity-level similarity."
+   },
+   {
+    "name": "CoNLL F1",
+    "url": [],
+    "comments": "Average of the MUC, B3 and CEAFe F1 scores (CoNLL-2011/2012 coreference shared task score)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4, all four rows (DS-v3_zs, DS-v3_fs, GPT-4o_zs, GPT-4o_fs), R/P/F1 for MUC, B3, CEAFe and CoNLL, on the authors' annotated glosses of three DGS Corpus videos (20 prompts, macro-averaged).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Table 4 shows that GPT-4o_fs achieves the best F1 score of 68.83, which is more than 7 points higher than DS-v3_fs and 6 points higher than GPT-4o_zs. This indicates that providing an example containing gold coreference annotations improves GPT-4o's overall performance.",
+  "comments": "Experiments use proprietary LLM APIs (GPT-4o, DeepSeek-v3) on gloss text; no video input."
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "paper_id": "130cd2930ac571b5cf5566e1a23dd3e0e06d2ef5",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We test these models by comparing how well they are able to reconstruct held-out data from the dictionary, as well as an in-the-wild dataset based on sign language videos from YouTube.",
+ "notes": "Borderline: only metric is VQ-VAE reconstruction MSE on DWPose keypoints (Table 1); included as unsupervised representation learning with an automatic metric. Mapped to catalogue metric 'mean squared error (MSE)' (alternative: 'Loss'). Swedish Sign Language Dictionary: no URL in the paper; I could not open teckensprakslexikon.ling.su.se (SSL error), so url left empty. YouTube data: 17 videos from the 'Djupdyk' playlist of channel UR Teckenspråk, channel URL from paper footnote. No code found (paper gives only project page www.speech.kth.se/research/vq-sign, which has no code/data links; gh search found nothing). Codebook-usage (Fig. 5) and velocity analyses are graphs only, secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Pose codebook learning"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Svenskt teckenspråkslexikon",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "Svenskt teckenspråkslexikon",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "swl"
+    ],
+    "spoken_languages": [
+     "swe"
+    ],
+    "comments": "Swedish Sign Language (STS) Dictionary online, Sign Language Section, Department of Linguistics, Stockholm University; ~21,000 entries and 6,700 example sentences with videos, phonological information, linked to the Swedish Sign Language Corpus via ID-glosses (Mesch et al. 2012). Used here: 664 minutes of sign and sentence videos, 80/10/10 split by the authors."
+   },
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://www.youtube.com/@URTeckensprak"
+    ],
+    "signed_languages": [
+     "swl"
+    ],
+    "spoken_languages": [],
+    "comments": "In-the-wild Swedish Sign Language test set: 17 videos (105.6 minutes, 158,406 frames) from the 'Djupdyk' playlist of the YouTube channel UR Teckenspråk, pose-tracked with DWPose; unannotated. ad-hoc dataset created for Exploring Latent Sign Language Representations with Isolated Signs, Sentences and In-the-Wild Data; data must be requested from the authors (or re-collected from YouTube)."
+   }
+  ],
+  "metrics": [
+   "mean squared error (MSE)"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: reconstruction MSE of the three VQ-VAE models (trained on Signs, Sentences, Mixed) on the Signs, Sentences (STS Dictionary test split) and YouTube test data.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Results show that the isolated sign model yields considerably higher reconstruction loss for the YouTube dataset, while the sentence model performs the best on this data.",
+  "comments": ""
+ }
+}

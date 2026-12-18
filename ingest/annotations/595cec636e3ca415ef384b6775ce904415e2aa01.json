@@ -1,0 +1,7 @@
+{
+ "paper_id": "595cec636e3ca415ef384b6775ce904415e2aa01",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper presents an overview of the phenomenon and reports on the results of two studies: a cross-linguistic survey based on a sample of 30 sign languages and an empirical investigation conducted with three deaf consultants of Catalan Sign Language (LSC).",
+ "notes": "Purely sign-linguistic (semantics/typology) study, no computational method."
+}

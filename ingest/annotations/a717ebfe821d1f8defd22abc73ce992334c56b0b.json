@@ -1,0 +1,8 @@
+{
+ "paper_id": "a717ebfe821d1f8defd22abc73ce992334c56b0b",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "The effectiveness of the proposed attack is demonstrated by extensive experiments with various well-known models on two video recognition benchmarks, UCF101 and HMDB51, and a sign language recognition benchmark, Greek Sign Language (GSL) dataset.",
+ "notes": "Backdoor attack on generic video action recognition; GSL (50-class subset) is one of three test datasets, evaluated with ACC/ASR of the attack. Sign language is peripheral, so excluded under criterion 2.",
+ "fields": {}
+}

@@ -1,0 +1,8 @@
+{
+ "paper_id": "b200dd704aa43cc0b49ffa6455f2f6003c677063",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper describes the method followed to compile BSL-Hansard including time alignment of text using the MAUS (Schiel, 2015) segmentation system, gives some statistics about this dataset, and suggests experiments.",
+ "notes": "Dataset description paper (BSL-Hansard, 86h BSL/English parliamentary data); experiments only suggested, none run.",
+ "fields": {}
+}

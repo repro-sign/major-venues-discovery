@@ -1,0 +1,34 @@
+{
+ "paper_id": "19e9f267dd42f9d6dcffb9af048970183fa9646d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Translation quality is measured with case-insensitive BLEU-4 [13] on the official test splits.",
+ "notes": "Main experiment = Table 3 ('Main Three-Dataset Benchmark', Sec. 5.1), all three datasets as the abstract presents them jointly. Table 4 (LLM-as-a-Judge semantic fidelity by GPT-5.2) is a stated contribution but treated here as secondary; if a checker counts it as main, add a metric (not the existing 'LLM score', whose definition is CLAIR/GPT-4o-mini-specific). Code/data URL anonymized in the paper ('URL anonymized for review purposes'); arXiv 2605.31393 abstract page lists no repo; one web search found none -> N/A. 'GSL' matched to catalogue GSL (Adaloglou et al., cited as [1]); LSA-T matched to proposed record LSA-T. GPT-4o paraphrase generation used for augmentation of targets (not a dataset).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "GSL",
+   "LSA-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: test BLEU-4 of Baseline vs +Augmentation (two-stage GPT-4o paraphrase pre-training then fine-tuning) on PHOENIX14T, GSL and LSA-T.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Target-side LLM augmentation is not uniformly beneficial for SLT: its value depends on where a corpus sits along the spectrum from formulaic to long-tail sparse. On PHOENIX14T, paraphrastic exposure improves BLEU and reduces semantically incorrect fluent outputs.",
+  "comments": "Secondary: LLM-as-a-Judge semantic fidelity scores (GPT-5.2) in Table 4 on PHOENIX14T and GSL only."
+ }
+}

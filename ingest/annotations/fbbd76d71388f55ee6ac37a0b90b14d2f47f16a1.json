@@ -1,0 +1,7 @@
+{
+ "paper_id": "fbbd76d71388f55ee6ac37a0b90b14d2f47f16a1",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We explained the structure of our system and discussed its limitations, as well as future work directions to address them.",
+ "notes": "System description of a text-to-gloss-to-pose-to-video pipeline; no evaluation of the pipeline itself (human study only planned as future work, Sec. 7.1). Only numbers: Appendix B.2 / Table 4, chrF of a DGS<->German gloss NMT component (bilingual vs multilingual) on a random 1k split of the Public DGS Corpus; that component is not even used in the final DSGS system. Borderline: if the checker counts the appendix NMT table as main experiment, it would be Translation / Text-to-gloss, dataset 'DGS Corpus', metric chrF, code https://github.com/ZurichNLP/spoken-to-signed-translation."
+}

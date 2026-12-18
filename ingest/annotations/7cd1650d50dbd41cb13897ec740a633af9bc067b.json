@@ -1,0 +1,7 @@
+{
+ "paper_id": "7cd1650d50dbd41cb13897ec740a633af9bc067b",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This article introduces the parallel sign lan- guage translation corpus, PaSCo1",
+ "notes": "Dataset description (LSF-CH videos + G-SiGML); only corpus statistics, no experiments."
+}

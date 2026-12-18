@@ -1,0 +1,7 @@
+{
+ "paper_id": "3acdaa62dbd16b844966ae412c832be151c257ba",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Since our paper is first and foremost a position paper we did not follow a rigorous process when selecting papers to review.",
+ "notes": "Literature review + recommendations on gloss translation. Only number is an illustrative single-sentence BLEU example (Table 4 / Appendix B: 25.61 vs 10.18 BLEU with/without tokenization), not an experiment."
+}

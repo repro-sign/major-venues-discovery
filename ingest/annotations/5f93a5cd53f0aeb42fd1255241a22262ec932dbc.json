@@ -1,0 +1,45 @@
+{
+ "paper_id": "5f93a5cd53f0aeb42fd1255241a22262ec932dbc",
+ "decision": "include",
+ "reason": "",
+ "evidence": "On SL-Animals-DVS-4sets and SL-Animals-DVS-3sets, Spike-SLR achieves the accuracy of 89.47% and 90.06%, outperforming the state-of-the-art (SOTA) model by 1.35% and 2.61%, respectively.",
+ "notes": "Hardware (criterion 4): event-camera data, but only existing data are used - the public SL-Animals-DVS dataset and N-LSA64 converted by the authors from RGB LSA64 with v2e - so not excluded. Main experiment = Table 1 (SL-Animals-DVS, stressed in abstract); Table 2 (N-LSA64) treated as secondary. SL-Animals-DVS not in catalogue -> new record; the paper gives no URL and does not state the sign language: I believe it is Spanish Sign Language (LSE, ssp) from Vasudevan et al. (Seville) but this is NOT stated in the paper - please verify languages. Spoken language left empty. copied_scores=yes is inferred: Table 1 baseline rows carry citations and only Spike-EVT is said to be trained by the authors; not explicitly stated. Sub-area 'Isolated signing videos' chosen although input is event streams (DVS frames), not RGB video. The DVS_Sign_v2e catalogue record (LSA converted via v2e) may correspond to N-LSA64 but is a different group's conversion; not listed since Table 2 is secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/Arktis2022/Spike-SLR"
+  ],
+  "datasets": [
+   "SL-Animals-DVS"
+  ],
+  "new_datasets": [
+   {
+    "name": "SL-Animals-DVS",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ssp"
+    ],
+    "spoken_languages": [],
+    "comments": "SL-Animals-DVS: event-driven sign language animals dataset (Vasudevan, Negri, Di Ielsi, Linares-Barranco, Serrano-Gotarredona; Pattern Analysis and Applications 2022). DVS (event camera) recordings of 59 individuals each performing 19 isolated signs (animals), recorded in 4 sessions at different locations/lighting; used as SL-Animals-DVS-4sets and -3sets. Signed language (assumed LSE) to be verified."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: classification accuracy on SL-Animals-DVS 4 sets and 3 sets, row 'Spike-SLR (Ours)' vs. ANN/SNN baselines (6:2:2 train/val/test split, test accuracy).",
+  "compute_requirements": "The whole framework is optimized with AdamW [19] optimizer, in a single NVIDIA GeForce RTX 3090.",
+  "textual_conclusion": "Spike-SLR outperforms existing methods upon SL-Animals-DVS and N-LSA64 datasets in accuracy and energy consumption. Specifically, Spike-SLR improves the accuracy of 1.35% and 2.61% respectively compared to the SOTA ANN model while reducing power consumption of 99.27% on the two SL-Animals-DVS datasets.",
+  "comments": "Main results on SL-Animals-DVS (Table 1); N-LSA64 results (Table 2, LSA64 converted to events with v2e) and energy estimates (Table 3) are secondary."
+ }
+}

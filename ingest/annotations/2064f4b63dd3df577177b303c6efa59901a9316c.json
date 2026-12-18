@@ -1,0 +1,76 @@
+{
+ "paper_id": "2064f4b63dd3df577177b303c6efa59901a9316c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Text-to-skeleton-pose sign production evaluated via back-translation (SLT model of Camgoz et al. 2020) with BLEU-1..4 and ROUGE (paper text says ROUGE-L F1, so 'ROUGE-L'), plus distribution metrics MMDseq, MMDavg, KL, TVD (Table 5) = the 'nine metrics'. Table numbers verified on rendered page 8. Main experiment: Tables 2 (PHOENIX14-T) and 3 (How2Sign) with 5 baselines, Table 4 (PSLS, proposed only) and Table 5 (distribution metrics, proposed only). Inconsistencies a checker should know: Section 4.1 claims 'WER is used as the evaluation metric for all experiments' but no WER is reported; Section 4.3.2 says 'four key evaluation metrics' but lists MMD/KL/TVD; Table 1 ablation on PSLS lacks BLEU-1. Baseline numbers (PT, MOMP, Ham2Pose, T2M-GPT, MS2SL) are not marked as copied and differ from the original papers' reported values (e.g. PT/MOMP BLEU-4 on PHOENIX14-T much lower here), so I set copied_scores=no, but it is unclear whether baselines were re-run. Which split (dev/test) is not stated. The back-translation model's training data is not stated. PSLS: Persian SL, ISO 639-3 'psc'; no URL in paper (only the journal article citation), so url left empty. No code link in paper; one web search found none. Text embedding uses pretrained models incl. ParsBERT (for Persian).",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "How2Sign",
+   "PSLS"
+  ],
+  "new_datasets": [
+   {
+    "name": "PSLS",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "psc"
+    ],
+    "spoken_languages": [
+     "fas"
+    ],
+    "comments": "Persian continuous sign language dataset by Razieh Rastgoo (Semnan University), described in 'A Persian Continuous Sign Language Dataset', Journal of AI and Data Mining 13:95-105, 2025: 10,000 videos of 100 Persian Sign Language sentences performed by 10 Deaf and hearing signers, with corresponding isolated signs. Availability/URL not given in the citing paper."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "MMDseq",
+   "MMDavg",
+   "KL divergence",
+   "TVD"
+  ],
+  "new_metrics": [
+   {
+    "name": "MMDseq",
+    "url": [],
+    "comments": "Sequence-level Maximum Mean Discrepancy between generated and real pose sequences, summed over classes and sequences (kernel/feature-space MMD, Tolstikhin et al. 2016)."
+   },
+   {
+    "name": "MMDavg",
+    "url": [],
+    "comments": "Maximum Mean Discrepancy between generated and real pose sequences averaged at frame level over a sequence (variant of MMDseq)."
+   },
+   {
+    "name": "KL divergence",
+    "url": [],
+    "comments": "Kullback-Leibler divergence between the generated and the real data distribution: sum_x P(x) log(P(x)/Q(x))."
+   },
+   {
+    "name": "TVD",
+    "url": [],
+    "comments": "Total Variation Distance: half the L1 distance between the generated and the real data distributions."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (PHOENIX14-T) and Table 3 (How2Sign): all rows (PT, MOMP, Ham2Pose, T2M-GPT, MS2SL, Proposed), back-translation BLEU-1..4 and ROUGE; Table 4 (PSLS, Proposed); Table 5 (MMDseq, MMDavg, KL, TVD on the three datasets)",
+  "compute_requirements": "The proposed approach is developed in Python using the PyTorch library and executed on four NVIDIA Tesla K80 GPUs.",
+  "textual_conclusion": "Results on three datasets across nine evaluation metrics demonstrate that our approach produces high-fidelity, signer-adaptive, and context-aware sign language motion.",
+  "comments": "Section 4.1 mentions WER, but no WER is reported; evaluation is back-translation BLEU/ROUGE plus distribution metrics."
+ }
+}

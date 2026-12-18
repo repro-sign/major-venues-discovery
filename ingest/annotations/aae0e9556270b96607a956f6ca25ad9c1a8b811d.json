@@ -1,0 +1,7 @@
+{
+ "paper_id": "aae0e9556270b96607a956f6ca25ad9c1a8b811d",
+ "decision": "exclude",
+ "reason": "Requires specialized hardware",
+ "evidence": "The corpus has been recorded via a Qualysis MoCap system. A total of 40 facial markers were tracked at 200 fps.",
+ "notes": "Borderline. Method works on marker-based motion capture data (Vicon for Sign3D, Qualisys for the new FEeL corpus). Sign3D is an existing corpus (Gibet et al. 2015) but I found no statement that it or FEeL is released, so the hardware exception does not clearly apply. Also borderline on criterion 3: most results are only in Figures 7 and 10; explicit numbers in text only for handshape labeling (92.3% SVM / 91.2% 3NN, ~90% end-to-end) and segmentation SMC 81%. Task (handshape + facial affect annotation) is sub-lexical/phonological, also arguably borderline for criterion 2."
+}

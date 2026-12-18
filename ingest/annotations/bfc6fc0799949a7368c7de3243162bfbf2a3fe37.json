@@ -1,0 +1,65 @@
+{
+ "paper_id": "bfc6fc0799949a7368c7de3243162bfbf2a3fe37",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Area choice uncertain: task is learning phonological-component embeddings (supervised ViT with PU-AUC loss) for isolated JSL signs, evaluated by continuity ranking and phonological component classification; I chose 'Unsupervised / representation learning' + 'Recognition'. No code URL in paper; one web search found no repo. ViT initialised from VideoMAE v2 (K710) weights, not listed as dataset. JSL Syllable Database spoken language 'jpn' is my assumption (Japanese labels visible in figure). Garbled Table 4 text; column alignment not verified but not needed for fields.",
+ "fields": {
+  "area_of_slp": [
+   "Unsupervised / representation learning",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos",
+   "Phonological representation"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "JSL Syllable Database",
+   "JSL Ordered Triplet Dataset"
+  ],
+  "new_datasets": [
+   {
+    "name": "JSL Syllable Database",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "jsl"
+    ],
+    "spoken_languages": [
+     "jpn"
+    ],
+    "comments": "Yawata, Miwa, Sasaki, Hara (2017), Toyota Technological Institute; 1,078 videos of isolated JSL signs/syllables by a single native JSL signer, annotated with phonological components (handshape, location, movement). Predefined train/dev split; this paper splits 755 train / 161 dev / 162 test. Available upon request from the original authors (not public)."
+   },
+   {
+    "name": "JSL Ordered Triplet Dataset",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "jsl"
+    ],
+    "spoken_languages": [],
+    "comments": "Inoue, Hara, Miwa (Toyota Technological Institute, LREC 2026). Evaluation-only resource: triplets of JSL Syllable Database videos (v1,v2,v3) where v2 is an intermediate phonological form between anchors; components handshape (pre/post change), location, movement; 1,385 train-split and 157 dev-split triplets, annotated by two trained master's students (IAA 84.21% triplet order agreement). 'To be released upon publication'; no URL given. Created for 'A Resource and Evaluation Method for Phonological Continuity in Japanese Sign Language'."
+   }
+  ],
+  "metrics": [
+   "Continuity Ranking Accuracy",
+   "Accuracy"
+  ],
+  "new_metrics": [
+   {
+    "name": "Continuity Ranking Accuracy",
+    "url": [],
+    "comments": "Fraction of annotated triplets (v1,v2,v3) for which the projection of embedding e2-e1 onto axis e3-e1, divided by ||e3-e1||^2, lies strictly between 0 and 1 (intermediate form correctly ordered)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (Continuity Ranking Accuracy, CE vs PU-AUC, train and dev triplet splits, per component and average) and Table 4 (phonological component classification accuracy on dev set, CE vs PU-AUC).",
+  "compute_requirements": "All experiments were conducted using NVIDIA RTX 6000 Ada Generation, NVIDIA RTX PRO 6000 Blackwell Max-Q, and NVIDIA GeForce RTX 4060 Ti GPUs.",
+  "textual_conclusion": "Our intrinsic evaluation on the new dataset shows that the learned continuous embeddings significantly outperform a cross-entropy baseline in ordering intermediate forms, improving the average accuracy on the continuity ranking task across phonological components from 81.52% to 91.71%.",
+  "comments": "Main evaluation is intrinsic (Table 3); Table 4 classification is the second evaluation of the same models."
+ }
+}

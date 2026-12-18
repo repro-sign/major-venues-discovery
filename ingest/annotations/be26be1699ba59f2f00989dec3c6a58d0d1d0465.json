@@ -1,0 +1,7 @@
+{
+ "paper_id": "be26be1699ba59f2f00989dec3c6a58d0d1d0465",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this paper, a new Russian sign language multimedia database TheRuSLan is presented.",
+ "notes": "Dataset/annotation description (Kinect 2.0 RGB-D, 164 lexical units, 13 signers). Only cites recognition accuracies from a prior paper (Kagirov et al., 2019); no experiments of its own."
+}

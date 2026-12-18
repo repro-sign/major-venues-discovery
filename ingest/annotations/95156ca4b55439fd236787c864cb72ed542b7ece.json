@@ -1,0 +1,8 @@
+{
+ "paper_id": "95156ca4b55439fd236787c864cb72ed542b7ece",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "The actual study concerns the occurrences of depicting signs in CFINSL in different text genres, introductions, narratives and free discussions.",
+ "notes": "Purely corpus-linguistic frequency study of depicting signs in FinSL (manual ELAN annotation counts); no computational method.",
+ "fields": {}
+}

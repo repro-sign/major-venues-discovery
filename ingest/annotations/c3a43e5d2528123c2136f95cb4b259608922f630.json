@@ -1,0 +1,41 @@
+{
+ "paper_id": "c3a43e5d2528123c2136f95cb4b259608922f630",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our experiments demonstrate that SpaMo achieves state-of-the-art performance on three popular datasets— PHOENIX14T, CSL-Daily, and How2Sign— without visual fine-tuning.",
+ "notes": "All three datasets are stressed equally in the abstract, so main experiment = Tables 1 and 2. BLEURT is reported only for How2Sign (Table 2). ROUGE-L explicitly defined (table column 'RG'/'ROUGE'). Baseline rows are cited from other papers (TSPNet CSL-Daily reproduced by Yin et al.). Visual encoders CLIP/VideoMAE are used frozen off-the-shelf, so no generic datasets listed.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/eddie-euijun-hwang/SpaMo"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14T and CSL-Daily test, B1-B4 and ROUGE-L) and Table 2 (How2Sign, BLEU-1..4, ROUGE, BLEURT): row 'SpaMo (Ours)' vs the listed baselines.",
+  "compute_requirements": "We train our model for 40 epochs, using a single NVIDIA A100 GPU, completing the entire process within 24 hours.",
+  "textual_conclusion": "Our experiments demonstrate that SpaMo achieves state-of-the-art performance on three popular datasets— PHOENIX14T, CSL-Daily, and How2Sign— without visual fine-tuning.",
+  "comments": "Baseline scores in Tables 1 and 2 are taken from prior papers; ablations (Tables 3-4, 9-10) on PHOENIX14T are secondary."
+ }
+}

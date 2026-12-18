@@ -1,0 +1,47 @@
+{
+ "paper_id": "e6fbcd20f0a714f5dc6180f4fa9f778b9ec87324",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate our method on two American sign language (ASL) benchmark fingerspelling datasets, as well as a studio-quality Greek fingerspelling corpus.",
+ "notes": "Main experiment = SOTA comparisons on the three datasets (Tables 3, 4, 5), all stressed equally in abstract. Tables 3/4 garbled in text; read from rendered page 7. Text says 67.12% on ChicagoFSWild but Table 3 shows 67.10. FGSL: Greek fingerspelling dataset from Papadimitriou et al., CVIU 2024 ('A large corpus for the recognition of Greek sign language gestures'); 'FGSL' is the name used in this paper by the same authors, not verified as the corpus's official name; no URL in the paper. Not matched to catalogue 'GSL' (Adaloglou et al., isolated/continuous GSL, different). ImageNet only for backbone pre-training (not listed). Metric LAcc mapped to 'Letter accuracy' per naming convention. Code: one web search found no repository.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous fingerspelling videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ChicagoFSWild",
+   "ChicagoFSWild+",
+   "FGSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "FGSL",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gss"
+    ],
+    "spoken_languages": [
+     "ell"
+    ],
+    "comments": "Greek Sign Language continuous fingerspelling dataset from Papadimitriou, Sapountzaki, Vasilaki, Efthimiou, Fotinea, Potamianos, 'A large corpus for the recognition of Greek sign language gestures', Computer Vision and Image Understanding 249 (2024). 1,554 videos from 21 signers, studio-like conditions, 7-fold signer-independent cross-validation (18 train/val signers, 3 test), avg. ~3.5 letters per sequence. Described as publicly available; no URL given in the paper."
+   }
+  ],
+  "metrics": [
+   "Letter accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 3 (ChicagoFSWild), 4 (ChicagoFSWild+) and 5 (FGSL, signer-independent): row 'Ours' vs prior methods, letter accuracy (LAcc %), test sets.",
+  "compute_requirements": "The system is implemented in PyTorch [30], and the experiments are carried out on an Nvidia RTX 3090 GPU.",
+  "textual_conclusion": "We validated our approach on three datasets, including two in ASL and one in Greek, achieving state-of-the-art results.",
+  "comments": "Baseline rows in Tables 3-5 are cited from prior work; ablations (Tables 1, 2, 6) are secondary."
+ }
+}

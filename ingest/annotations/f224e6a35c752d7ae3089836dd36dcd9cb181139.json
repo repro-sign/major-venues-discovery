@@ -1,0 +1,7 @@
+{
+ "paper_id": "f224e6a35c752d7ae3089836dd36dcd9cb181139",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this paper, we describe how we proceed, the decisions that have been made so far, and future uses of the dataset.",
+ "notes": "Lexical database / data-collection report (NGT Signbank extension, motion capture); no computational method or experiments. 'Not on SLP' would also apply."
+}

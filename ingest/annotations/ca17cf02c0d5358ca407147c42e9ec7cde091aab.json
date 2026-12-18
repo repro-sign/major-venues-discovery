@@ -1,0 +1,7 @@
+{
+ "paper_id": "ca17cf02c0d5358ca407147c42e9ec7cde091aab",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper describes a new online lexical resource and interactive tool for Israeli Sign Language, ISL-LEX v.1.",
+ "notes": "Lexical database/resource description (frequency and iconicity ratings, phonological coding); no computational experiments. 'Paper is not on Sign Language Processing' would also be defensible (no computational method)."
+}

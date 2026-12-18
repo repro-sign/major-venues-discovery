@@ -1,0 +1,49 @@
+{
+ "paper_id": "aac5bc270b3d32beafea1ca71c05208b8a4b9169",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Two contributions: FAST segmentation (Table 1, MeineDGS, F1/IoU/SR) and SignSparK production. Title/abstract stress production, so main experiment = SLP: Table 2 (sign stitching / G2P on Phoenix-2014T, MeineDGS, BSLCorpus) and Table 3 (T2P, gloss-free and sign-retrieval, on How2Sign, CSL-Daily, Phoenix-2014T). Table 1 (segmentation) and Table 4 (new KF2P task vs SLERP) left out; checker may want Table 1 too (then add metrics F1, IoU and a new 'Segment Ratio'). Training: PHOENIX-2014-T, CSL-Daily, How2Sign, 10% of BOBSL; FAST trained on MeineDGS (= 'DGS Corpus' catalogue entry) and its keyframes feed SignSparK training. 'BSL Corpus' (proposed name) is zero-shot test only for stitching. Table 3 rows marked dagger are 'reproduced by [104]' (SOKE paper) and SOKE rows taken from [104] -> copied. Back-translation BLEU-4 via SL-Transformer model; new metric for the relative drop %. User study with 6 Deaf + 10 hearing BSL signers (Fig. 5) -> human evaluation yes. No hardware/training time in the main paper (only Isambard-AI acknowledged; details possibly in supplementary, not in this PDF). Language codes of BSL Corpus/DGS Corpus as in catalogue.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose",
+   "Gloss-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/JianHe0628/SignSparK"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "How2Sign",
+   "BOBSL",
+   "DGS Corpus",
+   "BSL Corpus"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "DTW-JPE",
+   "DTW-PA-JPE",
+   "BLEU-4",
+   "Relative BLEU-4 drop"
+  ],
+  "new_metrics": [
+   {
+    "name": "Relative BLEU-4 drop",
+    "url": [],
+    "comments": "Percentage drop of back-translation BLEU-4 of generated poses relative to the back-translation BLEU-4 of ground-truth poses (SignSparK, ECCV 2026)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (sign stitching / G2P: DTW-JPE and back-translation BLEU-4 | drop % on Phoenix-2014T, MeineDGS, BSLCorpus; row 'SignSparK' vs Sign Stitcher variants) and Table 3 (Text-to-Pose: DTW-PA-JPE and DTW-JPE, body/hand, on How2Sign, CSLDaily, Phoenix-2014T; rows 'SignSparK (no KF)' (GF-T2P) and 'SignSparK' (SR-T2P) vs baselines).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Extensive evaluations demonstrate that SignSparK achieves state-of-the-art across diverse SLP tasks and multilingual benchmarks.",
+  "comments": "Segmentation results (FAST, Table 1) and the new Keyframe-to-Pose task (Table 4) are secondary; ablations in Tables 5-7."
+ }
+}

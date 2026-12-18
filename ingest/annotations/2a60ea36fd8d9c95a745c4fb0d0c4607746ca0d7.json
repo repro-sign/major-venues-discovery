@@ -1,0 +1,7 @@
+{
+ "paper_id": "2a60ea36fd8d9c95a745c4fb0d0c4607746ca0d7",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This survey paper provides a comprehensive overview of Isolated Sign Language Recognition (ISLR)",
+ "notes": "Survey; result tables only collect state-of-the-art numbers from the literature, no own experiments."
+}

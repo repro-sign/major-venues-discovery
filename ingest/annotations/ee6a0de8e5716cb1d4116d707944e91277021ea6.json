@@ -1,0 +1,8 @@
+{
+ "paper_id": "ee6a0de8e5716cb1d4116d707944e91277021ea6",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this survey, we review recent advances in Sign Language Production (SLP) and related areas using deep learning.",
+ "notes": "Survey paper; no own experiments. Uses 'hearing-impaired' (not counted).",
+ "fields": {}
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "d2858354bf166f83d27cdb71b74d10ccae1bf6e8",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper explores the possibilities and limitations of concordance lines as a tool to analyse collocational behaviour of CA.",
+ "notes": "Corpus-linguistic study of constructed action in the Public DGS Corpus using an SQL/KWIC query; only token counts, no computational SLP method or automatic-metric experiment."
+}

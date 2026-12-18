@@ -1,0 +1,97 @@
+{
+ "paper_id": "f5ce1659fb518c22e9e2cc7f18e6663995a43e21",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experimental results on the enriched datasets demonstrate that our DivSLT method achieves not only better translation performance but also diverse translation results.",
+ "notes": "Main experiment = Tables 4-7 (test sets of PHOENIX14T-Div and CSL-Daily-Div, Top-1 and Top-3). How2Sign-Div (Tables 17-18) is a secondary discussion experiment, not listed. Official repo https://github.com/XinS0909/Diverse_Sign_Language_Translation (found by web search, opened via GitHub API; not linked in the PDF text) contains only the extended datasets (DivSLT-DE.xlsx, DivSLT-ZH.xlsx); README says training code is 'coming soon', so code_repos N/A and the repo URL is given as dataset URL. Repo LICENSE file is MIT but README states CC BY-NC-SA 4.0 for the work; I used CC BY-NC-SA 4.0 for the annotations - check. Copied scores: GFSLT rows (and all CSL-Daily baselines) marked * reproduced; NSLT/TSPNet/GASLT rows on PHOENIX14T-Div are unmarked, but BM/MR scores against the new multi-references cannot come from the original papers, so set 'no' - check. Human eval: user study with 30 native speakers plus 3 CSL and 3 DGS experts (interpreters, CODAs) - counted as yes. B-BM/B-MR are BLEU-4 variants (footnote: BLEU means BLEU-4, corpus BLEU); ROUGE variant not specified. New metrics pwb, rfb, mrfb, rfbRT, mrfbRT defined in the paper. 'hearing-impaired individuals' used once (no). No compute stated.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "PHOENIX14T-Div",
+   "CSL-Daily-Div"
+  ],
+  "new_datasets": [
+   {
+    "name": "PHOENIX14T-Div",
+    "license": "CC BY-NC-SA 4.0",
+    "url": [
+     "https://github.com/XinS0909/Diverse_Sign_Language_Translation"
+    ],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Multi-reference extension of RWTH-PHOENIX-Weather 2014T by Shen et al. ('Diverse Sign Language Translation', IJCV 2026; Univ. of Queensland / JD AI): 5 additional German references per video generated with ChatGPT-4 and checked/corrected by native speakers (~7% modified); 42,576/3,114/3,852 references for train/dev/test. Released as DivSLT-DE.xlsx in the GitHub repo; videos from original PHOENIX-2014-T."
+   },
+   {
+    "name": "CSL-Daily-Div",
+    "license": "CC BY-NC-SA 4.0",
+    "url": [
+     "https://github.com/XinS0909/Diverse_Sign_Language_Translation"
+    ],
+    "signed_languages": [
+     "csl"
+    ],
+    "spoken_languages": [
+     "zho"
+    ],
+    "comments": "Multi-reference extension of CSL-Daily by Shen et al. ('Diverse Sign Language Translation', IJCV 2026): 5 additional Chinese references per video generated with ChatGPT-4 and checked/corrected by native speakers (~11% modified); 110,406/6,462/7,056 references for train/dev/test. Released as DivSLT-ZH.xlsx in the GitHub repo; videos from original CSL-Daily."
+   }
+  ],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE",
+   "BLEURT",
+   "pwb",
+   "rfb",
+   "mrfb",
+   "rfbRT",
+   "mrfbRT"
+  ],
+  "new_metrics": [
+   {
+    "name": "pwb",
+    "url": [],
+    "comments": "Average pairwise BLEU among k generated translations (or references); lower = more diverse."
+   },
+   {
+    "name": "rfb",
+    "url": [],
+    "comments": "Reference BLEU (Shao et al. 2022): BLEU of each of the top-k candidates against the (best-matching) reference, averaged; token-level accuracy of diverse outputs."
+   },
+   {
+    "name": "mrfb",
+    "url": [],
+    "comments": "BLEU of each top-k generated translation against all references (multi-reference), averaged over the k candidates."
+   },
+   {
+    "name": "rfbRT",
+    "url": [],
+    "comments": "Average BLEURT-20 between each of k generated sentences and the ground-truth reference (rfbRT-BM: against best-matching reference); semantic accuracy."
+   },
+   {
+    "name": "mrfbRT",
+    "url": [],
+    "comments": "Average BLEURT semantic similarity of top-k generated translations with respect to all references."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 4 and 5 (PHOENIX14T-Div test, Top-1: BRT/R/B-MR and -BM; Top-3: rfb-BM, mrfb, pwb, rfbRT-BM, mrfbRT) and Tables 6 and 7 (same for CSL-Daily-Div test); rows DivSLT [Stage 1], DivSLT [Stage 2] and the single-reference baselines.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Thanks to the max-reward-driven reinforcement learning, our model achieves a better trade-off between translation diversity and accuracy. Extensive experiments on our newly extended datasets demonstrate that our method achieves better translation performance in terms of diversity and accuracy.",
+  "comments": "Main results on PHOENIX14T-Div and CSL-Daily-Div test sets (Tables 4-7); How2Sign-Div (Tables 17-18), VLP and LLM-rewriting results are secondary. Training code not released (repo has annotations only)."
+ }
+}

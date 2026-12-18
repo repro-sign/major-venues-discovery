@@ -1,0 +1,8 @@
+{
+ "paper_id": "de23135922701cb1e3041804df45003d3f98cb27",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, we describe how the long-term project DGS-Korpus, creators of a corpus and dictionary of German Sign Language, evolved its outreach strategies over time.",
+ "notes": "Outreach / science-communication paper; no computational method and no experiments (only social media view counts).",
+ "fields": {}
+}

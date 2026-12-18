@@ -1,0 +1,60 @@
+{
+ "paper_id": "1dc3161bfaa79ca2d27cdc89e45a9450deed7770",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Code: none in paper; one web search found no official repo (only the IVC module by Brookshire 2017 is linked, which is third-party). Test set = 569 stimulus videos from Caselli et al. (2021) psycholinguistics study; no dataset name or URL given, so proposed as unnamed. ASL-LEX 2.0 has no URL in the paper. 'Seg' (Segment Ratio = predicted/true segment count) mapped to the ingest-proposed 'Percentage of segments' (same definition, Moryossef et al. 2023). Onset Error is reported only in text (Sec. 4.3), not in Table 1; added as new metric. Textual conclusion says F1 88% but Table 1 gives test F1 86% (88% is validation) - paper inconsistency. Table 1 rows for Bull et al., Moryossef et al. (via Stassi et al. 2025) and He et al. (2025) are copied and on different (continuous) data. Area: paper calls it both detection and segmentation (keywords); I gave both.",
+ "fields": {
+  "area_of_slp": [
+   "Signing detection",
+   "Segmentation / tokenization"
+  ],
+  "sub_area_of_slp": [
+   "Sign segmentation"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ASL-LEX 2.0",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Stimulus videos created for the psycholinguistic study of Caselli, Emmorey & Cohen-Goldberg (2021), 'The signed mental lexicon: Effects of phonological neighborhood density, iconicity, and childhood language experience' (Journal of Memory and Language 121:104282). 569 isolated-sign videos (276 real ASL signs, 293 ASL-based pseudosigns) by one deaf native signer against a white background, with annotated sign onsets/offsets (ASL-LEX 2.0 definitions). Used as test set in 'A Small Model for Big Articulators: Sign Language Detection With a Tiny Machine Learning Model'; availability not stated, data must be requested from the authors / Caselli et al."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "Precision",
+   "Recall",
+   "F1",
+   "IoU",
+   "Percentage of segments",
+   "Onset Error"
+  ],
+  "new_metrics": [
+   {
+    "name": "Onset Error",
+    "url": [],
+    "comments": "Absolute difference in frames between the predicted onset of the first predicted signing segment and the annotated true sign onset, averaged over videos."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, rows 'Our model' and 'IVC + Logistic Regression' (validation, test, real signs, pseudosigns, concatenated), columns Accuracy/Precision/Recall/F1/IOU/Seg; plus onset error in Sec. 4.3 text.",
+  "compute_requirements": "Each epoch took about 30 seconds each, for a total of 50 minutes. The model was trained on an NVIDIA GeForce 3070Ti Laptop GPU.",
+  "textual_conclusion": "In this paper we demonstrate that, when the problem domain is limited to detecting signing in a stream of single signs, a tiny model of only 1,013 parameters is able to achieve an F1 score of 88% and a mean IOU of 0.78 on videos of single signs.",
+  "comments": "State-of-the-art rows in Table 1 are copied from other papers and evaluated on continuous signing (not a direct comparison).",
+  "notes": "Code: none in paper; one web search found no official repo (only the IVC module by Brookshire 2017 is linked, which is third-party). Test set = 569 stimulus videos from Caselli et al. (2021) psycholinguistics study; no dataset name or URL given, so proposed as unnamed. ASL-LEX 2.0 has no URL in the paper. 'Seg' (Segment Ratio = predicted/true segment count) mapped to the ingest-proposed 'Percentage of segments' (same definition, Moryossef et al. 2023). Onset Error is reported only in text (Sec. 4.3), not in Table 1; added as new metric. Textual conclusion says F1 88% but Table 1 gives test F1 86% (88% is validation) - paper inconsistency. Table 1 rows for Bull et al., Moryossef et al. (via Stassi et al. 2025) and He et al. (2025) are copied and on different (continuous) data. Area: paper calls it both detection and segmentation (keywords); I gave both."
+ }
+}

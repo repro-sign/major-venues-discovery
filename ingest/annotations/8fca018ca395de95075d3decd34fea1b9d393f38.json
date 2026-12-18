@@ -1,0 +1,32 @@
+{
+ "paper_id": "8fca018ca395de95075d3decd34fea1b9d393f38",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Mean accuracy is 38.17% on O, 33.50% on T, and 36.67% on C.",
+ "notes": "Included as isolated sign recognition (four-choice gloss selection by video MLLMs, zero-shot) with accuracy; the paper is a diagnostic/intervention study rather than a new method - checker may consider whether this is sufficiently 'SLP'. Models are proprietary APIs (Qwen qwen3.7-plus, GLM glm-5v-turbo, Doubao seed-2.0-pro, ERNIE 4.5 turbo VL), reproduction depends on API availability. Only 150 items from Participant 01 front view of NationalCSL-DP, matched to catalogue CNSL-DP (Jin et al. 2025, Scientific Data). Statistical quantities (C-T contrast in pp, bootstrap CI, sign-flip p, McNemar) are derived from accuracy; not added as metrics. No code repository in paper; one web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "CNSL-DP"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: accuracy (%) per model (Qwen, GLM, Doubao, ERNIE) under conditions O, T, C and the C–T contrast; plus panel mean accuracies, bootstrap CI and sign-flip p reported in Section 5.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Across 150 isolated Chinese signs and a fixed four-model video-MLLM panel, the pre-specified C–T contrast is +3.17 percentage points (95% CI [−0.17, +6.50]; sign-flip p = 0.08172). The interval includes zero, so the result is directional rather than confirmatory; the four positive model-level point estimates are descriptive rather than separate confirmatory evidence.",
+  "comments": ""
+ }
+}

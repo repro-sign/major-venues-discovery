@@ -1,0 +1,35 @@
+{
+ "paper_id": "3eaad6361974c9714189d5bb63ca2b93031e7956",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The system reaches 72.69 accuracy and 71.95 macro-F1 on the blind test set, against 61.66 and 58.42 for the published pose baseline on the same data.",
+ "notes": "Shared-task system paper (WSLP@EMNLP-2026 Word/Sign Presence Prediction, ISL). Main experiment = Table 2 (blind test). Baseline row (Johnny et al. 2025, 2025 edition) is copied, not rerun ('we did not rerun their system') -> copied_scores yes. Dataset: mapped to catalogue 'WSLP' (iSign word-presence data of the WSLP 2025 shared task); the paper says the 2025 and 2026 editions 'release identical split statistics' but could not verify identical test labels -> checker should confirm it is the same release. The paper gives no dataset URL. Table 3 ablations (80:20 pair-level split) are secondary. Metrics are macro-averaged precision/recall/F1 -> mapped to Precision/Recall/F1. Text also mentions AUC for ablations only. No code link in paper; one web search found none. Section 6 documents a label-balance artefact in the shared-task splits (not used by the authors).",
+ "fields": {
+  "area_of_slp": [
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Sign spotting"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WSLP"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy",
+   "F1",
+   "Precision",
+   "Recall"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: blind test scores (Acc., macro F1, macro precision, macro recall), row 'Ours' vs. the 2D CNN + joint encoder baseline (Johnny et al. 2025).",
+  "compute_requirements": "One run takes about 30 minutes on a single NVIDIA T4.",
+  "textual_conclusion": "We presented a 2.86M-parameter pose-based Siamese system for gloss-free sign spotting in Indian Sign Language, which reaches 72.69 accuracy and 71.95 macro-F1 on the WSLP@EMNLP-2026 blind test set.",
+  "comments": "Shared-task system paper; blind test labels withheld by organisers and the evaluation portal is closed, so the blind-test number may not be re-scorable. Table 3 ablations use an 80:20 split of the released training pairs."
+ }
+}

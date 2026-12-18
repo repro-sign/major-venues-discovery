@@ -1,0 +1,41 @@
+{
+ "paper_id": "108c9f268b3a89d2570901b7997b683c8cbbe192",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = Table 1 (OpenASL, stressed as 'largest' dataset) and Table 2 (How2Sign); both named in the abstract, so both covered. Tables 3-4 are OpenASL ablations. Table headers say 'ROUGE' but Sec. 4.1 says 'ROUGE-L F1-Score' -> ROUGE-L. Baseline rows Conv-GRU / I3D-transformer / OpenASL in Table 1 are the baselines from Shi et al. (2022) and Alvarez† in Table 2 is from Alvarez et al.; no explicit 'taken from' statement, but they are clearly not re-run (Alvarez has missing ROUGE/BLEURT) -> copied_scores yes. WLASL listed because the visual backbone is pre-trained on WLASL (ISLR). Code repo from the paper footnote, verified on GitHub (HenryLittle/GloFE).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/HenryLittle/GloFE"
+  ],
+  "datasets": [
+   "OpenASL",
+   "How2Sign",
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "ROUGE-L",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (OpenASL, DEV and TEST, all rows incl. GloFE-N and GloFE-VN; ROUGE, BLEU-1..4, BLEURT) and Table 2 (How2Sign, GloFE-VN vs Alvarez; DEV and TEST).",
+  "compute_requirements": "In our experiment, we use PyTorch (Paszke et al., 2019) to train the model on NVIDIA A100s. [...] The models on OpenASL are trained across 4 GPUs with a batch size of 48 on each process for about 4 days. For How2Sign the model is trained across 8 GPUs with a batch size of 40 per process.",
+  "textual_conclusion": "Our framework, both GloFE-N (using only nouns as anchor words) and GloFE-VN (using both verbs and nouns as anchor words) surpasses all the previous methods on all metrics. The improvement on BLEURT stands out with a margin of 5.26 for GloFE-VN on the TEST set, which is 16.9% higher compared to the previous state-of-the-art.",
+  "comments": "Main results on OpenASL (Table 1) and How2Sign (Table 2); pose keypoints (MMPose) as input."
+ }
+}

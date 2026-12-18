@@ -1,0 +1,36 @@
+{
+ "paper_id": "be750a466fb5db670c3d4e99616a0b6c28fe267d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as Tables III (closed-set) and IV (partial-set) transfer AUTSL -> BosphorusSign22k shared subset; Table II (baselines) and Table V (fusion) secondary. The derived 57-sign shared subsets (AUTSLshared, BSign22kshared/single) have no distinct name; not proposed as new dataset, listed via parent datasets. Repo github.com/alpk/tid-supervised-transfer-learning-dataset is given in the paper as dataset subset location, but it contains code (main.py, models.py, training/) - checked via GitHub API. Chose 'BosphorusSign22k' (2 uses) over 'BosphorusSign22k-general'. Only OpenPose keypoints used (pose input from video).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/alpk/tid-supervised-transfer-learning-dataset"
+  ],
+  "datasets": [
+   "AUTSL",
+   "BosphorusSign22k"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table III and Table IV, all rows (target only, source only, combined, finetuning, DANN, MCC, JAN, DSBN), columns BSign22k_single and BSign22k_shared, accuracy on BSign22k_shared validation set.",
+  "compute_requirements": "The numerical calculations reported in this paper were partially performed at TUBITAK ULAKBIM, High Performance and Grid Computing Center (TRUBA resources).",
+  "textual_conclusion": "Experimental results show that when shared class knowledge is present, supervised transfer learning techniques improve the performance of isolated SLR. The observed improvement is more significant in the single-user test.",
+  "comments": "Main results Tables III and IV; baselines (Table II) and method fusion (Table V) are secondary.",
+  "notes": "Main experiment taken as Tables III (closed-set) and IV (partial-set) transfer AUTSL -> BosphorusSign22k shared subset; Table II (baselines) and Table V (fusion) secondary. The derived 57-sign shared subsets (AUTSLshared, BSign22kshared/single) have no distinct name; not proposed as new dataset, listed via parent datasets. Repo github.com/alpk/tid-supervised-transfer-learning-dataset is given in the paper as dataset subset location, but it contains code (main.py, models.py, training/) - checked via GitHub API. Chose 'BosphorusSign22k' (2 uses) over 'BosphorusSign22k-general'. Only OpenPose keypoints used (pose input from video)."
+ }
+}

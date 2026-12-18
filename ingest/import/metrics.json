@@ -36,6 +36,16 @@
    "comments": "Cosine similarity between CLIP embeddings; used here for style alignment between generated and ground-truth illustrations, higher is better."
   },
   {
+   "name": "mF1",
+   "url": [],
+   "comments": "Mean F1 score, averaged over query words (text-to-video search) or over videos (video-to-text search)."
+  },
+  {
+   "name": "Onset Error",
+   "url": [],
+   "comments": "Absolute difference in frames between the predicted onset of the first predicted signing segment and the annotated true sign onset, averaged over videos."
+  },
+  {
    "name": "Deletion rate",
    "url": [],
    "comments": "Fraction of reference glosses deleted in the hypothesis (deletion component of WER)."
@@ -60,6 +70,26 @@
    "comments": "Dynamic-time-warping-aligned joint position error (no Procrustes alignment) between generated and ground-truth 3D sign motion, for body and hands."
   },
   {
+   "name": "MMDseq",
+   "url": [],
+   "comments": "Sequence-level Maximum Mean Discrepancy between generated and real pose sequences, summed over classes and sequences (kernel/feature-space MMD, Tolstikhin et al. 2016)."
+  },
+  {
+   "name": "MMDavg",
+   "url": [],
+   "comments": "Maximum Mean Discrepancy between generated and real pose sequences averaged at frame level over a sequence (variant of MMDseq)."
+  },
+  {
+   "name": "KL divergence",
+   "url": [],
+   "comments": "Kullback-Leibler divergence between the generated and the real data distribution: sum_x P(x) log(P(x)/Q(x))."
+  },
+  {
+   "name": "TVD",
+   "url": [],
+   "comments": "Total Variation Distance: half the L1 distance between the generated and the real data distributions."
+  },
+  {
    "name": "Exact Match Rate",
    "url": [],
    "comments": "Percentage of generated visualization queries that exactly match the ground-truth query (Luo et al., 2021, ncNet)."
@@ -73,6 +103,36 @@
    "name": "quadratic-weighted Cohen's kappa",
    "url": [],
    "comments": "Cohen's kappa with quadratic weights measuring ordinal agreement between model ratings and (rounded) mean human ratings on a 1-7 scale."
+  },
+  {
+   "name": "AUPRC",
+   "url": [],
+   "comments": "Area under the precision-recall curve (average precision) for binary detection."
+  },
+  {
+   "name": "Pearson correlation coefficient",
+   "url": [],
+   "comments": "Linear correlation between predicted scores and reference values (here reliability vs CHAIR hallucination rate)."
+  },
+  {
+   "name": "ISO",
+   "url": [],
+   "comments": "Fit score of an isotonic regression mapping reliability deficit (1-R) to CHAIR hallucination rate on a held-out split (Hamidullah et al., ICLR 2026)."
+  },
+  {
+   "name": "PDK",
+   "url": [],
+   "comments": "Percentage of Detected Keypoints: fraction of OpenPose keypoints detected in the source frame that are also detected in the synthesized frame."
+  },
+  {
+   "name": "PCK",
+   "url": [],
+   "comments": "Percentage of Correct Keypoints (Yang & Ramanan 2013): a detected keypoint is correct if its distance to the source keypoint is below a threshold (here 20% of torso diameter)."
+  },
+  {
+   "name": "Mean Opinion Score",
+   "url": [],
+   "comments": "Average of human ratings on a five-level scale (Bad, Poor, Fair, Good, Excellent)."
   },
   {
    "name": "R-Precision",
@@ -131,6 +191,25 @@
    "comments": "F1 averaged over classes, weighted by the number of true instances (support) of each class."
   },
   {
+   "name": "SymbolsDistances",
+   "url": [
+    "https://github.com/sign-language-processing/signwriting-evaluation"
+   ],
+   "comments": "SignWriting-specific similarity metric from signwriting-evaluation (Moryossef et al. 2024) based on distances between SignWriting symbols (shape, orientation, position) of hypothesis and reference."
+  },
+  {
+   "name": "TokenizedBLEU",
+   "url": [
+    "https://github.com/sign-language-processing/signwriting-evaluation"
+   ],
+   "comments": "BLEU computed over tokenized SignWriting (FSW) symbol sequences, from signwriting-evaluation (Moryossef et al. 2024)."
+  },
+  {
+   "name": "PA-MPVPE",
+   "url": [],
+   "comments": "Procrustes-aligned mean per-vertex position error (mm) between reconstructed and ground-truth SMPL-X meshes, computed separately for body, left hand and right hand."
+  },
+  {
    "name": "PER",
    "url": [],
    "comments": "Program error rate: WER-style edit distance between the predicted editing program and the minimal ground-truth editing program (Li et al., AAAI 2022)."
@@ -185,6 +264,26 @@
    "name": "Expected accuracy",
    "url": [],
    "comments": "Expected handshape accuracy: predicted phonological feature vector mapped to the set of target handshapes at minimum composite phonological distance; sample score = 1/|candidate set| if true class in set, else 0, averaged over samples."
+  },
+  {
+   "name": "MUC",
+   "url": [],
+   "comments": "Link-based coreference scoring metric (Vilain et al., 1995): recall/precision/F1 over the minimum number of links needed to connect mentions of each entity."
+  },
+  {
+   "name": "B3",
+   "url": [],
+   "comments": "Mention-based coreference metric B-cubed (Bagga and Baldwin, 1998): per-mention precision/recall of the overlap between predicted and gold clusters containing the mention, averaged."
+  },
+  {
+   "name": "CEAFe",
+   "url": [],
+   "comments": "Entity-based Constrained Entity-Alignment F-measure (Luo, 2005): optimal one-to-one alignment of predicted and gold entities with entity-level similarity."
+  },
+  {
+   "name": "CoNLL F1",
+   "url": [],
+   "comments": "Average of the MUC, B3 and CEAFe F1 scores (CoNLL-2011/2012 coreference shared task score)."
   },
   {
    "name": "MRR",
@@ -274,6 +373,16 @@
    "comments": "LLM-as-judge score (adapted from CLAIR): GPT-4o-mini rates each translation vs reference on a 0-5 scale using 12 in-context calibration examples."
   },
   {
+   "name": "Vocabulary Score",
+   "url": [],
+   "comments": "Percentage of glosses generated by the model that occur in the training data (100 = all generated glosses seen in training)."
+  },
+  {
+   "name": "Syntax Score",
+   "url": [],
+   "comments": "Percentage of generated glosses that conform to the syntax of the gloss annotation scheme (valid prefixes, no trailing underscores, etc.; 100 = all conform)."
+  },
+  {
    "name": "Percentage of segments",
    "url": [],
    "comments": "Ratio of the number of predicted sign segments to the number of ground-truth sign segments (ideal value 1.0), as in Moryossef et al. (EMNLP 2023) 'Linguistically motivated sign language segmentation'."
@@ -312,6 +421,11 @@
    "name": "TR-V2V",
    "url": [],
    "comments": "Translation-aligned mean per-vertex error (mm) between reconstructed and ground-truth SMPL-X meshes, after centering each frame's meshes; computed over chosen body regions (upper body, left hand, right hand)."
+  },
+  {
+   "name": "MBAE",
+   "url": [],
+   "comments": "Mean Bone Angle Error: mean angular deviation (degrees) between predicted and reference bone orientations, after DTW alignment minimizing angular differences; lower is better."
   },
   {
    "name": "Synonym-aware top-1 accuracy",
@@ -428,9 +542,19 @@
    "comments": "SLU-2K: fraction of benchmark multiple-choice questions answered correctly by an LLM (DeepSeek-Chat-V3.2) given only the system's predicted translation; reported overall and per semantic category."
   },
   {
+   "name": "Relative BLEU-4 drop",
+   "url": [],
+   "comments": "Percentage drop of back-translation BLEU-4 of generated poses relative to the back-translation BLEU-4 of ground-truth poses (SignSparK, ECCV 2026)."
+  },
+  {
    "name": "Balanced accuracy",
    "url": [],
    "comments": "Mean of per-class recall (accuracy averaged over classes), robust to class imbalance."
+  },
+  {
+   "name": "Validity",
+   "url": [],
+   "comments": "Percentage of model outputs that conform to the required output constraints (here: consist only of admissible glosses)."
   },
   {
    "name": "Cohen's kappa",
@@ -466,6 +590,11 @@
    "name": "Staccato degree of organization",
    "url": [],
    "comments": "Segmentation agreement score from the Staccato algorithm (Lücking et al. 2011; Thomann's graph-theoretical segment alignment), as implemented in ELAN. Range -1 to 1, where 0 = chance from Monte Carlo simulation."
+  },
+  {
+   "name": "Continuity Ranking Accuracy",
+   "url": [],
+   "comments": "Fraction of annotated triplets (v1,v2,v3) for which the projection of embedding e2-e1 onto axis e3-e1, divided by ||e3-e1||^2, lies strictly between 0 and 1 (intermediate form correctly ordered)."
   },
   {
    "name": "Standardised beta coefficient",
@@ -576,6 +705,31 @@
    "name": "Hand Pose",
    "url": [],
    "comments": "Mean absolute distance between 2D hand keypoints of generated and ground-truth hand images, estimated with a pre-trained hand pose model (Ge et al. 2019); lower is better."
+  },
+  {
+   "name": "pwb",
+   "url": [],
+   "comments": "Average pairwise BLEU among k generated translations (or references); lower = more diverse."
+  },
+  {
+   "name": "rfb",
+   "url": [],
+   "comments": "Reference BLEU (Shao et al. 2022): BLEU of each of the top-k candidates against the (best-matching) reference, averaged; token-level accuracy of diverse outputs."
+  },
+  {
+   "name": "mrfb",
+   "url": [],
+   "comments": "BLEU of each top-k generated translation against all references (multi-reference), averaged over the k candidates."
+  },
+  {
+   "name": "rfbRT",
+   "url": [],
+   "comments": "Average BLEURT-20 between each of k generated sentences and the ground-truth reference (rfbRT-BM: against best-matching reference); semantic accuracy."
+  },
+  {
+   "name": "mrfbRT",
+   "url": [],
+   "comments": "Average BLEURT semantic similarity of top-k generated translations with respect to all references."
   },
   {
    "name": "KNN accuracy",

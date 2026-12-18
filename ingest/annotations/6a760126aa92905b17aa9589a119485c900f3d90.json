@@ -1,0 +1,8 @@
+{
+ "paper_id": "6a760126aa92905b17aa9589a119485c900f3d90",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We present an overview of the status of the project, describing the milestones and the approaches developed to address the challenges and peculiarities of SL machine translation (SLMT).",
+ "notes": "2-page EAMT project overview of SignON; no experiments or numbers reported.",
+ "fields": {}
+}

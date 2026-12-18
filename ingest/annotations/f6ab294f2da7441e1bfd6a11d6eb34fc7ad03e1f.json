@@ -1,0 +1,33 @@
+{
+ "paper_id": "f6ab294f2da7441e1bfd6a11d6eb34fc7ad03e1f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Trained on the WSLP-AACL-2025 dataset containing 4,398 isolated sign videos across 4,361 word classes, our model achieves 54% top-1 and 78% top-5 accuracy.",
+ "notes": "Shared-task system paper (WSLP-AACL-2025 word recognition). Results only in text (Sect. 4), validation set (their own 3,517/879 split), single system -> ranking no. Dataset: the paper cites 'WSLP-AACL-2025 shared task word recognition dataset' at https://huggingface.co/datasets/Exploration-Lab/WSLP-AACL-2025/tree/main/Shared_task_WR. Its statistics (4,398 clips, 4,361 word classes) match the proposed catalogue record 'WSLP 2026 ISLR shared task', so I reused that name - but that record is named for the 2026 edition; the catalogue 'WSLP' record (Exploration-Lab/WSLP, word presence) is another candidate. Checker should reconcile names/URL (the HF URL above is from the paper). Precision/recall/F1 are only given as 'within the 52–54% range' -> not listed as metrics. Top-5 is 'approximately 78%'. No code found (one web search). Compute not stated.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WSLP 2026 ISLR shared task"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 4 (Results), text only: top-1 accuracy 54% and top-5 accuracy ~78% of the pose-based TCN on the authors' validation split (879 samples) of the WSLP-AACL-2025 word recognition data.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The proposed pose-based Temporal Convolutional Network achieved a top-1 classification accuracy of 54% on the validation set. Corresponding precision, recall, and F1-scores were observed to lie consistently within the 52–54% range, indicating balanced performance across most sign classes despite the highly imbalanced few-shot nature of the dataset.",
+  "comments": "Shared-task system paper; results on a self-made validation split, no results table."
+ }
+}

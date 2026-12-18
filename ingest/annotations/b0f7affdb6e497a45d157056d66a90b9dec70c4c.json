@@ -1,0 +1,36 @@
+{
+ "paper_id": "b0f7affdb6e497a45d157056d66a90b9dec70c4c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Ethics: paper says 'helps deaf-mute people communicate smoothly with others' (Introduction); also 'deaf or speech impaired people'. Copied scores: Baseline RGB / RGB-D rows (Tables 6, 8) are taken from the AUTSL benchmark [51] / challenge leaderboard. CSL pretraining dataset cited as [69] Zhang et al. ICME 2016 'Chinese sign language recognition with adaptive HMM' (isolated USTC CSL-500); mapped to 'USTC-CSL' per its catalogue comment about isolated subset - checker please confirm. Kinetics (ResNet2+1D pretraining) not listed. Test-set numbers obtained from challenge server. No compute stated.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/jackyjsy/CVPR21Chal-SLR"
+  ],
+  "datasets": [
+   "AUTSL",
+   "USTC-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 8 (SAM-SLR ensemble on AUTSL test set, RGB and RGB-D tracks, with/without finetuning on validation, top-1) together with Table 6 (single modalities on AUTSL validation, top-1/top-5) and Table 7 (multi-modal ensembles on AUTSL validation).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "As a result, SAM-SLR achieves the highest performance in both RGB (98.42%) and RGB-D (98.53%) tracks in 2021 Looking at People Large Scale Signer Independent Isolated SLR Challenge.",
+  "comments": "Main dataset AUTSL (balanced challenge version). RGB 3D-CNN is pretrained on the isolated Chinese Sign Language dataset of Zhang et al. 2016 (listed as USTC-CSL)."
+ }
+}

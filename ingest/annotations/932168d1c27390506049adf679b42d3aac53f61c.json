@@ -3,5 +3,5 @@
  "decision": "exclude",
  "reason": "Does not have quantitative experiments",
  "evidence": "To evaluate the potential of How2Sign for real-world impact, we conduct a study with ASL signers and show that synthesized videos using our dataset can indeed be understood.",
- "notes": "Borderline. Dataset paper (How2Sign, SLRTP 2020 version). The only experiment is a pose-to-video synthesis (Everybody Dance Now) evaluated mainly by 4 ASL signers (Table 4: category accuracy, MOS, BLEU of the humans' translations = human judgement). Table 3 gives automatic PDK/PCK keypoint-detection scores of the generated videos, but this is a small video-quality check, not the main experiment. If the checker considers Table 3 sufficient, it would be include: Generation / production, Pose-to-video, dataset How2Sign."
+ "notes": "Dataset paper. The main experiment (abstract/conclusion) is a human study with four ASL signers (Table 4: category accuracy, MOS, BLEU of the signers' own English translations), i.e. human judgement only. Table 3 has automatic PDK/PCK keypoint scores for Everybody-Dance-Now-generated videos (pose-to-video), but this is a small secondary check of visual quality. Borderline: if a checker counts Table 3 as the main experiment, it would be included (Generation / production, Pose-to-video, How2Sign, PCK/PDK)."
 }

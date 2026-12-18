@@ -1,0 +1,39 @@
+{
+ "paper_id": "3584cfebfd11a1b7226cab764bd3c63fe9c9283d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment choice: abstract/title stress end-to-end text to continuous pose, so Table 8/9 (T2P) chosen; G2P tables (3-7) are ablations and could also be considered main. Code repo found via web search: it is the authors' official repo for the ECCV 2020 preliminary version (Progressive Transformers), not explicitly stated to contain the IJCV MDN/adversarial extensions - checker please verify. Paper itself gives no code URL. 'Back-translation' is an evaluation protocol, recorded as BLEU-n/ROUGE (paper does not specify ROUGE variant). Poses: OpenPose 2D + 2D-to-3D lifting (Zelinka & Kanis) on PHOENIX-2014-T videos. Table 9 test-column text garbled; not needed for fields.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose",
+   "Gloss-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/BenSaunders27/ProgressiveTransformersSLP"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 8 (Text to Pose, configurations Base / Gaussian Noise / Adversarial / MDN / MDN+Adv., dev and test, back-translation BLEU-1..4 and ROUGE) and Table 9 (Text to Pose vs Text to Gloss to Pose); Gloss to Pose ablations in Tables 3-7 use the same protocol.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We improved our model performance with the addition of both an adversarial training regime and a MDN output representation. Furthermore, we have shown that a direct text to pose translation configuration can outperform a gloss intermediary model, meaning SLP models are not limited to domains where expensive gloss annotation is available.",
+  "comments": "Scores are back-translation scores: produced poses are translated to German by an SLT model (Camgoz et al. 2020b, 1 layer, 2 heads, emb. 128) trained on PHOENIX-2014-T poses. Deaf user evaluation (20 DGS signers, Tables 10-11) on Gloss to Pose productions. Table 2 (Text to Gloss) copies Stoll et al. (2020) scores but is a secondary experiment."
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "paper_id": "988c99d79073b6479f94e6ebff7e17fd16ab34da",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We introduce the first text-based and multimodal LLMs capable of sign language processing called SignAlignLM",
+ "notes": "Main experiment chosen as Table 2 (G2T, text-based: GPT2 baseline vs ft-LLaMA3 8B vs multi-LLaMA3 8B) plus Table 4 (V2T, LLaVA1.5 7B vs ft-LLaVA1.5 7B), since abstract stresses both text-based and multimodal LLMs and multitasking. Table 1 (prompting strategies), Table 3 (8B vs 70B), Table 5 (other tasks: T2G, G2E, I-G2T, T2I-G) and Figure 3 (OpenOrca forgetting, bar plot only) treated as secondary. Metric 'RLSum' (ROUGE-Lsum from HF evaluate) mapped to ROUGE-L; Table 5 caption says 'RLSum corresponds to ROUGE', so checker may prefer 'ROUGE'. OpenOrca added as borderline dataset (used in multitask fine-tuning of multi-LLaMA3 8B in Table 2); spoken-language only. Intensified PHOENIX gloss data (Inan et al. 2022) used only in Table 5, not listed. Code URL: footnote gives github.com/Merterm/signAlignLM (verified exists); Conclusion gives github.com/Merterm/signRep (returns 404). Table 2 rows verified on rendered page 6: '1-shot GPT2', 'ft-LLaMA3 8B', 'multi-LLaMA3 8B'. Oddity: ft-LLaMA3 8B in Table 2 (B1 27.1, BS-F1 0.851) equals Base LLaMA3 8B 1-shot prompt in Table 1 (BLEU1 27.1, BS-F1 0.851) - possible copy/paste in paper. No derogatory terms found.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text",
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/Merterm/signAlignLM"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "OpenOrca"
+  ],
+  "new_datasets": [
+   {
+    "name": "OpenOrca",
+    "license": "",
+    "url": [
+     "https://huggingface.co/datasets/Open-Orca/OpenOrca"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Open-Orca collection on Hugging Face: ~3M system prompt / question / response triples augmented from the FLAN collection (Mukherjee et al. 2023, Orca), mainly English, many NLP tasks. Not sign language data; used for multitask (replay) fine-tuning in SignAlignLM with a subsample matching PHOENIX-2014-T split sizes."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "ROUGE-L",
+   "BERTScore"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (Gloss to Text translation on PHOENIX-2014-T test set: GPT2 baseline, ft-LLaMA3 8B, multi-LLaMA3 8B; B1, B2, RLSum, BSF1) and Table 4 (DGS video to German text: LLaVA1.5 7B vs ft-LLaVA1.5 7B; B1, B2, RLSum, BSF1).",
+  "compute_requirements": "We trained all of the models on an Apple MacBook Pro with an M3 Max chip.",
+  "textual_conclusion": "From our findings, it can be claimed that LLMs can be fine-tuned to SLs, and in-context learning can help to create an off-the-shelf LLM tailored towards the Deaf and Hard-of-Hearing community, which can be accomplished without forgetting spoken language capabilities.",
+  "comments": "Main results: Table 2 (G2T) and Table 4 (V2T) on PHOENIX-2014-T; prompting (Table 1), model size (Table 3) and other tasks (Table 5) are secondary."
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "paper_id": "3de7ecb88b74e5b13735da724ebca316047d9f35",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Paper is mostly a resource overview; main (only) quantitative experiment is the pilot automatic SignWriting transcription of Tegnbanken dictionary videos evaluated against SignPuddle references (Table 3). Uses off-the-shelf tools (pose, sign segmentation E1s, signwriting-transcription pretrained model) without training. Code URL https://github.com/elisaot/Code_NTS.git is from the paper but returned 404 via GitHub API on check (may be private/renamed); it contains data harvesting code + NRK logs, not the transcription models. 'SignPuddle' reused from catalogue (generic SignPuddle Online record); this paper uses the Norwegian SignPuddle SQLite db sgn69.db (6362 entries). 'CLIPScore' reused: here it is the SignWriting CLIPScore of Moryossef et al. 2024 (CLIP embeddings of rendered SignWriting images), the catalogue record describes CLIP cosine for illustrations - checker may prefer a separate record. NRK news broadcasts collected but not used in the evaluated experiment. Manual evaluation by one L2 author is qualitative, not Deaf target audience. Area 'Transcription' with free-form sub-area 'Video-to-SignWriting'.",
+ "fields": {
+  "area_of_slp": [
+   "Transcription"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-SignWriting"
+  ],
+  "code_repos": [
+   "https://github.com/elisaot/Code_NTS.git"
+  ],
+  "datasets": [
+   "Tegnbanken",
+   "SignPuddle"
+  ],
+  "new_datasets": [
+   {
+    "name": "Tegnbanken",
+    "license": "CC BY-NC-ND 4.0",
+    "url": [
+     "https://www.minetegn.no/Tegnbanken-2016/index.php",
+     "https://www.minetegn.no/Tegnordbok-2016/tegnordbok.php"
+    ],
+    "signed_languages": [
+     "nsl"
+    ],
+    "spoken_languages": [
+     "nor"
+    ],
+    "comments": "Online Norwegian Sign Language (NTS) dictionary owned by Statped (Norwegian national service for special education); single-sign citation-form videos with ID glosses (variants GLOSS-1, GLOSS-2) and Norwegian translations. Harvested by Othamar & Scherrer (2026): 9119 lexical sign videos, 5.29 hours, 2.72 GB."
+   }
+  ],
+  "metrics": [
+   "chrF",
+   "CLIPScore",
+   "SymbolsDistances",
+   "TokenizedBLEU"
+  ],
+  "new_metrics": [
+   {
+    "name": "SymbolsDistances",
+    "url": [
+     "https://github.com/sign-language-processing/signwriting-evaluation"
+    ],
+    "comments": "SignWriting-specific similarity metric from signwriting-evaluation (Moryossef et al. 2024) based on distances between SignWriting symbols (shape, orientation, position) of hypothesis and reference."
+   },
+   {
+    "name": "TokenizedBLEU",
+    "url": [
+     "https://github.com/sign-language-processing/signwriting-evaluation"
+    ],
+    "comments": "BLEU computed over tokenized SignWriting (FSW) symbol sequences, from signwriting-evaluation (Moryossef et al. 2024)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: mean CHRF, CLIPScore, SymbolsDistances, TokenizedBLEU for the four conditions (Original, Speed, Cut, Both) on Tegnbanken single-sign videos vs SignPuddle reference SignWriting.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our analysis shows that the automatically produced transcriptions rarely correspond to the ground truth and that the model is sensitive to minor variations in speed and length.",
+  "comments": "Pilot experiment uses pretrained, language-independent tools (pose, sign segmentation, signwriting-transcription) zero-shot on Norwegian Sign Language; reference dictionary built by matching simplified glosses between Tegnbanken videos and SignPuddle (5694 rows, 519 unique glosses).",
+  "notes": ""
+ }
+}

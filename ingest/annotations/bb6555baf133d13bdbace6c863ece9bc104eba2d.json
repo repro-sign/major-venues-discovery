@@ -1,0 +1,45 @@
+{
+ "paper_id": "bb6555baf133d13bdbace6c863ece9bc104eba2d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments on the SMILE II dataset show that the proposed model performs quantitatively better than state-of- the-art baselines regarding diversity, per-pixel image quality, and pose estimation.",
+ "notes": "Borderline on linguistic purpose: pose-conditioned photorealistic signer synthesis / appearance anonymisation (pose-to-video), not meaning-level production; included since SLP pose-to-video and anonymisation are accepted sub-areas. Main experiment = Table I (SOTA comparison + ablations in one table, SSIM/PSNR/FID masked per head/hand/torso). Table II (pose-estimation L2 pixel error and Hit@ success rate vs AnonySign only) treated as secondary; add if reviewers consider it main. Abstract says 'SMILE II dataset' but the cited dataset is SMILE (Ebling et al., LREC 2018) -> mapped to proposed 'SMILE'. Authors also add unspecified YouTube videos for ethnicity/skin-colour attributes (no details, languages unknown) -> unnamed new dataset. Libras [41] and AnonySign rows appear re-trained by authors ('* We use the original implementation'; 'Similar behavior was noticed when training Libras'), so copied_scores=no. No code found in paper or one web search. No compute info.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-video",
+   "Anonymization"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "SMILE",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [],
+    "comments": "Additional signing videos collected from YouTube by Lakhal & Bowden (University of Surrey) to add signers with different ethnicity and skin colour attributes, combined with SMILE for training PENet; size, sign languages and content not specified. Ad-hoc dataset created for 'Diversity-Aware Sign Language Production Through a Pose Encoding Variational Autoencoder'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "SSIM",
+   "PSNR",
+   "FID"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table I: all rows (Libras, Anonysign baselines and PENet variants incl. 'full model'), SSIM/PSNR/FID per Head/Hand/Torso on SMILE (unconditional setting).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experiments on the SMILE II dataset show that the proposed model performs quantitatively better than state-of-the-art baselines regarding diversity, per-pixel image quality, and pose estimation.",
+  "comments": "Metrics are masked per body part (head, hand, torso). Pose-estimation comparison (Table II: L2 keypoint error, Hit@ rate with MediaPipe) is secondary."
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "paper_id": "be54fc78e86fb3e65964fbfb904f22eb9927502f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "For evaluation, we report BLEU-{1,2,3,4} (Papineni et al., 2002) and ROUGE (Lin, 2004) scores, as in prior work on SLT",
+ "notes": "Main experiment = Table 2 (OpenASL dev/test). Datasets: WLASL (I3D isolated-sign pre-training, part of the proposed and I3D-transformer systems) and ChicagoFSWild/ChicagoFSWild+ (train the fingerspelling recognizer that provides hand features) are included as part of the main system; Kinetics-400 not listed (only initial I3D pre-training); the AV-HuBERT lip-reading model is used off-the-shelf. Phoenix-14T only in appendix Table 5 (baselines), not listed. Ethics set to 'yes' on the phrase 'suffer from disabling hearing loss' (paraphrasing WHO) - borderline, checker should decide. Conv-GRU row marked 'based on the public code released by the authors' = re-run, so copied_scores=no. Catalogue OpenASL comment ('from interpreted TV content') is inaccurate: OpenASL is from YouTube news/VLOGs (TheDailyMoth, Sign1News, NAD), mostly self-generated signing; license in paper is CC BY-NC-ND 4.0 for URLs/timestamps/translations, catalogue says CC BY 4.0. ROUGE unspecified in paper -> 'ROUGE'. Compute statement refers to inference speed only. Ethics quote: 'over 5% of the world's population (∼430 million people) suffer from disabling hearing loss.'",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/chevalierNoir/OpenASL"
+  ],
+  "datasets": [
+   "OpenASL",
+   "WLASL",
+   "ChicagoFSWild",
+   "ChicagoFSWild+"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "ROUGE",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 2: ROUGE, BLEU-1..4 and BLEURT on OpenASL DEV and TEST for Conv-GRU, I3D-transformer and Ours.",
+  "compute_requirements": "the whole proposed system (including all pre-processing such as mouth/hand ROI estimation) processes ∼25 frames per second on average for a sign language video from scratch on one RTX A4000 GPU.",
+  "textual_conclusion": "Our translation approach, which combines pre-training via sign spotting and multiple types of local features, outperforms alternative methods from prior work by a large margin. Nevertheless, the overall translation quality for sign language videos, in both our work and prior work, is significantly lower than that of machine translation for written languages.",
+  "comments": "Ablations in Tables 3-4 and appendix (dev set) are secondary."
+ }
+}

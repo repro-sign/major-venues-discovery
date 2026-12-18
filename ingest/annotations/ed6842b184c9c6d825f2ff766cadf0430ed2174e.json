@@ -1,0 +1,38 @@
+{
+ "paper_id": "ed6842b184c9c6d825f2ff766cadf0430ed2174e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments on four sign language benchmarks, including PHOENIX14-T, CSL-Daily, Large-scale KSL, and Disaster and Safety KSL datasets, demonstrate the effectiveness of SMART across both recognition and spotting tasks.",
+ "notes": "",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "KSL-Guide",
+   "AI Hub Sign Language Video Dataset for Disaster Safety Information"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Segmental F1@IoU",
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (WER, dev/test, all four datasets, SMART (Ours) and baselines) and Table 3 (Large-scale KSL and DS KSL, dev/test F1@10/25/50, Acc, WER; SMART (Ours) and baselines).",
+  "compute_requirements": "All experiments are conducted on a single NVIDIA RTX 6000 Ada GPU.",
+  "textual_conclusion": "Experiments on four sign language benchmarks show that SMART achieves state-of-the-art performance across sign languages. Additional spotting experiments show that CSLR representations provide effective gloss-level guidance for sign spotting, while dense spotting supervision improves or preserves recognition performance depending on dataset characteristics.",
+  "comments": "Spotting (Table 3) is evaluated only on the two KSL datasets; PHOENIX14-T/CSL-Daily are recognition only."
+ }
+}

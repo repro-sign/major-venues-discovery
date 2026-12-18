@@ -1,0 +1,7 @@
+{
+ "paper_id": "d374d29046cbb967ed5bb6b07cb66c488b9c5ad8",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The main focus of this paper has been on the innovative ‘touchless’ multi-view video recording pipeline, which we have tested extensively.",
+ "notes": "System description of a data-collection platform; gesture recognition (thumbs up/down) is a control interface, not sign recognition; no numerical evaluation."
+}

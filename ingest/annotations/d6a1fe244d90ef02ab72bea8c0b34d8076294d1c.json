@@ -1,0 +1,8 @@
+{
+ "paper_id": "d6a1fe244d90ef02ab72bea8c0b34d8076294d1c",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The next step in this work is to conduct a user study to test whether using multiple channels will increase the intensity of the perceived adverb.",
+ "notes": "Avatar animation model for ASL adverbs of manner; only an LDA on motion data ('first linear discriminate accounting for over 98% of the separation') and qualitative inspection of animations, no evaluation of the system with automatic metrics.",
+ "fields": {}
+}

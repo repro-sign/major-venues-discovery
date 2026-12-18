@@ -1,0 +1,7 @@
+{
+ "paper_id": "f138f043d5f681784f0b337f25931703c5136b9e",
+ "decision": "exclude",
+ "reason": "Requires specialized hardware",
+ "evidence": "this research team proposes the use of a novel wireless sensor (Frequency-Modulated Continuous-Wave Radar) to help bridge the gap in communication.",
+ "notes": "FMCW radar point clouds, own data (3 signers, 19 signs), no data release mentioned."
+}

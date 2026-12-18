@@ -1,0 +1,34 @@
+{
+ "paper_id": "16219053ced3539ba9a0bb7bc6532d4ae4eaec6a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experimental results on three public datasets demonstrate the ef- fectiveness and efficiency of the proposed method.",
+ "notes": "Main = Table 1 (WER dev/test on Phoenix14, Phoenix14-T, CSL-Daily). Comparison rows cite other papers -> copied. Uses 'hearing impaired' once (intro) -> not flagged. No GPU type stated; compute only from Table 5. No code found in paper or one web search.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, rows 'Baseline', 'S2Net(Index-based)', 'S2Net(Query-based)' (plus cited baselines), WER on dev and test of PHOENIX14, PHOENIX14-T and CSL-Daily.",
+  "compute_requirements": "Table 5 (Phoenix14, default temporal stride α = 2): 100.7 G FLOPs, training memory 11.0 GB, training time ∼4.0h. Hardware not stated.",
+  "textual_conclusion": "As shown in Table 1, the proposed S2Net achieves competitive results across all datasets.",
+  "comments": ""
+ }
+}

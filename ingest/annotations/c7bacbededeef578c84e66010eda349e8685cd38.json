@@ -1,0 +1,7 @@
+{
+ "paper_id": "c7bacbededeef578c84e66010eda349e8685cd38",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The proposed framework will be evaluated through qualitative and quantitative analyses.",
+ "notes": "Short system description of Libras concatenative synthesis from MoCap (wearable suit); evaluation (MSE, R2, Likert) is only planned, no results reported."
+}

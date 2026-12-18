@@ -1,0 +1,8 @@
+{
+ "paper_id": "58fe1d53c8602868efb5cae82f7f4c8578d70778",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Although it is too early to present quantified results, it is clear that the methodological adjustments we made are effective",
+ "notes": "Extended abstract with methodological recommendations for human (deaf user) evaluation of an avatar text-to-NGT system; no quantitative results, and evaluation would be human-only anyway.",
+ "fields": {}
+}

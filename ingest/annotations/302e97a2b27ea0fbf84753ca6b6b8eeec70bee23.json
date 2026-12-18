@@ -1,0 +1,8 @@
+{
+ "paper_id": "302e97a2b27ea0fbf84753ca6b6b8eeec70bee23",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We present our project revisiting the video stimuli of an EEG study in Finnish Sign Language to ask whether kinematic properties of the videos impacted their processing by study participants.",
+ "notes": "Neurolinguistic/methodological project: MediaPipe kinematics of 120 FinSL stimulus videos to be correlated with EEG responses; no recognition/translation of linguistic units and no results (analysis is planned). 'Does not have quantitative experiments' would also apply.",
+ "fields": {}
+}

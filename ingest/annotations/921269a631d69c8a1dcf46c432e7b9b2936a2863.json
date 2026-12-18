@@ -1,0 +1,50 @@
+{
+ "paper_id": "921269a631d69c8a1dcf46c432e7b9b2936a2863",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment Table 4 (stochastic sLWTA vs deterministic Sign Language Transformer, on Elementary23-Raw and Elementary23-SLT subset, OpenPose features). Table 8 compares with BLEU-4 copied from other papers on other datasets (secondary, not reproduced). No code link in paper; one web search found no official repo. 'Hard-of-Hearing (HoH)' used throughout for deaf people - not derogatory, set no. Dataset license unknown (Zenodo record not opened). Elementary23-SLT and -Raw are subsets/splits of the same dataset, recorded as one entry.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Elementary23"
+  ],
+  "new_datasets": [
+   {
+    "name": "Elementary23",
+    "license": "",
+    "url": [
+     "https://zenodo.org/record/7847052"
+    ],
+    "signed_languages": [
+     "gss"
+    ],
+    "spoken_languages": [
+     "ell"
+    ],
+    "comments": "Greek Elementary School Dataset (Voskou et al., ICCV 2023 Workshops, Cyprus University of Technology): 29,653 Greek Sign Language video / Modern Greek text pairs (~71 h, 9 expert signers, 1280x720, 25 fps) recorded in studio from interpretations of the official Greek elementary-school syllabus (Greek Language, Mathematics, Religion, Environmental Study, History, Anthology); vocabulary 23,204 words. Includes Elementary23-SLT subset (8,372 pairs: 7,348 train / 512 dev / 512 test) and an 'Elementary23-Raw' split of the full data; distributed with OpenPose frame features in JSON plus the videos."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4: Stochastic (sLWTA) and Deterministic Transformer on Raw and SLT data, Dev and Test BLEU-1..4 (main: SLT subset).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "By utilizing variants of the state-of-the-art LWTA Transformer, we achieved BLEU-4 scores ten times higher than those reported on directly comparable datasets.",
+  "comments": "Main results on Elementary23-SLT subset (Table 4); Table 8 benchmark numbers for other datasets are copied from prior papers."
+ }
+}

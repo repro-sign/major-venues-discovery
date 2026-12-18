@@ -1,0 +1,33 @@
+{
+ "paper_id": "fbbcef51fa1f9a1bd344495d908ea4e3e3f04937",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We quantitatively demonstrate the effectiveness of our method on the Meine DGS-Annotated (MeineDGS) and BBC-Oxford British Sign Language (BOBSL) datasets, recovering up to a 33.22 BLEU-1 score in word alignment.",
+ "notes": "",
+ "fields": {
+  "area_of_slp": [
+   "Alignment"
+  ],
+  "sub_area_of_slp": [
+   "Subtitle alignment"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "DGS Corpus",
+   "BOBSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Fig. 4 (and the numbers in Sec. 5): BLEU-1 versus number of alignment iterations N=0..8 for MeineDGS Sequence misalignment, MeineDGS Gloss misalignment, BOBSL Audio aligned and BOBSL Manually aligned.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In this paper we have demonstrated that embeddings from large spoken language models can be used to align glosses with their corresponding subtitles. Our approach can be run in addition to existing multi-model methods and is computationally inexpensive in comparison.",
+  "comments": "Results are given only in a line plot (Fig. 4) with some data labels; MeineDGS misalignment is simulated by corrupting the data (Sec. 4.1)."
+ }
+}

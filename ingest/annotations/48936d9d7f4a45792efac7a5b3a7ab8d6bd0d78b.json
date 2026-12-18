@@ -1,0 +1,7 @@
+{
+ "paper_id": "48936d9d7f4a45792efac7a5b3a7ab8d6bd0d78b",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We use synchronized 120 fps motion capture and 50 fps eye tracking data from two native signers to investigate the temporal order in which the dominant hand, the head, the chest and the eyes start producing overt constructed action from regular narration in seven short Finnish Sign Language stories.",
+ "notes": "Sign-linguistic study of articulator order in constructed action (10 instances, manual ELAN annotation + MoCap/eye-tracking analysis in Matlab); no automatic metrics. Would also fail the specialized-hardware criterion (optical MoCap, head-mounted eye tracker)."
+}

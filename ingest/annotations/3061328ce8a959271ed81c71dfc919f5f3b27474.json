@@ -1,0 +1,7 @@
+{
+ "paper_id": "3061328ce8a959271ed81c71dfc919f5f3b27474",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The respective animations obtained can be found at https://doi.org/10.5281/zenodo.3708057, and illustrated in figures 11, 12 and 13.",
+ "notes": "AZee/Paula avatar synthesis of shape deployments (sign language generation); results are only example animations, no metrics or numbers."
+}

@@ -1,0 +1,54 @@
+{
+ "paper_id": "eabce17185aa25bdd86d675f8958d7cfabe3938b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We also run a SOTA SLR/SLT model on the dataset and get a baseline SLR word error rate of 34.08% and a baseline SLT BLEU-4 score of 23.58 for benchmarking future research on the dataset.",
+ "notes": "Dataset paper with baseline benchmarks; main experiment = Table 3 (SLR) and Table 4 (SLT) on the full dataset. Signer-dependent data-amount study (Figure 6) is secondary and graph-only. Spoken language: subtitles/glosses are written Chinese (annotators fluent in Cantonese); I used 'zho' only, checker may want 'yue' too. ISO 639-3 for HKSL is 'hks'. No code repo in paper; one web search found only the dataset page https://tvb-hksl-news.github.io/ (dataset access, not code), so code_repos N/A. Baselines are re-implemented ('We implement all baselines by following their original works'), so copied_scores=no. License: access requires signing an agreement with TVB, academic research only; exact license name unknown. Models pre-trained on Kinetics/ImageNet are not listed as datasets.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos",
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "TVB-HKSL-News"
+  ],
+  "new_datasets": [
+   {
+    "name": "TVB-HKSL-News",
+    "license": "",
+    "url": [
+     "https://tvb-hksl-news.github.io/"
+    ],
+    "signed_languages": [
+     "hks"
+    ],
+    "spoken_languages": [
+     "zho"
+    ],
+    "comments": "Hong Kong Sign Language continuous SLR/SLT dataset by Niu, Zuo, Mak (HKUST) and Wei (MSRA), LREC-COLING 2024. 16.07 hours of sign-interpreted TVB 'News Report with Sign Language' broadcasts (Jan-Aug 2020), 2 interpreters (11.66 h / 4.41 h), 7,160 clips, 6,515-gloss vocabulary (professional gloss annotation) and Chinese subtitle translations (2,850 characters); RGB crops 248x360 at 25 fps plus HRNet keypoints; train/dev/test 6,516/322/322. Copyright TVB; available for academic research only after signing an agreement, via the dataset webpage."
+   }
+  ],
+  "metrics": [
+   "WER",
+   "ROUGE-L",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (SLR, all baselines incl. TwoStream-SLR, WER on dev and test) and Table 4 (SLT, S3D video/keypoints and TwoStream-SLT, ROUGE and BLEU-1 to BLEU-4 on dev and test).",
+  "compute_requirements": "All models are trained on 8 NVIDIA Tesla V100 GPUs with a batch size of 8.",
+  "textual_conclusion": "We also run a SOTA SLR/SLT model on the dataset and get a baseline SLR word error rate of 34.08% and a baseline SLT BLEU-4 score of 23.58 for benchmarking future research on the dataset.",
+  "comments": "Main results on the new TVB-HKSL-News dataset (Tables 3 and 4); the single-signer data-amount study in Figure 6 is secondary."
+ }
+}

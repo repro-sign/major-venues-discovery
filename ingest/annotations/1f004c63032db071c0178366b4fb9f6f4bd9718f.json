@@ -1,0 +1,39 @@
+{
+ "paper_id": "1f004c63032db071c0178366b4fb9f6f4bd9718f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "On PHOENIX14T and CSL-Daily, FiMA achieves state-of-the-art gloss-free SLT performance",
+ "notes": "Main = Table 2 (CSL-Daily and PHOENIX14T, both stressed equally in abstract). Baseline rows cite other papers -> copied. Code URL from paper ('will be released'), not verified to exist. Frame descriptions from LLaVA-OneVision-7B; mBART decoder.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/Ryeliu/FiMA"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, row 'FiMA (Ours)' vs gloss-free baselines, test sets of CSL-Daily and PHOENIX14T, BLEU-1..4 and ROUGE-L.",
+  "compute_requirements": "FiMA is implemented in PyTorch (Paszke et al., 2019) and trained on four NVIDIA RTX 3090 GPUs. (Table 11: pre-training 80 epochs takes 9h 15m on 4 RTX 3090 GPUs.)",
+  "textual_conclusion": "On PHOENIX14T and CSL-Daily, FiMA achieves state-of-the-art gloss-free SLT performance and visualizations show clearer feature separation and temporal grounding.",
+  "comments": "Ablations (Tables 3-9) on PHOENIX14T only are secondary."
+ }
+}

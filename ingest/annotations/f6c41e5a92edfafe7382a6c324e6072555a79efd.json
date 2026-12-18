@@ -1,0 +1,127 @@
+{
+ "paper_id": "f6c41e5a92edfafe7382a6c324e6072555a79efd",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment chosen = finetuning results (Table 5 BLEURT, Table 8 BLEU/ChrF), which carry the SOTA claim; pretraining results (Tables 2-4, Figs 3-8, FLEURS-ASL#0 incl. zero-shot ASL-to-X) are extensive too and could be seen as co-main. FLEURS-ASL listed as borderline (pretraining evaluation only). WMT23 DSGS training data: Table 1 gives 310,840 train examples; I listed the proposed 'SRF DSGS Daily news broadcast: video and original subtitle data' (two near-duplicate proposed records exist: this one and 'SRF DSGS Daily News Broadcast' — merge?) but the paper does not name the DSGS training corpus explicitly. YT-ASL/YT-Full are unreleased noisy supersets of YouTube-ASL / YouTube-SL-25 (pre-filtering) so proposed as separate records rather than mapped to Youtube-ASL. 'WMT-SLT23' URL is the findings paper cited by the authors, not a data page. Elementary23 has no URL in the paper. Code: paper (NeurIPS checklist) says the finetuning framework was not open-sourced, so no web search done. Uses 'Deaf/Hard of Hearing' language; no concerns.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "How2Sign",
+   "Elementary23",
+   "WMT-SLT23",
+   "SRF DSGS Daily news broadcast: video and original subtitle data",
+   "FLEURS-ASL",
+   "YT-ASL",
+   "YT-Full",
+   "MADLAD-400"
+  ],
+  "new_datasets": [
+   {
+    "name": "Elementary23",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gss"
+    ],
+    "spoken_languages": [
+     "ell"
+    ],
+    "comments": "Greek Elementary School Dataset (Voskou, Panousis, Partaourides, Tolias, Chatzis; ICCV 2023, 'A new dataset for end-to-end sign language translation: The Greek elementary school dataset'): Greek Sign Language videos of elementary-school educational content with Greek text; 35,970 train / 512 dev / 512 test examples as used in Zhang et al. 2024 (Scaling Sign Language Translation)."
+   },
+   {
+    "name": "WMT-SLT23",
+    "license": "",
+    "url": [
+     "https://aclanthology.org/2023.wmt-1.4"
+    ],
+    "signed_languages": [
+     "sgg",
+     "slf",
+     "ssr"
+    ],
+    "spoken_languages": [
+     "deu",
+     "fra",
+     "ita"
+    ],
+    "comments": "Data of the second WMT shared task on sign language translation (Müller et al., WMT 2023). Used in Scaling SLT: DSGS-German (dev = WMT22 dev, 420; test splits SRF 250 and SS 246), LIS-CH-Italian (1,901 train / 100 dev / 250 test) and LSF-CH-French (5,560 / 100 / 250); the LIS-CH/LSF-CH data come from the text-to-sign track and were reversed for SLT. URL is the findings paper."
+   },
+   {
+    "name": "YT-ASL",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Google in-house noisy captioned ASL YouTube videos, ~2,800 h; superset of YouTube-ASL (Uthus et al. 2023) without manual filtering (same data as Tanzer 2024 'Fingerspelling within sign language translation'). Not released; described in Zhang, Tanzer, Firat (NeurIPS 2024) 'Scaling Sign Language Translation'."
+   },
+   {
+    "name": "YT-Full",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase",
+     "bzs",
+     "pso",
+     "ins",
+     "bfi",
+     "gsg",
+     "fsl",
+     "jsl",
+     "ise",
+     "asf",
+     "rsl"
+    ],
+    "spoken_languages": [],
+    "comments": "Google in-house noisy captioned multilingual sign language YouTube videos, ~6,600 h, ~80 sign languages (labels heuristically estimated from metadata); superset of YouTube-SL-25 before manual filtering. Not released. Signed languages listed are only the largest ones (Table 7 of Zhang et al. 2024 'Scaling Sign Language Translation'); spoken caption languages not enumerated."
+   },
+   {
+    "name": "MADLAD-400",
+    "license": "",
+    "url": [
+     "https://openreview.net/forum?id=Y45ZCxslFx"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [
+     "eng",
+     "spa",
+     "deu",
+     "fra",
+     "ita",
+     "ces",
+     "pol",
+     "rus",
+     "zho",
+     "ara",
+     "jpn",
+     "hin"
+    ],
+    "comments": "Kudugunta et al. (NeurIPS 2023 Datasets & Benchmarks): multilingual document-level web text dataset; its parallel sentence-level portion was used as MT pretraining data (41 languages + English; only the 11 MT-Small languages listed here) in Scaling Sign Language Translation. Spoken languages only, no sign language."
+   }
+  ],
+  "metrics": [
+   "BLEURT",
+   "BLEU",
+   "chrF"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 5 (finetuning, BLEURT): rows (0) Previous SOTA and (1)-(9), test sets of How2Sign, Elementary23, WMT23 LIS-CH, LSF-CH, DSGS SRF and SS, plus Avg; the same rows in Table 8a/8b (BLEU, ChrF).",
+  "compute_requirements": "We pretrain models up to 1M steps using 64/64/128 TPU-v3 chips for Base/Large/XL, taking 7- 20 days. [...] We tune models up to 50K steps using 16/32 TPU-v3 chips for Base/XL, taking 2∼5 days.",
+  "textual_conclusion": "Putting everything together, finetuning our pretrained SLT models leads to new state-of-the-art SLT results across 5 benchmarks covering 5 sign languages (but still far from usable quality).",
+  "comments": "Main results are the finetuning results (Table 5, Table 8); pretraining results on How2Sign and FLEURS-ASL#0 (Tables 2-4, Figures 3-8) are secondary. Pretraining data (YT-ASL/YT-Full) and code are not released."
+ }
+}

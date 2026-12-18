@@ -1,0 +1,7 @@
+{
+ "paper_id": "666b9ef37177ede17ad62d668abbf8b26a2eec36",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We describe recent extensions to the open source Learning And Reading Assistant (LARA) supporting image-based and phonetically annotated texts.",
+ "notes": "Language-learning reading platform; Icelandic Sign Language appears only as one case study (linking pictures to SignWiki videos). No computational processing of sign data and no quantitative experiments either."
+}

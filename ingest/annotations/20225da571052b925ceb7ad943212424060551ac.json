@@ -1,0 +1,8 @@
+{
+ "paper_id": "20225da571052b925ceb7ad943212424060551ac",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The final output was then evaluated by FSL deaf signers.",
+ "notes": "Fable manually animated in 3D animation software (stitching hand action units); only evaluation is a Likert-scale questionnaire with 5 FSL deaf signers (Table 3/'Results of Evaluation'), no automatic metrics. Could arguably also be excluded as not SLP (manual animation, no computational translation method); chose the quantitative-experiments reason as clearest.",
+ "fields": {}
+}

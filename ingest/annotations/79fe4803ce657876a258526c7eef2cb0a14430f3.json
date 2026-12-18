@@ -1,0 +1,35 @@
+{
+ "paper_id": "79fe4803ce657876a258526c7eef2cb0a14430f3",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = Table 1 (MSLR 2025 Track-1 challenge leaderboard, Isharah subset, signer-independent and unseen-sentence tasks). Rows 2-3 are other challenge teams' leaderboard scores (not re-run by the authors) -> copied_scores yes; checker may disagree. Ablations (Tables 2-8) are secondary; PHOENIX-2014-T appears only in the pretraining ablation (Table 7) and is therefore not listed. CSL-Daily listed because the submitted unseen-sentence model is 'pretrained on the CSL-Daily dataset'. Code URL printed as 'MSLR ICCV2025' in the extracted text; verified via GitHub API that https://github.com/VIPL-SLP/MSLR_ICCV2025 exists ('1st Place Solution in the CSLR Challenge at ICCV 2025'). Ablation/challenge numbers appear to be on dev/challenge evaluation sets; the paper does not state the split explicitly for Table 1.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/VIPL-SLP/MSLR_ICCV2025"
+  ],
+  "datasets": [
+   "Isharah CSLR",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'VIPL_SLP' (ours) for both the Signer Independent Task and the Unseen Sentence Task, WER on the MSLR 2025 Track-1 challenge (Isharah subset); other rows are other challenge teams.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In this work, we present a comprehensive study of skeleton-based Continuous Sign Language Recognition (CSLR), which achieves Top-1 performance on both signer-independent recognition and unseen sentence generalization under MSLR Track-1 challenge.",
+  "comments": "Main results are the MSLR 2025 Track-1 challenge results (Table 1); Tables 2-8 are ablations on the same data."
+ }
+}

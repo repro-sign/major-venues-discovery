@@ -1,0 +1,7 @@
+{
+ "paper_id": "58e9e27f51c2d877e5f423b6a3479de75ea5e85c",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "VisuoLab is a multifunctional, multimodal and multilingual platform designed for sign language communities.",
+ "notes": "Web platform description for sign language content, teaching and interpreting; no computational processing of sign language units and no experiments."
+}

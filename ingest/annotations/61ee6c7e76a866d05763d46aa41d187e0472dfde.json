@@ -1,0 +1,7 @@
+{
+ "paper_id": "61ee6c7e76a866d05763d46aa41d187e0472dfde",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The new system of empirically-placed facial markers driven by pre-set animation scripting is capable of reproducing all poses the original MPEG-4 framework could manage, while surpassing it in both control and flexibility.",
+ "notes": "Avatar facial-rig framework paper; results are only qualitative figures (Figures 7-8); a perceptual user study is listed as future work."
+}

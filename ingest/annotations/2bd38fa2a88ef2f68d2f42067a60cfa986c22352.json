@@ -1,0 +1,54 @@
+{
+ "paper_id": "2bd38fa2a88ef2f68d2f42067a60cfa986c22352",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate the proposed measure on two SLT benchmarks (PHOENIX-2014T and CSL-Daily) with both gloss-based and gloss-free models.",
+ "notes": "Task is hallucination detection / reliability estimation for SLT outputs (SpaMo gloss-free, TwoStream-SLT gloss-based), not translation itself; area set to Translation/Video-to-text for lack of a better fixed label; alternative sub-area tag 'Hallucination detection' or 'Evaluation metric'. Main = Table 1 (detection AUC/AP/ACC and regression Pearson/Spearman/ISO vs CHAIR). AP = AUPRC (new metric, not mAP). Pearson added as new metric (catalogue has vague 'correlation'). 'ISO' = isotonic-regression fit score; paper does not define exactly what number is reported - check. CHAIR is the label/target, not listed as reported metric in Table 1 (BLEU/chrF/CHAIR appear only in degradation Tables 3-4). No code repo found (ICLR slides mention signllm.github.io, not verified). Compute not stated.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "AUC",
+   "AUPRC",
+   "Accuracy",
+   "Pearson correlation coefficient",
+   "Spearman rank correlation coefficient",
+   "ISO"
+  ],
+  "new_metrics": [
+   {
+    "name": "AUPRC",
+    "url": [],
+    "comments": "Area under the precision-recall curve (average precision) for binary detection."
+   },
+   {
+    "name": "Pearson correlation coefficient",
+    "url": [],
+    "comments": "Linear correlation between predicted scores and reference values (here reliability vs CHAIR hallucination rate)."
+   },
+   {
+    "name": "ISO",
+    "url": [],
+    "comments": "Fit score of an isotonic regression mapping reliability deficit (1-R) to CHAIR hallucination rate on a held-out split (Hamidullah et al., ICLR 2026)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: all rows (Grounding (ours), META (ours), Confidence, Perplexity, Token entropy) for CSL GB/GF and PHOENIX GB/GF; detection AUC/AP/ACC and regression Pearson/Spearman/ISO.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Table 1 upper block shows that our grounding-based reliability consistently improves over text-only baselines on hallucination detection. Across datasets and models, we gain up to +0.20 AUC and +0.30 ACC compared to entropy and perplexity, reaching near-perfect AP (≈ 0.99).",
+  "comments": "Analyses outputs of existing SLT systems SpaMo (gloss-free) and TwoStream-SLT (gloss-based); hallucination labels from an adapted CHAIR metric."
+ }
+}

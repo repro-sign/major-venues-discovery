@@ -1,0 +1,8 @@
+{
+ "paper_id": "2623374b783462ca1e933f99ba39b88bfc4ccdf7",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this paper, the project aims, methodologies, and the related resources were presented.",
+ "notes": "Corpus methodology description (ISL corpus, data collection under way). No computational method either, so 'Paper is not on Sign Language Processing' would also fit; chose the quantitative-experiments reason because instructions list corpus reports there.",
+ "fields": {}
+}

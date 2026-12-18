@@ -1,0 +1,37 @@
+{
+ "paper_id": "b8efe4ddf16f10230bc7e7d48063805a7c251241",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Using F1 score, IoU, and segment percentage on the BOBSL dataset, we compare model performance.",
+ "notes": "Subtitle-level segmentation (BIO tagging). Main experiment = Tables 2 and 3 (Seq2Seq with/without attention on BOBSL and YouTube-ASL); Table 1 baselines (Sequence Encoder, Autoregressive Encoder) are the 'baseline models' the abstract compares against, so included in what_to_reproduce. BOBSL: only the manually-aligned subset (60 videos). ResNet-101 ImageNet-pretrained used as frozen feature extractor -> ImageNet not listed. Table 4 subtitle-timing case study is a manual qualitative check, not human evaluation of the target audience. Sub-area tag chosen 'Sentence segmentation' (subtitle units); alternative 'Sign segmentation' does not fit. Note % of segments is reported as a ratio (e.g. 1.03 = 103%).",
+ "fields": {
+  "area_of_slp": [
+   "Segmentation / tokenization"
+  ],
+  "sub_area_of_slp": [
+   "Sentence segmentation"
+  ],
+  "code_repos": [
+   "https://github.com/MaithriRao/Thesis"
+  ],
+  "datasets": [
+   "BOBSL",
+   "Youtube-ASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "F1",
+   "IoU",
+   "Percentage of segments"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 2 (BOBSL) and 3 (YouTube-ASL): F1, IoU and % of segments for Seq2Seq Encoder-Decoder with and without attention; plus baselines in Table 1 (Sequence Encoder, Autoregressive Encoder) on both datasets; test sets.",
+  "compute_requirements": "We evaluate the efficiency of each model based on parameter count and training time (55 epochs) using NVIDIA Tesla V100 and NVIDIA RTX A6000 GPUs.",
+  "textual_conclusion": "Training on optical flow data and aligned subtitles from BOBSL and YouTube-ASL, we show that the Seq2Seq model with attention outperforms baseline models, achieving improved percentage of segments, F1 and IoU score.",
+  "comments": "Per-model training times (~14h to ~2d) are given in Tables 1-3."
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "paper_id": "b4b65f8970bdbea2f4079c3e891b2a0aa629fb92",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "WSLP 2026 ISL ISLR shared-task system; one-shot retrieval formulation (frozen Video-Swin, WLASL-2000 I3D checkpoint, SignRep; none fine-tuned, so WLASL/Kinetics not listed). CISLR used as external reference bank. Test labels withheld, scored by official server - reproduction needs the task server. Table 1 reports a single system (ranking=no); Table 2 compares two configurations on validation only, a descriptive comparison. Area tagged Recognition + Retrieval following earlier similar annotations. No code link in paper; one web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WSLP 2026 ISLR shared task",
+   "CISLR"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: CARE Top-1/5/10 accuracy on WSLP 2026 validation (109 queries) and official test (526 queries) splits.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Without target-specific backbone fine-tuning, it achieves 65.59% Top-1 accuracy on the official 526-query WSLP 2026 test split.",
+  "comments": ""
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "b568661de2d12d05335df8f7a066ee3dca64a324",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This opinion paper asserts the importance of including NMMs in research related to ASL, especially due to their links to sign prosody.",
+ "notes": "Opinion paper on annotating non-manual markers in ASL corpora; no computational method and no experiments (so 'Does not have quantitative experiments' would apply as well)."
+}

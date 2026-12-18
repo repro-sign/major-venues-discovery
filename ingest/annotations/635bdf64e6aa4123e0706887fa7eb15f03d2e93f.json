@@ -1,0 +1,51 @@
+{
+ "paper_id": "635bdf64e6aa4123e0706887fa7eb15f03d2e93f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Replacing the original speech-transcribed references with human sign-to-text back translations while scoring existing sign language translation systems reveals the lack of robustness of system evaluation with lexical metrics against this test set.",
+ "notes": "Corpus audit paper; included because Tables 3 and 4 give automatic-metric results (human back translation scored against PHOENIX references; four existing SLT systems re-scored under original / back-translated / multi-reference conditions). Main experiment taken as Tables 3+4; Tables 1-2 are human annotation statistics (not automatic metrics). Table 4 is garbled in the text extraction (I did not render it; checker should verify the column layout). copied_scores 'no': the paper says it scored system outputs itself after normalisation (TwoStream-SLT full-test BLEU 28.2 differs from the originally published value), but the 'PH14T full' column is described as 'original PHOENIX test set scores serve as a baseline' -- slightly ambiguous whether rescored or copied. The DFKI repo (github.com/DFKI-SignLanguage/sacre-bird-phoenix) holds only CSV data (annotations, back translations), no code -> code_repos N/A; repo licence NOASSERTION. New dataset name 'sacre-bird-phoenix' taken from the creators' repository/file names (paper itself gives no name). The deaf L2 signer's back translation is a human reference, not a human judgement of system output -> includes_human_evaluation 'no'.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "sacre-bird-phoenix"
+  ],
+  "new_datasets": [
+   {
+    "name": "sacre-bird-phoenix",
+    "license": "",
+    "url": [
+     "https://github.com/DFKI-SignLanguage/sacre-bird-phoenix"
+    ],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Derivative annotations for RWTH-PHOENIX-Weather 2014T by Czehmann et al. (DFKI): error annotation of a structured sample of 307 training pairs, plus German sign-to-text back translations of all 642 test videos by one deaf fluent L2 DGS signer with per-item confidence (0/0.5/1) and video-quality flags; 462 items with confidence 1. Pipe-separated CSV files on GitHub; original PHOENIX-2014T must be obtained separately."
+   }
+  ],
+  "metrics": [
+   "BLEU",
+   "chrF++",
+   "TER",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (human back translation scored against official PHOENIX-2014T test references: BLEU, chrF++, TER, BLEURT for full / mid-confidence / high-confidence back translations) and Table 4 (TwoStream-SLT, SpaMo, SEM-SLT, Signformer: BLEU on full test set, 462-item subset with original refs, back-translated refs, multi-ref; BLEURT on single-reference conditions, with confidence intervals).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Automatic scores comparing human sign-to-text back translations to the original speech-transcribed references are remarkably low, suggesting strong translationese effects and substantial paraphrasing, revealing limitations of lexical metrics in adequately scoring translation quality. Replacing the original speech-transcribed references with human sign-to-text back translations while scoring existing sign language translation systems reveals the lack of robustness of system evaluation with lexical metrics against this test set.",
+  "comments": "Evaluation-only study: no model is trained; outputs of four existing SLT systems are re-scored. BLEU/chrF++/TER computed with SacreBLEU after lowercasing/normalisation described in Sec. 4.4."
+ }
+}

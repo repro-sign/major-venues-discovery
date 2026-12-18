@@ -1,0 +1,7 @@
+{
+ "paper_id": "21e2e3294a7154f4e406bd08734e76cb64239cbe",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Rather than presenting a final recognition solu- tion, this paper describes an initial step toward the In-Car Sign Language (ICSL) corpus",
+ "notes": "Corpus description (Libras in-car recordings, MoCap + RGB + ToF); no recognition experiments or numerical results."
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "58cdf6a994558124d5c4f836473837e778530be2",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This article provides an overview of these changes, chronicling the evolution of the Public DGS Corpus from its first release in 2018, through its second release in 2019 until its third release in 2020.",
+ "notes": "Corpus release report (Public DGS Corpus releases 2 and 3, OpenPose data, portal features); no experiments."
+}

@@ -1,0 +1,34 @@
+{
+ "paper_id": "9aea75437b1384f3c9d15eff3e38f15291da7303",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We establish the first benchmark for structured handshape recognition in signing sequences, achieving 46% accuracy across 37 hand- shape classes (with baseline methods achiev- ing 25%).",
+ "notes": "Task is handshape (phonological unit) classification of isolated ASL sign sequences (MediaPipe hand keypoints), labels from ASL-LEX; tagged Recognition / Isolated signing videos following an earlier handshape paper in this ingest (44042dd6). Dataset identity: the paper uses PopSign 'already processed into MediaPipe landmark format' with 'over 200,000 instances' - the landmark release could be the Kaggle 'Google ASL Signs (GISLR)' record rather than 'PopSign ASL v1.0' (raw video); I listed 'PopSign ASL v1.0' as the paper names/cites it - check. ASL-LEX: paper cites Caselli et al. 2016 (ASL-LEX 1.0) but says 'over 2,700 ASL signs', which matches ASL-LEX 2.0; mapped to the catalogue 'ASL-LEX 2.0' - check version. Validation-only results (27,626 train / 6,907 val), mean of 4 seeds. F1 in Table 1 is macro F1 (Appendix: 'Macro Avg F1: 0.440'). No code found (one web search). Compute not stated.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PopSign ASL v1.0",
+   "ASL-LEX 2.0"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy",
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: accuracy (%) and F1 of MLP, Sign GNN, Handshape GNN and Dual GNN for 37-class handshape classification on handshape-augmented PopSign (validation split, mean of 4 seeds).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our dual GNN architecture demonstrates that incorporating both dynamic and static hand configurations is useful for handshape recognition, obtaining a 15% accuracy improvement over methods that leverage only one modality.",
+  "comments": "Handshape classification (37 ASL handshape classes from ASL-LEX) on PopSign isolated-sign landmark sequences, not sign classification. Dataset constructed by the authors by joining PopSign with ASL-LEX handshape labels (34,533 samples)."
+ }
+}

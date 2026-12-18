@@ -1,0 +1,8 @@
+{
+ "paper_id": "1099a08d2f03d9aec3d0f8e85472a4fe246bc603",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this paper we introduce the NGT-Dutch Hotel Review Corpus (NGT-HoReCo), which addresses this issue by providing multi- modal parallel data in English, Dutch and Sign Language of the Netherlands (NGT).",
+ "notes": "Pure corpus description (297 hotel reviews, EN/NL/NGT video, CC BY-NC); no computational experiments. Could also be argued under criterion 2 (no computational method), but the missing experiments are the clearer reason.",
+ "fields": {}
+}

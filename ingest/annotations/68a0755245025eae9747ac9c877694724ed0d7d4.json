@@ -1,0 +1,7 @@
+{
+ "paper_id": "68a0755245025eae9747ac9c877694724ed0d7d4",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "For these reasons, radar provides a uniquely informative way for capturing sign language corpora, which we have only yet begun to explore.",
+ "notes": "Position paper arguing for radar-based sign language corpora; only summarises the authors' prior work (e.g. '77% top-1' cited from Rahman et al. 2022), no new experiment. Would also fail the hardware criterion (radar)."
+}

@@ -1,0 +1,37 @@
+{
+ "paper_id": "cbe183fa6ae385a4d3a16da2ce7657b31ffb206c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we propose CLIP sign language adaptation (CLIP-SLA), a novel CSLR framework",
+ "notes": "Isharah-500 mapped to catalogue 'Isharah CSLR': the Isharah project page (snalyami.github.io/Isharah_CSLR, same first author) lists Isharah-500 as a benchmark subset of Isharah; paper describes it as 7,500 videos, 388 signs, 15 signers. Isharah-500 results are only in Sec. 4 text (SLA-LoRA 24.0, SLA-Adapter 22.4 test WER; SlowFastSign re-run by the authors), not in a table. Code repo github.com/snalyami/CLIP-SLA exists but currently only has README ('The code will be added soon'). Table 1 is garbled in text extraction; I did not render it -- numbers in what_to_reproduce cross-checked only against the prose (SLA-Adapter 18.8/19.5/25.8, SLA-LoRA 19.3/19.4/25.8 test WER). No GPU stated; training time only in Table 2.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/snalyami/CLIP-SLA"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "Isharah CSLR"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, rows SLA-LoRa (ours) and SLA-Adapter (ours) plus CLIP Frozen / Partial FT / Full FT baselines (other SOTA rows are copied from papers), dev and test WER on Phoenix2014, Phoenix2014-T and CSL-Daily; plus Isharah-500 test WER reported in Sec. 4 text (SLA-LoRA 24.0, SLA-Adapter 22.4, vs. SlowFastSign).",
+  "compute_requirements": "Table 2: SLA-LoRA 26.2M tunable params, 35 epochs, 32.0 h training time; SLA-Adapter 30.8M params, 40 epochs, 36.6 h training time (on Phoenix2014; hardware not stated).",
+  "textual_conclusion": "Experiments on Phoenix2014, Phoenix2014-T, CSL-Daily, and Isharah-500 show that both methods achieve strong performance with significantly fewer trainable parameters.",
+  "comments": "Main results: Table 1 (Phoenix2014, Phoenix2014-T, CSL-Daily) and Isharah-500 results in Sec. 4 text. Ablations (Tables 3-5) are secondary."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "paper_id": "1b45ce666a230453564d2bb94c3231ec7a476db8",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we address the problem of searching for fingerspelled key- words or key phrases in raw sign language videos.",
+ "notes": "Main = Table 1 (FWS and FVS on ChicagoFSWild and ChicagoFSWild+). mF1 = mean F1 over words/videos, added as new metric (distinct from F1). Baselines re-implemented by authors. No code found in paper or one web search. P@N/R@N only in appendix Table 7 (secondary).",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Fingerspelling search"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ChicagoFSWild",
+   "ChicagoFSWild+"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "mAP",
+   "mF1"
+  ],
+  "new_metrics": [
+   {
+    "name": "mF1",
+    "url": [],
+    "comments": "Mean F1 score, averaged over query words (text-to-video search) or over videos (video-to-text search)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: all rows (Whole-clip, Attn-KWS, Recognizer, Ext-Det, FSS-Net), FWS and FVS mAP/mF1 on ChicagoFSWild and ChicagoFSWild+ test sets.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our experiments, done on a large public dataset of ASL fingerspelling in the wild, show the importance of fingerspelling detection as a component of a search and retrieval model. Our model significantly outperforms baseline methods adapted from prior work on related tasks.",
+  "comments": ""
+ }
+}

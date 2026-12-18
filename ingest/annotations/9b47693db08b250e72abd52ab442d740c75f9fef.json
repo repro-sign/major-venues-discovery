@@ -1,0 +1,7 @@
+{
+ "paper_id": "9b47693db08b250e72abd52ab442d740c75f9fef",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We describe the considerations and decisions taken regarding what part of the data is to be made public, the necessary quality assurance measures to the data preparation as well as the formats of the published data.",
+ "notes": "Corpus publication report (Public DGS Corpus); no computational method, no experiments. 'Paper is not on Sign Language Processing' would also fit."
+}

@@ -1,0 +1,40 @@
+{
+ "paper_id": "07f6df57145a79c75a81111567d1583ccb7e74ab",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Self-supervised RGB+pose pre-training followed by ISLR fine-tuning; main experiment = Tables 1 (WLASL2000/300, MSASL1000/200; per-instance and per-class top-1/top-5) and 2 (NMFs-CSL top-1/top-5, SLR500 top-1). Pre-training uses the training sets of all four datasets. SLR500 = isolated subset of USTC-CSL (Huang et al. 2018, 500 words, 125,000 samples) -> catalogue name 'USTC-CSL'. Baseline rows are cited and some are 'reproduced by [13]/[26]/[15]' -> copied. Text of Table 1 is garbled; row alignment should be checked on PDF page 6. Ablations on MSASL (Tables 3-6) are secondary. Area includes 'Unsupervised / representation learning' because the contribution is a self-supervised pre-training framework; checker may drop it. Pose from MMPose/RTMPose, AdvFlow model for masking (not datasets).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/dueToLife/CCL-SLR"
+  ],
+  "datasets": [
+   "WLASL",
+   "MS-ASL",
+   "NMFs-CSL",
+   "USTC-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "Per-class accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (WLASL2000, WLASL300, MSASL1000, MSASL200; row 'CCL-SLR (Ours)' and baselines; per-instance and per-class top-1/top-5) and Table 2 (NMFs-CSL top-1/top-5, SLR500 top-1; row 'CCL-SLR (Ours)' and baselines)",
+  "compute_requirements": "All experiments are conducted on 8× NVIDIA RTX 3090 GPUs.",
+  "textual_conclusion": "We conduct comprehensive evaluations on four widely used ISLR datasets, where CCL-SLR consistently achieves impressive performance, thereby validating the effectiveness of our proposed approach.",
+  "comments": "SLR500 in the paper = isolated (500-word) subset of USTC-CSL."
+ }
+}

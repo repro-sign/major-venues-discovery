@@ -1,0 +1,47 @@
+{
+ "paper_id": "7e2c3adcb891b5f8b269ac089ce1e4d66223fb88",
+ "decision": "include",
+ "reason": "",
+ "evidence": "On the Phoenix14T dataset, the contrastive loss alone yields a 16% improvement in Probability of Correct Keypoint over the PT baseline.",
+ "notes": "MJE is DTW-aligned Mean Joint Error -> mapped to existing 'DTW-MJE'. MBAE (mean bone angle error in degrees, DTW minimizing angular differences) added as new; checker may prefer existing 'MPJAE' (Mean Per Joint Angle Error) if considered the same. PCK here uses a joint-specific threshold (alpha=0.2 of bounding-disk radius, DTW-aligned), not 150mm, so added new 'PCK' rather than 'PCK@150mm'. Baseline row '3D cart. (base)' appears re-trained by the authors (no citation in table). Paper header says IVA Adjunct '25, listed here as SLTAT 2025.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/GFaure9/ContQuat-PT"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "DTW-MJE",
+   "MBAE",
+   "PCK"
+  ],
+  "new_metrics": [
+   {
+    "name": "MBAE",
+    "url": [],
+    "comments": "Mean Bone Angle Error: mean angular deviation (degrees) between predicted and reference bone orientations, after DTW alignment minimizing angular differences; lower is better."
+   },
+   {
+    "name": "PCK",
+    "url": [],
+    "comments": "Probability/Percentage of Correct Keypoint: share of predicted joints (projected on x,y plane, after DTW alignment) within a joint-specific threshold alpha (here 0.2) of the radius of the joint's bounding disk around the ground truth; higher is better."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (Phoenix14T test set), all rows: '3D cart. (base)', 'w/ gloss cont.', 'w/ SBERT cont.' variants, 'quaternions' and its contrastive variants; MJE, MBAE, PCK.",
+  "compute_requirements": "Training is conducted on an NVIDIA GeForce RTX 2080 Ti GPU. No significant computational overhead is observed between the baseline and the quaternion-based variant, with training times averaging ∼1h50 for 1000 epochs. Adding contrastive losses substantially increases runtime, requiring ∼3h30 with LSBERTSupCont and up to ∼11h with LGlossSupCont.",
+  "textual_conclusion": "On the Phoenix14T dataset, the contrastive loss alone yields a 16% improvement in Probability of Correct Keypoint over the PT baseline. When combined with quaternion-based pose encoding, the model achieves a 6% reduction in Mean Bone Angle Error.",
+  "comments": "Input is gloss sequences (Phoenix14T glosses); poses extracted with MediaPipe and refined as in Zelinka and Kanis."
+ }
+}

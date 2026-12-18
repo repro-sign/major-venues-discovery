@@ -1,0 +1,43 @@
+{
+ "paper_id": "acd4522cf6e00d2140eec14d5b443f0821364858",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate GRAMMAR-LLM across diverse NLP tasks, including hierarchical classification, sign language translation, and semantic parsing.",
+ "notes": "BORDERLINE on criterion 2: sign language is one of three evaluation tasks of a general grammar-constrained decoding method (other tasks: WoS hierarchical classification, AMR parsing). Included because the SL task uses SL data (ASLG-PC12, text-to-gloss) and translation metrics; exclude as 'Paper is not on Sign Language Processing' if the checker considers SL peripheral. Main experiment taken as the SL part only (Table 3). Test = 2,000 randomly sampled ASLG-PC12 instances (sample not released as far as the paper says). Table 3 text is garbled; numbers were not needed for the fields. 'Validity' added as new metric. No compute stated.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": [
+   "https://github.com/misaelmongiovi/grammarllm"
+  ],
+  "datasets": [
+   "ASLG-PC12"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU",
+   "chrF",
+   "F1",
+   "Validity"
+  ],
+  "new_metrics": [
+   {
+    "name": "Validity",
+    "url": [],
+    "comments": "Percentage of model outputs that conform to the required output constraints (here: consist only of admissible glosses)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: text-to-gloss translation on 2,000 sampled ASLG-PC12 instances, few-shot, LLaMA 1B/8B/70B vs grammar-constrained G-LLaMA 1B/8B/70B; BLEU, ChrF, F1, Validity.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "These findings highlight the impact of GRAMMAR-LLM in enhancing model performance, especially in translation tasks involving limited data and underrepresented domains. Specifically, the grammatical module contributes to selecting glosses that consistently align with the vocabulary, thereby avoiding errors due to the generation of invalid labels.",
+  "comments": "Only the sign language translation experiment (Table 3) is relevant; Tables 1, 2 and 4 are non-SL tasks."
+ }
+}

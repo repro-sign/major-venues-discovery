@@ -1,0 +1,43 @@
+{
+ "paper_id": "7789e88f1a2404dabb4d1ed16692f41513092108",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Borderline on criterion 3: evaluation is largely qualitative (figures); the only numbers are Table 1 (cosine similarity of face embeddings, original vs anonymized, 3 signers). Included as Table 1 gives explicit automatic-metric numbers; checker may exclude. Anonymization included following other ingest annotations (area Generation / production, sub-area Anonymization). Metric mapped to 'Identity Similarity (IDS)' (cosine similarity of face embeddings; here FaceNet/VGGFace2-based identity classifier, used to show identity change rather than preservation); alternative 'Cosine Similarity'. ASLLRP data: paper says 'video datasets distributed through ASLLRP' (examples from Cory_2013-6-27 continuous utterances) -> mapped to 'ASLLRP Sentences (ASLLRP-S)', exact collection not stated. VoxCeleb added because the face module is fine-tuned on a mixed VoxCeleb + ASL-face dataset; no URL in paper. Code: GitHub repos Jeffery9707/DiffSLVA2 (linked in paper) and Jeffery9707/DiffSLVA contain only README + demo GIFs, no code -> N/A.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Anonymization"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ASLLRP Sentences (ASLLRP-S)",
+   "VoxCeleb"
+  ],
+  "new_datasets": [
+   {
+    "name": "VoxCeleb",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [],
+    "comments": "Large-scale speaker identification / talking-head video dataset (Nagrani, Chung, Zisserman 2017, arXiv:1706.08612); no sign language. Used here mixed with ASL face crops to fine-tune the facial expression (image animation) module."
+   }
+  ],
+  "metrics": [
+   "Identity Similarity (IDS)"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: cosine similarity of face embeddings between original and anonymized signers (Signers A, B, C), rows Original and Anonymized.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "From the table, we can see that our anonymized face has a cosine similarity close to 0 with the original face. Therefore, our method has successfully anonymized the signers to a unrelated identity.",
+  "comments": "Quantitative evaluation is only Table 1 (identity change); preservation of linguistic content is shown only qualitatively (Figures 5-7).",
+  "notes": ""
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "paper_id": "05dcdfece56d1869895f53ed581d8ad64118c05f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = Table 1 bottom (video-to-text tasks: Sign2Gloss, Sign2Text, Sign2(Gloss+Text)) on PHOENIX14T; Table 1 top (text-to-text Gloss2Text baselines) and Tables 2-4 (ablations: spatial embedding, #layers, loss weights) are secondary. Spatial embeddings are pretrained CNN features from Koller et al. [39] (CNN+LSTM+HMM trained on PHOENIX sign data by another paper) - not listed as a dataset since the paper only reuses those features; check. Deletion/insertion rates only appear in ablation Tables 2-3. No hardware/training time stated. Rows '[9]' and '[39]' in Table 1 are copied from prior papers.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/neccam/slt"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (bottom, 'Video-to-Text Tasks'): rows 'Our Sign2Gloss', 'Our Sign2Text', 'Our Best Recog. Sign2(Gloss+Text)', 'Our Best Trans. Sign2(Gloss+Text)' (vs. copied rows CNN+LSTM+HMM [39] and Sign2Text [9]), DEV and TEST, WER and BLEU-1..4.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We evaluated our approach on the challenging PHOENIX14T dataset and report state-of-the-art sign language recognition and translation results, in some cases doubling the performance of previous translation approaches.",
+  "comments": "Text-to-text results (Gloss2Text etc., Table 1 top) and ablations (Tables 2-4) are secondary."
+ }
+}

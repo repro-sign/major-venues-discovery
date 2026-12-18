@@ -1,0 +1,51 @@
+{
+ "paper_id": "3211061d5aab73f1d688ae7ae6b4f7b947f42a24",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Inclusion borderline: rule-based (MediaPipe + peak detection + distance-ratio thresholds) estimation of phonological properties (hand dominance, number of hands) of isolated STS dictionary signs, not sign identity. Tagged as Recognition / Isolated signing videos for lack of a better fixed tag; a free tag like 'Phonological feature estimation' could be preferred. No ML training; ranking = full vs short methods. OSF link is stated in paper as 'full data set and code'. Dataset name chosen = dictionary's own name; English alias 'Swedish Sign Language Dictionary'.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://osf.io/x3pvq/"
+  ],
+  "datasets": [
+   "Svenskt teckenspråkslexikon"
+  ],
+  "new_datasets": [
+   {
+    "name": "Svenskt teckenspråkslexikon",
+    "license": "",
+    "url": [
+     "https://teckensprakslexikon.ling.su.se/"
+    ],
+    "signed_languages": [
+     "swl"
+    ],
+    "spoken_languages": [
+     "swe"
+    ],
+    "comments": "Swedish Sign Language online dictionary, Department of Linguistics, Stockholm University; >20,000 sign videos with lexical annotation incl. hand dominance, number of hands and place of articulation. This paper samples 1,292 non-compound signs (downloaded with the signglossR package); the sample data and code are on OSF (https://osf.io/x3pvq/)."
+   }
+  ],
+  "metrics": [
+   "Precision",
+   "Recall",
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (precision/recall/F1 of hand dominance estimation, full vs short method, left/right) and Table 3 (precision/recall/F1 of one- vs two-handed estimation at best factor 1.7/1.8, full vs short method).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The results show that MediaPipe’s tracking of the hands’ location and movement in videos can be used to estimate the articulation phase of signs. Whereas the inclusion of transport movements improves the accuracy for the estimation of hand dominance and number of hands, removing transport movements is crucial for estimating a sign’s place of articulation.",
+  "comments": "Articulation phase is not evaluated directly; place of articulation results only in Figures 9-10 (no numbers)."
+ }
+}

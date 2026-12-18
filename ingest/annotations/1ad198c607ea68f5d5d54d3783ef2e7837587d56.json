@@ -1,0 +1,36 @@
+{
+ "paper_id": "1ad198c607ea68f5d5d54d3783ef2e7837587d56",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "WMT22 SLT shared-task system (DFKI-SLT). Only results on the validation (dev) set, 393 of 420 sentences used; test-set scores are not in the paper (they would be in the WMT22 findings). BLEU-4 is 0.00 everywhere. Text says target is 'Swiss German text' but it is written (standard) German subtitles; spoken language deu. Compute: only runtimes per run in Table 1, no hardware stated.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/DFKI-SignLanguage/slt"
+  ],
+  "datasets": [
+   "WMT-SLT FocusNews"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "BLEU-3",
+   "chrF"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: all 5 configurations (rotation range, patience, LR-scheduler metric, layers), validation set (393 sentences of FocusNews dev), BLEU-4, BLEU-3 and ChrF.",
+  "compute_requirements": "Table 1 lists runtimes per run: 00:21, 00:31, 00:24, 07:44, 04:14 (h); no hardware stated.",
+  "textual_conclusion": "Due to the poor results, very little can be concluded about the effect of the proposed geometric augmentation strategy.",
+  "comments": "Only the FocusNews corpus of WMT-SLT22 was used (SRF not used); results are on the dev set only."
+ }
+}

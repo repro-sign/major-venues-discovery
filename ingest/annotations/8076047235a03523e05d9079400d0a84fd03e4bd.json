@@ -1,0 +1,8 @@
+{
+ "paper_id": "8076047235a03523e05d9079400d0a84fd03e4bd",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper investigates the bitrate–distortion trade-off of different discrete representations for Swedish Sign Language (STS) using the STS Mocap v1 motion capture dataset.",
+ "notes": "Borderline. Work is compression (bitrate vs RMSE reconstruction of mocap joints, K-Means vs RQ-VAE), i.e. below the linguistic level per the instructions; no linguistic units are recognised/produced/evaluated. The authors themselves say: 'it is possible to compare bitrate only against reconstruction quality of the 3D motion, which does not necessarily mean that these representations preserve semantically and phonologically relevant information.' Also: main RMSE results only in a graph (Fig. 1); Table 2 (convex hull %) has numbers; the flow-matching generation demo is qualitative only (jerk in Fig. 3 graph). Data is motion capture (STS Mocap v1); unclear whether it is released. If a checker considers it representation learning for SLP, alternative would be include with area 'Unsupervised / representation learning', metrics RMSE + convex hull volume %.",
+ "fields": {}
+}

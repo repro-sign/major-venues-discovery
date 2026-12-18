@@ -1,0 +1,7 @@
+{
+ "paper_id": "a9e50cacbd7a96d25cafd08546a173e1f2fa54a1",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "A manual annotation approach is used for the investigation of gerunds within the data.",
+ "notes": "Purely linguistic analysis of ISL examples from the Signs of Ireland corpus; also no quantitative experiments."
+}

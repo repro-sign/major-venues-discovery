@@ -1,0 +1,39 @@
+{
+ "paper_id": "d8155a5e0730a5d3aab22b6582f7a862f9065f2a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Two equally important main results: Table 1 (SLT, BLEU) and Table 2 (SLG, back-translation BLEU + FVD). Table 1 supervised baseline rows copied from Albanie 2021, Sincan 2023, Shi 2022. Generation outputs raw video (VideoGPT) - tagged Text-to-video. Back-translation BLEU is listed under BLEU-1/BLEU-4 (no separate metric). No hardware given; limitations only say 'substantial resources for training'.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Text-to-video"
+  ],
+  "code_repos": [
+   "https://github.com/ZhengshengGuo/USLNet"
+  ],
+  "datasets": [
+   "BOBSL",
+   "OpenASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "FVD"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (SLT: USLNet rows, supervised and unsupervised, BOBSL and OpenASL dev/test BLEU-1/BLEU-4) and Table 2 (SLG: USLNet-P and USLNet, back-translation BLEU-1/BLEU-4 and FVD).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experimental results on the large-scale sign dataset such as BOBSL and OpenASL reveal that USLNet achieves competitive performance compared to the supervised approach.",
+  "comments": ""
+ }
+}

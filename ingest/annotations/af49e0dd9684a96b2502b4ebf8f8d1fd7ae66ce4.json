@@ -1,0 +1,36 @@
+{
+ "paper_id": "af49e0dd9684a96b2502b4ebf8f8d1fd7ae66ce4",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = How2Sign text-to-video retrieval: Table 1 ('Our main results on sign language retrieval are summarised in Tab. 1') plus the final benchmark Table 6 (SR+CM combination, T2V/V2T). PHOENIX-2014-T retrieval (Table 7) explicitly 'not our central focus' -> not listed. WLASL and MS-ASL listed because their training sets are used for joint training / dictionary spotting in SPOT-ALIGN that produces the embeddings of the main experiment. BOBSL listed (borderline): the I3D is initialised from a BOBSL-pretrained BSL model and BOBSL features are a baseline row in Table 1. Kinetics is also a baseline row (features of a Kinetics-trained I3D) but only as a pretrained model, so not listed. The new manually verified ASL sign recognition test set (2,212 sign-category pairs, on project page) is only used for Fig. 4 (secondary), not added. No official code repo found: the paper links only the project page https://imatge-upc.github.io/sl_retrieval/ (GitHub repo imatge-upc/sl_retrieval contains only the web page, no code). Sub-area tag 'Text-to-video retrieval' is free-form.",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-video retrieval"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "How2Sign",
+   "WLASL",
+   "MS-ASL",
+   "BOBSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "R@K",
+   "MedianRank"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (How2Sign test set, T2V retrieval; all sign video embedding rows, both Sign Recognition and Cross-Modal Embeddings columns, R@1/R@5/R@10/MedR) and Table 6 (SR, CM, SR+CM; T2V and V2T, R@1/R@5/R@10/MedR).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We conclude that sign recognition provides complementary cues to our cross-modal embedding training, significantly boosting the final performance.",
+  "comments": "Main results on How2Sign (Tables 1 and 6); PHOENIX-2014-T retrieval baselines in Table 7 are secondary."
+ }
+}

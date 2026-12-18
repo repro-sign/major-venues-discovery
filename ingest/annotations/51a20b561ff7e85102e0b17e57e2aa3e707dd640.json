@@ -1,0 +1,7 @@
+{
+ "paper_id": "51a20b561ff7e85102e0b17e57e2aa3e707dd640",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We report the results of a small-scale study, in which we measured (i) the average time required for two trained transcribers to complete a transcription and (ii) the similarity of their independently produced transcriptions.",
+ "notes": "Manual HamNoSys transcription study for a cross-linguistic lexical database; Levenshtein distance only measures inter-transcriber agreement, no computational SLP system."
+}

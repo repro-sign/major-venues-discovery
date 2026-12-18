@@ -1,0 +1,42 @@
+{
+ "paper_id": "604cc00ff6a4d57d97856b49be4df89452cf30a8",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Shared-task findings paper. Official ranking (Table 5) is by human evaluation only, but automatic metrics (BLEU, chrF, BLEURT) for all submissions are reported in Table 8, so criterion 3 is met - checker should confirm inclusion. Only DSGS->German track received submissions. Datasets: reused ingest-proposed 'SRF DSGS Daily news broadcast: video and original subtitle data' (SRF23; there is a near-duplicate proposal 'SRF DSGS Daily News Broadcast' - should be merged) and 'SignSuisse' (paper uses the released 'Signsuisse DSGS/LSF/LIS lexicon' release 2.0 on SWISSUbase, derived from the SGB-FSS dictionary). OpenASL and WLASL used by TTIC for pre-training/fine-tuning, BSL-1K only via KnowComp's pre-trained I3D - borderline, added per instructions. WMT-SLT22 dev/test suggested as dev data; not listed. Code repo: WMT-SLT/wmt-slt23 contains only human evaluation scripts; participant code links in Table 4 are not recoverable from text. Human evaluators: three hearing? trained DSGS interpreters, native German speakers (target audience for German output).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Pose-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/WMT-SLT/wmt-slt23"
+  ],
+  "datasets": [
+   "SRF DSGS Daily news broadcast: video and original subtitle data",
+   "SignSuisse",
+   "OpenASL",
+   "WLASL",
+   "BSL-1K"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU",
+   "chrF",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 8, all submissions (BASELINE, CASIA, KNOWCOMP, TTIC), BLEU/chrF/BLEURT on the full test set (all), Signsuisse (SS) and SRF23 subsets, DSGS-to-German; official human-evaluation ranking in Table 5.",
+  "compute_requirements": "They ran their experiments on an NVIDIA GeForce GTX 1080 Ti with 11G VRAM. [KNOWCOMP] / In contrast to KNOWCOMP, the TTIC team used 8 GPUs to train their system.",
+  "textual_conclusion": "Overall, we observed low system performance with an average human evaluation score of about 1 out of 100 (for the best-performing system), which is not usable in practice.",
+  "comments": "Only the DSGS-to-German track had submissions; official ranking (Table 5) is based on human evaluation, automatic scores in Table 8. Compute statements refer to individual participant systems.",
+  "notes": "Shared-task findings paper. Official ranking (Table 5) is by human evaluation only, but automatic metrics (BLEU, chrF, BLEURT) for all submissions are reported in Table 8, so criterion 3 is met - checker should confirm inclusion. Only DSGS->German track received submissions. Datasets: reused ingest-proposed 'SRF DSGS Daily news broadcast: video and original subtitle data' (SRF23; there is a near-duplicate proposal 'SRF DSGS Daily News Broadcast' - should be merged) and 'SignSuisse' (paper uses the released 'Signsuisse DSGS/LSF/LIS lexicon' release 2.0 on SWISSUbase, derived from the SGB-FSS dictionary). OpenASL and WLASL used by TTIC for pre-training/fine-tuning, BSL-1K only via KnowComp's pre-trained I3D - borderline, added per instructions. WMT-SLT22 dev/test suggested as dev data; not listed. Code repo: WMT-SLT/wmt-slt23 contains only human evaluation scripts; participant code links in Table 4 are not recoverable from text. Human evaluators: three hearing? trained DSGS interpreters, native German speakers (target audience for German output)."
+ }
+}

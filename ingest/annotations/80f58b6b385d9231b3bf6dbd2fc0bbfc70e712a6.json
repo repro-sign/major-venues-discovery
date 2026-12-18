@@ -1,0 +1,7 @@
+{
+ "paper_id": "80f58b6b385d9231b3bf6dbd2fc0bbfc70e712a6",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this study, we conduct a study of nonmanual question marking, using data from the Balinese Homesign Corpus",
+ "notes": "Sign-linguistic study of homesign; OpenFace head-pitch is used only as a measurement tool for statistical analysis (mixed-effects regression, smoothing). No automatic-metric evaluation of an SLP task, so 'Does not have quantitative experiments' would also apply."
+}

@@ -1,0 +1,51 @@
+{
+ "paper_id": "3e0d86f00b9de6e1b08e9e42c66c6163f354552b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Tamaththul3D is benchmarked against seven existing methods on the SGNify dataset, spanning general whole-body estimators, sign-language-specific reconstruction methods, and the strongest prior baseline DexAvatar. Tab. 1 reports PA-MPVPE for body, left hand, and right hand",
+ "notes": "BORDERLINE on criterion 2: 3D SMPL-X avatar/pose reconstruction from monocular signing video, no recognition/production of sign units. Earlier annotations in this ingest are split (DexAvatar a7737f31 and an SGNify-based paper 7db04718 were included as 'Avatar systems'; 0b6a97ec was excluded as below the linguistic level). I included for consistency with DexAvatar, the closest analogue; checker may exclude with 'Paper is not on Sign Language Processing'. Main experiment = Table 1 on the SGNify mocap dataset (57 DGS signs); that dataset has no proper name and is recorded as 'unnamed-needs-pocketbase-id' as in the DexAvatar annotation (other annotations cite https://sgnify.is.tue.mpg.de, but the URL is not in this paper and I did not open it, so url is left empty). Isharah-500 (title focus) is only used for qualitative results and a 2D reprojection check, so not listed in datasets; checker may add 'Isharah CSLR' (the catalogue record is the Isharah CSLR benchmark, of which Isharah-500 is a subset). PA-MPVPE proposed as new metric (catalogue has MPJPE and TR-V2V, which are different). Table 1 rows marked † are quoted from published results -> copied_scores yes. Only a project page (https://eyadalgha.github.io/tamaththul3dio/) is given; no code repository found (one web search). Table 4 (runtime/jitter vs DexAvatar) is secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Avatar systems"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "SGNify motion-capture evaluation dataset (Forte et al., CVPR 2023, 'Reconstructing signing avatars from video using linguistic priors', MPI-IS): videos of isolated German Sign Language signs with ground-truth SMPL-X annotations from high-quality motion capture. Has no proper name ('the SGNify mocap dataset'); same dataset already proposed under this placeholder by the DexAvatar annotation."
+   }
+  ],
+  "metrics": [
+   "PA-MPVPE"
+  ],
+  "new_metrics": [
+   {
+    "name": "PA-MPVPE",
+    "url": [],
+    "comments": "Procrustes-aligned mean per-vertex position error (mm) between reconstructed and ground-truth SMPL-X meshes, computed separately for body, left hand and right hand."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: PA-MPVPE (mm) for Body, L. Hand, R. Hand on the SGNify dataset, row 'Tamaththul3D' vs. baselines (OSX rerun; others quoted). Ablations in Tables 2-3 on the same data.",
+  "compute_requirements": "All experiments were conducted on an NVIDIA RTX 5070 Ti with 16GB GPU memory and 32GB CPU memory. The full pipeline processes a 150-frame SSL video at 30 fps in roughly 100 seconds (0.67 s/frame), compared to 54 minutes (21.60 s/frame) for DexAvatar on identical hardware.",
+  "textual_conclusion": "Tamaththul3D achieves up to 32% lower hand error than prior methods, runs 32× faster than the strongest baseline, and generalizes across five typologically distinct sign languages without dataset-specific adaptation.",
+  "comments": "Quantitative results only on the SGNify mocap benchmark (DGS); Isharah-500 (Saudi SL) results are qualitative plus a 2D reprojection check, and the produced SMPL-X annotations are not released. No training: pretrained SMPLer-X, WiLoR and MediaPipe are combined with geometric IK and per-frame optimisation."
+ }
+}
