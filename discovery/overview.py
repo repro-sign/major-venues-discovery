@@ -130,7 +130,7 @@ if(rest&&dok)cv[r.v]=(cv[r.v]||0)+1;if(rest&&vok)for(const d of r.d)cd[d]=(cd[d]
 $('#num').textContent=n===N?n+' papers':n+' of '+N+' papers';
 draw(BV,cv,v,'bars','more','venues');draw(BD,cd,ds,'dbars','dmore','datasets')}}
 for(const i of ['#q','#v','#t','#a','#y1','#y2'])$(i).addEventListener('input',go);
-T.forEach(b=>b.onclick=()=>{{T.forEach(x=>x.setAttribute('aria-selected',x===b));$('#tabnote').textContent=b.dataset.note;go()}});
+T.forEach(b=>b.onclick=()=>{{T.forEach(x=>x.setAttribute('aria-selected',x===b));$('#y1').value=b.dataset.p==='i'?'':'2017';$('#tabnote').textContent=b.dataset.note;go()}});
 $('#tabnote').textContent=T[0].dataset.note;
 $('#bars').addEventListener('click',e=>{{const b=e.target.closest('button[data-v]');if(!b)return;$('#v').value=$('#v').value===b.dataset.v?'':b.dataset.v;go();$('#papers').scrollIntoView()}});
 $('#dbars').addEventListener('click',e=>{{const b=e.target.closest('button[data-v]');if(!b)return;ds=ds===b.dataset.v?'':b.dataset.v;go();$('#papers').scrollIntoView()}});
