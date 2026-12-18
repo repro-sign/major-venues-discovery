@@ -1,0 +1,46 @@
+{
+ "paper_id": "95289bab81d0e0bb8d0e3e524bf22395ad213263",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as Tables 1-3 (How2Sign, PHOENIX-2014T, CSL-Daily), since the abstract reports all three; the paper says it 'focuses on' How2Sign, so a reviewer could restrict to Table 1. BSL-1K added because the I3D sign encoder is pre-trained on it as part of the system ('we first pre-train the I3D network on BSL-1K'), borderline. CLIP ViT-B/32 init not listed. Copied scores: SA-SR/SA-CM/SA-COMB [19], Translation [4] and CiCo [14] rows are taken from prior work; CiCo* is re-implemented. MeanRank proposed as new metric (MnR); ablations (Tables 4-7) on How2Sign are secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Sign-text retrieval"
+  ],
+  "code_repos": [
+   "https://github.com/xua222/UPRet"
+  ],
+  "datasets": [
+   "How2Sign",
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "BSL-1K"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "R@K",
+   "MedianRank",
+   "MeanRank"
+  ],
+  "new_metrics": [
+   {
+    "name": "MeanRank",
+    "url": [],
+    "comments": "Mean rank (MnR): average rank position of the ground-truth item in the retrieval list over all queries; lower is better."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 1 (How2Sign), 2 (PHOENIX-2014T) and 3 (CSL-Daily): row UPRet and baselines, T2V and V2T, R@1/R@5/R@10, MedR, MnR",
+  "compute_requirements": "We conducted experiments on 4 NVIDIA A100 GPUs with a batch size 512 in 200 epochs, and set sample number K to 2 as default.",
+  "textual_conclusion": "Experiments on three benchmarks demonstrate the effectiveness of our method, which achieves state-of-the-art results on How2Sign (59.1%), PHOENIX-2014T (72.0%), and CSL-Daily (78.4%).",
+  "comments": "Main results on How2Sign (Table 1), additional benchmarks PHOENIX-2014T (Table 2) and CSL-Daily (Table 3).",
+  "notes": "Main experiment taken as Tables 1-3 (How2Sign, PHOENIX-2014T, CSL-Daily), since the abstract reports all three; the paper says it 'focuses on' How2Sign, so a reviewer could restrict to Table 1. BSL-1K added because the I3D sign encoder is pre-trained on it as part of the system ('we first pre-train the I3D network on BSL-1K'), borderline. CLIP ViT-B/32 init not listed. Copied scores: SA-SR/SA-CM/SA-COMB [19], Translation [4] and CiCo [14] rows are taken from prior work; CiCo* is re-implemented. MeanRank proposed as new metric (MnR); ablations (Tables 4-7) on How2Sign are secondary."
+ }
+}

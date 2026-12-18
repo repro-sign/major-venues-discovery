@@ -1,0 +1,62 @@
+{
+ "paper_id": "a78e125615fa337e9bb592344ed9b0360d7ffd3a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "It yields an average precision of P = 0.53 (with the criterion IoU ≥ 0.1), and P = 0.4 with IoU ≥ 0.4.",
+ "notes": "Main experiment taken as the LSF automatic evaluation against the Mediapi-signary ground truth (Sec. 5.4 text: P=0.53/0.4 at IoU 0.1/0.4) plus Table 1 (refinement, P/R/F1). LSM results are only manual checks (Table 2, precision ~0.1) and manual review, so no automatic metric there; TV-UNAM listed anyway since title stresses both languages and it is borderline. Table 2 manual verification was done by the authors/annotators (not stated who), treated as annotation, not human evaluation by the target audience. Mediapi-signary (Lascar et al. 2024) not in catalogue; no URL given in paper. TV-UNAM: LSM code 'mfs' assumed (ISO 639-3 for Mexican Sign Language). Swin3D BOBSL-pretrained model only used as feature extractor, BOBSL not listed. No code link in paper; one web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Sign spotting"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Mediapi-RGB",
+   "Mediapi-signary",
+   "TV-UNAM"
+  ],
+  "new_datasets": [
+   {
+    "name": "Mediapi-signary",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "fsl"
+    ],
+    "spoken_languages": [
+     "fra"
+    ],
+    "comments": "Bilingual LSF/French lexicon (signary) built from Mediapi-RGB with minimal supervision and manually checked by an expert (Lascar, Gouiffès, Braffort, Danet, 'Annotation of LSF subtitled videos without a pre-existing dictionary', sign-lang@LREC-COLING 2024). 445 classes with 15k sign occurrences with temporal intervals; used as ground truth for sign annotation evaluation."
+   },
+   {
+    "name": "TV-UNAM",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "mfs"
+    ],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "220 hours of live Spanish-to-Mexican Sign Language (LSM) interpreted broadcasts produced by UNAM ('La UNAM responde' video series), cropped to the interpreter, with WhisperX automatic Spanish transcripts. Collected by de la Garza et al. for 'Extracting Signs from Weakly Aligned Sign Language Corpora: A Study on LSF and LSM' (sign-lang@LREC 2026); authors state the resulting corpora will be made publicly available; no URL given. ad-hoc dataset created for this paper; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "Precision",
+   "Recall",
+   "F1",
+   "True positives"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "LSF results: Sec. 5.4 automatic evaluation against Mediapi-signary ground truth (average precision P=0.53 at IoU>=0.1 and P=0.4 at IoU>=0.4, ~2K predictions) and Table 1 (refinement with tau_s=0.4: Baseline vs nf=4 vs nf=6; C, N, TP, P, R, F1).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Around 41 LSM sign categories are collected, and 2k categories in LSF after refinement. The first evaluation of these corpora suggest promising results.",
+  "comments": "Main automatic evaluation is on LSF (Mediapi-RGB vs Mediapi-signary); LSM results are only manually checked."
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "paper_id": "84c8a1c6f8c519afab90181285fc53172e9106a9",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this paper, the main features of this package are introduced.",
+ "notes": "Software/tool description of an R package (accessing dictionaries, image/video processing, ELAN/OpenPose helpers); no experiments or numerical results.",
+ "fields": {}
+}

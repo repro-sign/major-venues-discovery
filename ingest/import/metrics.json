@@ -156,6 +156,11 @@
    "comments": "Mean absolute error between predicted and gold sequences of SignWriting (FSW) positional numbers (x, y), zero-padded when lengths differ; lower is better."
   },
   {
+   "name": "General IoU",
+   "url": [],
+   "comments": "Mean of two aggregated temporal IoUs: average over ground-truth segments of the max IoU with any predicted segment, and average over predicted segments of the max IoU with any ground-truth segment (IoU set to 0 for misclassified segments at labeled levels)."
+  },
+  {
    "name": "BLEU-char",
    "url": [
     "https://github.com/mjpost/sacrebleu"
@@ -190,6 +195,28 @@
    "name": "maxF1",
    "url": [],
    "comments": "Maximum over detection thresholds of the F1 score computed from term-averaged (query-averaged) precision and recall in keyword search."
+  },
+  {
+   "name": "Precision@10",
+   "url": [],
+   "comments": "Retrieval precision among the 10 highest-ranked items (fraction of the top-10 retrieved pose sequences that are the same sign as the query)."
+  },
+  {
+   "name": "SkeletonVAE Score",
+   "url": [],
+   "comments": "L2 distance between DTW-aligned per-frame 10-d beta-VAE latent trajectories of reference and hypothesis poses (SkeletonVAE of Cory et al. 2024); variant SVAEn normalized by DTW path length."
+  },
+  {
+   "name": "SignCLIPScore",
+   "url": [
+    "https://github.com/J22Melody/fairseq/tree/main/examples/MMPT#demo-and-model-weights"
+   ],
+   "comments": "Dot product of SignCLIP embeddings: pose-to-pose (P-P, reference-based) or pose-to-text (P-T, reference-free) similarity, following CLIPScore."
+  },
+  {
+   "name": "Accuracy parity",
+   "url": [],
+   "comments": "Ratio of model accuracy on one demographic group to another (here female Top-1 accuracy divided by male Top-1 accuracy); 1 = parity."
   },
   {
    "name": "Mean t-statistic",
@@ -334,9 +361,49 @@
    "comments": "Kendall rank correlation coefficient with tie correction, used to correlate metric scores with reference scores/human judgments."
   },
   {
+   "name": "MeanRank",
+   "url": [],
+   "comments": "Mean rank (MnR): average rank position of the ground-truth item in the retrieval list over all queries; lower is better."
+  },
+  {
    "name": "ΔNLL",
    "url": [],
    "comments": "Change in token-level negative log-likelihood of the reference token (teacher-forced) when a model component/input stream is suppressed, averaged over tokens; higher means the component matters more."
+  },
+  {
+   "name": "Coverage (UTD)",
+   "url": [],
+   "comments": "Unsupervised term discovery coverage: total duration of non-overlapping discovered segments divided by the duration of all discoverable target segments (glosses occurring more than once)."
+  },
+  {
+   "name": "Matching precision",
+   "url": [],
+   "comments": "Zero Resource term-discovery metric (Ludusan et al. 2014): precision of substring matches between transcriptions of pairs of discovered segments within a cluster."
+  },
+  {
+   "name": "Matching recall",
+   "url": [],
+   "comments": "Zero Resource term-discovery metric (Ludusan et al. 2014): recall of discovered segment-pair substring matches over all discoverable matches."
+  },
+  {
+   "name": "Matching F-score",
+   "url": [],
+   "comments": "Combination of matching precision and recall (Ludusan et al. 2014 term-discovery evaluation)."
+  },
+  {
+   "name": "Grouping precision",
+   "url": [],
+   "comments": "Zero Resource term-discovery metric (Ludusan et al. 2014): share of intra-cluster segment pairs that have the same transcription."
+  },
+  {
+   "name": "Grouping recall",
+   "url": [],
+   "comments": "Zero Resource term-discovery metric (Ludusan et al. 2014): share of same-transcription segment pairs that are grouped in the same cluster."
+  },
+  {
+   "name": "Grouping F-score",
+   "url": [],
+   "comments": "Combination of grouping precision and recall (Ludusan et al. 2014 term-discovery evaluation)."
   },
   {
    "name": "top-50 accuracy",
@@ -491,6 +558,11 @@
    "comments": "d_eff = (sum of covariance eigenvalues)^2 / sum of squared eigenvalues of the latent covariance matrix (Del Giudice 2021)."
   },
   {
+   "name": "AKD",
+   "url": [],
+   "comments": "Average Keypoint Distance: mean Euclidean distance between normalized facial and hand keypoints of generated and ground-truth frames (keypoints detected by a pose estimator)."
+  },
+  {
    "name": "Sign Density Ratio (SDR)",
    "url": [],
    "comments": "Per gloss, mean intra-gloss embedding distance divided by mean inter-gloss distance (Fisher-ratio style), averaged over glosses; lower = less dense, more discriminative representations."
@@ -504,6 +576,11 @@
    "name": "Hand Pose",
    "url": [],
    "comments": "Mean absolute distance between 2D hand keypoints of generated and ground-truth hand images, estimated with a pre-trained hand pose model (Ge et al. 2019); lower is better."
+  },
+  {
+   "name": "KNN accuracy",
+   "url": [],
+   "comments": "k-nearest-neighbour classification accuracy of generated motions in a feature space, i.e. whether generated samples lie close to ground-truth samples of the same gloss class."
   },
   {
    "name": "SLR-Acc",

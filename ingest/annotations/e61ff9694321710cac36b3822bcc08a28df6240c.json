@@ -1,0 +1,37 @@
+{
+ "paper_id": "e61ff9694321710cac36b3822bcc08a28df6240c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment spans Tables 1-3 (G2P adversarial, T2P adversarial, multi-channel non-manual G2P), all on PHOENIX14T; the contribution covers both adversarial training and non-manual production, so I kept all three. The 'Regression [42]' rows cite Saunders et al. (Progressive Transformers) and are likely copied from that paper -> copied_scores yes; checker please verify (they could be re-runs). No code link in paper; one web search found no official repo -> N/A. Metrics via back-translation; Translation not added to area, consistent with earlier Text-to-pose records. 'ROUGE' unspecified in paper.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-pose",
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (G2P: Regression [42], Adversarial, Conditional Adv.), Table 2 (T2P: Regression [42], Conditional Adv.) and Table 3 (G2P non-manual / manual+non-manual, Regression vs Adversarial); dev and test, back-translation BLEU-1..4 and ROUGE on PHOENIX14T.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We evaluated on the PHOENIX14T dataset, showcasing the effectiveness of our adversarial approach by reporting state-of-the-art results for manual production and setting baselines for non-manuals.",
+  "comments": "Scores are back-translation scores computed with a pre-trained SLT model (Camgoz et al. 2020)."
+ }
+}

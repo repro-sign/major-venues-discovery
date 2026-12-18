@@ -1,0 +1,7 @@
+{
+ "paper_id": "21546b3f99635ed8d52ef454d643cfb11ecb43c4",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this article we describe a collocation summary generated from DGS Corpus data which is used for WSD as well as in entry-writing.",
+ "notes": "Gloss-based collocation views (PMI) and GermaNet supersense bootstrapping for DGS lexicography; computational but only illustrated with screenshots/examples. Only numbers are coverage stats (supersenses assigned to 94% of subtypes), no evaluation with automatic metrics. Arguably also borderline 'not SLP' (lexicography tool)."
+}

@@ -1,0 +1,34 @@
+{
+ "paper_id": "b69d58f596515f65368151c82360274759585b8a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "our method achieves up to 69% top-10 accuracy on the 2,000-word subset of the WLASL dataset",
+ "notes": "Uses official WLASL2000 split. Baseline rows (Pose-GRU, Pose-TGCN, I3D, VGG-GRU) cited from [10]/[11] -> copied. Wording 'communication with impaired individuals' and 'hard-of-hearing and/or speaking people' is slightly non-inclusive but not derogatory; set no. No compute stated. No code link in paper; one web search found no repo. Conclusion's 69% comes from validation curve (Table 2 test-ish value 68.97).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (WLASL-2000), three Transformer encoder rows (Hands+Body; Hands+Body+Face Mesh; with Focus Projection) and literature baselines; Top-1, Top-5, Top-10 accuracy.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Despite its simplicity, the proposed model achieved an improved accuracy of 69% compared to the current state-of-the-art models (66%), highlighting its potential as a viable and efficient alternative.",
+  "comments": ""
+ }
+}

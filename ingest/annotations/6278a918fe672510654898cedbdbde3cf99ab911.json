@@ -1,0 +1,7 @@
+{
+ "paper_id": "6278a918fe672510654898cedbdbde3cf99ab911",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "The Libras Portal is a platform that makes available in one place a series of materials and tools related to the Brazilian Sign Language (Libras) that integrate the documentation of Libras.",
+ "notes": "Web portal / documentation platform description (architecture, HCI design); no computational processing of sign units and no experiments either."
+}

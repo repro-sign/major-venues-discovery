@@ -1,0 +1,38 @@
+{
+ "paper_id": "13ce8c737a71c9a365bcd48ed17d3803ae2a18e0",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Code repo not in paper; found via web search and confirmed by opening the GitHub page (README: 'Official implementation of SAGE'). copied_scores yes: baselines in Table 1 are prior papers' numbers (Table 2 marks only reproduced runs with †). Ethics: none; reference [31] title contains 'Deaf and Dumb' (1853 journal name), not authors' wording.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/JianHe0628/SAGE"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'SAGE (Ours)' vs gloss-free baselines, PHOENIX14T test set, BLEU-1..4 and ROUGE-L.",
+  "compute_requirements": "Training is performed for 80 epochs on a single NVIDIA A100 GPU. (Table 3: SAGE ~60GB VRAM, ~3×RTX3090)",
+  "textual_conclusion": "On PHOENIX14T, our method surpasses prior state-of-the-art, especially under matched sequence lengths. These results highlight the effectiveness of our approach for efficient gloss-free SLT.",
+  "comments": ""
+ }
+}

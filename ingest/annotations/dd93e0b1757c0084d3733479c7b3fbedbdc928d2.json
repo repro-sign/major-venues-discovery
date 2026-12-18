@@ -1,0 +1,38 @@
+{
+ "paper_id": "dd93e0b1757c0084d3733479c7b3fbedbdc928d2",
+ "decision": "include",
+ "reason": "",
+ "evidence": "On PHOENIX-2014, HyperSign achieves WERs of 18.2% and 18.8% on DEV and TEST",
+ "notes": "Main experiment = Table 1 (SLR, WER) and Table 2 (SLT, ROUGE/BLEU4); both stressed in title. Paper's metrics section says ROUGE-L (Lin 2004), tables label 'ROUGE' -> ROUGE-L. Baseline rows cite other papers, so copied_scores=yes. Pose (HRNet keypoints) extracted from video -> video sub-areas. No code link in paper; web search found none for this paper (github.com/Triver-ac/HyperSign is a different NAACL 2025 paper).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos",
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (WER DEV/TEST on PHOENIX-2014, PHOENIX-2014T, CSL-Daily; row 'HyperSign (Ours)' vs RGB- and skeleton-based baselines) and Table 2 (ROUGE/BLEU4 DEV/TEST on PHOENIX-2014T and CSL-Daily; row 'HyperSign (Ours)' vs baselines).",
+  "compute_requirements": "All experiments are conducted on a single NVIDIA RTX A4000 GPU using the PyTorch 2.6.0 framework under the Ubuntu 20.04.6 operating system.",
+  "textual_conclusion": "Experimental results show that HyperSign outperforms existing skeleton-based approaches in both accuracy and efficiency across multiple benchmarks.",
+  "comments": "Ablations (Tables 4, 5) and efficiency (Table 3) are on PHOENIX-2014T and secondary."
+ }
+}

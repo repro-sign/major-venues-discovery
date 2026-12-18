@@ -1,0 +1,37 @@
+{
+ "paper_id": "e2a56a27010a60fb9820c94adf8e361633d27fe1",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Through this disentanglement of tasks, we achieve state-of-the-art BLEU and Rouge scores on the Meine DGS Annotated (mDGS) dataset, demonstrating a substantial BLUE-1 improvement of 37.88% in Text to Gloss (T2G) Translation.",
+ "notes": "Main experiment taken as the S&R vs. baselines comparison in Tables 6 (PHOENIX14T) and 7 (mDGS): abstract stresses mDGS only, but contributions and conclusion claim SOTA on both, so both included; a checker may want to restrict to Table 7/mDGS only. mDGS = Public DGS Corpus 3rd release (Konrad et al. 2020) -> mapped to catalogue 'DGS Corpus'. Paper says 'Rouge' without specifying the variant -> 'ROUGE'. No code link in paper; one web search found no official repo. Latency (Table 5) is a secondary experiment, not listed. No ethical issues spotted.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "DGS Corpus",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 7 (mDGS) and Table 6 (PHOENIX14T): rows 'GS' and 'S&R' plus the T2G transformer baseline, dev and test sets, BLEU-1 to BLEU-4 and ROUGE (rows citing Stoll et al. 2018, Saunders et al. 2020c/2022, Li et al. 2021 are copied).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Finally, we showed the result of combining the GS with the statistical reordering mapping, finding the S&R approach outperformed a neural editing program (Li et al., 2021), RNN (Stoll et al., 2018) and a basic transformer (Saunders et al., 2022).",
+  "comments": "Main results on mDGS (Table 7, stressed in abstract) and PHOENIX14T (Table 6). Tables 1-4 are component ablations (GS, GR)."
+ }
+}

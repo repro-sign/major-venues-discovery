@@ -1,0 +1,35 @@
+{
+ "paper_id": "d370d25ba348f33bb5a5ff10d78b5dc9630694ec",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our model outperforms the state-of-the-art results by 1.1%/0.7% on the dev set and the test set of the PHOENIX-2014 dataset, and achieves competitive results on the PHOENIX-2014-T dataset.",
+ "notes": "Main experiment = Table 2 (PHOENIX-2014) and Table 3 (PHOENIX-2014-T), both stressed in abstract/conclusion. Prior-work rows are cited (copied). Table 2 has del/ins columns -> Deletion rate / Insertion rate. Ablations in Figs 2-3 / Table 1 are secondary. No code link in paper; one web search found no official repo. ResNet18 pre-trained on ImageNet only (not listed). Table 3 garbled in text extraction; numbers not needed here but reviewer should check page 14 of PDF.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (PHOENIX-2014, dev/test del/ins and WER; rows Baseline, SFD, SFD+SGS, SFD+SGS+DFL, SFD+SGS+SFL, SFD+SGS+SFL+LM) and Table 3 (PHOENIX-2014-T, dev/test WER, row SFD+SGS+SFL).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our model outperforms the state-of-the-art results by 1.1%/0.7% on the dev set and the test set of the PHOENIX-2014 dataset, and achieves competitive results on the PHOENIX-2014-T dataset.",
+  "comments": "Main results on PHOENIX-2014 (Table 2) and PHOENIX-2014-T (Table 3)."
+ }
+}

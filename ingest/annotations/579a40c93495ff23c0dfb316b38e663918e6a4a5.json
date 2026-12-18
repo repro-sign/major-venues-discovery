@@ -1,0 +1,8 @@
+{
+ "paper_id": "579a40c93495ff23c0dfb316b38e663918e6a4a5",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this position paper, we reviewed sign language papers related to deep learning published in the last ten years to explore the reasons for this gap.",
+ "notes": "Position/survey paper; Table 1 is a corpus overview, no experiments.",
+ "fields": {}
+}

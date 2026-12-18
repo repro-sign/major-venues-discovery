@@ -1,0 +1,37 @@
+{
+ "paper_id": "2a79bb407bd22b99fe0f609e4d34d5296854c824",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments on the CSL-Daily benchmark [88] demonstrate Geo-Sign's efficacy.",
+ "notes": "Main experiment = CSL-Daily SLT (Table 1), stressed in intro; How2Sign (Table 2) and WLASL2000 ISLR (Table 3) are secondary. CSL-News listed because the ST-GCN weights used were pre-trained on it by Uni-Sign (borderline: authors did not pre-train themselves). Table 1 prior-art rows are copied from other papers. Input is pose keypoints -> 'Pose-to-text'; could also be considered Video-to-text.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/ed-fish/geo-sign"
+  ],
+  "datasets": [
+   "CSL-Daily",
+   "CSL-News"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (CSL-Daily), section 'Our Models and Baselines': Uni-Sign (Pose), Uni-Sign (Pose+RGB), Geo-Sign Euclidean/Hyperbolic Pooled/Token; dev and test B-1, B-4, R-L.",
+  "compute_requirements": "Hardware: 4 NVIDIA RTX 3090 GPUs. Training Time: Approximately 10 hours for 40 epochs of fine-tuning on CSL-Daily.",
+  "textual_conclusion": "Our skeletal-based approach not only achieves a +1.81 BLEU4 and +3.03 ROUGE score over state-of-the-art pose-based methods but also matches the performance of comparable vision-based networks.",
+  "comments": "Main results on CSL-Daily; How2Sign (Table 2) and WLASL2000 (Table 3) results are secondary."
+ }
+}

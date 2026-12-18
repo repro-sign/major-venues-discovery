@@ -1,0 +1,51 @@
+{
+ "paper_id": "215ba1381f84aea649404af79339cd9bc1419c14",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Table 1 is garbled in the text but the values are consistent with the deltas given in the prose (mono/joint/+FT: PHOENIX14T 9.56/4.27/9.71; GSL 94.38/63.07/95.12; LSA-T 1.18/0.48/0.94; ISL 2.61/0.59/2.71). Code: footnote says 'Url anonimized for review purposes' also in the ACL Anthology version (checked page 2 of the Anthology PDF); one web search found no repo, so N/A. The cited 'SLT datasets downloader' GitHub repository (Bianco, 2025) is the data layer, its URL is not given. ISLTranslate is new: GitHub repo github.com/Exploration-Lab/ISLTranslate opened, README names the paper/authors and CC BY-NC 4.0, but the README also confusingly refers to 'CISLR' in the license part, so please check the license. GSL matched to catalogue 'GSL' (Adaloglou et al. 2020; paper also calls it 'Greek Elementary'). Score of BLEU-4 is case-insensitive.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "GSL",
+   "LSA-T",
+   "ISLTranslate"
+  ],
+  "new_datasets": [
+   {
+    "name": "ISLTranslate",
+    "license": "CC BY-NC 4.0",
+    "url": [
+     "https://github.com/Exploration-Lab/ISLTranslate"
+    ],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "ISLTranslate: Dataset for Translating Indian Sign Language (Joshi, Agrawal, Modi; Findings of ACL 2023, IIT Kanpur Exploration Lab). About 31k ISL video / English sentence-phrase pairs; a random sample validated by a certified ISL signer. Distributed via GitHub/Hugging Face (videos, CSV of translations, MediaPipe Holistic pose features)."
+   }
+  ],
+  "metrics": [
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, all rows (PHOENIX14T, GSL, LSA-T, ISL-Translate) and all columns (Monolingual, Joint, +Fine-tune), test sets, BLEU-4",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Naive joint training alone is insufficient—performance drops on all four datasets—but a simple two-stage schedule (multilingual pre-training followed by brief language-specific fine-tuning) reliably recovers and surpasses monolingual baselines on PHOENIX14T, GSL, and ISL, while narrowing (though not closing) the gap on LSA-T.",
+  "comments": "",
+  "notes": "Table 1 is garbled in the text but the values are consistent with the deltas given in the prose (mono/joint/+FT: PHOENIX14T 9.56/4.27/9.71; GSL 94.38/63.07/95.12; LSA-T 1.18/0.48/0.94; ISL 2.61/0.59/2.71). Code: footnote says 'Url anonimized for review purposes' also in the ACL Anthology version (checked page 2 of the Anthology PDF); one web search found no repo, so N/A. The cited 'SLT datasets downloader' GitHub repository (Bianco, 2025) is the data layer, its URL is not given. ISLTranslate is new: GitHub repo github.com/Exploration-Lab/ISLTranslate opened, README names the paper/authors and CC BY-NC 4.0, but the README also confusingly refers to 'CISLR' in the license part, so please check the license. GSL matched to catalogue 'GSL' (Adaloglou et al. 2020; paper also calls it 'Greek Elementary'). Score of BLEU-4 is case-insensitive."
+ }
+}

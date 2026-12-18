@@ -1,0 +1,38 @@
+{
+ "paper_id": "e70d5b1b15454591e9c0fbddbd8853b78a4146ac",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "The paper's contribution is a pseudo-annotation pipeline, but its quantitative results are mostly the two component models highlighted in the abstract: fingerspelling recognition on FSBoard (Table 1, CER) and isolated sign recognition on ASL Citizen (Table 3). I chose those two as main experiment. Secondary/pipeline results only in prose: fingerspelling temporal F1 (83.2%) and detection AUC/precision/recall on the ASL STEM Wiki annotated subset, gloss-to-English with Claude (ChrF 0.589, BLEURT 0.612, COMET 0.715), 97% oracle ranking; ASL STEM Wiki / FLEURS-ASL not listed for that reason, a reviewer may want to add them. Table 3 headers say R@1/5/10 but text defines them as Top-1/5/10 class accuracy, so mapped to top-k accuracy. FSBoard model trained on own 70/15/15 signer-stratified split (not necessarily the official split). Copied scores: Kaggle winner, ByT5, ByT5+YouTube-ASL, Baseline [10], SignCLIP, SHuBERT appear to be cited numbers. No code link in paper; one web search found none (paper says only annotations are released).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous fingerspelling videos",
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "FSboard",
+   "ASL Citizen"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "CER",
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (FSBoard test set, CER; rows 'Ours (no LLM)' and 'Ours (with LLM)' vs. baselines) and Table 3 (ASL Citizen, top-1/5/10 accuracy; rows 'Ours' and 'Ours (handed)' vs. baselines)",
+  "compute_requirements": "The fingerspelling model has about 2M parameters with a receptive field of 35 frames and took approximately 2 hours to train to 100 epochs on one Nvidia A100 GPU. [ISR:] The final model has 6.6M parameters, a receptive field of 23 frames, and took ∼2 hours to train to 200 epochs on one A100 GPU.",
+  "textual_conclusion": "In service of this pipeline, we establish simple yet effective baseline fingerspelling and ISR models, achieving state-of-the-art on FSBoard (6.7% CER) and on ASL Citizen datasets (74% top-1 accuracy).",
+  "comments": "Main results: FSBoard fingerspelling (Table 1) and ASL Citizen ISR (Table 3); pipeline evaluation on ASL STEM Wiki (gloss-to-English, fingerspelling detection) is reported only in prose and secondary.",
+  "notes": "The paper's contribution is a pseudo-annotation pipeline, but its quantitative results are mostly the two component models highlighted in the abstract: fingerspelling recognition on FSBoard (Table 1, CER) and isolated sign recognition on ASL Citizen (Table 3). I chose those two as main experiment. Secondary/pipeline results only in prose: fingerspelling temporal F1 (83.2%) and detection AUC/precision/recall on the ASL STEM Wiki annotated subset, gloss-to-English with Claude (ChrF 0.589, BLEURT 0.612, COMET 0.715), 97% oracle ranking; ASL STEM Wiki / FLEURS-ASL not listed for that reason, a reviewer may want to add them. Table 3 headers say R@1/5/10 but text defines them as Top-1/5/10 class accuracy, so mapped to top-k accuracy. FSBoard model trained on own 70/15/15 signer-stratified split (not necessarily the official split). Copied scores: Kaggle winner, ByT5, ByT5+YouTube-ASL, Baseline [10], SignCLIP, SHuBERT appear to be cited numbers. No code link in paper; one web search found none (paper says only annotations are released)."
+ }
+}

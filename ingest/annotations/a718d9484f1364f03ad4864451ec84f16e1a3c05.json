@@ -1,0 +1,38 @@
+{
+ "paper_id": "a718d9484f1364f03ad4864451ec84f16e1a3c05",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Compared to a recent model that established a new state of the art in sign language translation on the How2Sign dataset, our approach yields similar translation performance, using less than 3% of the compute.",
+ "notes": "Table 1 read from rendered page image. Baseline rows (Lin et al., Tarres et al., Uthus et al., Rust et al.) are cited results -> copied_scores yes. BLEU column is SacreBLEU BLEU-4 (footnote 2: 'BLEU means BLEU-4 scores, computed with sacrebleu'); mapped to 'BLEU-4' since n is named - could alternatively be 'BLEU'. Code repo from project page signmusketeers.pals.ttic.edu ('Code' link), not in paper PDF; repo contents not checked. Face crops partially greyed/blurred for privacy - no ethics issue.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/ShesterG/SignMusketeers"
+  ],
+  "datasets": [
+   "How2Sign",
+   "Youtube-ASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, SignMusketeers rows (schedules H2S, YT, YT->H2S) vs. baselines, How2Sign test set, BLEU-1/2/3 and BLEU (SacreBLEU BLEU-4); main result YT->H2S 14.3 BLEU",
+  "compute_requirements": "We use a base learning rate of 2 × 10−4 and batch size per GPU of 128 on 8 A6000Ada GPUs (i.e., an effective batch size of 1024). Table 1 reports 592 / 864 / 880 GPU-hours for the entire training of the H2S / YT / YT→H2S models.",
+  "textual_conclusion": "SignMusketeers is a data- and compute-efficient method for sign language translation at scale. It uses a multi-stream encoding scheme that focuses on important parts of a signing video (facial expressions, hands, and body pose) and requires only individual frames during self-supervised pre-training, in contrast to prior work on pre-training that requires long duration videos.",
+  "comments": "Self-supervised DINOv2 pre-training on 1M face and 1M hand crops from YouTube-ASL; T5 trained on YouTube-ASL and/or How2Sign; evaluated on How2Sign. Ablations in Appendix A/B are secondary."
+ }
+}

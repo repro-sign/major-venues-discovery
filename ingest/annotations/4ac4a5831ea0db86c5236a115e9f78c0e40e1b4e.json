@@ -1,0 +1,43 @@
+{
+ "paper_id": "4ac4a5831ea0db86c5236a115e9f78c0e40e1b4e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we apply several bias mitigation techniques during model training, and find that these techniques reduce performance disparities without decreasing accuracy.",
+ "notes": "Main experiment taken as Table 3 (debiasing via weighted resampling, ST-GCN on ASL Citizen). Paper has two RQs; RQ1 (bias analysis of baseline I3D/ST-GCN: Tables 1, 2, 4-6, Figs 2-4) could also be considered main - reviewer may want to add it. ASL-LEX (1.0 and 2.0, catalogue has 'ASL-LEX 2.0' proposed) annotations are used only for the RQ1 lexical-feature analysis, not for training/evaluating the main system, so not listed. Parity = female Top-1 / male Top-1 accuracy, added as new metric 'Accuracy parity' (no catalogue match). Task framed as dictionary retrieval but it is ISLR classification with top-k accuracy -> Recognition. Baseline in Table 3 was re-run by the authors (no copied scores). Paper uses 'Deaf and Hard-of-Hearing (DHH)'; no problematic language found. Skin tone estimated with an automatic classifier (authors note unreliability) - not flagged as ethical issue.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/katherine-atwell/mitigating-biases-sign-understanding"
+  ],
+  "datasets": [
+   "ASL Citizen"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy",
+   "Accuracy parity"
+  ],
+  "new_metrics": [
+   {
+    "name": "Accuracy parity",
+    "url": [],
+    "comments": "Ratio of model accuracy on one demographic group to another (here female Top-1 accuracy divided by male Top-1 accuracy); 1 = parity."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: all rows (ST-GCN baseline, VL, VL fem., brisque HP, brisque LP), ASL Citizen test set, Top-1/Top-5/Top-10 accuracy overall, for female and male participants, and Top-1 parity.",
+  "compute_requirements": "All baselines are run on a Mac Studio with an Apple M2 Max chip and 64GB RAM.",
+  "textual_conclusion": "We find that resampling lower-quality videos at a higher rate achieves the highest Top-1 accuracy and gender parity.",
+  "comments": "Bias analysis of baseline I3D/ST-GCN models (Section 5, Tables 1-2, 4-6) is secondary; label-shift and single-gender experiments in Tables 7-8 are secondary."
+ }
+}

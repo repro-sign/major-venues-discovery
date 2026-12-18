@@ -1,0 +1,8 @@
+{
+ "paper_id": "26ec8d35ed4f4bea6fdfd15cd7b6adbfd637e12a",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This exploration supports the usefulness of our methodology for linguistic analysis, though issues to be tackled remain, such as bi-manual signs and a formal and numerical evaluation of accuracy.",
+ "notes": "CoTracker-based hand-velocity extraction; results are only plots with qualitative 'exploratory analysis' (Section 4); limitations state 'future work to transform our informal evaluations into formal numerical assessments'. Only number is processing time (~10 s/video). Code exists: https://github.com/agarsev/sign-prosody-extraction.",
+ "fields": {}
+}

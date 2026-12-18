@@ -1,0 +1,7 @@
+{
+ "paper_id": "83aac326a433584fabfeb89bd33791eb0ebedfd7",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, I provide an overview of how to approach lexical variation in sign language corpora.",
+ "notes": "Corpus-linguistic guide (frequencies, log odds, signer coverage on STS Corpus glosses with R); no computational SLP method and no automatic-metric experiment either."
+}

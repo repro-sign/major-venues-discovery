@@ -1,0 +1,8 @@
+{
+ "paper_id": "250d900a68d9c3c4ba63da2f9e4f59f9d4e7a5c9",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The overall accuracy of Railway Stations Announcement System for Deaf system is found to be approximately 83%.",
+ "notes": "BORDERLINE. 3-page demo paper of a rule-based English-to-ISL (HamNoSys/SiGML avatar) system. It reports one approximate 'accuracy' (~83%; 82%/84% by announcement type) but describes no test set, no reference, and no metric definition; the only described validation is by ISL interpreters/experts and demonstrations in deaf schools ('We have also consulted with ISL interpreters and various ISL experts by showing them the results'), so the number is most likely human judgement, not an automatic metric. A checker may prefer to include it.",
+ "fields": {}
+}

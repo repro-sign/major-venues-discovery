@@ -1,0 +1,8 @@
+{
+ "paper_id": "a3d42d95f5df809ac8354f2bb25ca79f2818a7e2",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We then arranged for nine native signers to evaluate the videos.",
+ "notes": "Dataset paper (NIASL2021, Korean-KSL) plus an evaluation of the elicitation/translation methodology judged only by native signers (Likert naturalness/comprehensibility, interpreter adequacy) with statistical tests; no automatic metrics and no computational model evaluated. 'Paper is not on Sign Language Processing' would also be arguable (no computational method).",
+ "fields": {}
+}

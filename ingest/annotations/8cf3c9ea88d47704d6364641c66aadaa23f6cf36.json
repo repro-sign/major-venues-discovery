@@ -1,0 +1,46 @@
+{
+ "paper_id": "8cf3c9ea88d47704d6364641c66aadaa23f6cf36",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments on the syllabic component classification for the dominant hand show that 1) pre-training with the American Sign Language (ASL) dataset improved classification performance for the movement and handshape components and 2) multitask learning did not contribute to the performance improvement of syllabic component classification.",
+ "notes": "Task is classification of phonological (syllabic) components (location/movement/handshape) from isolated JSL syllable videos; mapped to Recognition / Isolated signing videos - checker may prefer a free-form sub-area. WLASL listed because the model is initialised from released VKNet weights pre-trained on WLASL (authors did not pre-train themselves; borderline, added per rule). JSL syllable database (Hara 2019) has no proper name in the paper -> unnamed; no URL given. Metric: micro F-score -> catalogue has only 'F1'; mapped to 'F1' (micro-averaged) - consider a separate 'Micro F1' if the catalogue distinguishes. Code: paper only links the NLA-SLR repo (VKNet pre-trained weights, third-party), not own code; web search found no own repo.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id",
+   "WLASL"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "jsl"
+    ],
+    "spoken_languages": [
+     "jpn"
+    ],
+    "comments": "Japanese Sign Language syllable database by Daisuke Hara (2019, 'New Japanese Sign Language Coding Manual', in Japanese): 1,086 video clips of JSL syllables (~300 frames each) by a single signer, manually decomposed into syllabic components (22 location, 55 movement, 69 handshape categories, plus contact/orientation details) for dominant and non-dominant hands. Used in 'Enhancing Syllabic Component Classification in Japanese Sign Language by Pre-training on Non-Japanese Sign Language Data' with a random 750/161/161 split of 1,072 instances; availability not stated, data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: rows VKNet, + Pre-training, + Multitask learning; test set micro F-score (mean and std of 3 runs) for Location, Movement, Handshape (full dev/test grid in Appendix Table 4)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experimental results show that pre-training with the ASL dataset significantly improves the classification performance of the movement and handshape components from a limited number of the JSL videos. On the other hand, the classification performance with multitask learning did not improve the performance of syllabic component classification in JSL.",
+  "comments": "Task: classification of dominant-hand syllabic (phonological) components, not gloss recognition. Metric is micro-averaged F-score."
+ }
+}

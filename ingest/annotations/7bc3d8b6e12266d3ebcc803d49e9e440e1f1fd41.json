@@ -1,0 +1,45 @@
+{
+ "paper_id": "7bc3d8b6e12266d3ebcc803d49e9e440e1f1fd41",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Training the tree-based machine learning system resulted in 22 % accuracy on a validation set of the 1,000 sign.",
+ "notes": "BORDERLINE on criterion 2: training/validation data are synthetic JASigning avatar animations of randomly generated (grammatical) HamNoSys handshape descriptions, not real signing; no real sign language video is evaluated. Included because the task (video -> HamNoSys transcription) is linguistic and results are numeric; checker may decide to exclude as 'Paper is not on Sign Language Processing'. DGS-Corpus HamNoSys only used for sign-length statistics comparison (Table 2), not listed. Text mentions 'Our accuracy of 54 %' which contradicts Tables 3/4 (40% avg submodel, 22% full-sign) - likely an error in the paper. Table 4 rows for other approaches are copied from cited papers (different tasks). Code repo found by web search and confirmed as the authors' (README cites this paper); the generated sample dev set is in the repo. Sub-area tag 'Video-to-HamNoSys' is new.",
+ "fields": {
+  "area_of_slp": [
+   "Transcription"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-HamNoSys"
+  ],
+  "code_repos": [
+   "https://github.com/vskobov/video_to_hamnosys"
+  ],
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://github.com/vskobov/video_to_hamnosys"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [],
+    "comments": "Synthetic data by Skobov & Lepage (Waseda University): 60,000 randomly generated one-hand HamNoSys handshape descriptions (weighted random selection over a HamNoSys grammar tree), animated with the JASigning avatar and converted to OpenPose body/hand keypoints (single camera position); 1,000-sign validation set generated the same way. Language-agnostic (not a specific sign language). A sample dev set appears in the authors' GitHub repo. Ad-hoc dataset created for 'Video-to-HamNoSys Automated Annotation System'; data must be requested from the authors (or regenerated with the released code)."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 5 and Tables 3-4: full-sign accuracy (22% with 5 frames, 9% with 1 frame) and average submodel accuracy (40% / 38%) on the 1,000-sign generated validation set; per-tree-level submodel accuracy in Table 3",
+  "compute_requirements": "Training of all 1,658 submodels with 800 epochs each took around five days. After implementing multiprocessing and utilizing 11 threads, we managed to reduce this time to 30 hours. (Data generation: 'We generated 60,000 handshape signs for one hand and extracted the body keypoints from them with the same camera position. That took us nearly ten days.')",
+  "textual_conclusion": "Training the tree-based machine learning system resulted in 22 % accuracy on a validation set of the 1,000 sign. In our words, our system correctly predicted 5,728 sized vector that represents a sign.",
+  "comments": "Data is synthetic avatar animation of random HamNoSys handshapes; only the handshape part of the grammar is used in experiments."
+ }
+}

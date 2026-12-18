@@ -1,0 +1,43 @@
+{
+ "paper_id": "78bc5b0a9fa28ccf2a580f36783e310d436a7874",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Code not linked in the paper text; official repo found by web search: FangyunWei/SLRT README lists this NeurIPS 2022 paper (TwoStreamNetwork folder). Kinetics-400 (S3D pretraining), COCO-WholeBody (HRNet keypoint estimator) and CC25 (mBART) are only pretraining sources, not listed. Recognition and translation given equal weight (Tables 1 and 2).",
+ "fields": {
+  "new_datasets": [],
+  "new_metrics": [],
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "comments": "",
+  "area_of_slp": [
+   "Recognition",
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos",
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/FangyunWei/SLRT"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "metrics": [
+   "WER",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "what_to_reproduce": "Table 1 (SLR, WER, dev/test on Phoenix-2014, Phoenix-2014T, CSL-Daily; row 'TwoStream-SLR (Ours)' vs. prior methods) and Table 2 (SLT, Sign2Gloss2Text and Sign2Text settings, ROUGE and BLEU-1..4, dev/test on Phoenix-2014T and CSL-Daily; rows 'TwoStream-SLT (Ours)'). Other rows are copied from prior work.",
+  "compute_requirements": "We train our models on 8 Nvidia V100 GPUs.",
+  "textual_conclusion": "Our TwoStream-SLR and TwoStream-SLT achieve state-of-the-art performance on SLR and SLT tasks across a series of datasets including Phoenix-2014, Phoenix-2014T, and CSL-Daily."
+ }
+}

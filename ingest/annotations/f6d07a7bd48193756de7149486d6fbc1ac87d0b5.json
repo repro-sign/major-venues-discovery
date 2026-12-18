@@ -1,0 +1,45 @@
+{
+ "paper_id": "f6d07a7bd48193756de7149486d6fbc1ac87d0b5",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We first establish a strong diffusion baseline using an Human Motion MDM-style [23] diffusion model with SMPL-X representation, which outperforms SignAvatar [7], a state-of-the-art CVAE method, on gloss discriminability metrics.",
+ "notes": "Main experiment = Table 1 (diffusion baseline vs SignAvatar) + Table 2 (encoder x conditioning x notation ablation); abstract stresses both. Table 3 (Variance Ratio per body part, a new metric of the paper) treated as secondary analysis and its metric not listed; add 'Variance Ratio' if the checker counts Table 3 in. SignAvatar was re-trained with the official implementation ('trained for 5000 epochs on the same dataset'), so copied_scores=no. ASL3DWord is derived from WLASL (SMPL-X fits); WLASL itself not listed since only the derived ASL3DWord is used. 'Accuracy' here is accuracy of a pretrained motion classifier on generated motions. Tables 1/2 are garbled in text extraction; I did not render them since no numbers were needed for fields. Minor typo 'hard-of-gearing' in Broader Impact, no ethical issue.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/hongrui16/phonology-guided-sign-gen"
+  ],
+  "datasets": [
+   "ASL3DWord",
+   "ASL-LEX 2.0"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "FID",
+   "Accuracy",
+   "KNN accuracy",
+   "Diversity",
+   "MultiModality"
+  ],
+  "new_metrics": [
+   {
+    "name": "KNN accuracy",
+    "url": [],
+    "comments": "k-nearest-neighbour classification accuracy of generated motions in a feature space, i.e. whether generated samples lie close to ground-truth samples of the same gloss class."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (GT, SignAvatar, Ours (Diff.)) and Table 2 (all six CLIP/T5 x Gloss/Gloss+Attr x symbolic/mapped rows) on ASL3DWord test split: FID, Acc., KNN, Div., MM.",
+  "compute_requirements": "Training runs for 500 epochs on a single GPU via the HuggingFace Accelerate library.",
+  "textual_conclusion": "Our MDM-style diffusion baseline, operating on SMPL-X upper-body motion in 6D rotation representation, outperforms SignAvatar on gloss discriminability while achieving comparable distributional quality; furthermore, CLIP with mapped phonological attributes outperforms SignAvatar across all metrics, demonstrating that effective attribute conditioning yields additional gains beyond the gloss-only baseline.",
+  "comments": "Input is a gloss label optionally concatenated with ASL-LEX 2.0 phonological attributes; output is SMPL-X 3D motion (isolated signs, 103 glosses)."
+ }
+}

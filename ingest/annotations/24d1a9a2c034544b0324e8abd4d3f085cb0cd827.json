@@ -1,0 +1,32 @@
+{
+ "paper_id": "24d1a9a2c034544b0324e8abd4d3f085cb0cd827",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as Table 2 (signer-dependent vs signer-independent, greyscale) plus Table 3 (the paper's 'main results': input representations greyscale/RGB/MediaPipe-pose images, signer-independent); Table 5 (Gaussian-blur counterfactual) and Table 4 (MediaPipe conversion rates) are secondary analyses. Classification is per frame of the ISL-HS videos (26 alphabet handshapes incl. dynamic J/X/Z), so sub-area set to 'Isolated fingerspelling images'; 'Isolated fingerspelling videos' is an alternative. Metric is F1-score only (Figures 2-3 show validation accuracy curves only, no numbers). VGG16 is ImageNet-pretrained, ImageNet not listed. ISL-HS catalogue record (Irish SL, github.com/marlondcu/ISL) matches the paper's footnote URL. No code in paper; one web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated fingerspelling images"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ISL-HS"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (signer-independent, all rows: Greyscale/RGB/RGB-MediaPipe inputs x added-layers/all-layers fine-tuning, F1-score) and Table 2 (signer-dependent vs signer-independent, greyscale, F1-score).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The results show that accurate pose estimation outperforms raw RGB image data, even when relying on pre-trained image models.",
+  "comments": "Signer-independent split: persons 1-2 train, 3-4 validation, 5-6 test; signer-dependent split by trial (1st/2nd/3rd). Pose inputs are MediaPipe Hands landmarks rendered as 2D images and fed to the same ImageNet-pretrained VGG16."
+ }
+}

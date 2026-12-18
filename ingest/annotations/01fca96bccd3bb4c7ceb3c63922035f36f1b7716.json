@@ -1,0 +1,8 @@
+{
+ "paper_id": "01fca96bccd3bb4c7ceb3c63922035f36f1b7716",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, we conduct a phonetic analysis of headshake in Sign Language of the Netherlands using a Computer Vision solution, namely OpenFace (Baltrusaitis et al., 2018).",
+ "notes": "Sign-linguistic phonetic study: OpenFace used only as a measuring tool for headshake kinematics on manually annotated Corpus NGT clips; statistics are mixed-effects regressions, not evaluation of a system with automatic metrics. Alternative reason would be 'Does not have quantitative experiments'.",
+ "fields": {}
+}

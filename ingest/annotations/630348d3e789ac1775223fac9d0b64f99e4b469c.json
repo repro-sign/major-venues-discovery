@@ -1,0 +1,37 @@
+{
+ "paper_id": "630348d3e789ac1775223fac9d0b64f99e4b469c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main = Table 5 (SOTA comparison) plus Table 3 (TLP vs other pooling methods, both datasets). PHOENIX-2014-T used here for CSLR (glosses), still listed under the convention name. Table 2 gives GFLOPs/throughput/memory but no hardware or training time -> compute N/A. Table 5 reports del/ins alongside WER.",
+ "fields": {
+  "new_datasets": [],
+  "new_metrics": [],
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "comments": "",
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/hulianyuyy/Temporal-Lift-Pooling"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T"
+  ],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "what_to_reproduce": "Table 5, rows 'Baseline' and 'TLP(Ours)' (prior methods copied), del/ins and WER, Dev and Test on PHOENIX14 and PHOENIX14-T; plus Table 3 (pooling variants vs TLP, Dev/Test WER on both datasets).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experiments on two large-scale datasets show TLP outperforms hand-crafted methods and specialized spatial variants by a large margin (1.5%) with similar computational overhead. As a robust feature extractor, TLP exhibits great generalizability upon multiple backbones on various datasets and achieves new state-of-the-art results on two large-scale CSLR datasets."
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "a8c585c4c306cb3a68f3d056c938588b83d5ac04",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "The goal is to provide a reference dataset to explore the use of machine learning techniques for an automated classification of emotions in sign language utterances.",
+ "notes": "Borderline. Has DGS video data and quantitative results (Table 1: Accuracy/F1, RF on OpenFace Action Unit statistics, subject-wise LOO), but the task is classification of 4 valence-arousal emotion scenarios, not recognition of meaningful sign language units. Excluded for consistency with the earlier FePh emotion papers (08e7f499..., 12b167fe...). If the checker counts affect recognition in signing as SLP, it would be: Recognition / 'Emotion recognition', new ad-hoc DGS dataset (3 deaf interpreters, 10 glosses, 1,540 clips), metrics Accuracy, F1, Table 1."
+}

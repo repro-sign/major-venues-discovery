@@ -1,0 +1,8 @@
+{
+ "paper_id": "849d97e27e4f0e4800186b62276ca9c44ceb9123",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We present a participatory multimodal observational study of mixed hearing movement and mindfulness classes in which Deaf, Hard of Hearing (DHH), and hearing participants practice together.",
+ "notes": "Observational/interactional study with manual ELAN annotation, interviews and surveys; no computational SLP method and no automatic-metric results (only frequency counts and Cohen's kappa).",
+ "fields": {}
+}

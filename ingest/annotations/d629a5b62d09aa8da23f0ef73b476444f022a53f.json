@@ -1,0 +1,8 @@
+{
+ "paper_id": "d629a5b62d09aa8da23f0ef73b476444f022a53f",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper presents SignHunter, a tool for collecting isolated signs, and discusses application possibilities.",
+ "notes": "Data-elicitation tool for the DGS-Korpus dictionary; no computational processing of signs, only descriptive counts (1978 answers, 123 new types) from manual lemmatisation. Could equally be excluded as 'Does not have quantitative experiments'.",
+ "fields": {}
+}

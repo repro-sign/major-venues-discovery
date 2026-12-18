@@ -1,0 +1,41 @@
+{
+ "paper_id": "7153c3b129f1e6423dea6afcdbb57466466cd2cc",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Abstract stresses three results equally (G2T PHOENIX, S2G2T PHOENIX, G2T ASLG-PC12), so main experiment = Tables 7, 8, 9. Tables 3-6 (layers, embeddings) are model-selection experiments. ASLG-PC12 is text-only (glosses, no video). Results averaged over 10 seeds. Compute: only the acknowledgement mentions the GPU.",
+ "fields": {
+  "new_datasets": [],
+  "new_metrics": [],
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "comments": "",
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text",
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/kayoyin/transformer-slt"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "ASLG-PC12"
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "METEOR"
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "what_to_reproduce": "Table 7 (G2T on PHOENIX-2014-T: Transformer and Transformer Ens. vs. raw data and prior models), Table 8 (G2T on ASLG-PC12: Transformer and Transformer Ens.), Table 9 (S2G2T on PHOENIX-2014-T with STMC: S2G->G2T Bahdanau/Luong/Transformer/Transformer Ens.); dev and test, BLEU-1..4, ROUGE-L, METEOR. Rows citing Camgoz et al. / Arvanitis et al. are copied.",
+  "compute_requirements": "The Titan X Pascal used for this research was donated by the NVIDIA Corporation.",
+  "textual_conclusion": "This paper focuses on the translation system and introduces the STMC-Transformer which improves on the current state-of-the-art by over 5 and 7 BLEU respectively on gloss-to-text and video-to-text translation of the PHOENIX-Weather 2014T dataset. On the ASLG-PC12 corpus, we report an increase of over 16 BLEU."
+ }
+}

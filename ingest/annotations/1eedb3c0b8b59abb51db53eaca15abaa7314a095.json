@@ -1,0 +1,42 @@
+{
+ "paper_id": "1eedb3c0b8b59abb51db53eaca15abaa7314a095",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Evaluation of the produced sequence with back translation showcases state-of-the-art performance on all three datasets.",
+ "notes": "Main experiment = Text-to-Pose back-translation Tables 2 (BSLCPT), 3 (mDGS), 4 (PHOENIX14T, also G2P rows). Table 1 (Text-to-Gloss) is a component evaluation, treated as secondary (Text-to-gloss not listed as sub-area; add if reviewer disagrees). 'Meine DGS Annotated (mDGS)' -> DGS Corpus; 'BSL Corpus T (BSLCPT)' -> BSL Corpus (it is a subset/derived version; check). The isolated-sign dictionaries' sources are only described in the supplementary material (not in text), so not listed. Table 4 baseline rows copied ('Results for comparison are provided by [40]'). Human survey (17% native Deaf signers, 34% L2 signers) compares to PT -> human evaluation yes. Paper reports 'Rouge' without variant -> ROUGE. Code: paper only links https://github.com/walsharry/Sign_Stitching_Demos (output demos, not code); web search found no official code repo (Papers with Code claims 1 implementation, not opened/verified) -> N/A.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production",
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose",
+   "Gloss-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "DGS Corpus",
+   "PHOENIX-2014-T",
+   "BSL Corpus"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "chrF",
+   "ROUGE",
+   "DTW-MJE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 2, 3 and 4: Text-to-Pose back-translation (DTW-MJE, BLEU-1..4, chrF, ROUGE) of Stitcher (Isolated/Continuous) vs PT and PT+GN on BSL Corpus T (test+dev), mDGS (test+dev) and PHOENIX14T test (incl. G2P rows; baselines NAT/PoseVQ copied from [40]).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We eliminated unnatural transitions and enhanced the stylistic cohesiveness through the approach. As a result, we present state-of-the-art performance.",
+  "comments": "Evaluation via back-translation with a Sign Language Transformers model; three datasets equally reported."
+ }
+}

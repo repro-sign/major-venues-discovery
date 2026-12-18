@@ -1,0 +1,74 @@
+{
+ "paper_id": "a01ccbe40c7edd7185b20d30b407e6a7f315de8a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = Table 2 (UTD with DeepHand / autoencoder / OpenPose features on PHOENIX-2014 multi-signer train set, split by signer into dev/AE-train/test). Ground truth is the automatic HMM forced alignment of Koller et al. 2017 (Re-Sign). The ZR'15 baseline (Eng) row is copied from the Zero Resource Speech Challenge 2015 (spoken English), hence copied_scores=yes. Cluster purity is defined but only plotted (Figure 4, coverage-vs-purity curves on dev), not in Table 2, so not listed. Metric 'Coverage' here (ZR-style, share of discoverable target segments covered) differs from the catalogue's 'Coverage' (subtitle-aligned temporal coverage), so proposed as 'Coverage (UTD)'; matching/grouping P/R/F proposed as separate metrics (Ludusan et al. 2014 term-discovery evaluation; no URL in paper). Area alternatives: 'Segmentation / tokenization' or 'Spotting / glossing' could also fit. Code: the paper only links third-party ZRTools (github.com/arenjansen/ZRTools, Jansen & Van Durme), not the authors' own code; one web search found no author repo. DeepHand is a pre-trained model, not listed as a dataset.",
+ "fields": {
+  "area_of_slp": [
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Unsupervised term discovery"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Coverage (UTD)",
+   "Matching precision",
+   "Matching recall",
+   "Matching F-score",
+   "Grouping precision",
+   "Grouping recall",
+   "Grouping F-score"
+  ],
+  "new_metrics": [
+   {
+    "name": "Coverage (UTD)",
+    "url": [],
+    "comments": "Unsupervised term discovery coverage: total duration of non-overlapping discovered segments divided by the duration of all discoverable target segments (glosses occurring more than once)."
+   },
+   {
+    "name": "Matching precision",
+    "url": [],
+    "comments": "Zero Resource term-discovery metric (Ludusan et al. 2014): precision of substring matches between transcriptions of pairs of discovered segments within a cluster."
+   },
+   {
+    "name": "Matching recall",
+    "url": [],
+    "comments": "Zero Resource term-discovery metric (Ludusan et al. 2014): recall of discovered segment-pair substring matches over all discoverable matches."
+   },
+   {
+    "name": "Matching F-score",
+    "url": [],
+    "comments": "Combination of matching precision and recall (Ludusan et al. 2014 term-discovery evaluation)."
+   },
+   {
+    "name": "Grouping precision",
+    "url": [],
+    "comments": "Zero Resource term-discovery metric (Ludusan et al. 2014): share of intra-cluster segment pairs that have the same transcription."
+   },
+   {
+    "name": "Grouping recall",
+    "url": [],
+    "comments": "Zero Resource term-discovery metric (Ludusan et al. 2014): share of same-transcription segment pairs that are grouped in the same cluster."
+   },
+   {
+    "name": "Grouping F-score",
+    "url": [],
+    "comments": "Combination of grouping precision and recall (Ludusan et al. 2014 term-discovery evaluation)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: Test rows (DH, AE, OP) (and Dev rows), columns Discovered clusters/segments, Coverage, Matching P/R/F, Grouping P/R/F; ZR'15 baseline row is copied.",
+  "compute_requirements": "Given the pre-computed features, 1 hour video is processed in about 15 minutes by a 16-core CPU and an annotator can review the discovered clusters quickly with a proper software.",
+  "textual_conclusion": "The results show that, using appropriate features, the algorithm can achieve similar performance compared to its application in the spoken language domain.",
+  "comments": "Uses only the RWTH-PHOENIX-Weather 2014 Multi-Signer training set (with Koller et al. 2017 automatic gloss alignments as ground truth), split by signer: IDs 3,7 dev; 2,4,5,6,9 autoencoder training; 1,8 test."
+ }
+}

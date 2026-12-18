@@ -1,0 +1,7 @@
+{
+ "paper_id": "cd0fb25e5f3766bd599b63db270a6dc01fd2f19a",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The efficacy of the approach is demonstrated through comparisons of the avatar's motion with the source signing.",
+ "notes": "AZee-Paula avatar synthesis (LSF, 40 breves corpus); demonstrated qualitatively via figures/video only, no automatic metrics."
+}

@@ -1,0 +1,8 @@
+{
+ "paper_id": "a034e6f0f4937607bc7d60252951ceb8d9cb12c1",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "With this paper, we are releasing an annotated dataset of continuous ASL signing from 45 signers.",
+ "notes": "Pure dataset description (ASL-Homework-RGBD, Kinect v2, Databrary https://nyu.databrary.org/volume/1249); no models or results.",
+ "fields": {}
+}

@@ -1,0 +1,8 @@
+{
+ "paper_id": "8de83633d6fb3190aed135d3c96af154019e7b89",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "By filming and interviewing professionals for both objective and subjective data, we build a list of tasks and see if they are systematic and performed in a definite order.",
+ "notes": "User study of professional SL translators (observation + brainstorming) to specify CAT software; no computational method, no automatic-metric experiments. The text file is the Machine Translation journal (2021) version, not the SLTAT 2019 abstract.",
+ "fields": {}
+}

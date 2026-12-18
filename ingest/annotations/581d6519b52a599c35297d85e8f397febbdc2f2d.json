@@ -1,0 +1,36 @@
+{
+ "paper_id": "581d6519b52a599c35297d85e8f397febbdc2f2d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our Watch-Read- Lookup formulation which effectively combines multiple sources of supervision in a multiple-instance framework outperforms the other baselines in both seen and unseen pro- tocols.",
+ "notes": "Main experiment = sign spotting Table 2 (+ Table 3 vocabulary extension) on BSL-1K with BslDict, metrics mAP and R@5 (catalogue 'R@K'). The sign recognition extension (Tables 6-8, incl. BOBSL Table 8, top-1/top-5 accuracy) is secondary; BOBSL therefore not listed (add if reviewer considers recognition part main). BSL-1K is not publicly released (BOBSL is its public counterpart) - reproducibility risk. Table 2 row I3D_BSL-1K uses the model provided by Albanie et al. 2020 but evaluated by the authors -> copied_scores no. Code URL taken from the project page cited in the paper (https://www.robots.ox.ac.uk/~vgg/research/bsldict/), which links https://github.com/gulvarol/bsldict. Kinetics only used for pretraining initialisation -> not listed.",
+ "fields": {
+  "area_of_slp": [
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Sign spotting"
+  ],
+  "code_repos": [
+   "https://github.com/gulvarol/bsldict"
+  ],
+  "datasets": [
+   "BSL-1K",
+   "BslDict"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "mAP",
+   "R@K"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (all rows: I3D classification baselines, MLP+Classification, InfoNCE, Watch-Lookup, Watch-Read-Lookup; mAP and R@5 for Train(1064)/Seen(264) and Train(800)/Unseen(264)) and Table 3 (dictionary vocabulary 800 vs 9K).",
+  "compute_requirements": "The I3D trunk BSL-1K pretraining experiments were performed with four Nvidia M40 graphics cards and took 2-3 days to complete. After freezing the I3D trunk, train- ing the parameters of the MLP with the Watch-Read-Lookup framework took approximately two hours on a single Nvidia M40 graphics card.",
+  "textual_conclusion": "We have presented an approach to spot signs in continuous sign language videos using visual sign dictionary videos, and have shown the benefits of leveraging multiple supervisory signals available in a realistic setting: (i) sparse annotations in continuous signing (in our case, from mouthings), (ii) accom- panied with subtitles, and (iii) a few dictionary samples per word from a large vocabulary.",
+  "comments": "Main results: sign spotting on BSL-1K (Tables 2-3). Sign recognition results using spotting-derived annotations (Tables 6-8, BSL-1K and BOBSL) are secondary."
+ }
+}

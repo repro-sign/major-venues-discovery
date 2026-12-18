@@ -1,0 +1,53 @@
+{
+ "paper_id": "2dc5bd35be89eaa336384a3b8cd4b611485c1602",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We report the obtained test-set accu- racy of detecting individual signs, for each model against each dataset in Table 2.",
+ "notes": "Two equally stressed experiments: (1) standardized pose-based ISLR benchmark, Table 2 (4 models x 7 datasets), (2) self-supervised pretraining on Indian SL corpus: Table 4 (strategies, INCLUDE) and Table 5 (low-resource + crosslingual on INCLUDE, WLASL2000, DEVISIGN_L, LSA64). 'CSL (Huang et al., 2019)' = isolated 500-word set -> mapped to USTC-CSL per catalogue comment. WLASL used as WLASL2000. Pretraining corpus (1,129 h Indian SL pose data from 5 YouTube channels) has no proper name in the paper ('Indian SL corpus'); released on Zenodo as 'OpenHands v1: Raw SLR pose datasets' (NC and Selvaraj, 2021) but no URL in the text, so url left empty. SOTA column of Table 2 copied from prior papers. Paper footnote only shows 'https://github.com/AI4Bharat/' (truncated); https://github.com/AI4Bharat/OpenHands verified to exist (HTTP 200). Textual conclusion covers the pretraining part only; Table 2 conclusion is in intro ('graph-based models working on pose modality define state-of-the-art results on most sign languages').",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/AI4Bharat/OpenHands"
+  ],
+  "datasets": [
+   "AUTSL",
+   "USTC-CSL",
+   "DEVISIGN",
+   "GSL",
+   "INCLUDE",
+   "LSA64",
+   "WLASL",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "CC BY 4.0",
+    "url": [],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [],
+    "comments": "Indian Sign Language pose corpus for self-supervised pretraining, curated by AI4Bharat/IIT Madras (Selvaraj, NC et al., OpenHands, ACL 2022): 1,129 hours of unlabelled ISL video from 5 YouTube channels (NewzHook, MBM Vadodara, ISH-News, NIOS, SIGN Library; news and educational), crawled June 2021, MediaPipe Holistic keypoints (>100M pose frames, ~250 GB HDF5). Released via Zenodo ('OpenHands v1: Raw SLR pose datasets', NC and Selvaraj 2021) and the OpenHands library; no labels."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (test accuracy of LSTM, BERT, ST-GCN, SL-GCN on AUTSL, CSL, DEVISIGN_L, GSL, INCLUDE, LSA64, WLASL2000; SOTA column is copied), Table 4 (pretraining strategies, ST-GCN fine-tuned on INCLUDE) and Table 5 (ST-GCN vs SL-DPC, full and 10/5/3 samples per class on INCLUDE, WLASL2k, DEVISIGN_L, LSA64).",
+  "compute_requirements": "We train all our models on a NVIDIA Tesla V100 GPU. ... The pretrain- ing was done for 200k iterations on a NVIDIA V100 GPU, taking around 26 hours (on Microsoft platform’s Azure NC6s_v3 machine).",
+  "textual_conclusion": "We evaluated different pre- training strategies and found DPC as being effec- tive. We also show that pretraining is effective both for in-language and crosslingual transfer.",
+  "comments": "Main results: Table 2 (standardized benchmark across 7 datasets) and Tables 4-5 (self-supervised pretraining on Indian SL, in-language and crosslingual transfer). Latency (Table 7, appendix) is secondary."
+ }
+}

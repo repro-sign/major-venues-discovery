@@ -1,0 +1,32 @@
+{
+ "paper_id": "c7725cd4cbbef5a56299e0ca373a23b4a5d8fae7",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Densenet 121 attains the greatest accuracy of 90.38%, Densenet 201 closely behind with 90.10%, and Densenet 169 with 89.60%.",
+ "notes": "MHIs are computed from the frame sequence of each ISL-HS recording (468 recordings -> 468 MHIs, augmented to 7,020), so sub-area 'Isolated fingerspelling videos' (arguably images, since each sample is a single MHI image). Precision/recall/F1 are defined in Sec. 4.2 but only accuracy is reported (Table 3); only 'Accuracy' listed. Note: precision formula in paper is wrong (TN/(TN+FP)). Augmentation done before the 80/20 split, possible leakage - not an ethics issue but a reproducibility caveat. No code in paper; web search found none. Typo 'dead and hard-of-hearing' in related work; 'speech and hearing impairments' used - ethics set no.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated fingerspelling videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ISL-HS"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: test accuracy of all nine CNN architectures (DenseNet 121/169/201, Xception, ResNet 50/101/152 V2, Inception-ResNet V2, Inception V3) on augmented ISL-HS MHIs",
+  "compute_requirements": "Python scripts are executed on Google Colab, leveraging the Tesla K80 GPU for enhanced computational efficiency.",
+  "textual_conclusion": "Of all the examined frameworks, Densenet continually showed the optimal accuracy rates. The ability of Densenet frameworks to reliably identify Irish Sign Language alphabets from MHIs is demonstrated by this.",
+  "comments": "Data augmentation (468 -> 7,020 images) applied before the train/test split."
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "3bec2175a16a768f6c0ca33af4af840034158c71",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We transformed the EASIER data sets onto RDF and OntoLex representations.",
+ "notes": "Linked-data/lexical resource representation paper (wordnets + SL lexicons); no computational experiment, no metrics."
+}

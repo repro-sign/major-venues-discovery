@@ -1,0 +1,50 @@
+{
+ "paper_id": "33703b1bfecb918aea4dcc2644a759f1de37c940",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Kinetics-400 listed because the paper says it pretrains the S3D backbone on Kinetics-400 itself as part of progressive pretraining (and ablates it in Table 3); remove if the checker treats it as only a pre-trained starting point. WLASL is used for general-domain pretraining of the visual encoder (part of the final system). mBART CC25 corpus not listed (official mBART-large-cc25 checkpoint used). Metric 'R' is described only as ROUGE [Lin 2004], not ROUGE-L, so 'ROUGE'. Code repo verified on GitHub README (SLRT, TwoStreamNetwork folder; shared with the NeurIPS 2022 Two-Stream Network paper). Wording 'hearing-impaired and unimpaired people' in intro: not derogatory enough for yes. Compute not stated in main paper (hyperparameters in supplement).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/FangyunWei/SLRT"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "WLASL",
+   "Kinetics-400"
+  ],
+  "new_datasets": [
+   {
+    "name": "Kinetics-400",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [],
+    "comments": "Kay et al. 2017 (DeepMind), 'The Kinetics human action video dataset': generic human action recognition video dataset with 400 action classes, YouTube clips. Not sign language data; used here for general-domain pretraining of the S3D visual backbone. URL not taken from the paper."
+   }
+  ],
+  "metrics": [
+   "ROUGE",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX-2014T) and Table 2 (CSL-Daily), rows 'Ours' (Sign2Text end-to-end and Sign2Gloss2Text) and the baselines, dev and test, ROUGE and BLEU-1 to BLEU-4",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our simple approach surpasses all existing methods by large margins, including those that employ semi-supervised learning, on PHOENIX-2014T [4] and CSL-Daily [49].",
+  "comments": "Main results: Sign2Text on PHOENIX-2014T (Table 1) and CSL-Daily (Table 2); ablations (Tables 3-6) on PHOENIX-2014T are secondary."
+ }
+}

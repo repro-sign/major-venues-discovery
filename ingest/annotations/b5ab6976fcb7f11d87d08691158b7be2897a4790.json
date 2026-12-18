@@ -1,0 +1,39 @@
+{
+ "paper_id": "b5ab6976fcb7f11d87d08691158b7be2897a4790",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as Tables 1-3 (Table 1: comparison with gloss-free baselines incl. reproduced MMTLB; Tables 2/3: SOTA comparison on PHOENIX14T / CSL-daily). Could be narrowed to Tables 2 and 3. Visual embedding follows MMTLB (Chen et al. 2022a) configuration, implemented on SLRT; the paper does not say which pretraining datasets this embedding involves (MMTLB used Kinetics-400/WLASL), so they are not listed. MMTLB scores re-run by authors (and MMTLB-fixed re-evaluated on CSL-daily), other baseline scores copied. Metric 'R' only described as ROUGE (Lin 2004). 'hearing-impaired and unimpaired individuals' wording: set no. Code URL from the paper (abstract), not opened.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/rzhao-zhsq/CV-SLT"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "ROUGE",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14T and CSL-daily vs gloss-free baselines), Table 2 (PHOENIX14T SOTA comparison) and Table 3 (CSL-daily SOTA comparison): row 'CV-SLT (Ours)' and baselines, dev and test, ROUGE and BLEU-1 to BLEU-4",
+  "compute_requirements": "All experiments are conducted on a single NVIDIA TITAN RTX GPU.",
+  "textual_conclusion": "Extensive experiments conducted on public datasets demonstrate the effectiveness of our framework, achieving new state-of-the-art results while significantly alleviating the cross-modal representation discrepancy.",
+  "comments": "Ablations (Table 4, Figures 3-5) on PHOENIX14T are secondary."
+ }
+}

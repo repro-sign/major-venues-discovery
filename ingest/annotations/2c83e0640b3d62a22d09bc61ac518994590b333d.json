@@ -1,0 +1,7 @@
+{
+ "paper_id": "2c83e0640b3d62a22d09bc61ac518994590b333d",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The current paper gives an overview of the process of converting the material from the Corpus into the Repository.",
+ "notes": "Corpus publication report (Open Repository of the PJM Corpus); no computational method, no experiments. 'Paper is not on Sign Language Processing' would also be defensible; I chose the reason that names corpus reports explicitly."
+}

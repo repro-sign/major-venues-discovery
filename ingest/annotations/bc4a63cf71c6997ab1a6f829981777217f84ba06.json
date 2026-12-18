@@ -1,0 +1,7 @@
+{
+ "paper_id": "bc4a63cf71c6997ab1a6f829981777217f84ba06",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, we present a novel approach for measuring lexical similarity across any two sign languages using the Global Signbank platform, a lexical database of uniformly coded signs.",
+ "notes": "Lexicostatistics study: a script compares manually coded phonological features of signs across NGT/CSL/IS lexicons; no recognition/translation system, no automatic evaluation metrics (only counts of form-matches and mean similarity). Could alternatively be excluded as 'Does not have quantitative experiments'."
+}

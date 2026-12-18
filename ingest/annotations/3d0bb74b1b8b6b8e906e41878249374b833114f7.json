@@ -1,0 +1,7 @@
+{
+ "paper_id": "3d0bb74b1b8b6b8e906e41878249374b833114f7",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This article describes how the DGS Corpus implemented these principles and how the two sets of principles affected each other.",
+ "notes": "Corpus publication / data governance (FAIR/CARE) paper; no computational experiments. 'Paper is not on Sign Language Processing' would also fit (no computational method)."
+}

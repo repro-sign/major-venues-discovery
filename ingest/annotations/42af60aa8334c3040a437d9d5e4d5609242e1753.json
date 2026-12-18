@@ -1,0 +1,72 @@
+{
+ "paper_id": "42af60aa8334c3040a437d9d5e4d5609242e1753",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Two experiments given similar weight in abstract/conclusion: ISLR on LSU-446 (Table 2) and sign spotting on a held-out parliamentary video (Table 4); both covered. If only one is wanted, Table 2 is the headline (title, abstract numbers). Secondary: Table 3 (SPOTER augmentation), cross-lingual transfer from SWL-LSE (in text only; SWL-LSE therefore not listed), NO-SIGN class results (text). Balanced Top-1/Top-5 (macro-averaged) mapped to the proposed 'Per-class accuracy' (defined as macro-averaged accuracy at top-1 and top-5); 'Balanced accuracy' is the alternative. 'General IoU' (mean of reference-centred and prediction-centred max-IoU) proposed as new metric rather than plain 'IoU'. Spotting test video (Uruguayan Chamber of Representatives session, 10:31 min, 730 signs) has no name and its source corpus is not stated; added as unnamed record. Segmenter E1s (Moryossef et al. 2023) used with authors' pretrained weights, its training data not listed. LSU-446 repo (github.com/pln-fing-udelar/lsu-446) holds only a README describing data files (lsu446.csv, poses.json), no code and no license file: listed as dataset URL, not code. Ethics statement is careful; no concerns. Source corpus is Fojo et al. 2024 (LSU interpreter corpus), not separately in catalogue.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos",
+   "Sign spotting"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "LSU-446",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "LSU-446",
+    "license": "",
+    "url": [
+     "https://github.com/pln-fing-udelar/lsu-446"
+    ],
+    "signed_languages": [
+     "ugy"
+    ],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "Uruguayan Sign Language (LSU) isolated-sign dataset (Bervejillo, Techera, Valle-Lisboa, Stassi, Chiruzzo; WSLP 2026, Universidad de la Republica). 17,793 sign instances over 446 Spanish glosses (>=10 instances each), 10 signers, cut from the gloss-annotated LSU interpreter corpus of Fojo et al. 2024 (TV broadcasts and narrated stories, 25 fps) after gloss normalization. Released as MediaPipe Holistic keypoint sequences with glosses and metadata (signer_id, split, fps), no video; 80/10/10 instance-level split. Available after accepting a license of use."
+   },
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ugy"
+    ],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "Held-out sign-spotting test video for 'Recognizing Uruguayan Sign Language Glosses in Continuous Discourse: A Curated Dataset and First Baselines' (WSLP 2026): one 10 min 31 s session of the Uruguayan Chamber of Representatives with an LSU interpreter unseen in LSU-446, 730 gloss-annotated signs (33.8% out-of-vocabulary). Source corpus not stated in the paper; ad-hoc dataset created for this paper; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "Per-class accuracy",
+   "F1",
+   "General IoU"
+  ],
+  "new_metrics": [
+   {
+    "name": "General IoU",
+    "url": [],
+    "comments": "Mean of two aggregated temporal IoUs: average over ground-truth segments of the max IoU with any predicted segment, and average over predicted segments of the max IoU with any ground-truth segment (IoU set to 0 for misclassified segments at labeled levels)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (SPOTER and MSG3D on LSU-446 and LSU-100 test split: T-1, T-5, BT-1, BT-5) and Table 4 (sign spotting on held-out video: segmenter vs sliding window, MSG3D/SPOTER, Levels 1-3, F1 and IoUg).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "To the best of our knowledge, this work establishes the first isolated sign recognition baselines for LSU at scale, comparing a Transformer (SPOTER) and a graph convolutional network (MSG3D); MSG3D reaches 32.7% Top-1 over 446 classes and, unlike SPOTER, degrades only marginally as the vocabulary grows.",
+  "comments": "Sign spotting uses the pretrained E1s segmenter of Moryossef et al. (2023) or a sliding window with an added NO-SIGN class; the spotting test video is disjoint from LSU-446 (unseen signer and domain)."
+ }
+}

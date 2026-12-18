@@ -1,0 +1,34 @@
+{
+ "paper_id": "2c9ed0697d4c24a4c82894144a7818c9f903ed5c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The MultiMeDaLIS dataset [1, 14] provides 126 Italian sign language classes (100 medical terms and 26 alphabet letters) captured with an Infineon BGT60TR13C 60 GHz FMCW radar across 205 sessions.",
+ "notes": "Hardware criterion borderline: input is 60 GHz radar (specialized hardware), but the paper only uses the existing, challenge-released MultiMeDaLIS radar data (CVPR 2026 MSLR Track 2), so the 'existing dataset' exception applies -> included. Checker may decide otherwise if radar-only input at deployment is judged as requiring hardware. Main experiment = Table 1 starred rows (5-fold CV on training split, not session/signer-grouped, so optimistic). Kaggle rows (dagger) are leaderboard scores on 39 held-out sessions; CAST Kaggle run used 1-head CASA. Table 2 ablations are secondary. Classes include 26 fingerspelled alphabet letters plus 100 medical signs; sub-area set to isolated signing videos although input is radar Range-Time Maps, not video.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/Shakhoyat/CAST-at-SignEval2026"
+  ],
+  "datasets": [
+   "MultiMeDaLIS"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, starred rows (single-model baselines EfficientNetV2-S / ConvNeXt-Tiny, ablated variants, CAST full): Top-1 accuracy, mean±std of 5-fold stratified CV on the MultiMeDaLIS (RTM-only) training split; optionally the Kaggle leaderboard rows (dagger).",
+  "compute_requirements": "All models are implemented in PyTorch using the timm library [26] and trained on two NVIDIA T4 16 GB GPUs. Training uses a total batch size of 48 with gradient check- pointing to satisfy memory constraints, and completes in approximately 8 hours.",
+  "textual_conclusion": "Under single-model comparison CAST surpasses the best single-backbone baseline by 3.3% (80.5% vs. 77.2%), while the naive-fusion ensemble result suggests that physics-aware signal representations provide a more promising direction than simply scaling ensembles for this benchmark and sensor modality.",
+  "comments": "Radar-only (60 GHz Range-Time Maps) isolated LIS recognition on MultiMeDaLIS (CVPR 2026 MSLR challenge Track 2); main numbers are 5-fold CV on the training split."
+ }
+}

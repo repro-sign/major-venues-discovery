@@ -1,0 +1,8 @@
+{
+ "paper_id": "a123f64d6c5774e7641bfbf59450230e850283b6",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The main objective of this paper is to present the experience of building the CORALSE corpus and to discuss the challenges that arise when attempting to provide a comprehensive description of a sign language.",
+ "notes": "Corpus description report (Spanish Sign Language, CORALSE) with no computational method or experiments; 'Paper is not on Sign Language Processing' would also fit, chose the reason the instructions give for corpus reports.",
+ "fields": {}
+}

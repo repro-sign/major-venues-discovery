@@ -1,0 +1,52 @@
+{
+ "paper_id": "c897db4ca8d8ae0b894ecbd241824d6350b5904e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "extensive experiments were conducted on two benchmark sign language datasets from diverse cultures. The results demonstrate that this new approach outperforms state-of-the-art models on both datasets.",
+ "notes": "Main experiment = Table 1 (PHOENIX14T, G2P and T2P) and Table 2 (KSL-Guide, G2P only per Tables 2/5; T2P not stated for KSL-Guide). Both datasets stressed equally in abstract, so both tables included. Evaluation is back-translation with an SLT model (Camgoz et al. 2020); ROUGE variant not specified -> 'ROUGE'. Baselines PT and CasDual were re-trained by the authors ('we reevaluate the back-translation scores of the baseline'), so copied_scores=no. KSL-Guide not in catalogue; no dataset URL given in paper (left empty). No code link in paper, web search found none. 'afflicted with hearing loss' (WHO quote) in intro - mild, set ethics no.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-pose",
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "KSL-Guide"
+  ],
+  "new_datasets": [
+   {
+    "name": "KSL-Guide",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "kvk"
+    ],
+    "spoken_languages": [
+     "kor"
+    ],
+    "comments": "Korean Sign Language Guide Dataset (Ham et al., FG 2021, KAIST): large-scale KSL dataset for transportation/navigation dialogues incl. interrogative sentences; 2,000 unique sentences plus words and fingerspelled words/numbers, recorded by 20 signers with a 5-camera multi-view system, with human-corrected 3D joint coordinates and gloss annotations. Used here: front view, 3 signers, 6,000 sentence pairs (5,400/300/300)."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE",
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14T, G2P and T2P, back-translation BLEU-1..4 and ROUGE, dev and test; rows PT, CasDual, MCST-PA/SO/GF) and Table 2 (KSL-Guide, BLEU-1..4, ROUGE, WER, dev and test; same rows)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Through extensive experiments conducted on both the PHOENIX14T and KSL-Guide datasets, we demonstrate the superiority of MCST-Transformer over existing approaches while also highlighting the specific contributions of each proposed module in improving sign language generation metrics.",
+  "comments": "Scores are back-translation scores computed with an SLT model (Camgoz et al. 2020) trained as in Saunders et al. 2021a. Table 3 ablation is secondary."
+ }
+}

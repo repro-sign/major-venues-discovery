@@ -1,0 +1,60 @@
+{
+ "paper_id": "7430c52f73293f8037ab3594c3c15f2c6bb36abd",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Tab. 3 reports BLEU-4 under Orig., Zero-shot, and Trained settings.",
+ "notes": "Dataset paper with benchmark; main experiment = Table 3 (SLT, BLEU-4, primary task) and Table 4 (SLR, WER). Datasets evaluated: Phoenix14T, How2Sign, OpenASL, CSL-Daily sub-datasets + SignNet-1M itself (YouTube-ASL, ASL50K, CSL-News are in SignNet-1M but not evaluated, not listed separately). copied_scores=yes is uncertain: paper says it follows each method's official setup, but Setting A values for GASLT (15.74 PHOENIX-2014T, 4.07 CSL-Daily) match GASLT's published numbers, so Orig. column likely partly copied. Human evaluation (14 native ASL signers) judged the synthesized augmented clips, not the translation/recognition outputs, so set no. code_repos: paper says code/pipeline released at https://signnet.chatsign.ai/ (project page, JS-rendered; I could not see a code link there) - no separate GitHub repo found. ROUGE-L/chrF/BLEU-1..3 and Del/Ins rates only in appendix (Tables 10, 11), not listed.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://signnet.chatsign.ai/"
+  ],
+  "datasets": [
+   "SignNet-1M",
+   "PHOENIX-2014-T",
+   "How2Sign",
+   "OpenASL",
+   "CSL-Daily"
+  ],
+  "new_datasets": [
+   {
+    "name": "SignNet-1M",
+    "license": "non-commercial research license (stated in paper)",
+    "url": [
+     "https://signnet.chatsign.ai/"
+    ],
+    "signed_languages": [
+     "ase",
+     "gsg",
+     "csl"
+    ],
+    "spoken_languages": [
+     "eng",
+     "deu",
+     "zho"
+    ],
+    "comments": "He et al. (NYU Abu Dhabi / ChatSign Technology), ECCV 2026: ~1M augmented sign language clips (ASL ~700K, CSL ~200K, DGS ~100K) synthesized from Phoenix14T, How2Sign, OpenASL, ASL50K, YouTube-ASL, CSL-Daily and CSL-News via 3DGS novel-view rendering (GUAVA), diffusion background replacement, cross-identity reenactment and post-rendering augmentations; gloss/translation annotations inherited from sources; 8:1:1 splits at source-clip level; released with augmentation pipeline and evaluation scripts."
+   }
+  ],
+  "metrics": [
+   "BLEU-4",
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (BLEU-4, settings A Orig./B Zero-shot/C Trained/D Trained->Orig., Gap/Gain, all methods on Phoenix14T, How2Sign, OpenASL, CSL-Daily sub-datasets) and Table 4 (WER%, Online-CSLR on Phoenix14T and UniSign on CSL-Daily, Orig./Zero-shot/Trained).",
+  "compute_requirements": "All experiments were run on an NVIDIA DGX Spark cluster managed by Slurm. The cluster contains 30 compute nodes in the default spark partition. Each node provides a single NVIDIA GB10 GPU with approximately 120 GB memory, 20 ARM CPU cores, and about 120 GB system memory. All training runs use single- GPU jobs, with mixed-precision training enabled by default. [...] Generating the full SignNet-1M corpus costs approximately 12K GPU-hours.",
+  "textual_conclusion": "Our Orig / Zero-shot / Trained evaluation reveals substantial robustness gaps under distribution shifts and shows that SignNet-1M improves robustness for real-world deployment.",
+  "comments": "Main results are Tables 3 (SLT) and 4 (SLR); severity, ablation, scaling and visual-quality experiments are secondary."
+ }
+}

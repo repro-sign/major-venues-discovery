@@ -1,0 +1,7 @@
+{
+ "paper_id": "fda7bd326bc3cb5f5268db7298dd4f64a76ca522",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We present a Query Wizard which assists users in building valid queries for MY DGS – ANNIS.",
+ "notes": "System/tool description (JavaScript query builder for ANNIS over the Public DGS Corpus), no evaluation. Could also be excluded as not SLP (corpus query interface over gloss annotations)."
+}

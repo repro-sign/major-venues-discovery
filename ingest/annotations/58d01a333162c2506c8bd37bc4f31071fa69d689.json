@@ -1,0 +1,50 @@
+{
+ "paper_id": "58d01a333162c2506c8bd37bc4f31071fa69d689",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as the controlled ablation on the video-held-out iSign dev split (Table 3), plus the official WSLP 2026 Task 1 test score (Sec 4.1, chrF 0.16). The WSLP 2026 Task 1 (pose-to-text translation) eval clips have no catalogue entry ('WSLP' is the 2025 word-presence data, 'WSLP 2026 ISLR shared task' is the isolated task), so added as unnamed new dataset; borderline whether it belongs to the main experiment. BLEU here is unsmoothed NLTK BLEU without stated n -> 'BLEU'. Section 4.1 reports 'ROUGE' on the official test, Table 3 'ROUGE-L'; used ROUGE-L.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/gyan-shrestha/WSLP-2026-SLT"
+  ],
+  "datasets": [
+   "iSign",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Validation/test data of the WSLP 2026 shared task Task 1 (sentence-level ISL pose-to-English translation): 5,256 validation clips from 1,804 videos and 5,333 test clips from 1,813 videos, MediaPipe Holistic pose features (576 landmarks, 25 fps), source videos disjoint from iSign; references not released, scored via official scorer. Released by the WSLP 2026 organisers; no URL given in the paper."
+   }
+  ],
+  "metrics": [
+   "chrF",
+   "ROUGE-L",
+   "BLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (ablation on video-held-out iSign dev split: cross-entropy only, + contrastive grounding, + clip-level normalization; chrF, ROUGE-L, BLEU), with seed variation in Tables 4-5; official WSLP 2026 Task 1 test score in Sec 4.1 (chrF 0.16, ROUGE 0.08, BLEU 0.00).",
+  "compute_requirements": "Hardware / runtime: 1×B200 / ≈60 min per model (Table 2).",
+  "textual_conclusion": "On a video-held-out iSign development split, contrastive grounding improves chrF from 0.102 to 0.121, while clip-level normalization further improves it to 0.128; the normalization gain is consistent across three matched seeds.",
+  "comments": "Development references from an in-house video-held-out iSign split (1,940 clips); official test references unreleased."
+ }
+}

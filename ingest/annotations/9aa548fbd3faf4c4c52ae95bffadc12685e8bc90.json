@@ -1,0 +1,8 @@
+{
+ "paper_id": "9aa548fbd3faf4c4c52ae95bffadc12685e8bc90",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper describes a method for annotating the Japanese Sign Language (JSL) dialogue corpus.",
+ "notes": "Manual annotation scheme (utterance units) + conversation-analysis excerpts; no computational method, only annotation counts. Would also fail the quantitative-experiments criterion.",
+ "fields": {}
+}

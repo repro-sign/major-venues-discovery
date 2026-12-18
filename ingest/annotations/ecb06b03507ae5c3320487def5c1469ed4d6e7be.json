@@ -1,0 +1,43 @@
+{
+ "paper_id": "ecb06b03507ae5c3320487def5c1469ed4d6e7be",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experimental results demonstrate that GReg achieves state-of-the-art performance with superior structural accuracy and temporal consistency.",
+ "notes": "Datasets: paper uses the HamNoSys subset and the How2Sign subset of SignAvatars (SMPL-X annotations); listed both SignAvatars and How2Sign. The HamNoSys subset draws on Polish SL corpus, DGS Corpus and Dicta-Sign (PJM, DGS, GSL, LSF) - not listed separately; SignAvatars catalogue record lists only ase/bfi/gsg, checker may want to add pso/gss/fsl. Both datasets were re-split randomly 8:2 by the authors (split not released). Region-level L1 mapped to 'L1'. AKD added as new metric. Baselines (NTED, SignGAN, PGMM) appear re-run by the authors (PGMM modified to use heatmaps), so copied_scores=no. No code link in paper; one web search found no official repo. Sub-area 'Pose-to-video' since input is SMPL-X normal maps rendered from pose.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-video"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "SignAvatars",
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "L1",
+   "SSIM",
+   "LPIPS",
+   "FVD",
+   "AKD"
+  ],
+  "new_metrics": [
+   {
+    "name": "AKD",
+    "url": [],
+    "comments": "Average Keypoint Distance: mean Euclidean distance between normalized facial and hand keypoints of generated and ground-truth frames (keypoints detected by a pose estimator)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (a) HamNoSys and (b) How2Sign, all rows (NTED, SignGAN, PGMM, GReg), video reconstruction task, metrics L1, SSIM, LPIPS, AKD, region-level L1, FVD.",
+  "compute_requirements": "We train the entire network for 100 epochs on one NVIDIA GeForce 3090 GPU.",
+  "textual_conclusion": "Extensive qualitative and quantitative experiments demonstrated that GReg can generate sign language videos that are structurally accurate and detailed, showing substantial advantages over existing methods.",
+  "comments": "Both datasets were randomly re-split 8:2 by the authors; ablations (Table 2) are secondary."
+ }
+}

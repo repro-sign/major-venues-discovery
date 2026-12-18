@@ -1,0 +1,35 @@
+{
+ "paper_id": "52544dd4c1b2ddf6eba1c27e933054b1ebe39548",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We present a new approach for isolated sign recognition, which combines a spatial-temporal Graph Convolution Network (GCN) architecture",
+ "notes": "Data = merged ASLLVD + WLASL with WLASL gloss labels re-mapped to ASLLRP Sign Bank conventions (subsets LEX-6, LEX-12, ALL-6, ALL-12; details at http://www.bu.edu/asllrp/signrec.html, relabel spreadsheet at http://dev.dai.cs.rutgers.edu/dai/s/aboutwlasl). Listed as ASLLVD + WLASL rather than a new record because the combined set has no own name - checker may prefer a separate record. AUTSL added as borderline: 'we use a GCN model with pretrained weights from the AUTSL dataset' (unclear if authors trained it). Table 2 read from rendered page image. CL results described as inconclusive. No code in paper; one web search found none -> N/A.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ASLLVD",
+   "WLASL",
+   "AUTSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, all rows (Joint, Bones, Multi-stream forward/backward, Forward Multi-stream w/CL, Fusion (no CL)), subsets LEX-6, LEX-12, ALL-6, ALL-12, Top-1 and Top-5 accuracy on test split",
+  "compute_requirements": "All experiments were conducted using PyTorch 1.7.0 and an NVIDIA Quadro RTX8000s.",
+  "textual_conclusion": "Of the streams for which there is both the forward and backward direction, the keypoint stream provides the best accuracy. The score fusion approach for the forward and backward directions further improves overall recognition accuracy in all the test cases.",
+  "comments": "Figure 3 (top-1..top-5 for fusion on ALL-6/ALL-12) repeats Table 2 numbers."
+ }
+}

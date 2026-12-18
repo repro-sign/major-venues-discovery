@@ -1,0 +1,7 @@
+{
+ "paper_id": "723355cc984e3871a07f496372daa78d355d7167",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper discusses two primary ways that signed language can be represented in immersive virtual spaces",
+ "notes": "Position/discussion paper on signing avatars in VR; no experiments or numbers."
+}

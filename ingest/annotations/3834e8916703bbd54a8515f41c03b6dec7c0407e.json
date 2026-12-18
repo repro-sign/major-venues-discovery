@@ -1,0 +1,7 @@
+{
+ "paper_id": "3834e8916703bbd54a8515f41c03b6dec7c0407e",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "To evaluate the sustainability of this community-driven data collection, a longitudinal user study was conducted.",
+ "notes": "Crowdsourcing lexicon application (MOSI, LSFB) paper: diary user study and contribution counts only; no computational model and no automatic-metric experiment. 'Paper is not on Sign Language Processing' would also be defensible (no computational method)."
+}

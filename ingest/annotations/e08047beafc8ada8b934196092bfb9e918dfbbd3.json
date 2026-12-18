@@ -1,0 +1,8 @@
+{
+ "paper_id": "e08047beafc8ada8b934196092bfb9e918dfbbd3",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The goal of this project is to create a gold standard parallel corpus of authentic VGT as source and a translation into written Dutch as target language.",
+ "notes": "2-page EAMT project description of a planned VGT-Dutch parallel corpus; no experiments, no computational method. Could also be excluded as 'Paper is not on Sign Language Processing' (no computational method); chose the quantitative-experiments reason since it is a corpus/project description aimed at SLT.",
+ "fields": {}
+}

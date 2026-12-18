@@ -1,0 +1,36 @@
+{
+ "paper_id": "67ddad6350b81d7f34cbaf69952108696cacd61c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments demonstrate that our approach improves BLEU-4 and ROUGE scores while maintaining efficiency.",
+ "notes": "ROUGE is described as 'F1 score based on the longest common subsequence' -> ROUGE-L. Table 1 baseline rows are cited results from prior papers (copied). No code link in paper; one web search found no official repo. Pseudo-glosses are derived from German text via POS tagging, not from gloss annotations. Table 2 (lambda ablation, dev set) secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'Ours' (and the gloss-free comparison rows), PHOENIX14T test set, BLEU-1..4 and ROUGE.",
+  "compute_requirements": "The model is pre-trained and fine-tuned with a batch size of 16 on one A100 GPU.",
+  "textual_conclusion": "Our method outperforms other gloss-free SLT models in terms of BLEU-4 and achieves competitive results in all metrics. In particular, it outperforms GFSLT-VLP [30] and Sign2GPT [26] in BLEU-4 score on the test set by +1.71 and +0.63, respectively.",
+  "comments": ""
+ }
+}

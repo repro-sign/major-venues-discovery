@@ -1,0 +1,7 @@
+{
+ "paper_id": "9eb12b2ae507318956ee712d4cda53b7e7592ac2",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This article describes this data, exhibiting an example from the corpus. It is available online for public research.",
+ "notes": "Corpus description (Rosetta-LSF mocap/AZee corpus); no experiments or numerical results; the translation prototype is explicitly 'outside the scope of this article'."
+}

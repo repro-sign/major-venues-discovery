@@ -1,0 +1,7 @@
+{
+ "paper_id": "a3fb67ba79ac5ca82b3fe43284f5b613bb5e2f0d",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper we explore which of the known phenomena of spontaneous language from previous research on vocal and sign languages could be identified in the DGS Corpus using the annotations at hand.",
+ "notes": "Corpus-linguistic study of disfluencies in the DGS Corpus using iLex database queries and z-scores of sign durations to find candidates, then manual inspection; no computational SLP method and no quantitative automatic-metric experiment either ('Does not have quantitative experiments' would also apply)."
+}

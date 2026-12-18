@@ -1,0 +1,51 @@
+{
+ "paper_id": "3b417db486ef1a0442167907eb0cd8bb604d153e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The proposed methodology consistently outperforms the baseline performance.",
+ "notes": "Main experiment = Table 2 (PHOENIX14T dev/test WER, HS-SLR vs prior work, prior scores copied). Table 2 read from rendered page. Listed both the new PHOENIX14T-HS (gloss + handshape labels used for training) and PHOENIX-2014-T (underlying videos/glosses; borderline). WLASL used for pre-training of the best model; Kinetics-400 pre-training not listed (S3D initialisation, probably pre-trained weights - unclear whether authors pre-trained themselves). 1-Million-Hands only in Table 5 ablation; SignWriting DGS dictionary only used to build the labels - both not listed. Compute not stated (footnote only mentions GPU constraints).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/Este1le/slr_handshape"
+  ],
+  "datasets": [
+   "PHOENIX14T-HS",
+   "PHOENIX-2014-T",
+   "WLASL"
+  ],
+  "new_datasets": [
+   {
+    "name": "PHOENIX14T-HS",
+    "license": "",
+    "url": [
+     "https://github.com/Este1le/slr_handshape"
+    ],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Zhang & Duh (Johns Hopkins University, Findings of EMNLP 2023): RWTH-PHOENIX-Weather 2014T extended with gloss-level handshape labels for both hands (60-class Danish handshape taxonomy of Koller et al. 2016). Labels taken from the user-edited SignWriting DGS dictionary (parsed) plus manual labelling of 314 missing signs by one author (~30 h). Same splits as PHOENIX-2014-T (7,096/519/642). Released with code on GitHub."
+   }
+  ],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, row 'HS-SLR(ours)' (Dev 20.3 / Test 21.8 WER) and compared methods, PHOENIX14T dev and test",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "While we do not surpass the existing records, our system ranks as the top performer among all single-modality models.",
+  "comments": "Ablations (Tables 3-7) secondary; Table 5 reports right-hand handshape prediction performance on PHOENIX14T-HS."
+ }
+}

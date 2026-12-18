@@ -1,0 +1,37 @@
+{
+ "paper_id": "9d8ef2cbaaf8281600135670d44dda3acd82e1aa",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Ethics: intro says 'Sign language is one of the most efficient and widely used communication ways for the deaf-mute.' -> yes. 3D-ResNet pre-trained by the authors on 'an isolated SLR dataset introduced in [Zhang et al., 2016]' (ICME 2016, Chinese SL adaptive HMM) - mapped to USTC-CSL (isolated 500-word subset); checker should confirm. Code: official GitHub repo ustc-slr/DilatedSLR verified, but it is a PyTorch reimplementation (paper used TensorFlow; README says results may differ slightly). Baseline scores in Table 3 are from cited papers.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/ustc-slr/DilatedSLR"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "USTC-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 3 (comparison with state of the art on RWTH-PHOENIX-Weather-2014 multi-signer, dev and test, del/ins and WER), row 'Ours' and baselines; Table 2 gives the per-iteration results of the same model",
+  "compute_requirements": "We conduct experiments on a single Nvidia GTX 1080Ti GPU.",
+  "textual_conclusion": "As seen from the results, our method outperforms the state-of-the-art by 1.4% on test set, with a lower WER of 37.3%.",
+  "comments": ""
+ }
+}

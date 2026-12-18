@@ -1,0 +1,8 @@
+{
+ "paper_id": "97727b78a930f29b385e0916a34a65d47edc8186",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We demonstrate the method with examples from isolated signs and continuous signing, showing how it reveals patterns that are difficult to observe in raw video",
+ "notes": "MediaPipe-based movement decomposition and visualization tool; demonstrated only qualitatively, no automatic-metric evaluation.",
+ "fields": {}
+}

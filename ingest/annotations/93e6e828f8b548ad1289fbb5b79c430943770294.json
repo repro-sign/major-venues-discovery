@@ -1,0 +1,7 @@
+{
+ "paper_id": "93e6e828f8b548ad1289fbb5b79c430943770294",
+ "decision": "exclude",
+ "reason": "Requires specialized hardware",
+ "evidence": "We used a setup with six OptiTrack Flex 13 motion capture cameras to record full-body motion data.",
+ "notes": "Marker-based MoCap (OptiTrack suit with reflective markers, hand markers per Manus Quantum Metaglove alignment) of 44 NGT signs. Only data-processing code is released (github.com/dimitarsh1/CoCoS_dataprocessing, checked: README/scripts only, no BVH data); paper does not say the data is released, so the hardware exception does not apply. Otherwise it would qualify (isolated sign classification, F1 in Tables 1/3). Checker may want to confirm data is not released elsewhere."
+}

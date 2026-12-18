@@ -1,0 +1,72 @@
+{
+ "paper_id": "48892703af8836b5f756241bd235e07e8d803b70",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Metric meta-evaluation paper. Two equally important experiments taken as main: (1) sign-level retrieval meta-evaluation on ASL (Table 2, mAP/P@10) and (2) segment-level Spearman correlation with deaf human ratings for text-to-pose MT on Signsuisse (Table 3). The catalogue already contains this paper's metric names (normalized APE, normalized DTW, DTW_p, nDTW_p, SKL, SKL_h, Likelihood), so I listed the evaluated metrics too (their absolute values are in Table 5); SkeletonVAE Score and SignCLIPScore are not in the catalogue so added as new. Drop them if only the meta-evaluation measures (mAP, Precision@10, Spearman) should count. 'Signsuisse' here is the WMT-SLT 23 Signsuisse data; mapped to the catalogue 'SignSuisse' (same dictionary source, same URL sgb-fss.ch/signsuisse in the paper). Area alternatives: could add 'Translation' (text-to-pose systems evaluated, back-translation BLEU), sub-area 'Text-to-pose'. The SLT back-translation model (Zhang et al. 2024a, pretrained on YouTube data) is only used off-the-shelf; its training data not listed. ASL Citizen KNN 19% (footnote 10) is secondary. Inter-annotator Fleiss kappa not listed as a metric. Code URLs taken from PDF hyperlinks (not printed in text).",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production",
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Evaluation metric"
+  ],
+  "code_repos": [
+   "https://github.com/sign-language-processing/pose-evaluation",
+   "https://github.com/ZurichNLP/text2pose-human-eval",
+   "https://github.com/ZurichNLP/sockeye/tree/continuous_outputs_3.2"
+  ],
+  "datasets": [
+   "ASL Citizen",
+   "Sem-Lex",
+   "PopSign ASL v1.0",
+   "SignSuisse"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "mAP",
+   "Precision@10",
+   "Spearman rank correlation coefficient",
+   "normalized APE",
+   "normalized DTW",
+   "DTW_p",
+   "nDTW_p",
+   "SKL",
+   "SKL_h",
+   "SkeletonVAE Score",
+   "SignCLIPScore",
+   "BLEU-4",
+   "chrF",
+   "BLEURT",
+   "Likelihood"
+  ],
+  "new_metrics": [
+   {
+    "name": "Precision@10",
+    "url": [],
+    "comments": "Retrieval precision among the 10 highest-ranked items (fraction of the top-10 retrieved pose sequences that are the same sign as the query)."
+   },
+   {
+    "name": "SkeletonVAE Score",
+    "url": [],
+    "comments": "L2 distance between DTW-aligned per-frame 10-d beta-VAE latent trajectories of reference and hypothesis poses (SkeletonVAE of Cory et al. 2024); variant SVAEn normalized by DTW path length."
+   },
+   {
+    "name": "SignCLIPScore",
+    "url": [
+     "https://github.com/J22Melody/fairseq/tree/main/examples/MMPT#demo-and-model-weights"
+    ],
+    "comments": "Dot product of SignCLIP embeddings: pose-to-pose (P-P, reference-based) or pose-to-text (P-T, reference-free) similarity, following CLIPScore."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (sign retrieval meta-evaluation on combined ASL Citizen/Sem-Lex/PopSign subset, all rows, mAP and P@10) and Table 3 (segment-level Spearman correlations of all metrics with averaged human ratings, by system/language/overall); absolute metric scores in Table 5.",
+  "compute_requirements": "The text-to-pose Sockeye model is trained on the Signsuisse training set with 60k updates on a 32GB NVIDIA Tesla V100 GPU.",
+  "textual_conclusion": "Our results demonstrate that carefully tuned distance metrics, namely DTWp and nDTWp, and back-translation likelihoods yield the strongest agreement with native signer judgments.",
+  "comments": "Two main experiments: sign-retrieval meta-evaluation (ASL, Table 2) and human correlation study of text-to-pose translation on WMT-SLT23 Signsuisse in DSGS/LSF/LIS (Table 3). Human ratings come from native deaf signers."
+ }
+}

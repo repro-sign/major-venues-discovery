@@ -1,0 +1,32 @@
+{
+ "paper_id": "75003d9660458dc21175878fe6ededcc8150a76d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Despite 'translation' in the title, output is Arabic gloss sequences evaluated by WER = continuous recognition (CSLR), so Recognition only. Main = Table 4 (official dev/test, signer-independent Isharah-1000); Tables 1-3 are ablations on a re-split dev/test. Video-based rows in Table 4 carry citations and are not stated as re-run; most likely copied from the Isharah benchmark paper - copied_scores=yes is an inference, please check. Transformer+CTC baseline is the MSLR 2025 challenge baseline (github.com/gufranSabri/Pose86K-CSLR-Isharah), apparently run by authors. No own code link in paper; web search found none. Language: 'hearing and hearing-impaired communities' and 'people without such impairments' - not enough for yes. Figure 1 caption says 'DTrOCR method' (copy-over).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Isharah CSLR"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4: WER (%) on Isharah-1000 signer-independent official dev and test sets, rows 'AutoSign (Ours)' and 'Baseline' (Transformer+CTC), plus the cited video-based methods.",
+  "compute_requirements": "All experiments are conducted on a single NVIDIA RTX 4090 GPU with 24GB memory.",
+  "textual_conclusion": "We validate our approach on Isharah-1000, the largest SSL dataset for signer-independent recognition, achieving state-of-the-art performance with 20.5% WER on the test set.",
+  "comments": "Pose (2D keypoint) input; Isharah-1000 subset of Isharah, signer-independent split."
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "paper_id": "32c609373f1e7bbb0530369c4f4a4337746c2e13",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this paper, we present our open-source and cross-platform tool that performs such conversion. This system represents a crucial intermediate step in the broader pipeline of animating signing avatars. Finally, we describe two cases studies to illustrate different applications of our tool.",
+ "notes": "Tool/system description (rule-based HamNoSys-to-SiGML converter, code at https://github.com/carolNeves/HamNoSys2SiGML) with two qualitative case studies; no evaluation numbers.",
+ "fields": {}
+}

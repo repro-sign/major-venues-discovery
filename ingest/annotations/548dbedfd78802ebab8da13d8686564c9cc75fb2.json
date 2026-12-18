@@ -1,0 +1,38 @@
+{
+ "paper_id": "548dbedfd78802ebab8da13d8686564c9cc75fb2",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We compare a sign spotting model using linguistic features with a model operating on landmarks directly, finding that the approximate linguistic features tested in this paper capture some aspects of signs better than the landmark features, while they are worse for others.",
+ "notes": "Main experiment = Table 3 (TP/FN/FP/TN counts for the linguistic-feature vs landmark-feature LSTM spotting models on the CNGT test set, TTI tolerance 0.5 s, threshold 0.2). Figure 4 (% falsely spotted confusable signs per delta property, McNemar significance) is bar-chart only, no explicit numbers. Metrics are raw confusion counts; I mapped them to catalogue names 'True positives', 'False negatives', 'False positives', 'True Negatives' (catalogue spellings). NGT Signbank (Crasborn et al.) is used to filter signs and select confusable signs for FP/TN evaluation, so added as borderline via the proposed 'NGT dataset in Global Signbank' record; checker should confirm it is the same resource. Evaluation procedure is detailed in Hollain et al. 2023 (AT4SSL, distractor-based evaluation).",
+ "fields": {
+  "area_of_slp": [
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Sign spotting"
+  ],
+  "code_repos": [
+   "https://github.com/nataliehh/Linguistic-Features-for-Sign-Spotting"
+  ],
+  "datasets": [
+   "Corpus Nederlandse Gebarentaal (CNGT)",
+   "NGT dataset in Global Signbank"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "True positives",
+   "False negatives",
+   "False positives",
+   "True Negatives"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: rows 'Linguistic' and 'Landmarks', columns TP, FN, FP, TN (CNGT signer-independent test split, tolerance 0.5 s, spotting threshold 0.2); optionally Figure 4 (FP percentage per delta property).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We compared a sign spotting model that uses these approximate linguistic features with a model that incorporates landmarks directly as training input. Our results show that the model using approximate linguistic features captures some aspects of signs better than the landmark model.",
+  "comments": "Results are raw counts (TP/FN/FP/TN) rather than rates; per-property analysis (Figure 4) only as a graph."
+ }
+}

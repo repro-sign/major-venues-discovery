@@ -1,0 +1,8 @@
+{
+ "paper_id": "c4358134954d8e62939c3a8b9ba8e953d951f73b",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This position paper calls on the NLP community to include signed languages as a research area with high social and scientific impact.",
+ "notes": "Position paper. Contains one small illustrative experiment (gloss-to-text transformer: 22.17 BLEU on RWTH-PHOENIX-Weather 2014T vs 3.2 BLEU on Public DGS Corpus, numbers only in text), which is not the paper's main contribution. Excluded as a position paper; checker may disagree if small illustrative experiments count.",
+ "fields": {}
+}

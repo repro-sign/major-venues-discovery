@@ -1,0 +1,39 @@
+{
+ "paper_id": "2613456d49cb82149bbf3b1a8be121008b1cb3c1",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Code URL taken from the hyperlink on 'HyperSign' in the PDF abstract (not visible in the extracted text). 'R' column = ROUGE citing Lin 2004 without saying ROUGE-L, so 'ROUGE' per convention (it is probably ROUGE-L as in the SLRT codebase). Table 1 baseline rows other than MMTLB-KP are drawn from original papers -> copied_scores yes. Ablations (Tables 2-3) are PHOENIX14T dev only and secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/Triver-ac/HyperSign"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'HyperSign (ours)' and baselines, PHOENIX14T and CSL-Daily, dev and test, BLEU-1..4 and ROUGE.",
+  "compute_requirements": "All experiments are conducted on a single 3090 GPU.",
+  "textual_conclusion": "Experimental results demonstrate that the proposed approach achieves state-of-the-art performance on two public sign language datasets, reducing model parameters by approximately two-thirds while improving translation accuracy.",
+  "comments": "Ablations in Tables 2-3 (PHOENIX14T dev) are secondary."
+ }
+}

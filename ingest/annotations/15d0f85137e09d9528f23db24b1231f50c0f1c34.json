@@ -1,0 +1,67 @@
+{
+ "paper_id": "15d0f85137e09d9528f23db24b1231f50c0f1c34",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment chosen = Tables 2 and 3 (abstract numbers 80.8/95.2 isolated, 80.4/93.0 pre-segmented, model trained on combined isolated + pre-segmented data); Table 1 (isolated-only training) added as it is the companion headline table. Tables 4 and 6 are ablations (streams/Gating; with vs without segmentation). Table 7/8 compare with prior work on WLASL; Table 7's top block is explicitly copied from Xiao et al. (2023) - if the checker considers Table 7 part of the main experiment, set copied_scores=yes and ranking=yes. Temporal localization (Table 5, MAD) is auxiliary and not included in metrics. WLASL used is a reglossed ASLLRP subset (19,666 clips). No code link in paper; web search found no repo. RIT and DSP Sentences proposed as new records (names from the ASLLRP Sign Bank references); ASLLRP Sentences and DSP isolated reuse proposed catalogue entries. ASLLVD/RIT/DSP all distributed via ASLLRP Sign Bank. No problematic language found.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WLASL",
+   "ASLLVD",
+   "DawnSignPress (DSP) ASL Sign Collection",
+   "RIT Collection",
+   "ASLLRP Sentences (ASLLRP-S)",
+   "DawnSignPress (DSP) Sentences Collection"
+  ],
+  "new_datasets": [
+   {
+    "name": "RIT Collection",
+    "license": "",
+    "url": [
+     "https://dai.cs.rutgers.edu/dai/s/signbank"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Rochester Institute of Technology (RIT) Collection, version 4 (Neidle and Metaxas, 2023e), part of the American Sign Language Linguistic Research Project (ASLLRP) Sign Bank (Boston University / Rutgers). Isolated, citation-form ASL signs recorded at RIT (data collection by Matt Huenerfauth's team), glossed with ASLLRP conventions; ~12,197 video clips used in Zhou et al. (Sign-Lang@LREC 2024)."
+   },
+   {
+    "name": "DawnSignPress (DSP) Sentences Collection",
+    "license": "",
+    "url": [
+     "https://dai.cs.rutgers.edu/dai/s/signbank"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "DawnSignPress (DSP) Sentences Collection, version 2 (Neidle and Metaxas, 2023d), ASLLRP Sign Bank (Boston University / Rutgers). Continuous ASL sentence videos provided by DawnSignPress, linguistically annotated (SignStream) with sign start/end frames; ~3,136 pre-segmented sign clips used in Zhou et al. (Sign-Lang@LREC 2024)."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (isolated signs, columns WLASL/ASLLVD/RIT/DSP/Comb., Top-1 and Top-5) and Table 3 (pre-segmented signs, ASLLRP/DSP_S/Comb.), model trained on combined isolated + pre-segmented data; also Table 1 (trained on isolated collections only).",
+  "compute_requirements": "We employ Pytorch version 1.7.0 alongside a NVIDIA Quadro RTX8000 graphics card for all computational operations.",
+  "textual_conclusion": "We achieve state-of-the-art performance across various metrics, with overall sign recognition accuracy of 80.8% Top-1 and 95.2% Top-5 for citation-form signs, and 80.4% Top-1 and 93.0% Top-5 for signs pre-segmented from continuous signing, when using the combined isolated and pre-segmented sign datasets for training.",
+  "comments": "Datasets restricted to signs with at least 6 examples (2,377 signs, 56,681 clips); WLASL is the ASLLRP-reglossed subset."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "paper_id": "8d14b575708d12fba7b69850b791733b133e576d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "'Translation into Odia' is a fixed dictionary lookup of the 12 recognised class labels, so Recognition only. Gestures are dynamic (30-frame sequences of MediaPipe Holistic keypoints from webcam) -> Isolated signing videos. Dataset described inconsistently: 12 classes / 1,200 samples, but one passage says it includes 'greetings, numbers, and alphabets'. Dataset Google Drive link and code repo taken from the paper's appendix, not opened. Ethics: 'deaf and mute community' (abstract and Sec. 4.1) -> yes. Drive file id breaks across a line at 'PgF-' in the PDF; the hyphen was kept (could be a line-break hyphen) - verify the link.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/Astha1asn/Sign-Language-Translation-To-Odia"
+  ],
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://drive.google.com/file/d/1fNnwoOIQP1iE68PPHQnaPgF-DgoRCdPF/view?usp=sharing"
+    ],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng",
+     "ori"
+    ],
+    "comments": "Custom Indian Sign Language dataset by Nayak et al. (IIIT Bhubaneswar, WSLP 2025): 1,200 samples (100 per class) of 12 ISL words/phrases (Indian, Language, Hello, Bye, Good Morning, Good Evening, Thank You, Welcome, I, You, How Are You, Fine), recorded with a webcam in diverse Indian backgrounds/lighting, stored as MediaPipe Holistic keypoints (30-frame sequences); labels mapped to Odia words. Ad-hoc dataset created for 'Indian Sign Language Recognition and Translation into Odia'; shared via Google Drive link in the paper's appendix."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 1 (and Section 4 lists): test accuracy of 2D CNN (98.33%) vs 3D CNN (78.33%) on the custom 12-class ISL dataset (training/validation accuracies also reported).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Both 2D and 3D Convolutional Neural Networks (CNNs) were explored, with the 2D CNN achieving superior performance 98.33% test accuracy compared to the 3D CNNs 78.33%.",
+  "comments": ""
+ }
+}

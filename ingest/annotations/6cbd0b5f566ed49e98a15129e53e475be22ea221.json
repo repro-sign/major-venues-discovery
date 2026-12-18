@@ -1,0 +1,7 @@
+{
+ "paper_id": "6cbd0b5f566ed49e98a15129e53e475be22ea221",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this paper, we will describe how we use the lemmas of the Danish Sign Language Dictionary, and additional signs found in connection with the dictionary work, as the initial lexical database of the corpus tool.",
+ "notes": "Corpus/lexicography annotation workflow report (DTS corpus, iLex, DanNet linking). No computational SLP method either; 'Paper is not on Sign Language Processing' would also fit - chose the no-experiments reason as the unambiguous one."
+}

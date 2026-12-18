@@ -1,0 +1,7 @@
+{
+ "paper_id": "51e31634514bf5a09c670f0dc28c16a45c0df3e7",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "A user study with a mixed-method approach was conducted that combined quantitative data from standardised questionnaires with qualitative responses from an interview with the participant.",
+ "notes": "User study of a DGS avatar on HoloLens 2 (adjustable vs fixed); all results are human judgements (comprehensibility, UX, acceptability questionnaires), no automatic metrics."
+}

@@ -1,0 +1,37 @@
+{
+ "paper_id": "04aaf1367d732222abe1549d676b7373e4c3fc28",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Table 3 presents Text to Pose results, showing that SGSA achieves 15.15/14.33 BLEU-4 for the develop- ment and test sets respectively, an 8/7% improvement over the state-of-the-art.",
+ "notes": "Main experiment = Table 3 (baseline comparison, Text-to-Pose, PHOENIX14T, back-translation BLEU-1..4 and ROUGE). Tables 1-2 are ablations. copied_scores=yes is inferred: baseline rows are the authors' prior models and the PT numbers (11.82 dev / 10.51 test BLEU-4) match the values published in Saunders et al. 2020c; the paper does not state explicitly whether they were re-run. ROUGE variant not specified -> ROUGE. No code link in paper; web search found no repository.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production",
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: Text-to-Pose back-translation results on PHOENIX14T dev and test (BLEU-4/3/2/1, ROUGE) for Skeletal Graph Self-Attention vs Progressive Transformers, Adversarial Training, MDN, MoMP.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We evalu- ated SGSA on the challenging PHOENIX14T dataset, achieving state-of-the-art back translation performance with an 8% and 7% improvement over competing meth- ods for the dev and test set.",
+  "comments": ""
+ }
+}

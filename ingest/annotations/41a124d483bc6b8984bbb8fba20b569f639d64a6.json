@@ -1,0 +1,37 @@
+{
+ "paper_id": "41a124d483bc6b8984bbb8fba20b569f639d64a6",
+ "decision": "include",
+ "reason": "",
+ "evidence": "A baseline LSTM model for the 250-sign vocabulary achieves 82.1% accuracy (81.9% class-weighted F1 score) on the validation set and 84.2% (83.9% class-weighted F1 score) on the test set.",
+ "notes": "Dataset paper with a single baseline experiment (Section 5, numbers in text only, no results table). Reused catalogue name 'PopSign ASL v1.0' (proposed earlier); NOTE the existing proposed record says '47 ASL learners' but this paper says 47 Deaf adult signers whose primary language is ASL, and the record has no URL - paper gives http://signdata.cc.gatech.edu and CC-BY 4.0 license; checker may want to fix the record. Code repos listed are the authors' data-collection/processing/annotation tools (ASLRecorder app, decode script pipeline, annotation tool); no code for the LSTM baseline was found (one web search). 'class-weighted F1' mapped to proposed metric 'Weighted F1'. The 2D-CNN 5-sign game recognizers (~95% in informal testing) are not the main experiment.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/matthew-so/ASLRecorder/",
+   "https://github.com/matthew-so/Mobile-Data-Processing-Pipeline",
+   "https://github.com/Benler123/hotkey_annotate"
+  ],
+  "datasets": [
+   "PopSign ASL v1.0"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy",
+   "Weighted F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 5 (text, no table): bidirectional LSTM on MediaPipe Hands keypoints, 250 signs; accuracy and class-weighted F1 on validation (82.1% / 81.9%) and test (84.2% / 83.9%) sets; also accuracy incl. files with failed tracking (81.9% val, 83.8% test)",
+  "compute_requirements": "The model is trained in 30 minutes on one PACE GPU node (4x NVIDIA RTX 6000).",
+  "textual_conclusion": "A baseline LSTM model for the 250-sign vocabulary achieves 82.1% accuracy (81.9% class-weighted F1 score) on the validation set and 84.2% (83.9% class-weighted F1 score) on the test set. Gameplay suggests that accuracy will be sufficient for creating educational games involving sign language recognition.",
+  "comments": ""
+ }
+}

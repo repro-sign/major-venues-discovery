@@ -1,0 +1,8 @@
+{
+ "paper_id": "694df1138d36ce08d557d581e02e7f4f9491e238",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The overall accuracy of Airport Announcement System for Deaf system is found to be approximately 83%.",
+ "notes": "Borderline. 2.5-page demo of a rule-based English-to-ISL (HamNoSys/SiGML avatar) system. It reports 'accuracy' (~83%, 82% simple / 84% complex) but gives no test set, no metric definition and no description of how it was measured; the only described validation is human ('We have also consulted with ISL interpreters and various ISL experts by showing them the results'; 'In various deaf schools, the overall translation accuracy was validated by demonstrating the system'). Treated as demo without an automatic-metric experiment / human-judged only. A checker may disagree and include it (Translation, Text-to-pose/avatar).",
+ "fields": {}
+}

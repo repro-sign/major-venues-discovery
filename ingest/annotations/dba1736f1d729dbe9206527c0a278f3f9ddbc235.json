@@ -1,0 +1,7 @@
+{
+ "paper_id": "dba1736f1d729dbe9206527c0a278f3f9ddbc235",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Based on this preliminary exploration, a proposal for mapping segments to meaning in the form of an agglomerate of lexical and non-lexical information is introduced.",
+ "notes": "Short position/overview paper on segmentation challenges with a provisional proposal; no computational experiments. Could also be argued as 'not SLP' (no computational method), but it targets SL recognition/MT, so chose the no-experiments reason."
+}

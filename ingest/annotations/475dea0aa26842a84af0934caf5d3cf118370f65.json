@@ -1,0 +1,44 @@
+{
+ "paper_id": "475dea0aa26842a84af0934caf5d3cf118370f65",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Borderline on criterion 2/3: handshape (sub-lexical phonological unit) classification with linguistic purpose (handshape inventory); included following earlier handshape papers in this ingest. Unsupervised clustering results are graphs only (Silhouette, NMI in Figures 2-3), so main experiment = supervised ResNet-18 handshape classifier (Section 5.3), whose accuracies (43.2% fixed feature extractor, 67% fine-tuned, 74.5% fine-tuned + augmentation) are given only in running text, no table. Sub-area: no fitting fixed Recognition sub-area for handshapes; used 'Isolated signing videos' as earlier handshape papers did (input: hand crops from frames of Spreadthesign isolated sign/phrase videos). Labelled 35-class / 7346-image handshape set not stated as released -> new unnamed record. No code found (paper none; one web search found nothing). Validation set only (6430 train / 916 val).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Spreadthesign",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "rsl"
+    ],
+    "spoken_languages": [],
+    "comments": "Russian Sign Language handshape image dataset by Mukushev, Imashev, Kimmelman, Sandygulova (Nazarbayev University / University of Bergen): 14875 RSL videos downloaded from Spreadthesign, hands detected with Hand-CNN and cropped (18226 non-blurry crops), HOG-clustered and then manually cleaned by four undergraduate students into 35 handshape classes, 7346 cropped images (0-pixel padding), split 6430 train / 916 validation. Ad-hoc dataset created for 'Automatic Classification of Handshapes in Russian Sign Language'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 5.3 (text only): ResNet-18 handshape classification accuracy on the validation set, fixed feature extractor (43.2%) vs fine-tuned (67%) vs fine-tuned with data augmentation (74.5%)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "A supervised approach is clearly more effective, however, it requires a manual annotation component where a substantial number of handshapes is manually classified.",
+  "comments": "Unsupervised clustering part (Section 4) reports results only in graphs and is not the reproduction target."
+ }
+}

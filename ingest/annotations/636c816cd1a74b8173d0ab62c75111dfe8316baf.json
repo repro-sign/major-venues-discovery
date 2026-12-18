@@ -1,0 +1,39 @@
+{
+ "paper_id": "636c816cd1a74b8173d0ab62c75111dfe8316baf",
+ "decision": "include",
+ "reason": "",
+ "evidence": "BeyondGloss achieves state-of-the-art performance on the Phoenix14T and CSL-Daily benchmarks",
+ "notes": "Main experiment = Table 1 (test sets of Phoenix14T and CSL-Daily). All baseline rows in Table 1 are cited prior work (scores copied). Ablations (Tables 3-5) are on Phoenix14T validation only. VideoLLM (ShareGPT4Video-8B) and GPT-4o-mini are used to generate hand descriptions in pre-training; not datasets. DINOv2 / mBART pre-trained models not listed as datasets.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/elsobhano/BeyondGloss"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'BeyondGloss' (and gloss-free baselines), Phoenix14T and CSL-Daily test sets, B-1..B-4 and R (ROUGE-L)",
+  "compute_requirements": "The model is pre-trained for 100 epochs, and fine-tuned for 200 epochs, with a batch size of 16 on one A100 GPU.",
+  "textual_conclusion": "Extensive experiments on Phoenix14T and CSL-Daily demonstrate that BeyondGloss achieves state-of-the-art performance, underscoring the importance of structured hand modeling and multimodal alignment in advancing gloss-free SLT.",
+  "comments": ""
+ }
+}
