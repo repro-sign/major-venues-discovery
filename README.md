@@ -4,7 +4,7 @@ A list of sign language processing papers published at a fixed set of NLP, compu
 venues, with metadata, Semantic Scholar links and PDF links.
 
 **Main result: [`data/papers.json`](data/papers.json)**: 1,463 papers, one JSON object each.
-Browsable overview with venue, track, year and text filters: [`overview.html`](overview.html)
+Browsable overview with venue, track, year, dataset and text filters, and tabs for the initial pool, the candidate pool kept for the review platform and the random sample: [`overview.html`](overview.html)
 ([open it here](https://repro-sign.github.io/major-venues-discovery/overview.html)).
 
 Semantic Scholar is used only to help find papers and to add links. It is not a source of venues: a paper is

@@ -23,6 +23,8 @@ Scholar id, already on the platform).
   `notes` for the checker (doubts, alternatives considered). `notes` are not imported.
 - `screening.tsv`: every paper's decision, reason, evidence and notes.
 - `import/datasets.json`, `import/metrics.json`, `import/papers.json`: in the format of the backend's `seed.py`.
+- `random_order.txt`: the candidate pool's ids in a random order (`shuffle.py`, fixed seed 20261218, so it can be
+  redrawn identically). The first 100 lines are the random sample.
 - `checks.tsv`: values a human should look at first (see below).
 - `borderline.tsv`: the 55 included papers whose inclusion was a borderline call, with the reason. Each of them gets
   "Borderline call because <reason>." in its `comments`. All pre-filled `comments` start with "Discovery agent:".
