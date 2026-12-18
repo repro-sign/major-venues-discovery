@@ -60,7 +60,7 @@ Tested against a local PocketBase with the backend's migrations, loaded with the
    criteria and annotation guidelines, matching names against the platform's catalogues and against names proposed
    earlier in the run.
 3. Table re-check: the 82 papers whose notes said a table or figure was garbled in the extracted text were checked
-   again against rendered page images. 17 got more precise `what_to_reproduce` pointers; no other field changed.
+   again against rendered page images. 16 got more precise `what_to_reproduce` pointers; no other field changed.
 4. `consolidate.py`: merges names proposed twice, shortens free-form sub-areas, applies conventions decided during
    the run to earlier papers.
 5. `build.py`: writes the import files and runs the checks (quotes and table references against the paper text,
