@@ -1,0 +1,7 @@
+{
+ "paper_id": "f5c9d8fea4ebd50bf4fdae383cbf57ed4d8b8eb5",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We applied the AZee methodology to write the discourse expressions for the contained videos, exactly as was done to reach the 40 brèves milestone.",
+ "notes": "Manual AZee encoding of 60 Mocap1 LSF videos and linguistic discussion of depiction/iconicity; only descriptive counts (rule counts, 43% vs 10% lexical rules), no system evaluated with automatic metrics. 'Paper is not on Sign Language Processing' (linguistic study, no automatic computational method) would also be defensible."
+}

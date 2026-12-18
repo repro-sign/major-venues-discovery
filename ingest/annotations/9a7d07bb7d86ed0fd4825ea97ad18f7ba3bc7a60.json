@@ -13,11 +13,11 @@
   ],
   "code_repos": "N/A",
   "datasets": [
-   "K-RSL"
+   "KRSL20"
   ],
   "new_datasets": [
    {
-    "name": "K-RSL",
+    "name": "KRSL20",
     "license": "",
     "url": [
      "https://krslproject.github.io/krsl-corpus"

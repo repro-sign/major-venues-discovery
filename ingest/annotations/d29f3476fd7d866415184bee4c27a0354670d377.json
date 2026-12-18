@@ -1,0 +1,8 @@
+{
+ "paper_id": "d29f3476fd7d866415184bee4c27a0354670d377",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper describes four corpora that have been designed and built in our research team. These corpora have been recorded using motion capture (MoCap) and video equipment, and annotated according to multi-tiers linguistic templates.",
+ "notes": "Corpus description (LSF MoCap corpora HuGEx/SignCom/Sign3D) with no experiments or numeric results. Data was also recorded with Vicon MoCap + Cybergloves (specialized hardware), but no-experiments applies first.",
+ "fields": {}
+}

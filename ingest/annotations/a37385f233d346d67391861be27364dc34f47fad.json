@@ -1,0 +1,35 @@
+{
+ "paper_id": "a37385f233d346d67391861be27364dc34f47fad",
+ "decision": "include",
+ "reason": "",
+ "evidence": "the obtained results show that the encoder-decoder model outperformed the attention mechanism with an average word error rate (WER) of 0.50 compared with 0.62 with the attention mechanism.",
+ "notes": "Main experiment: Table IV (signer-independent), because the abstract and conclusion numbers come from it. Table III (signer-dependent) is equally detailed; add it if the checker prefers. Kinect V2 was used only to record the released dataset, so the hardware criterion is not a problem. 'hearing impaired people' appears in the Introduction (not enough for an ethics flag). The paper calls WER a score where 1 is an exact match, which looks like an error in the text.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/Hamzah-Luqman/ArabSign"
+  ],
+  "datasets": [
+   "ArabSign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table IV (signer-independent): Encoder-decoder and Attention models with Inception and MobileNet features, per held-out signer 1-6 and Average, BLEU-4 and WER.",
+  "compute_requirements": "We ran all the experiments using Pytorch 1.12 on a workstation with an Nvidia GeForce RTX 2080 TI GPU with 11 GB of GPU memory and 64 GB of RAM memory.",
+  "textual_conclusion": "The obtained results show that the encoder-decoder model with features extracted using the MobileNet pre-trained network outperformed other models in the signer-independent mode.",
+  "comments": "Signer-dependent results (Table III) are secondary."
+ }
+}

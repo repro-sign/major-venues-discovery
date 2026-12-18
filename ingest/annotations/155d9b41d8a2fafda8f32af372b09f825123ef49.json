@@ -1,0 +1,50 @@
+{
+ "paper_id": "155d9b41d8a2fafda8f32af372b09f825123ef49",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Three evaluated parts, all stressed in abstract: gloss2pose (Table 1, MSE), pose2video (Table 2, SSIM/PSNR/MSE), full gloss-to-video pipeline (Tables 3-4, two new metrics). Covered all. Baseline Stoll et al. [34] re-run by the authors with code obtained from them on SMILE -> copied_scores=no. Area: gloss-to-pose and pose-to-video generation, isolated DSGS signs from SMILE (100 vs 105 signs: catalogue says 100, paper says 105). Code URL https://github.com/stephstoll91/SignSynth taken from the PDF hyperlink behind 'available at SignSynth' (not opened). Names of the two new metrics are descriptive (paper calls them confidence score C_total and distance D_total). MSE mapped to 'mean squared error (MSE)'.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-pose",
+   "Pose-to-video"
+  ],
+  "code_repos": [
+   "https://github.com/stephstoll91/SignSynth"
+  ],
+  "datasets": [
+   "SMILE"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "mean squared error (MSE)",
+   "SSIM",
+   "PSNR",
+   "OpenPose confidence score (Ctotal)",
+   "DTW cluster distance (Dtotal)"
+  ],
+  "new_metrics": [
+   {
+    "name": "OpenPose confidence score (Ctotal)",
+    "url": [],
+    "comments": "Mean OpenPose keypoint detection confidence on generated video frames, averaged per body region (pose, face, left hand, right hand) and over regions; higher = more detailed/human-like video (Stoll et al., SignSynth, ECCVW 2020)."
+   },
+   {
+    "name": "DTW cluster distance (Dtotal)",
+    "url": [],
+    "comments": "Mean per-keypoint dynamic-time-warping distance between OpenPose trajectories of a generated sign video and hierarchical clusters of ground-truth sign sequences, averaged over body regions (Stoll et al., SignSynth, ECCVW 2020)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (gloss2pose vs LUT [34], MSE), Table 2 (pose2video vs PSGN [34]: SSIM, PSNR, MSE), Table 3 (confidence scores per region, SignSynth vs Stoll et al.), Table 4 (Dtotal to sign clusters for ABEND, ABER, ERZAEHLEN; SignSynth, Stoll et al., Reference).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "When comparing our method to the current SotA [34], we were able to surpass its performance for pose and video generation, as well as generating videos from gloss information.",
+  "comments": ""
+ }
+}

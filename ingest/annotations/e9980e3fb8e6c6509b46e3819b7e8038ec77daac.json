@@ -1,0 +1,8 @@
+{
+ "paper_id": "e9980e3fb8e6c6509b46e3819b7e8038ec77daac",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This article introduces the Sign Language Dataset Compendium, an extensive overview of linguistic resources for sign languages.",
+ "notes": "Curated overview/survey of SL corpora and lexical resources; no computational method and no experiments (would also fail 'Does not have quantitative experiments').",
+ "fields": {}
+}

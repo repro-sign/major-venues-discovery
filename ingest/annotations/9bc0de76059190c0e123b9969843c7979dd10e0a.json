@@ -1,0 +1,38 @@
+{
+ "paper_id": "9bc0de76059190c0e123b9969843c7979dd10e0a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "BORDERLINE: the only quantitative result is Table 1: probabilities from an automatic signer-identification model (Bigand et al. 2021) for ONE mocap example of Signer 1 (original, identity conversion to Signer 2, anonymization). It is numerical and automatic, so I included it, but a checker may judge it a demonstration and exclude it as 'Does not have quantitative experiments'. The mocap data come from the existing MOCAP1 corpus (ORTOLANG), so specialized hardware is not a reason to exclude. Human evaluation is explicitly left for future work. Code: one web search, no repository found. The metric name 'Signer identification probability' is my own descriptive label (paper: 'probability that the movements were produced by the signer').",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Anonymization"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "MOCAP1"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Signer identification probability"
+  ],
+  "new_metrics": [
+   {
+    "name": "Signer identification probability",
+    "url": [],
+    "comments": "Softmax probability, given by a pre-trained automatic signer-identification classifier (linear model on motion statistics, Bigand et al. 2021), that a (synthesized) mocap excerpt was produced by each signer; used to check identity conversion/anonymization."
+   }
+  ],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: identification probabilities for the six signers on the original and the synthesized (conversion to Signer 2, anonymization) versions of Signer 1's mocap example.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The algorithm produced convincing new versions of French Sign Language discourses, which accurately modulated the identity prediction of a machine learning model.",
+  "comments": "Mocap input (MOCAP1, 6 signers x 24 five-second LSF picture descriptions); results are reported for a single example."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "paper_id": "53e4247f7743767f39805573c71b820651335d89",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We obtain BLEU scores of 0.6 and 0.78 on the test and dev set respectively, which is the best score among the participants of the shared task.",
+ "notes": "System description paper for WMT-SLT 2022, but has quantitative results (Table 2 BLEU / reduced BLEU on dev and test), so included. Main experiment = Table 2 (submitted I3D+transformer system with/without target-text cleaning). Table 4 (AV-HuBERT mouth features, lexicon 'Lex' from signsuisse) and Table 5 (PHOENIX 2014T) are additional experiments -> SignSuisse and PHOENIX-2014-T not listed. BSL-1K only via pre-trained I3D feature extractor -> not listed. Datasets: training = SRF + FocusNews partitions; dev/test also from WMT-SLT 2022 (no separate catalogue record; reused 'WMT-SLT 2022 SRF' and 'WMT-SLT FocusNews' as other annotators did). Metrics: BLEU and the paper's own reduced BLEU (= catalogue 'rBLEU', proposed for this very paper). Human evaluation: the paper only states the submission ranked first in the shared task's human evaluation (done by the organisers; per another annotation of the findings paper, by hearing DSGS interpreters); set yes for consistency with other WMT-SLT annotations, checker please confirm. One web search found no code repository. No compute details.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WMT-SLT 2022 SRF",
+   "WMT-SLT FocusNews"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU",
+   "rBLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: system trained on SRF+FocusNews with and without data cleaning; reduced BLEU and BLEU on WMT22 dev, BLEU on WMT22 test.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We obtain BLEU scores of 0.6 and 0.78 on the test and dev set respectively, which is the best score among the participants of the shared task. Also in the human evaluation the submission reaches the first place.",
+  "comments": "Shared-task system paper (WMT-SLT 2022, DSGS-to-German). Tables 4-5 (mouth features, lexicon data, PHOENIX 2014T) are secondary."
+ }
+}

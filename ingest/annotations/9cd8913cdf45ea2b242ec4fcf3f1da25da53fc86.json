@@ -15,12 +15,12 @@
    "https://github.com/HKUST-KnowComp/SLT"
   ],
   "datasets": [
-   "SRF DSGS Daily News Broadcast",
+   "SRF DSGS Daily news broadcast: video and original subtitle data",
    "SignSuisse"
   ],
   "new_datasets": [
    {
-    "name": "SRF DSGS Daily News Broadcast",
+    "name": "SRF DSGS Daily news broadcast: video and original subtitle data",
     "license": "",
     "url": [],
     "signed_languages": [

@@ -42,7 +42,6 @@
   "what_to_reproduce": "Table 2, all rows (Yin and Read Reimpl., Baseline, General-pre, Specific-pre, BT-tuned, General-tuned, Specific-tuned), BLEU and COMET on PHOENIX and NCSLGR test sets (means over 3 runs, see Table 3 100% column).",
   "compute_requirements": "N/A",
   "textual_conclusion": "By pre-training on this synthetic data, we improve translation from American Sign Language (ASL) to English and German Sign Language (DGS) to German by up to 3.14 and 2.20 BLEU, respectively.",
-  "comments": "",
-  "notes": ""
+  "comments": ""
  }
 }

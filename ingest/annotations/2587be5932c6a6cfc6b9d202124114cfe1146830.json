@@ -29,7 +29,6 @@
   "what_to_reproduce": "Table 1 (PHOENIX14T signer-fold cross-validation: 9 folds, mean ± std and default split; GFSLT-VLP, GASLT, SignCL; BLEU-4 and ROUGE-L) and Table 8 (CSL-Daily signer-fold cross-validation: GASLT all 10 folds, SignCL folds 1-4, mean and default split; BLEU-4 and ROUGE-L)",
   "compute_requirements": "For SignCL and GFSLT-VLP, training each signer-based fold on PHOENIX14T took approximately 6–7 days, while on CSL-Daily it took around 14 days, depending on the dataset size for each fold. The models were trained on an NVIDIA Quadro RTX 6000 GPU with 24 GB of dedicated VRAM. [...] For GASLT, training across all folds on PHOENIX14T took 2–3 days using the same type of GPU (NVIDIA Quadro RTX 6000) with 24 GB of dedicated VRAM.",
   "textual_conclusion": "These findings indicate that signer-dependent evaluation can substantially overestimate SLT capability.",
-  "comments": "Re-evaluation of existing models (GFSLT-VLP, GASLT, SignCL) under signer-independent splits; SignCL on CSL-Daily only for folds 1-4.",
-  "notes": ""
+  "comments": "Re-evaluation of existing models (GFSLT-VLP, GASLT, SignCL) under signer-independent splits; SignCL on CSL-Daily only for folds 1-4."
  }
 }

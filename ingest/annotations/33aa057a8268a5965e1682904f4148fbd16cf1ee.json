@@ -10,7 +10,7 @@
   ],
   "sub_area_of_slp": [
    "Text-to-pose",
-   "HamNoSys-to-pose (3D SMPL-X mesh motion)",
+   "HamNoSys-to-pose",
    "Word-to-pose"
   ],
   "code_repos": [

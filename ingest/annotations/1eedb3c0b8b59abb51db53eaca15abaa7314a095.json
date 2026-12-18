@@ -6,8 +6,7 @@
  "notes": "Main experiment = Text-to-Pose back-translation Tables 2 (BSLCPT), 3 (mDGS), 4 (PHOENIX14T, also G2P rows). Table 1 (Text-to-Gloss) is a component evaluation, treated as secondary (Text-to-gloss not listed as sub-area; add if reviewer disagrees). 'Meine DGS Annotated (mDGS)' -> DGS Corpus; 'BSL Corpus T (BSLCPT)' -> BSL Corpus (it is a subset/derived version; check). The isolated-sign dictionaries' sources are only described in the supplementary material (not in text), so not listed. Table 4 baseline rows copied ('Results for comparison are provided by [40]'). Human survey (17% native Deaf signers, 34% L2 signers) compares to PT -> human evaluation yes. Paper reports 'Rouge' without variant -> ROUGE. Code: paper only links https://github.com/walsharry/Sign_Stitching_Demos (output demos, not code); web search found no official code repo (Papers with Code claims 1 implementation, not opened/verified) -> N/A.",
  "fields": {
   "area_of_slp": [
-   "Generation / production",
-   "Translation"
+   "Generation / production"
   ],
   "sub_area_of_slp": [
    "Text-to-pose",

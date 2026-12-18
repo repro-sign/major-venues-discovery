@@ -1,0 +1,7 @@
+{
+ "paper_id": "c276e513d9f670da8dcf4a12da086d4298ee0962",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This article describes the lexical resource DW-DGS – the first corpus-based digital dictionary of German Sign Language (DGS).",
+ "notes": "Resource/dictionary description (lexicography workflow, entry structure); no computational experiments or numbers. 'Paper is not on Sign Language Processing' would also fit."
+}

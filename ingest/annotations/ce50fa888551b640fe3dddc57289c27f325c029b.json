@@ -1,13 +1,39 @@
-{"paper_id": "ce50fa888551b640fe3dddc57289c27f325c029b", "decision": "include", "reason": "", "evidence": "",
+{
+ "paper_id": "ce50fa888551b640fe3dddc57289c27f325c029b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
  "notes": "Main experiment = SOTA comparisons in Table 5 (PHOENIX-2014 multi-signer) and Table 4 (CSL continuous, Split II per 'challenging split'); Table 6 (PHOENIX-2014 signer-independent) is the same dataset, included in what_to_reproduce as borderline. Baseline rows cite references -> copied_scores yes. 'Acc-w' (ratio of correct words to reference words) proposed as new metric; could alternatively be mapped to 'Accuracy'. GoogLeNet ImageNet (ILSVRC-2014) pretraining not listed. No official code found (one web search; Papers with Code/author page not checked in depth). Uses 'people with hearing loss' wording only -> no ethics flag.",
  "fields": {
-  "area_of_slp": ["Recognition"],
-  "sub_area_of_slp": ["Continuous signing videos"],
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
   "code_repos": "N/A",
-  "datasets": ["PHOENIX-2014", "USTC-CSL"],
+  "datasets": [
+   "PHOENIX-2014",
+   "USTC-CSL"
+  ],
   "new_datasets": [],
-  "metrics": ["WER", "Deletion rate", "Insertion rate", "Acc-w", "BLEU-1", "CIDEr", "ROUGE-L", "METEOR"],
-  "new_metrics": [{"name": "Acc-w", "url": [], "comments": "Word accuracy: ratio of correctly recognized words (glosses) to the number of reference words."}],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate",
+   "Acc-w",
+   "BLEU-1",
+   "CIDEr",
+   "ROUGE-L",
+   "METEOR"
+  ],
+  "new_metrics": [
+   {
+    "name": "Acc-w",
+    "url": [],
+    "comments": "Word accuracy: ratio of correctly recognized words (glosses) to the number of reference words."
+   }
+  ],
   "main_experiment_has_ranking": "yes",
   "copied_scores": "yes",
   "includes_human_evaluation": "no",
@@ -15,6 +41,6 @@
   "what_to_reproduce": "Table 5 (RWTH-PHOENIX-Weather 2014 multi-signer, row 'Ours' vs baselines, dev/test WER and del/ins) and Table 4 (CSL continuous, row 'Ours', Acc-w, BLEU-1, CIDEr, ROUGE-L, METEOR, WER); secondarily Table 6 (PHOENIX-2014 signer-independent, WER).",
   "compute_requirements": "Our whole framework is implemented on PyTorch and experiments are performed on NVIDIA Tesla V100.",
   "textual_conclusion": "Experimental results validate the effectiveness of our proposed method with notable performance gain over previous methods, especially on the WER metric.",
-  "comments": "",
-  "notes": ""
- }}
+  "comments": ""
+ }
+}

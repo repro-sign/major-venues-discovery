@@ -45,7 +45,6 @@
   "what_to_reproduce": "Table 1: all five models (GPT-5.4 few-shot, Qwen-3, Phi-4, mBART-large, MarianMT fine-tuned), BLEU and chrF on the 159-sentence test set (human-evaluation column not reproducible automatically).",
   "compute_requirements": "The models were trained on a single T4 GPU on Google Colaboratory.",
   "textual_conclusion": "Our key finding is that a 680M-parameter mBART model, fine-tuned on just 4,000 sentences (80% of our 5,000-sentence training set), achieves performance competitive with GPT-5.4 on automatic metrics, while Qwen-3 surpasses all models in human evaluation. This demonstrates that domain-specific adaptation is the primary driver of quality in low-resource sign language generation.",
-  "comments": "GPT-5.4 is a closed API model (few-shot); its scores may not be exactly reproducible. Ablation on data sources in Table 2 is secondary.",
-  "notes": ""
+  "comments": "GPT-5.4 is a closed API model (few-shot); its scores may not be exactly reproducible. Ablation on data sources in Table 2 is secondary."
  }
 }

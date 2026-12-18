@@ -1,0 +1,36 @@
+{
+ "paper_id": "ed1da141e83ecbf3998fe88f222c3d50136c548e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = framewise sign classification (100 most frequent glosses) on Corpus NGT and Corpus VGT (VGT model initialised from NGT model); results given as numbers in text (Sec. 3.1.1/3.1.2) and as curves in Figs. 8/10. ChaLearn ConGD gesture recognition (Table 1, mean Jaccard index) is not sign language and treated as secondary. Abstract says 73.5% top-10 on NGT but text and conclusion say 73.3%. Single system per corpus, no baselines -> ranking no. Sub-area: framewise classification of signs inside continuous corpus video (only frames of known signs evaluated) -> 'Continuous signing videos'; checker may prefer 'Isolated signing videos'. GPU only mentioned in acknowledgments (donated NVIDIA GPU, no model) -> compute N/A. No code found (author page has none).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Corpus Nederlandse Gebarentaal (CNGT)",
+   "Corpus VGT"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-3 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Sec. 3.1.1 and 3.1.2 (Figs. 8 and 10, 100 signs): framewise top-1/3/5/10 test accuracy on Corpus NGT (39.9/57.9/64.4/73.3%) and Corpus VGT (18.2/32.3/41.4/55.7%).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We showed in this paper that deep residual networks are capable of learning patterns in continuous gesture and sign language videos with virtually no preprocessing and with the use standard RGB cameras.",
+  "comments": "ChaLearn LAP ConGD gesture results (Table 1) are secondary (not sign language)."
+ }
+}

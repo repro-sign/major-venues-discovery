@@ -1,0 +1,38 @@
+{
+ "paper_id": "877e11a7e1b0280d69e5ab333bf2acc285d026ca",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments demonstrate that wSignGen significantly outperforms the baseline model in the task of sign word generation.",
+ "notes": "Dataset: paper calls its data 'ASL3D' (top 103 WLASL words with >18 samples, 1,547 videos, SMPL-X via Hand4Whole) and subset 'ASL3D_S' (30 words). Mapped to the catalogue's proposed 'ASL3DWord' (same group, SignAvatar FG 2024, built from WLASL with the same >=18 video criterion) - checker should confirm it is the same dataset; WLASL listed too since ASL3D is derived from it (borderline). Code: paper only says 'code and data are available on the project page' without URL; project page https://dongludeeplearning.github.io/wSignGen.html (opened) links https://github.com/dongludeeplearning/wsigngen (opened; official PyTorch implementation, CC BY-NC 4.0, data on Google Drive). Accuracy is from an STGCN sign classifier trained by the authors on generated motions. Image-based synthesis (86% accuracy, Sec 4.2) and human evaluation (Fig 3, 7 subjects incl. 2 DHH, avg 8.36/10) are secondary; human eval set to yes since 2 DHH raters judged outputs. sub_area: used 'Gloss-to-pose' (word/sign label -> 3D motion); alternative 'Text-to-pose'.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/dongludeeplearning/wsigngen"
+  ],
+  "datasets": [
+   "ASL3DWord",
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy",
+   "FID",
+   "Diversity",
+   "MultiModality"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: wSignGen vs CVAE baseline (ACTOR+) on ASL3D_S (30 words) and ASL3D (103 words), Gen_train/Gen_test rows, metrics Acc., FID, Div., Mul. (GT rows are reference values).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experiments demonstrate that wSignGen significantly outperforms the baseline model in the task of sign word generation.",
+  "comments": "Main results in Table 1; image-based generation (Sec 4.2) and human evaluation (Fig 3) are secondary."
+ }
+}

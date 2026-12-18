@@ -1,0 +1,36 @@
+{
+ "paper_id": "e6f120420e2c0207adadfb54eafbe9ec53dc6d8e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment: fingerspelling detection (learned: ST-GCN on MediaPipe pose + CANINE text encoder, with or without contrastive pretraining) and fingerspelling alignment (frequency heuristic), Table 4, mean IoU, 5-fold cross-validation over the annotated articles. Inconsistency in the paper: §3.3 says fingerspelling annotations cover 15 recordings of the 5 control articles; §5.4 says 'The subset with fingerspelling annotations contains 5 articles'. Code: the paper points to the project page ('Dataset and code'), which links https://github.com/microsoft/ASL-STEM-Wiki; its README says it contains code for replicating the detection and alignment benchmarks (opened). Used existing catalogue name 'ASL STEM Wiki' (the record is sparse: no languages). 'Fingerspelling alignment' is a new sub-area tag. Metric: mean IoU over frame spans, mapped to 'IoU'.",
+ "fields": {
+  "area_of_slp": [
+   "Signing detection",
+   "Alignment"
+  ],
+  "sub_area_of_slp": [
+   "Fingerspelling detection",
+   "Fingerspelling alignment"
+  ],
+  "code_repos": [
+   "https://github.com/microsoft/ASL-STEM-Wiki"
+  ],
+  "datasets": [
+   "ASL STEM Wiki"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "IoU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4: mean IoU for fingerspelling detection and alignment; rows Random, Our Model w/o PT, Our Model w/ PT (contrastive pretraining), cross-validation over the annotated articles.",
+  "compute_requirements": "Each model was trained on one RTX A6000 GPU for 45 hours.",
+  "textual_conclusion": "To train our baseline models, we use contrastive learning to leverage the large set of unlabeled ASL videos, and find that contrastive learning can mitigate annotation scarcity and improve fingerspelling detection IOU score by 47% (§5).",
+  "comments": "Mainly a dataset paper; the baselines (Table 4) are the only experiment."
+ }
+}

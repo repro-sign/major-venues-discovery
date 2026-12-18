@@ -1,0 +1,49 @@
+{
+ "paper_id": "93865e5fca28d9a7bf1c79066c8b29bc4c8010bd",
+ "decision": "include",
+ "reason": "",
+ "evidence": "nSDmV2 shows the highest performance reporting a loss equals to 0.1651 a Precision equals to 1.0000 and Recall equals to 1.000 and a AUC equals to 1.0000.",
+ "notes": "Borderline include: numbers in Tables 5-7 are per-epoch values described as 'results of training' / 'Train results', trained on 5% of the data and 'validated it with the 5% of the validation PSL dataset' - unclear whether the reported numbers are training or validation metrics; models overfit (authors say so). Task is isolated sign classification of a small set of nouns/numbers. Their 'AUC' is defined as area under the precision-recall curve -> mapped to AUPRC (proposed earlier); alternative 'AUC'. Dataset: they build a labeled subset from the PUCP 'Corpus de la lengua de señas peruana' (Grupo de investigación ... y Señas PUCP, 2014; 24 deaf informants, 718 clips). It may be the same as catalogue entry 'PUCP-DGI' (datos.pucp.edu.pe) but I could not open that page (access denied), so I proposed a new record; checker should compare. Code URL from the paper (github.com/erichuizapucp/signs-recognition) returned HTTP 404 when checked. Ethical: 'Results showed that 1.8% of the Peruvian population suffer at least partial when not permanent deafness or hearing limitations' ('suffer' framing) -> yes; also 'People with deafness or hearing disabilities'.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/erichuizapucp/signs-recognition"
+  ],
+  "datasets": [
+   "Corpus de la lengua de señas peruana"
+  ],
+  "new_datasets": [
+   {
+    "name": "Corpus de la lengua de señas peruana",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "prl"
+    ],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "Peruvian Sign Language (Lima variant) corpus built in 2014 by the Grammar and Signs research group of the Pontificia Universidad Católica del Perú (PUCP); 718 video clips of interviews with 24 deaf informants (12 male, 12 female), recorded with a Sony HD camera in three sessions (semi-structured interview, story telling from 55 action cards, conversation), with spoken Spanish interpretation by a PSL interpreter; not annotated. Said to be publicly available in the PUCP digital archives. Huiza Pereyra & Olivares Poggi derived an ad-hoc labeled subset (nouns and numbers, RGB frames + optical flow) via semi-automatic annotation (Amazon Transcribe on the interpreter audio, 3 s delay); ad-hoc dataset created for 'Talking With Signs: A Simple Method To Detect Nouns and Numbers in a Non-Annotated Signs Language Corpus'; data must be requested from the authors. Possibly identical to catalogue entry PUCP-DGI - check."
+   }
+  ],
+  "metrics": [
+   "Precision",
+   "Recall",
+   "AUPRC"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Tables 5, 6 and 7 (Opticalflow model, RGB recurrent model, nSDmV2 ensemble), final epoch (Epoch 10) Precision, Recall and AUC (area under precision-recall curve)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Ensemble models shown better performance than Opticalflow and RGB recurrent models where nSDmV2 shown the highest performance.",
+  "comments": "Models trained on 5% of the labeled PSL data for 10 epochs; reported metrics are per-epoch values, unclear whether on training or validation data."
+ }
+}

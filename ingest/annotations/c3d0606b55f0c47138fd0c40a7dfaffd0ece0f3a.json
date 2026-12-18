@@ -6,7 +6,6 @@
  "notes": "Main experiment chosen = Table 1 (back-translation comparison with prior Spoken2Sign work on PHOENIX-2014T), which backs the headline claim 'sets a new state-of-the-art performance in back-translation evaluation'. Alternative: also count Table 2 (3D sign estimators, P-2014T and CSL-Daily, adds metrics 2D KL and TC); I kept it secondary to keep the main experiment to one table, so CSL-Daily is not in datasets; add it if Table 2 is counted. Area: sentence-level text -> sign with BLEU/ROUGE via back-translation, so I put Translation plus Generation / production and Avatar systems; sub-area Text-to-pose because the output is a 3D SMPL-X sign sequence evaluated as re-projected 2D keypoints (rendered avatar video would argue for Text-to-video). Copied scores: prior-work rows in Table 1 carry citations and are not described as re-run (only SignDiff's back translator was re-implemented for 'Ours*'), so assumed copied. Human evaluation: Table 3 user study by four deaf Chinese signers (naturalness/smoothness/similarity, 1-5) on 100 videos per dataset, comparing against SMPLify-X; footnote says they are not native DGS signers. ROUGE is written ROUGE-L in the text, 'ROUGE' in the table. No compute info in the main paper; supplementary material not available to me. Text2Gloss component BLEU-4 29.27/31.88 (dev) is a sub-result.",
  "fields": {
   "area_of_slp": [
-   "Translation",
    "Generation / production",
    "Avatar systems"
   ],

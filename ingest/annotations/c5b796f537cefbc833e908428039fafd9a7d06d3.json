@@ -1,0 +1,8 @@
+{
+ "paper_id": "c5b796f537cefbc833e908428039fafd9a7d06d3",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Future research will focus on integrating these synthetic datasets into end-to-end SLR systems to measure the actual improvement in translation performance.",
+ "notes": "Methodology paper for procedural (IK-based) synthesis of LSC verb-agreement pose data. Section 5 'Evaluation' only describes a proposed validation framework (anatomical feasibility, fluency, legibility user tests); no numerical results reported. Table 8 is only a count of potential augmented dataset sizes.",
+ "fields": {}
+}

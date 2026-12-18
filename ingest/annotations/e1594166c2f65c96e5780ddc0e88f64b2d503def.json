@@ -39,7 +39,6 @@
   "what_to_reproduce": "Table 2 (PHOENIX 2014T) and Table 3 (CSL-Daily): all rows (AR, CMLM, CMLMC, GLAT, DSLP, CND, CND+Mutual Learning), dev and test BLEU4 and ROUGE, plus latency and speedup.",
   "compute_requirements": "Our model is developed based on PyTorch and all the experiments are run on 1 Titan RTX GPU.",
   "textual_conclusion": "The experimental results on PHOENIX2014T and CSL-Daily show that our model consistently outperforms all the competitive baselines and achieves more than 7.92 times speed-up compared to the AR model.",
-  "comments": "Ablations (Table 4) and curriculum-function study (Table 5) are on PHOENIX 2014T dev set and secondary.",
-  "notes": ""
+  "comments": "Ablations (Table 4) and curriculum-function study (Table 5) are on PHOENIX 2014T dev set and secondary."
  }
 }

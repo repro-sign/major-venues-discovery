@@ -1,0 +1,7 @@
+{
+ "paper_id": "956dcc3b80f58b5e5fbf86c2bae161b675bb881b",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Although a real evaluation could not be carried out on such a limited number of examples, we were able to show them to the advisory board of the project which gave us some qualitative feedback.",
+ "notes": "Example-based LSF avatar generation from AZee (Rosetta-LSF mocap corpus); proof of concept on 7 sentences with only qualitative advisory-board feedback, no numbers."
+}

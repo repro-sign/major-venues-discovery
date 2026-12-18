@@ -1,0 +1,36 @@
+{
+ "paper_id": "004e899e779d5f27e2b3ae19533272d68a3769e3",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Dataset paper with benchmarks for 6 tasks; main experiment taken as SLT (title + abstract focus) = Table 3. Alignment/signer detection/ISLR (Tables 4-5) and fingerspelling detection/sign spotting (text-only numbers) treated as secondary. RGB rows use I3D features 'finetune[d] on a word-level sign language recognition dataset' that is not named -> not listed. Project page https://uq-cvlab.github.io/Auslan-Daily-Dataset/ (linked in PDF) is a dataset page, no code link found on it or by web search -> code_repos N/A. 'deaf and dumb' only appears in a cited reference title (ref 70), not authors' own wording. SD+SLT row arguably also involves Signing detection; kept area as Translation only.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Auslan-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3, all rows (single-person SLT baselines with Pose/RGB input, multi-person SLT baselines, and SD+SLT), Auslan-Daily Communication and Auslan-Daily News test sets, ROUGE-L (R) and BLEU-1..4",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Moreover, we benchmark results with state-of-the-art models for each task in Auslan-Daily. Experiments indicate that Auslan-Daily is a highly challenging SLT dataset, and we hope this dataset will contribute to the development of Auslan and the advancement of sign languages worldwide in a broader context.",
+  "comments": "Main experiment is sign language translation (Table 3); benchmarks for alignment, signer detection, ISLR (Tables 4-5), fingerspelling detection and sign spotting are secondary."
+ }
+}

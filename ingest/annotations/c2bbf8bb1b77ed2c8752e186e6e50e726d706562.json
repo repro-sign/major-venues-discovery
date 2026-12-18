@@ -31,7 +31,6 @@
   "what_to_reproduce": "Table 3 and Table 4: back-translation BLEU-1..4 and ROUGE on dev and test sets for G2S, T2S and TG2S (Ours); Table 3 manual features only, Table 4 manual + facial landmarks + facial AUs.",
   "compute_requirements": "N/A",
   "textual_conclusion": "We perform several experiments using the PHOENIX14-T weather forecast dataset and show that our model performs better than baseline models using only gloss or text.",
-  "comments": "",
-  "notes": ""
+  "comments": ""
  }
 }

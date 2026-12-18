@@ -1,0 +1,7 @@
+{
+ "paper_id": "8d0c62abdfe1e39170b89bbc2649df8bb144c2ee",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper proposes a structured data model for a diachronic sign language database designed to systematise such archival materials.",
+ "notes": "Historical-linguistics database/data-model design from 19th-century written sources; no computational processing method and no experiments."
+}

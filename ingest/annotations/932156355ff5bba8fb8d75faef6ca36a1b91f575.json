@@ -1,0 +1,38 @@
+{
+ "paper_id": "932156355ff5bba8fb8d75faef6ca36a1b91f575",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Dataset paper, but included because it has quantitative baselines (Table 2). Reused catalogue name 'YouTube-SL-25' (proposed earlier for a JSL-only use; its language fields list only jsl/jpn - full corpus covers >25 sign languages, e.g. ase, ils, ins, pso, gsg, bzs, bfi ...). The 'YT-SL-25 (ASL)' pretraining set is the 1400-hour ASL subset of YouTube-SL-25 (a superset of YouTube-ASL), so 'Youtube-ASL' is not listed separately - add if checker disagrees. WMT23 SignSuisse test sets mapped to catalogue 'WMT-SLT23'. BLEU (sacreBLEU, intl tokenizer) appears only in Appendix Table 4 for the same models; listed as metric. Sign language identification has no fitting sub-area tag; only Video-to-text given (input is MediaPipe landmarks). The google-research 'youtube_sl_25' GitHub folder (in catalogue under Youtube-ASL) holds the video-ID data release, not training code; no code repository found -> N/A.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Language identification"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "YouTube-SL-25",
+   "FLEURS-ASL",
+   "How2Sign",
+   "WMT-SLT23"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEURT",
+   "top-1 accuracy",
+   "BLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: translation (BLEURT) and language identification (top-1 accuracy), zero-shot / finetuned, for pretrain sets None, YT-SL-25 (ASL), YT-SL-25 (Full) on FLEURS-ASL, How2Sign and WMT23 SignSuisse (sgg, ssr, slf); BLEU counterparts in Appendix Table 4",
+  "compute_requirements": "We pretrained our two T5v1.1 Small models (on Youtube-SL-25's ASL and Full sets) on 64 TPUv3s for 210k and 430k steps respectively (switching from pure caption-level training to 1:1 caption-level:random clip-level training once the model appeared to have converged, then stopping again after re-convergence, both according to BLEU on the How2Sign val set, like in FLEURS-ASL [34]). Each 1k steps took about 8 minutes to train.",
+  "textual_conclusion": "Our results on benchmarks across 4 sign languages show that both higher- and lower-resource sign languages within YouTube-SL-25 benefit from multilingual transfer.",
+  "comments": "Corpus paper; the main experiment is the baseline Table 2 (T5-v1.1 Small on MediaPipe landmarks), BLEU in Appendix Table 4."
+ }
+}

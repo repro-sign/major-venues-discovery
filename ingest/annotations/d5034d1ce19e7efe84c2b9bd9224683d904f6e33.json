@@ -1,12 +1,31 @@
-{"paper_id": "d5034d1ce19e7efe84c2b9bd9224683d904f6e33", "decision": "include", "reason": "", "evidence": "",
+{
+ "paper_id": "d5034d1ce19e7efe84c2b9bd9224683d904f6e33",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
  "notes": "Abstract stresses both PHOENIX14T and CSL-Daily equally, so both Tables 1 and 2 are the main experiment. Paper says 'ROUGE-L (ROUGE)', so metric is ROUGE-L. Baseline rows are cited results (Table 2 explicitly marks some as reproduced by [62]/[67]) -> copied_scores yes. Implementation details/compute are only in the supplementary (not available in the text) -> compute N/A. MLLM (LLaVA-OneVision 7B) used to generate descriptions; ImageNet-pretrained ResNet18 and pretrained mBART not listed as datasets.",
  "fields": {
-  "area_of_slp": ["Translation"],
-  "sub_area_of_slp": ["Video-to-text"],
-  "code_repos": ["https://github.com/hwjeon98/MMSLT"],
-  "datasets": ["PHOENIX-2014-T", "CSL-Daily"],
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/hwjeon98/MMSLT"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
   "new_datasets": [],
-  "metrics": ["BLEU-1", "BLEU-2", "BLEU-3", "BLEU-4", "ROUGE-L"],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
   "new_metrics": [],
   "main_experiment_has_ranking": "yes",
   "copied_scores": "yes",
@@ -15,6 +34,6 @@
   "what_to_reproduce": "Table 1 (PHOENIX14T) and Table 2 (CSL-Daily), row 'MMSLT (Ours)' vs. baselines, dev and test sets, BLEU-1 to BLEU-4 and ROUGE.",
   "compute_requirements": "N/A",
   "textual_conclusion": "To evaluate MMSLT, we perform extensive experiments on two benchmark datasets: PHOENIX14T [5] and CSL-Daily [68]. Results show that MMSLT significantly outperforms previous state-of-the-art (SOTA) gloss-free SLT methods, particularly on the large-scale CSL-Daily dataset.",
-  "comments": "Main results on PHOENIX-2014-T (Table 1) and CSL-Daily (Table 2); ablations (Tables 3-6) on PHOENIX14T test are secondary.",
-  "notes": ""
- }}
+  "comments": "Main results on PHOENIX-2014-T (Table 1) and CSL-Daily (Table 2); ablations (Tables 3-6) on PHOENIX14T test are secondary."
+ }
+}

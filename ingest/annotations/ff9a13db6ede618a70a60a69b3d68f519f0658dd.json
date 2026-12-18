@@ -1,0 +1,54 @@
+{
+ "paper_id": "ff9a13db6ede618a70a60a69b3d68f519f0658dd",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we introduce a new high-definition event-based sign language dataset, termed Event-CSL",
+ "notes": "Hardware criterion: event camera (Prophesee EVK4-HD) is specialized hardware, but here it only served to collect Event-CSL, which the authors release: the official repo https://github.com/Event-AHU/OpenESL (opened via GitHub API) has Event_CSL/readme.md with a BaiduYun download link (https://pan.baidu.com/s/11yGZOhF2IpJGi0D5aOHQSA?pwd=1234) and README says 'Event-CSL Benchmark Dataset ... is released'. Other experiments use simulated events from RGB datasets. So included; checker please confirm this reading of criterion 4 (same as EvSign paper). Main experiment = Table 2 (Event-CSL, title/abstract stress it); EvSign (Table 3), PHOENIX-2014T-Event (Table 4) and CSL-Daily-Event (Table 5) treated as secondary, not listed. Baselines in Table 2 were retrained by the authors ('we retrain and report') -> copied_scores no (Tables 3 has copied rows but is secondary). Metric column 'ROUGE' in tables is defined as ROUGE-L in text. Dataset text source: captions from COCO-CN (used only to choose content, not listed). Mild framing: 'Sign Language Translation (SLT) is a core task in the field of AI-assisted disability' - not flagged.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/Event-AHU/OpenESL"
+  ],
+  "datasets": [
+   "Event-CSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "Event-CSL",
+    "license": "",
+    "url": [
+     "https://github.com/Event-AHU/OpenESL",
+     "https://pan.baidu.com/s/11yGZOhF2IpJGi0D5aOHQSA?pwd=1234"
+    ],
+    "signed_languages": [
+     "csl"
+    ],
+    "spoken_languages": [
+     "zho"
+    ],
+    "comments": "High-definition event-camera Chinese Sign Language translation dataset by Wang et al. (Anhui University), 'Event Stream-based Sign Language Translation: A High-Definition Benchmark Dataset and A Novel Baseline' (arXiv 2408.10488; ECCV). Recorded with a Prophesee EVK4-HD (1280x720); 14,827 videos, 14,821 glosses, 2,544-word Chinese vocabulary; indoor/outdoor scenes, multiple viewpoints, lighting conditions and camera motions; sentences taken from COCO-CN captions. Split 12,602 / 741 / 1,484. Released via BaiduYun link in the OpenESL GitHub repo."
+   }
+  ],
+  "metrics": [
+   "ROUGE-L",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all rows (9 retrained baselines and 'Ours' EvSLT), Event-CSL test set, ROUGE-L and BLEU-1..4.",
+  "compute_requirements": "All the experiments are conducted on a server with A800 GPUs.",
+  "textual_conclusion": "Extensive experiments on Event-CSL, as well as other publicly available datasets, demonstrate the superior performance of our method.",
+  "comments": "Main results on the new Event-CSL dataset (Table 2); EvSign, PHOENIX-2014T-Event and CSL-Daily-Event (Tables 3-5) are secondary."
+ }
+}

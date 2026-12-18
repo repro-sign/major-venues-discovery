@@ -1,0 +1,51 @@
+{
+ "paper_id": "46158dbcba1ef552323c23441655cf1a61e4d421",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "There are two equally weighted main experiments: Table 1a (Pose-to-Text with Sign Language Transformers and sign-stitched skeleton augmentation) and Table 2 (Video-to-Text with GFSLT-VLP and SignGAN/SignSplat appearance augmentation). Tables 1b and 1c are ablations. sub_area: the paper calls the skeleton branch 'Pose-to-Text', but under the rule that keypoints extracted from video count as videos I put only 'Video-to-text'. Add 'Pose-to-text' if preferred. Datasets: PHOENIX-2014-T, plus the authors' DGS isolated-sign dictionary (7,206 signs 'from a range of sources, such as [43]', where [43] is MEINE DGS / the DGS Corpus) used to generate stitched pretraining data. I added the dictionary as an unnamed record and listed DGS Corpus as borderline, since it is only named as one example source. Metrics: the paper says 'ROUGE' without the variant, so I used 'ROUGE'. The tables are badly garbled in the text, but no numbers were needed. Code: none in the paper, and one web search found none. The compute sentence covers only the SignSplat SMPL-X fitting; no training hardware for the SLT models is stated.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "unnamed-needs-pocketbase-id",
+   "DGS Corpus"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Isolated-sign dictionary of German Sign Language (DGS) with 7,206 signs, collected by Walsh, Ivashechkin & Bowden (University of Surrey) 'from a range of sources' (e.g. MEINE DGS). Stored as 3D joint-angle sequences and used for sign stitching. Ad-hoc dataset created for 'Using Sign Language Production as Data Augmentation to enhance Sign Language Translation'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1a (P2T: GT, Stitched, GT + Stitched, GT + Stitched Pre-Training; test and dev; BLEU-1-4, ROUGE) and Table 2 (V2T GFSLT: PHIX, PHIX (VLP PreTrain), GAN, PHIX (Gan PreTrain), PHIX + GAN, Splat, PHIX (Splat PreTrain), PHIX + Splat; test and dev; BLEU-1-4, ROUGE) on PHOENIX14T.",
+  "compute_requirements": "For SMPL-X reconstruction, the complete optimisation takes approximately 20–40 seconds per short video (100–300 frames) on a NVIDIA GeForce RTX 3090.",
+  "textual_conclusion": "Our results demonstrate that the proposed methods can effectively augment existing datasets and enhance the performance of SLT models by up to 19%, paving the way for more robust and accurate SLT systems, even in resource-constrained environments.",
+  "comments": "Two main tables: Table 1a (pose-based SLT with sign-stitching augmentation) and Table 2 (video-based GFSLT with SignGAN/SignSplat appearance augmentation). Tables 1b and 1c are ablations."
+ }
+}

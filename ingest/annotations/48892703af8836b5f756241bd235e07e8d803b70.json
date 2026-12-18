@@ -27,7 +27,7 @@
   "metrics": [
    "mAP",
    "Precision@10",
-   "Spearman rank correlation coefficient",
+   "correlation",
    "normalized APE",
    "normalized DTW",
    "DTW_p",

@@ -27,7 +27,7 @@
   "main_experiment_has_ranking": "yes",
   "copied_scores": "yes",
   "includes_human_evaluation": "no",
-  "potential_ethical_concerns": "yes",
+  "potential_ethical_concerns": "no",
   "what_to_reproduce": "Table 1 (PHOENIX14 Dev/Test del/ins/WER and PHOENIX14-T Dev/Test WER) and Table 2 (CSL-Daily Dev/Test WER): row HyperSign (Ours) vs the baselines.",
   "compute_requirements": "All experiments are implemented on an Intel(R) Xeon(R) Gold 6326 CPU platform and an NVIDIA RTX A6000 48G GPU.",
   "textual_conclusion": "Extensive experiments on the PHOENIX14, PHOENIX14-T, and CSL-Daily datasets demonstrate that HyperSign outperforms the state-of-the-art (SOTA) approaches in CSLR without any additional annotation information, establishing a new feature learning paradigm for the CSLR task.",

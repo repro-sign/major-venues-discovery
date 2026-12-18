@@ -1,0 +1,8 @@
+{
+ "paper_id": "a8a64055e08519e8dfc31c87eedc9dc21c966f1b",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper presents an update of the project status, describing how we address the challenges and peculiarities of SLMT.",
+ "notes": "2-page EAMT project-status abstract (SignON); no experiments or numbers.",
+ "fields": {}
+}

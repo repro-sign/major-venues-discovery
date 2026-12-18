@@ -1,0 +1,7 @@
+{
+ "paper_id": "649b86d31d8ae10cc973da90e1e672d09c174764",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We present the acquisition process and the data of DGS-Fabeln-1, a parallel corpus of German text and videos containing German fairy tales interpreted into the German Sign Language (DGS) by a native DGS signer.",
+ "notes": "Corpus description paper; only corpus statistics and text-complexity measures (TTR, Yule K, Flesch), no model experiments."
+}

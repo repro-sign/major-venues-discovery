@@ -30,7 +30,6 @@
   "what_to_reproduce": "Table 2 (depths 1-1, 2-2, 3-3; dev and test BLEU-1..4) and Table 4 (ensemble decoding L=4/8, 32 bit and reduced, dev/test BLEU-4); Table 1 baselines are copied from prior work.",
   "compute_requirements": "N/A",
   "textual_conclusion": "We demonstrate that our approach can reach the currently best reported BLEU-4 score on the PHOENIX 2014T benchmark, but without making use of glosses for model training, and with a memory footprint reduced by more than 70%.",
-  "comments": "Compression (Table 3) and ablations (Tables 5, 6) are secondary.",
-  "notes": ""
+  "comments": "Compression (Table 3) and ablations (Tables 5, 6) are secondary."
  }
 }

@@ -9,7 +9,7 @@
    "Segmentation / tokenization"
   ],
   "sub_area_of_slp": [
-   "Sign segmentation (BIO tagging) in continuous signing videos"
+   "Sign segmentation"
   ],
   "code_repos": [
    "https://github.com/JianHe0628/Hands-On"
@@ -37,7 +37,6 @@
   "what_to_reproduce": "Table II (DGS Corpus, sign-level F1, IoU, %), row 'Ours' vs. the two Bi-LSTM baselines of [9]; optionally Table I ablation (F1).",
   "compute_requirements": "The model is optimized using the Adam optimizer [26] with a learning rate of 3 × 10−4, and training is performed on a single RTX3090, employing the ReduceLROnPlateau scheduler with a patience of 5 epochs, gradient clipping of 0.1, and early stopping to prevent overfitting.",
   "textual_conclusion": "In this work, we improved the performance of sign segmentation by proposing a transformer-based architecture trained on HaMeR and 3D skeleton angles. Extensive evaluations demonstrated that our approach outperformed state-of-the-art on the DGS Corpus.",
-  "comments": "Main results on the Public DGS Corpus (MeineDGS translation protocol splits). BSLCorpus feature comparison in Table III (mF1B, mF1S) is secondary.",
-  "notes": ""
+  "comments": "Main results on the Public DGS Corpus (MeineDGS translation protocol splits). BSLCorpus feature comparison in Table III (mF1B, mF1S) is secondary."
  }
 }

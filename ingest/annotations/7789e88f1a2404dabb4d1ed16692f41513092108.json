@@ -37,7 +37,6 @@
   "what_to_reproduce": "Table 1: cosine similarity of face embeddings between original and anonymized signers (Signers A, B, C), rows Original and Anonymized.",
   "compute_requirements": "N/A",
   "textual_conclusion": "From the table, we can see that our anonymized face has a cosine similarity close to 0 with the original face. Therefore, our method has successfully anonymized the signers to a unrelated identity.",
-  "comments": "Quantitative evaluation is only Table 1 (identity change); preservation of linguistic content is shown only qualitatively (Figures 5-7).",
-  "notes": ""
+  "comments": "Quantitative evaluation is only Table 1 (identity change); preservation of linguistic content is shown only qualitatively (Figures 5-7)."
  }
 }

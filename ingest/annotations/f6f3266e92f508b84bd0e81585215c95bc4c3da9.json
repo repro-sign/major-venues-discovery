@@ -9,7 +9,7 @@
    "Segmentation / tokenization"
   ],
   "sub_area_of_slp": [
-   "Sign segmentation (category-agnostic, source-free domain adaptation)"
+   "Sign segmentation"
   ],
   "code_repos": [
    "https://github.com/gulvarol/sign-segmentation"

@@ -1,0 +1,8 @@
+{
+ "paper_id": "6d21a8f5c2040b0aa4ca72d4369642933a8c68a2",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "Users are to input a certain English word or pattern where the algorithm searches for a match in the database consisting of 201 entries and returns the corresponding Filipino sign language gesture with the corresponding gif format.",
+ "notes": "Compares string-matching algorithms (KMP, Boyer-Moore, Rabin-Karp) on English text queries for an FSL dictionary app; sign language data is not processed computationally and evaluation is execution time/complexity only (tables are screenshots). Could alternatively be excluded as lacking quantitative experiments with automatic SLP metrics. Paper also uses 'deaf-mute'.",
+ "fields": {}
+}

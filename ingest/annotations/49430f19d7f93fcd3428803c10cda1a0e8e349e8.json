@@ -1,0 +1,34 @@
+{
+ "paper_id": "49430f19d7f93fcd3428803c10cda1a0e8e349e8",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = Mediapi-RGB (LSF) as stressed in title/abstract: Table 2 (attention-only baseline with SWIN/I3D/Mediapipe features) and Table 3 (CTC-attention with 444 classifier-guided signs vs 100-1000 k-means pseudo-signs). PHOENIX-2014-T results (Table 1) are a secondary/replication experiment, BOBSL only mentioned with BLEU<1 and no table; both omitted from datasets. SWIN features fine-tuned on BOBSL come pre-computed with Mediapi-RGB (not trained by the authors), so BOBSL not listed. Table numbers are garbled in the text extraction; I did not render pages since only pointers are needed - checker should verify table layout. Paper says 'We will provide our modified configuration files in a git repository' but gives no URL; web search found none -> N/A. Paper metadata says IVA Adjunct '25 (ACM IVA 2025), while batch lists venue SLTAT - check venue. 'ROUGE-L sum' reported -> mapped to ROUGE-L. Significance via paired t-tests on BLEURT (Fig. 6) not listed as a metric.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Mediapi-RGB"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEURT",
+   "BLEU",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Mediapi-RGB test set: Table 2 (attention-only baseline, rows Video Swin / I3D / Mediapipe) and Table 3 (all rows: Baseline, 444 Signs, 100/300/500/750/1000 Pseudo-signs); BLEURT, BLEU, ROUGE(-L sum).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Both approaches achieve an improvement in BLEURT score compared to a baseline transformer-based encoder-decoder model on the French Sign Language dataset Mediapi-RGB.",
+  "comments": "Main results on Mediapi-RGB (Tables 2-3); PHOENIX-2014T results in Table 1 are secondary."
+ }
+}

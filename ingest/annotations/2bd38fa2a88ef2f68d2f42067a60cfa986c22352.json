@@ -21,8 +21,7 @@
    "AUC",
    "AUPRC",
    "Accuracy",
-   "Pearson correlation coefficient",
-   "Spearman rank correlation coefficient",
+   "correlation",
    "ISO"
   ],
   "new_metrics": [
@@ -30,11 +29,6 @@
     "name": "AUPRC",
     "url": [],
     "comments": "Area under the precision-recall curve (average precision) for binary detection."
-   },
-   {
-    "name": "Pearson correlation coefficient",
-    "url": [],
-    "comments": "Linear correlation between predicted scores and reference values (here reliability vs CHAIR hallucination rate)."
    },
    {
     "name": "ISO",

@@ -1,0 +1,7 @@
+{
+ "paper_id": "6fb3ca04b8f9e45cb18f510c94343ca9ab75eadb",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Through an interactive web demonstration, we illustrate how this module lays the groundwork for future computational exploration of constructions that bidirectionally map between signed forms and their meanings.",
+ "notes": "Fluid Construction Grammar module for LSFB with a web demo of one utterance; no quantitative evaluation."
+}

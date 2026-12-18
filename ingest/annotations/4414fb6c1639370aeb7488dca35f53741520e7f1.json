@@ -1,0 +1,34 @@
+{
+ "paper_id": "4414fb6c1639370aeb7488dca35f53741520e7f1",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Table 2: Top-1, Top-5, top-10 accuracy (%) achieved by each model (by row) on the four WLASL subsets.",
+ "notes": "Main experiment Table 2 on WLASL100/300/1000/2000. Table 3 (fine-tuning on a private lab dataset, 12 classes, 'provided upon request') and Table 4 (ablation) are secondary, private dataset not listed. I3D initialised from Charades-pretrained weights: not listed. First row I3D[25] is copied from the WLASL paper -> copied_scores yes. Intro says the DHH population 'suffers from communication barrier' - not about deafness itself, so ethics 'no', checker may review. No official code found (one web search: none).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all rows (I3D[25] copied baseline, PPC-7, PPC-8, I3DLogits, Fusion-1/2/3), WLASL100/300/1000/2000 test splits, top-1/top-5/top-10 accuracy.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Overall, our best performing fusion model (Fusion-3) outperforms I3D implementation in [25] by 10%, 12%, 9.5% and 6.5% on WLASL100, WLASL300, WLASL1000, WLASL2000 subsets respectively.",
+  "comments": ""
+ }
+}

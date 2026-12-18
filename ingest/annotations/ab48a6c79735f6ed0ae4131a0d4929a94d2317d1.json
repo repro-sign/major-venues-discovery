@@ -34,7 +34,6 @@
   "what_to_reproduce": "Table 1: Random Forest Classifier with and without SMOTE resampling; validation accuracy and test balanced accuracy.",
   "compute_requirements": "N/A",
   "textual_conclusion": "Although the dataset used was small, we can see that a model can be trained to be effective in figuring out what mouth gestures are being used on specific facial points.",
-  "comments": "",
-  "notes": ""
+  "comments": ""
  }
 }

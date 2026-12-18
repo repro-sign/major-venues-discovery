@@ -1,0 +1,37 @@
+{
+ "paper_id": "f68a1468e8c027884d87868919db41cac31f8ab0",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Both PHOENIX-2014-T and CSL-Daily are named in the abstract, so main experiment = Tables 2 and 3. Pretrained DINOv2 ViT-S/14 and XGLM-1.7B used as frozen backbones (not listed as datasets). Pseudo-gloss pretraining P/R/F1 (Table 8) is secondary. No code link in the paper; web search found only a third-party reimplementation (github.com/ozgemercanoglu/sltbaselines, not by the authors) -> N/A. BLEU tool (sacreBLEU or not) unspecified.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (Phoenix14T test set) and Table 3 (CSL-Daily test set): rows Sign2GPT, Sign2GPT(w/PGP), Sign(Z)2GPT(w/PGP) vs. gloss-based and gloss-free baselines; BLEU1-4 and ROUGE",
+  "compute_requirements": "The model is trained end-to-end with a batch size of 8 on two A100 GPUs, subsampling every second frame.",
+  "textual_conclusion": "Our method, Sign2GPT, demonstrates significant performance improvements over existing state-of-the-art techniques on the Phoenix14T and CSL-Daily datasets.",
+  "comments": ""
+ }
+}

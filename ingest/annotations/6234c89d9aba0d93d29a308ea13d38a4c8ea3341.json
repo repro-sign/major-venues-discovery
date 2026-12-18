@@ -1,0 +1,7 @@
+{
+ "paper_id": "6234c89d9aba0d93d29a308ea13d38a4c8ea3341",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper discusses the application of the Universal Dependencies (UD) format to the syntactic annotation of a LIS corpus.",
+ "notes": "Manual UD treebank annotation of two LIS stories (257 trees); qualitative discussion of annotation choices, no parser or any automatic evaluation. Could alternatively be excluded as 'Paper is not on Sign Language Processing' (no computational method)."
+}

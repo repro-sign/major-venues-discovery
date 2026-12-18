@@ -1,0 +1,36 @@
+{
+ "paper_id": "d3d784b07fd4a444d11ac753e36964767214d667",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The experimental results conducted on the RWTH-PHOENIX-Weather 2014T dataset show that SimulSLT achieves BLEU scores that exceed the latest end-to-end non-simultaneous sign language translation model while maintaining low latency",
+ "notes": "Ethical concern: 'there are certain obstacles for normal people to understand this language' (Introduction). Latency (AL, AP) is reported only in graphs (Figure 4), so it is left out of the metrics; a checker might add it ('Latency'). Baseline rows (Joint-SLT, SLT-Multitask, TSPNet-Joint, Conv2d-RNN) cite other papers and have '-' dev cells, so the scores look copied. The metric section says ROUGE-L, so I used ROUGE-L. The hand-shape features come from the pre-trained DeepHand CNN, and the EfficientNet is pre-trained on ImageNet; neither dataset is listed. No official code was found.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 1: all three groups (with gloss / additional data / without gloss), SimulSLT (k=7) and baselines, DEV and TEST BLEU-1..4 and ROUGE.",
+  "compute_requirements": "We train our model on a single Nvidia 2080ti GPU with a total batch size of 32.",
+  "textual_conclusion": "Experiments on the PHOENIX14T dataset show that SimulSLT can achieve a translation accuracy that exceeds the latest end-to-end non-simultaneous sign language translation model while maintaining a much lower latency.",
+  "comments": "Tables 2-5 (different k, ablations) and Figure 4 (latency AL/AP) are secondary."
+ }
+}

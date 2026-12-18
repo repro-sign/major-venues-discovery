@@ -1,0 +1,8 @@
+{
+ "paper_id": "038032492426004686e505770f5e388fc67562e8",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper describes a project to secure Auslan (Australian Sign Language) resources within a national language data network called the Language Data Commons of Australia (LDaCA).",
+ "notes": "Project/infrastructure description (Auslan Signbank + Auslan Corpus linking). No computational experiments; arguably also not SLP, but treated like a corpus/resource report.",
+ "fields": {}
+}

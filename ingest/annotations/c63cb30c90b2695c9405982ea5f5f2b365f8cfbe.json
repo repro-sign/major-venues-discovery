@@ -9,7 +9,7 @@
    "Assessment"
   ],
   "sub_area_of_slp": [
-   "Sign language assessment of continuous sentences"
+   "Signing assessment"
   ],
   "code_repos": "N/A",
   "datasets": [
@@ -31,18 +31,13 @@
   ],
   "metrics": [
    "Standardised beta coefficient",
-   "Spearman rank correlation coefficient"
+   "correlation"
   ],
   "new_metrics": [
    {
     "name": "Standardised beta coefficient",
     "url": [],
     "comments": "Coefficient of a linear regression between z-scored system scores and z-scored human ratings (range -1 to +1)."
-   },
-   {
-    "name": "Spearman rank correlation coefficient",
-    "url": [],
-    "comments": "Rank-based correlation between system scores and human ratings (monotonic, not necessarily linear association)."
    }
   ],
   "main_experiment_has_ranking": "yes",

@@ -1,0 +1,32 @@
+{
+ "paper_id": "7663a568ce56a0ce232a06d59b927b2e7010ab48",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We perform two independent studies using two state-of-the-art pose estimation systems.",
+ "notes": "Main experiment: Table 1 validation accuracies (Team 1 transformer on OpenPose/Holistic/both + image-feature baselines EfficientNet-B7, I3D Kinetics, I3D BSL1K; Team 2 BiLSTM on OpenPose/Holistic/both). Test-set accuracies (78.35%, 81.93%) only given in text for Team 2. Best challenge submission 98.4% mentioned in conclusion as text only, not in table -> copied_scores no. No official code repo found (one web search); pose-format library (https://github.com/AmitMY/pose-format) is a tool, not the paper's implementation, so not listed. Compute statement is minimal ('single GPU'); checker may prefer N/A. Textual conclusion alternative: 'We conclude that pose estimation tools are not immediately applicable for the use in sign language recognition ...' (conclusion, also relies on qualitative analysis).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "AUTSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: validation accuracy of Team 1 and Team 2 models with each frame-level feature (EfficientNet-B7, I3D Kinetics, I3D BSL1K, OpenPose, Holistic, OpenPose+Holistic) on AUTSL (CVPR21 ChaLearn challenge); optionally test accuracies stated in Sec. 4 text (78.35% OpenPose/Holistic, 81.93% combined, Team 2).",
+  "compute_requirements": "The model is trained using cross-entropy loss with the Adam optimizer (with default parameters) and a batch size of 512 on a single GPU.",
+  "textual_conclusion": "However, performance in the ChaLearn challenge suggests that despite their benefits, considerable information is lost in the skeletal representation that must be represented in the image domain.",
+  "comments": ""
+ }
+}

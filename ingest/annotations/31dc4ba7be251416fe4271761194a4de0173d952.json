@@ -1,0 +1,7 @@
+{
+ "paper_id": "31dc4ba7be251416fe4271761194a4de0173d952",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper presents the Corpus of Finnish Sign Language (Corpus FinSL), a structured and annotated collection of Finnish Sign Language (FinSL) videos published in May 2019 in FIN-CLARIN's Language Bank of Finland.",
+ "notes": "Corpus description (collection, ELAN/Signbank annotation, metadata, uses in research/teaching); no computational method and no experiments. 'Paper is not on Sign Language Processing' would also fit (no computational method); chose the no-experiments reason because corpus reports are listed there."
+}

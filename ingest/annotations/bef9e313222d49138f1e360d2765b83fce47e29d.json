@@ -10,7 +10,7 @@
    "Alignment"
   ],
   "sub_area_of_slp": [
-   "Utterance segmentation evaluation (prosodic vs syntactic vs translation units)"
+   "Sentence segmentation"
   ],
   "code_repos": [
    "https://osf.io/fw825/"

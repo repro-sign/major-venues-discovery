@@ -1,0 +1,41 @@
+{
+ "paper_id": "074c50bdf7fa2d22427f30263c2ac1ca65f6368c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our results reveal that increasing dataset size and using multiple camera perspectives significantly improve performance, with the best configurations achieving BLEU-4 scores of 4.20%.",
+ "notes": "Main experiment taken as Table 4 (multi-view augmentation, the title's focus). Tables 2 (6 vs 7 tales) and 3 (scratch vs transfer learning) are the earlier steps of the same sequential optimisation. A checker may want to include them. Table 4 was garbled in the text; I read it from the rendered page 6. 'ROUGE' in the tables is ROUGE-L (the paper says so). 'Lemmas' (count of unique generated lemmas) was added as a new metric. Results: the best checkpoint was selected on test-set BLEU-4 (stated in the paper). Uses the UniSign framework with mT5 weights pre-trained by UniSign (not listed as a dataset). Code: none in the paper; one web search found no repo. The supplementary link (cloud.hcai.eu) holds the experiment results, not code. Ethics: 'experience some degree of hearing loss' is neutral, so no.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "DGS-Fabeln-1"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L",
+   "Unique lemmas"
+  ],
+  "new_metrics": [
+   {
+    "name": "Unique lemmas",
+    "url": [],
+    "comments": "Number of unique lemmas (spaCy de_core_news_sm lemmatisation, lowercased, alphabetic tokens) in the generated translations, compared with the references, as a measure of vocabulary diversity."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4: UniSign (pose+RGB, transfer-learned) trained on frontal vs. all camera perspectives at batch sizes 2/4/8, test set (frontal, 43 videos), BLEU-1, BLEU-4, ROUGE(-L), Lemmas.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Results from the data augmentation techniques suggest that for some configurations, employing all the camera perspectives resulted in an increment in the BLEU-4, however these additional number of training samples resulted in longer training times that should be considered.",
+  "comments": "Tables 2 and 3 (dataset size, transfer learning) are preliminary steps leading to the Table 4 configuration."
+ }
+}

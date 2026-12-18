@@ -1,0 +1,63 @@
+{
+ "paper_id": "2bb1112c6c56cd3a9e6cdd79193bd68751be24f8",
+ "decision": "include",
+ "reason": "",
+ "evidence": "To assess the dataset's utility for Sign Language Translation, we benchmark three settings: a gloss-free end-to-end video-to-text model, a cascade of sign language recognition and gloss-to-text translation, and an oracle gloss-to-text upper bound.",
+ "notes": "Dataset paper with baselines; main experiment Table 3 (E2E, Cascade, Oracle). WER only for the cascade's V2G stage (83.24), hence Recognition added. TER only in Discussion (cascade 91.97%) - not listed. CometKiwi proposed as new metric (catalogue has COMET, a different reference-based metric). BLEU via sacrebleu (signature given). Dataset URL from paper https://huggingface.co/datasets/projecte-aina/LSC-CARE; when opened it showed as BSC-LT/LSC-CARE with license CC BY 4.0. No code repo found ('evaluation code will be publicly released'; one web search). Evidence quote contains hyphenation 'benchmark' from text extraction.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Gloss-to-text",
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "LSC-CARE"
+  ],
+  "new_datasets": [
+   {
+    "name": "LSC-CARE",
+    "license": "CC BY 4.0",
+    "url": [
+     "https://huggingface.co/datasets/projecte-aina/LSC-CARE",
+     "https://huggingface.co/datasets/BSC-LT/LSC-CARE"
+    ],
+    "signed_languages": [
+     "csc"
+    ],
+    "spoken_languages": [
+     "cat"
+    ],
+    "comments": "Escolano, Gomà Cortés, Barberà, Sant, Melero (UPC/UPF/UZH/BSC; WSLP 2026). First annotated Catalan Sign Language (LSC) corpus for the medical domain: 2,784 signed doctor-patient question-answer segments (~4.5 h) by 11 deaf native signers across ten emergency-care topics, studio recorded (chroma key, 25 fps); time-aligned ID-glosses (LSC SignBank conventions) by a deaf native linguist and Catalan translations by an LSC interpreter. Random 80/10/10 segment-level split (2,227/278/279). Parquet format on Hugging Face (Aina project)."
+   }
+  ],
+  "metrics": [
+   "BLEU",
+   "chrF",
+   "BERTScore",
+   "CometKiwi",
+   "WER"
+  ],
+  "new_metrics": [
+   {
+    "name": "CometKiwi",
+    "url": [
+     "https://aclanthology.org/2022.wmt-1.60/"
+    ],
+    "comments": "Reference-free neural quality-estimation metric for MT (Rei et al., WMT 2022, Unbabel/IST) scoring a translation given only the source."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: E2E, Cascade and Oracle on LSC-CARE test split; BLEU, ChrF, BERTScore F1, CometKiwi (and WER for the cascade recognition stage).",
+  "compute_requirements": "All experiments where conducted on a single NVIDIA RTX 3090 with 24GB of VRAM and using 50GB of system RAM. Each training took approximately 2 days under these settings.",
+  "textual_conclusion": "Benchmarking three translation settings, we found that a gloss-based cascade clearly outperforms a gloss-free end-to-end model under extreme data scarcity, that the cascade is robust to signer identity where the end-to-end model is not, and that the dominant bottleneck is recall in the visual recognition stage rather than gloss-to-text generation.",
+  "comments": "Statistical analyses (Tables 4, 8) are secondary."
+ }
+}

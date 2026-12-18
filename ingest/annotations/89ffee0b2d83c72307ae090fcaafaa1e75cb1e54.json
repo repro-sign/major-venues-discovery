@@ -13,13 +13,13 @@
   ],
   "code_repos": "N/A",
   "datasets": [
-   "DGS Kinect 40",
+   "unnamed-needs-pocketbase-id",
    "HospiSign",
    "ChaLearn14"
   ],
   "new_datasets": [
    {
-    "name": "DGS Kinect 40",
+    "name": "unnamed-needs-pocketbase-id",
     "license": "",
     "url": [],
     "signed_languages": [

@@ -9,7 +9,7 @@
    "Segmentation / tokenization"
   ],
   "sub_area_of_slp": [
-   "Clause-like unit (sentence) segmentation, BIO tagging of continuous signing video"
+   "Sentence segmentation"
   ],
   "code_repos": "N/A",
   "datasets": [

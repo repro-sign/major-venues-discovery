@@ -31,7 +31,6 @@
   "what_to_reproduce": "Table 4, both blocks (CSL-Daily and Phoenix-2014T, test set): DTW-JPE (Body/Hand/All) and back-translation WER, BLEU-4, ROUGE; row 'Ours' vs. all baselines.",
   "compute_requirements": "PVQ-VAE and the denoiser are both trained for 30K iterations, with a mini-batch size of 56 on a single NVIDIA RTX 4090 GPU.",
   "textual_conclusion": "Experiments on Phoenix-2014T and CSL-Daily demonstrate that SIGNER achieves state-of-the-art performance under a unified evaluation setup, showing that our proposed time-resolved conditioning efficiently addresses the challenge of lexical ordering and semantic accuracy.",
-  "comments": "Output is 3D motion (body, hands, face parameters) generated from text via an estimated gloss sequence; evaluation via a back-translation model trained by the authors (details in supplementary).",
-  "notes": ""
+  "comments": "Output is 3D motion (body, hands, face parameters) generated from text via an estimated gloss sequence; evaluation via a back-translation model trained by the authors (details in supplementary)."
  }
 }

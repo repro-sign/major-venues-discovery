@@ -6,8 +6,7 @@
  "notes": "Area: Generation / production (text/gloss to 3D skeleton pose); also tagged Translation since whole sentences are transformed and evaluated with BLEU/ROUGE via back-translation (Text-to-pose is in the Translation sub-area list) - drop Translation if production-only is preferred. Main experiment taken as Table 3 (T2P vs T2G2P, end-to-end is the title focus) plus Table 2 (Gloss-to-Pose augmentation ablation). Table 1 (Text-to-Gloss symbolic transformer, with copied Stoll et al. scores) treated as secondary, so copied_scores=no. Back-translation SLT model (Camgoz et al. 2020) is retrained on PHOENIX14T poses. 'ROUGE' unspecified in paper. No compute stated (only an NVIDIA GPU grant thanks). Code URL from paper abstract, not opened.",
  "fields": {
   "area_of_slp": [
-   "Generation / production",
-   "Translation"
+   "Generation / production"
   ],
   "sub_area_of_slp": [
    "Text-to-pose",

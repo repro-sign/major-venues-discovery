@@ -9,7 +9,7 @@
    "Spotting / glossing"
   ],
   "sub_area_of_slp": [
-   "Automatic annotation of lexical signs (frame-level classification) in continuous signing videos"
+   "Sign spotting"
   ],
   "code_repos": [
    "https://github.com/JulieLascar/Annotation-of-LSF-subtitled-videos"

@@ -1,0 +1,80 @@
+{
+ "paper_id": "b36a111ce4fcae0d46fb2de1e65fbee97aee99c8",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments on sentence-level and discourse-level datasets show that our approach for discourse-aware processing significantly improves spatial consistency and entity tracking relative to sentence-only translation",
+ "notes": "I chose Table 3 (discourse-level, Aesop's Fables, Gemini + Qwen) as the main experiment because the title and conclusion focus on discourse. The abstract also mentions the sentence-level results (Table 2: ASL STEM Wiki + a licensed in-house dataset); a checker may want to add Table 2 and those datasets. Aesop's Fables is English text only and has no gold glosses. ASLLRP SignBank is used as the gloss vocabulary constraint (2,859 glosses). Its URL is the arXiv ID the paper cites; the dai.cs.rutgers.edu URL used by other catalogue records was not opened. Human evaluation: two 'ASL-fluent evaluators' rated 152 sentences; the paper does not say whether they are Deaf. chrF and COMET are computed on Gemini back-translations to English. No code repo was found.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Aesop's Fables",
+   "ASLLRP SignBank"
+  ],
+  "new_datasets": [
+   {
+    "name": "Aesop's Fables",
+    "license": "",
+    "url": [
+     "https://www.gutenberg.org/ebooks/11339"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Aesop's Fables (1912), Project Gutenberg EBook #11339: English multi-sentence narratives. DiscoSign (EMNLP 2026) uses 284 fables (about 5 sentences each) as a discourse-level text-to-ASL-gloss test set without reference glosses."
+   },
+   {
+    "name": "ASLLRP SignBank",
+    "license": "",
+    "url": [
+     "https://arxiv.org/abs/2201.07899"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "ASLLRP Sign Bank (Neidle, Opoku, Metaxas 2022, Boston University / Rutgers): lexicon of ASL signs with ASLLRP gloss conventions. DiscoSign uses 2,859 glosses from it as the vocabulary constraint for LLM text-to-gloss translation."
+   }
+  ],
+  "metrics": [
+   "Spatial Coreference Accuracy (SCA)",
+   "Concept-Gloss Consistency (CGC)",
+   "QAC Appropriateness (QACAp)",
+   "chrF",
+   "COMET"
+  ],
+  "new_metrics": [
+   {
+    "name": "Spatial Coreference Accuracy (SCA)",
+    "url": [],
+    "comments": "Proportion of spatial references (IX-3p:i etc., excluding first definitions) in ASL gloss output that keep the entity's earlier spatial index and match an English coreference chain mention (DiscoSign)."
+   },
+   {
+    "name": "Concept-Gloss Consistency (CGC)",
+    "url": [],
+    "comments": "Proportion of English concepts repeated across sentences that keep the same ASL gloss throughout the discourse (DiscoSign)."
+   },
+   {
+    "name": "QAC Appropriateness (QACAp)",
+    "url": [],
+    "comments": "Precision-style share of sentences using an ASL question-answer clause where it is appropriate: not answering a genuine question, and causal/topic/emphasis context present (DiscoSign)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: both backbones (Gemini 2.5 Pro, Qwen3.6-35B-A3B), rows Sentence-Level, Context-Aware, Proposed; SCA, CGC, QACAp, chrF, COMET on Aesop's Fables.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our experiments demonstrate that explicit discourse modeling substantially outperforms both sentence-level and context-only approaches, establishing a foundation for more linguistically authentic sign language translation systems.",
+  "comments": "Sentence-level results (Table 2, ASL STEM Wiki and a licensed dataset) are secondary. The system is LLM prompting (Gemini 2.5 Pro, temperature 0), so results depend on a proprietary API version."
+ }
+}

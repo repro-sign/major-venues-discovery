@@ -1,0 +1,38 @@
+{
+ "paper_id": "c7a006ad117198ee9dcca172b7cf910e1aed9bc1",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Table 1 checked on rendered page 9. Input is pose keypoints extracted from video, hence Video-to-text. ROUGE reported as 'RG' citing Lin 2004 without saying which variant -> 'ROUGE'. copied_scores=yes is inferred: baselines are cited with venues and have missing entries ('–') for YT-ASL/ShuBert, typical of copying from papers; the paper does not state it explicitly. Non-native pairs are evaluated against GPT-5-translated references (not a released dataset; not listed). CSL-Daily is cited with the wrong reference [12] (Huang et al. AAAI 2018, the USTC-CSL paper), but the description (~20K daily-conversation samples) is CSL-Daily.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/FengLiQ/Q-BridgeNet"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "How2Sign",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "BLEU-1",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: all rows (baselines, Ours Multilingual native and non-native pairs plus Avg., Ours Monolingual) on How2Sign, CSL-Daily and PHOENIX14T test sets; B-4, B-1, RG.",
+  "compute_requirements": "We finetune for 100 epochs across the extended multilingual dataset on four NVIDIA RTX 4090 GPUs.",
+  "textual_conclusion": "Experiments on PHOENIX14T, How2Sign, and CSL-Daily demonstrate state-of-the-art performance on native pairs and strong generalization to non-native pairs.",
+  "comments": "Non-native (cross-lingual) pairs are scored against GPT-5 translations of the original captions. Ablations in Table 2 are secondary."
+ }
+}

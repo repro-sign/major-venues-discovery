@@ -1,0 +1,52 @@
+{
+ "paper_id": "563e54dffc0c75c784d8dc3988f62a8c7a11e667",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Data were recorded with specialized hardware (Vicon optical mocap, StretchSense gloves, iPhone Live Link Face), but the authors release the data (CC BY 4.0, OSF link in footnote 1), so criterion 4 is met. The main experiment is small: Table 4 (ISR on the WLASL subset overlapping 3D-LEX, SL-GCN via OpenHands/Kezar et al. 2023 framework, with no / expert ASL-LEX / automatic 3D-LEX handshape labels). Datasets: WLASL (video), ASL-LEX 2.0 (expert handshape labels for the 'E' condition), 3D-LEX (source of automatic labels). Sem-Lex and SignBank NGT are only aligned in Table 2, not used in the experiment, so not listed. Table 4 garbled in text but values are clear: N 0.44, E 0.48, A 0.49 (±0.01, 8 runs); confirmed by the SAPA README. Code: footnote 4 github.com/OlineRanum/SAPA (annotation + evaluation code, opened and confirmed); github.com/OlineRanum/GLEX_Controller is the capture-pipeline controller, so I left it out. New dataset spoken_languages: the paper does not say which gloss language NGT uses, so only eng is given.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/OlineRanum/SAPA"
+  ],
+  "datasets": [
+   "WLASL",
+   "ASL-LEX 2.0",
+   "3D-LEX v1.0"
+  ],
+  "new_datasets": [
+   {
+    "name": "3D-LEX v1.0",
+    "license": "CC BY 4.0",
+    "url": [
+     "https://osf.io/g7u9c/?view_only=8090319e12aa4fd991d81e369a1cbd88"
+    ],
+    "signed_languages": [
+     "ase",
+     "dse"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "3D lexicons by Ranum, Otterspeer, Andersen, Belleman, Roelofsen (University of Amsterdam), Sign-Lang@LREC 2024: 1,000 isolated ASL signs and 1,000 NGT signs, each recorded once by 5 native signers with Vicon optical motion capture (body pose), StretchSense Pro Fidelity gloves (handshapes) and iPhone Live Link Face (facial blendshapes). Released as raw marker data, glove sensor readings, FBX and blendshapes. Vocabulary aligned with WLASL, Sem-Lex, ASL-LEX 2.0 and NGT Global SignBank."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4: top-1 accuracy (mean ± std over 8 runs) of SL-GCN on the test split of the WLASL subset overlapping the 3D-LEX ASL vocabulary (1,000 glosses; splits in Table 3), for three conditions: no handshape labels (N), expert ASL-LEX labels (E), automatic 3D-LEX labels (A).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We produce handshape labels for 1,000 signs from American Sign Language and evaluate the labels in a sign recognition task. The labels enhance gloss recognition accuracy by 5% over using no handshape annotations, and by 1% over expert annotations.",
+  "comments": "Mainly a dataset paper; the only experiment is the handshape-label evaluation in Table 4."
+ }
+}

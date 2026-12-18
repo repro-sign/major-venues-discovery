@@ -1,0 +1,67 @@
+{
+ "paper_id": "201b825d6eddbd14d0a88c284e9c0a5909f5908e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We define a dual evaluation paradigm combining geometric fidelity metrics (PCK=92.7%, OKS=0.88, PCP=91.5%, PDJ>85.3%) with perceptual constructs measured across a statistically powered Deaf participant cohort (N=384).",
+ "notes": "BORDERLINE - checker please decide first. Pipeline: MediaPipe Holistic landmarks -> kinematic retargeting to Ready Player Me avatars for anonymised KSL; no learned model. Title/focus is the perceptual (human) validation (Table 1 is the only table, human ratings). Automatic metrics (PCK, PCP, PDJ, OKS, AUC) are reported only in a bar chart (Fig 4) and PCK curve (Fig 5) with headline numbers in text (PCK 92.7% @0.20, PCP 91.5%, PDJ 93.4% (abstract says >85.3%), OKS 0.88, AUC 0.91); ground truth for PCK is not stated (pose-estimation fidelity, arguably below linguistic level). Alternative decision: exclude as 'Does not have quantitative experiments' (main experiment = human judgement) or 'Paper is not on Sign Language Processing' (pose estimation/retargeting quality). Inconsistencies: abstract r=0.76 (PCP vs gesture clarity) vs Sec 5.3 r=0.82 (PCK vs naturalness). Metrics PCP, PDJ, OKS proposed as new; PCK reuses proposed catalogue entry (its comment mentions torso-diameter threshold; here shoulder-distance 0.20). Latency (150 ms) and FPS (30) from Sec 4.3 also listed. AI4KSL dataset: no URL given for the corpus itself; cited references are Maina et al. 2025 Data in Brief (doi 10.1016/j.dib.2025.111502, 'Kenyan sign language word-based pose dataset') and Wanzare et al. 2024 arXiv:2410.18295 - may be the same resource; url left empty. No code found (one web search). Ethical: none found.",
+ "fields": {
+  "area_of_slp": [
+   "Avatar systems"
+  ],
+  "sub_area_of_slp": [
+   "Anonymization"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "AI4KSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "AI4KSL",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "xki"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "AI4KSL corpus of Kenyan Sign Language (Maseno University; Wanzare et al. 2024, arXiv:2410.18295; Maina et al. 2025, Data in Brief, doi:10.1016/j.dib.2025.111502). 685 participants; 11,000 KSL sentence videos from front-facing cameras, segmented in ELAN into 30,370 gloss-level segments with tiers English Sentence, Gloss and Fingerspelling. Availability not stated in this paper."
+   }
+  ],
+  "metrics": [
+   "PCK",
+   "PCP",
+   "PDJ",
+   "OKS",
+   "AUC",
+   "Latency",
+   "FPS"
+  ],
+  "new_metrics": [
+   {
+    "name": "PCP",
+    "url": [],
+    "comments": "Percentage of Correct Parts: share of limbs/body parts whose estimated endpoints lie within a threshold of the reference."
+   },
+   {
+    "name": "PDJ",
+    "url": [],
+    "comments": "Percentage of Detected Joints: share of joints whose predicted position is within a threshold distance (fraction of torso/shoulder size) of the reference."
+   },
+   {
+    "name": "OKS",
+    "url": [],
+    "comments": "Object Keypoint Similarity (COCO keypoint metric): Gaussian-weighted similarity between predicted and reference keypoints normalised by object scale, in [0,1]."
+   }
+  ],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Sec. 4.1-4.3 and Figures 4-5: PCK@0.20 (92.7%), PCP (91.5%), PDJ (93.4%), OKS (0.88), AUC (0.91), 30 FPS and 150 ms latency of the MediaPipe-to-avatar pipeline on AI4KSL gloss segments. Human evaluation in Table 1 (naturalness, N=384) is the paper's other main result.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "By utilizing a 3D-pose-to-avatar pipeline, the model achieves over 90% spatial precision (PCK) while effectively masking biometric identity.",
+  "comments": "Automatic metrics reported only in figures plus text numbers; human perceptual evaluation (Table 1) is central to the paper."
+ }
+}

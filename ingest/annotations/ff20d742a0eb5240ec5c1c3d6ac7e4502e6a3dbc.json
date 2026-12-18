@@ -56,7 +56,6 @@
   "what_to_reproduce": "Table 3 (SynICS-20k test set, back-translation with SLT: WER, BLEU-1, BLEU-4, ROUGE-L, BERT-P/R/F1, DTW, TD; rows PT, Sign-IDD, Sign-Pose-VQ-VAE (Ours)) and Table 4 (PHOENIX14T dev/test back-translation, row Sign-Pose-VQ-VAE (Ours) vs baselines: WER, BLEU-1, BLEU-4, ROUGE-L)",
   "compute_requirements": "All experiments are conducted on an Intel i9-13900K CPU with an NVIDIA RTX 4090 GPU. The model is trained for 7.5k epochs on SynICS-20k and 30k epochs on PHOENIX14T.",
   "textual_conclusion": "The system achieves state-of-the-art performance on standard translation metrics for both Indian Sign Language (ISL) and German sign language.",
-  "comments": "Main results on SynICS-20k (ISL, Table 3); PHOENIX14T (Table 4) used for SOTA benchmarking.",
-  "notes": ""
+  "comments": "Main results on SynICS-20k (ISL, Table 3); PHOENIX14T (Table 4) used for SOTA benchmarking."
  }
 }

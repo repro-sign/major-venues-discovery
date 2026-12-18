@@ -49,7 +49,6 @@
   "what_to_reproduce": "Feature-based setups with ANN and SVM: Table 6 (Types of Sentences), Table 9 (Degrees of Adjectives), Table 12 (Emotions), Acc. and Kappa; plus the best results after Genetic Algorithm feature selection reported in text (Sec. 5.1-5.4): 76.00%/0.619 ANN for Types of Sentences, 70.89%/0.562 SVM for Degrees of Adjectives, 72.91%/0.639 for Emotions; k-fold cross-validation.",
   "compute_requirements": "N/A",
   "textual_conclusion": "Based on the experiments conducted, AUs are effective in representing different facial structures of the signers, but motions, intensities, and co-occurrences of classes from other categories must also be well-represented. Representing the intensities and co-occurrences by adding classes from other categories as features yielded better performances.",
-  "comments": "Class-based experiments (Tables 5, 8, 11: one-vs-many / one-class-removed) are secondary.",
-  "notes": ""
+  "comments": "Class-based experiments (Tables 5, 8, 11: one-vs-many / one-class-removed) are secondary."
  }
 }

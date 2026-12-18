@@ -9,7 +9,7 @@
    "Spotting / glossing"
   ],
   "sub_area_of_slp": [
-   "Non-manual marker (headshake) detection in continuous signing videos"
+   "Non-manual marker detection"
   ],
   "code_repos": [
    "https://github.com/skogsgren/shakepose"

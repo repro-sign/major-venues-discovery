@@ -1,0 +1,8 @@
+{
+ "paper_id": "23ef3e01d84fa7ceb650cc3983fc69eebef4ff32",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "Form observations are done on videos with the naked eye, so it is the case in the work reported here",
+ "notes": "Linguistic study that extracts AZee production rules for LSF interrogatives by manual corpus search (Dicta-Sign LSF); no computational method and no automatic metrics (only occurrence counts/percentages). It would also fail the quantitative-experiments criterion.",
+ "fields": {}
+}

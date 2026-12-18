@@ -1,0 +1,38 @@
+{
+ "paper_id": "832298578168aacc3fb1433296a63dbfa849ee4e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Four benchmarks given equal weight in abstract and conclusion, so all four included (Tables 3-6). 'SLR500' (Huang et al. 2019; 500 words, 50 signers, 125,000 samples, Kinect RGB-D) mapped to catalogue 'USTC-CSL' (isolated subset) — check. NMFs-CSL is a '[proposed in this ingest]' entry. Copied scores: baselines such as Li et al. 2020a, Albanie et al. 2020, Atten, STIP, GMM-HMM appear to be taken from their papers (not explicitly stated; ST-GCN and RGB baselines seem re-run). 'Per-class accuracy' (catalogue name) for MSASL/WLASL per-class columns; NMFs-CSL also reports top-2 accuracy. Code: no link in paper; one web search found none (follow-up SignBERT is a different paper).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "NMFs-CSL",
+   "USTC-CSL",
+   "MS-ASL",
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-2 accuracy",
+   "top-5 accuracy",
+   "Per-class accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 3 (NMFs-CSL, top-1/2/5 on Total/Confusing/Normal), 4 (MSASL100/200/1000, per-instance and per-class top-1/top-5), 5 (SLR500 top-1) and 6 (WLASL2000, per-instance and per-class top-1/top-5); rows 'Ours (Hand)', 'Ours (Hand + Pose)', 'Ours (Hand + RGB)' vs. baselines.",
+  "compute_requirements": "In our experiment, all the models are implemented in PyTorch (Paszke et al. 2019) platform and trained on NVIDIA RTX-TITAN.",
+  "textual_conclusion": "Extensive experiments demonstrate the superiority of our method, achieving new state-of-the-art performance on all four benchmark datasets.",
+  "comments": "Main results span four datasets (NMFs-CSL, SLR500, MSASL, WLASL; Tables 3-6); Tables 1-2 are ablations on NMFs-CSL."
+ }
+}

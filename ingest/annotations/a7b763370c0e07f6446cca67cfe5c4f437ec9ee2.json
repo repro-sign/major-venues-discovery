@@ -60,7 +60,6 @@
   "what_to_reproduce": "Table 1: retrieval accuracy at top-1/10/20/50 for PCA, UMAP, DTW and Euclidean distance on the three skeletal conditions (upper body, dominant hand arm, dominant hand wrist)",
   "compute_requirements": "N/A",
   "textual_conclusion": "To sum up, we have obtained satisfactory results demonstrating that UMAP and DTW, in combination with the pre-trained pose estimation framework OpenPose, can be used as an efficient sign ranking and retrieval system. Our method can effectively be applied to any sign language lexicon without any training process involved.",
-  "comments": "Training-free method; each query compared against 1,220 signs (1,200 lexicon + 20 signs of another random participant).",
-  "notes": ""
+  "comments": "Training-free method; each query compared against 1,220 signs (1,200 lexicon + 20 signs of another random participant)."
  }
 }

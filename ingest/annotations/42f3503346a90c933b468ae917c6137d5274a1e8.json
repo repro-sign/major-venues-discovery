@@ -1,0 +1,64 @@
+{
+ "paper_id": "42f3503346a90c933b468ae917c6137d5274a1e8",
+ "decision": "include",
+ "reason": "",
+ "evidence": "In this paper, we present a fully automatic corpora-driven rule-based machine translation system between European Portuguese and LGP glosses, and also two neural machine translation models.",
+ "notes": "Text-to-gloss MT (EP -> LGP glosses). Main experiment Table 3 (gold collection, 5 domains + TOTAL); Table 2 (58-sentence test set from Gonçalves et al. 2021) is a preliminary experiment, its test set not listed. Paper says 'BLEU-4' in Sec 5 -> BLEU-4; 'RougeL' -> ROUGE-L. PE2LGP appears re-run (authors inspected its missing outputs) -> copied_scores no. COLIN: LGP annotated corpus from project 'Corpus Linguístico e AVATAR da Língua Gestual Portuguesa'; 'COLIN' is the abbreviation the authors use ('from now on COLIN') - not sure it is the creators' official name; 45 min used to extract rules; not publicly available (authors 'were given access'). Not obviously identical to catalogue 'unnamed-3i0ckjjkvrxw9gl' (8h NOVA Lisbon LGP videos). LGP5 license: repository https://github.com/lcoheur/EP2LGP5.0 (opened) is CC0-1.0, which I assume covers the data; folder listing did not show the corpus explicitly. Source text collections (Tatoeba, Kaggle tweets, Pessoa works, Gutenberg dialogue, dados.gov.pt news) only used to build LGP5 - not listed separately. Ethics: uses 'hearing-impaired people'/'hearing-impaired signers' (not enough for yes).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": [
+   "https://github.com/lcoheur/EP2LGP5.0"
+  ],
+  "datasets": [
+   "LGP5",
+   "COLIN"
+  ],
+  "new_datasets": [
+   {
+    "name": "LGP5",
+    "license": "CC0-1.0",
+    "url": [
+     "https://github.com/lcoheur/EP2LGP5.0"
+    ],
+    "signed_languages": [
+     "psr"
+    ],
+    "spoken_languages": [
+     "por"
+    ],
+    "comments": "LGP-5-Domain corpus (Sousa, Coheur, Moita; INESC-ID / IST Lisbon; Findings of EMNLP 2023): 37,500 European Portuguese sentences (7,500 each from simple sentences/Tatoeba, social media tweets, Fernando Pessoa poetry, Gutenberg dialogues, news) automatically translated into LGP gloss sequences by the authors' rule-based system, plus a gold collection of 200 EP/LGP pairs (40 per domain) validated/corrected by two LGP experts. Released with the code."
+   },
+   {
+    "name": "COLIN",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "psr"
+    ],
+    "spoken_languages": [
+     "por"
+    ],
+    "comments": "Linguistic corpus of Portuguese Sign Language (LGP) video recordings annotated in ELAN, from the project 'Corpus Linguístico e AVATAR da Língua Gestual Portuguesa' (PTDC/LLT-LIN/29887/2017); 113 h of recordings (1992-2019, signers aged 4-89), 20 h annotated at various linguistic levels; used for PE2LGP rule extraction. Not public; access granted to the authors of 'Enhancing Accessible Communication: from European Portuguese to Portuguese Sign Language' (45 min with syntactic annotations used); data must be requested from the corpus owners."
+   }
+  ],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE-L",
+   "TER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: PE2LGP, RB, mBART, M2M on the 200-sentence gold collection, per domain and TOTAL, BLEU / RougeL / TER.",
+  "compute_requirements": "We used a batch size of 2 for both models since it was the maximum feasible given our computational resources.",
+  "textual_conclusion": "Our rule-based system and the neural M2M model share the podium in all scenarios. We benchmark, in this way, the task of EP to LGP translation.",
+  "comments": "Main results Table 3 (gold collection); Table 2 preliminary results on the 58-sentence PE2LGP test set are secondary."
+ }
+}

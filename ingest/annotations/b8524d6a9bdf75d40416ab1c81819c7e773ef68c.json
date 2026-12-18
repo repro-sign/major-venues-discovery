@@ -1,0 +1,61 @@
+{
+ "paper_id": "b8524d6a9bdf75d40416ab1c81819c7e773ef68c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We then probe seven pretrained models' latent representations of the annotated clips, reporting collapse metrics with respect to domain, sign type, and meaning.",
+ "notes": "Analysis/probing paper, included because it reports numerical probe results (Macro-F1, accuracy, cosine, AUC, geometry metrics) for seven sign representation models. Main experiment taken as the probe results (Table 7, Figure 2) plus collapse diagnostics (Table 4, Tables 8-9). Tokenizer evaluation (Table 3) uses manual boundary judgments, not an automatic metric, so I treated it as secondary. 'F1' here is Macro-F1; there is no Macro-F1 entry in the catalogue, so I used 'F1'. Three ad-hoc diagnostics were added as new metrics. ASLLRP: the paper cites Neidle et al. 2022 (ASLLRP corpora & Sign Bank) and uses continuous ASLLRP data (149,317 rows), so I mapped it to the proposed 'ASLLRP Sentences (ASLLRP-S)'. Check that this is the right record. Atomic Hands: I reused the proposed record (same YouTube/website source); its comment refers to a different paper's use of one video. ASL Citizen and Sem-Lex are used to train the paper's own ISR/Phonologizer baseline encoders, so I listed them. Code repo: the paper's footnote repo is announced for annotation data (and the appendix mentions released analysis outputs); on GitHub it is currently empty. I listed it anyway, so check it. Compute: the paper says details 'will be added to the final artifact metadata'.",
+ "fields": {
+  "area_of_slp": [
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Representation probing"
+  ],
+  "code_repos": [
+   "https://github.com/leekezar/SurveyingCollapseASL"
+  ],
+  "datasets": [
+   "ASLLRP Sentences (ASLLRP-S)",
+   "ASL Citizen",
+   "Sem-Lex",
+   "ASL STEM Wiki",
+   "Atomic Hands"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "F1",
+   "Accuracy",
+   "Cosine Similarity",
+   "AUC",
+   "Effective dimensionality",
+   "Target kNN impurity",
+   "Target Fisher separation",
+   "Visual-to-context density ratio"
+  ],
+  "new_metrics": [
+   {
+    "name": "Target kNN impurity",
+    "url": [],
+    "comments": "Mean proportion of a clip's k=10 nearest (cosine) neighbours in the target set whose sign-type label differs from the clip's label (lower is better)."
+   },
+   {
+    "name": "Target Fisher separation",
+    "url": [],
+    "comments": "Ratio tr(S_B)/tr(S_W) of between-class to within-class scatter of sign-type clusters in embedding space (higher is better)."
+   },
+   {
+    "name": "Visual-to-context density ratio",
+    "url": [],
+    "comments": "Median within sign type of the log ratio between local density (inverse mean cosine distance to 10 nearest neighbours) in visual embedding space and in English sentence-context (BERT) space; values near 0 are best."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 7 (Macro-F1/accuracy for sign-type probes: STEM CV, caption held out, signer held out, ASLLRP->STEM; cosine for f_sem) for all seven models, and Table 4 (kNN impurity, Fisher separation, corpus AUC); Figure 2 summarises these.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Among the tested models, those which encoded the phonological properties of signs generalized to STEM data more effectively, while English- and gesture-based models can exhibit more brittleness.",
+  "comments": "Analysis of pretrained ASL encoders (SignCLIP, SHuBERT, Phonologizer, ViFi, VideoMAE, CiCo, ISR baseline) via linear probes. Boundary-quality evaluation of the tokenizer (Table 3) relies on human annotator judgments."
+ }
+}

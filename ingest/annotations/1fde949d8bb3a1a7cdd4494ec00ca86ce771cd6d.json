@@ -48,7 +48,6 @@
   "what_to_reproduce": "Table 1 (PHOENIX14T) and Table 2 (CSL-Daily), rows Baseline and S3LG vs. prior systems, dev and test, ROUGE and BLEU-1..4",
   "compute_requirements": "The experiment is run on an NVIDIA GeForce RTX 3090 with approximately 40 hours of computational time.",
   "textual_conclusion": "Through a total of K iterations, the final SLG model achieves significant performance improvement against the baseline.",
-  "comments": "",
-  "notes": ""
+  "comments": ""
  }
 }

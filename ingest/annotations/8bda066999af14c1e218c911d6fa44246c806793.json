@@ -1,0 +1,7 @@
+{
+ "paper_id": "8bda066999af14c1e218c911d6fa44246c806793",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In this paper, we examine the linguistic phenomenon known as ‘depiction’, which relates to the ability to visually represent semantic components (Dudis, 2004).",
+ "notes": "Purely linguistic analysis of ISL terminology/glossaries; MT (SignON) only mentioned as future implication. No experiments either."
+}

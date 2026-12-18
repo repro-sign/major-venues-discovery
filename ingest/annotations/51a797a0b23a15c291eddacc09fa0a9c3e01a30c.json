@@ -31,7 +31,6 @@
   "what_to_reproduce": "Table 2 (SP-10 validation) and Table 3 (SP-10 test), rows Individual(10), Universal(1), MLSLT(1), Encoder Distribution(6); per-language and MEAN BLEU-4, ROUGE, BLEURT (many-to-one, target English)",
   "compute_requirements": "The model is trained on four NVIDIA RTX 3090 GPUs with 24 GB of memory each.",
   "textual_conclusion": "Our approach offers significant advantages over training individual models for each language pair, as it reduces computational costs. Furthermore, compared to training a single model for all language pairs, our method demonstrates superior translation accuracy.",
-  "comments": "",
-  "notes": ""
+  "comments": ""
  }
 }

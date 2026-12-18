@@ -9,7 +9,7 @@
    "Spotting / glossing"
   ],
   "sub_area_of_slp": [
-   "Sign spotting in continuous signing videos using isolated dictionary sign videos as queries"
+   "Sign spotting"
   ],
   "code_repos": [
    "https://github.com/gulvarol/bsldict"

@@ -46,10 +46,10 @@ FULL = {"CVPR": "IEEE/CVF Conference on Computer Vision and Pattern Recognition"
         "SLRTP": "Workshop on Sign Language Recognition, Translation and Production",
         "SLTAT": "International Workshop on Sign Language Translation and Avatar Technology",
         "Sign-Lang@LREC": "Workshop on the Representation and Processing of Sign Languages",
-        "LREC-COLING": "Joint International Conference on Computational Linguistics, Language Resources and Evaluation",
-        "ACL-IJCNLP": "Annual Meeting of the Association for Computational Linguistics and International Joint Conference on Natural Language Processing",
-        "AACL-IJCNLP": "Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and International Joint Conference on Natural Language Processing",
-        "IJCNLP-AACL": "International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics"}
+        "LREC-COLING": "Joint Intl. Conference on Computational Linguistics, Language Resources and Evaluation",
+        "ACL-IJCNLP": "Annual Meeting of the ACL and Intl. Joint Conference on NLP",
+        "AACL-IJCNLP": "Asia-Pacific Chapter of the ACL and Intl. Joint Conference on NLP",
+        "IJCNLP-AACL": "Intl. Joint Conference on NLP and Asia-Pacific Chapter of the ACL"}
 ACL_VENUES = {v["acronym"]: v["name"] for v in json.load(open(CACHE / "acl-anthology/data/json/venues.json")).values()}
 
 
@@ -63,7 +63,9 @@ def venue_name(p):
     if track.startswith("workshop") and not p["in_acl_anthology"] and v not in ("SLRTP", "SLTAT", "Sign-Lang@LREC"):
         return f"{FULL[v]} Workshops ({v}W)"
     name = FULL.get(v) or ACL_VENUES.get(v)
-    return f"{name} ({v})" if name else v  # old Anthology workshops are labelled with their own title already
+    full = f"{name} ({v})" if name else v  # old Anthology workshops are labelled with their own title already
+    assert len(full) <= 100, f"venue longer than the platform's 100 characters: {full}"
+    return full
 
 
 def norm(s):
@@ -89,7 +91,10 @@ def load_catalog(path, key):
 def main():
     known_datasets, known_metrics = load_catalog(sys.argv[1], "datasets"), load_catalog(sys.argv[2], "metrics")
     iso = set(re.findall(r'\["([a-z]{3})",', open(sys.argv[3]).read())) if len(sys.argv) > 3 else None
-    cands = {p["paper_id"]: p for p in json.load(open(HERE / "candidates.json"))}
+    cands = {}
+    for p in json.load(open(HERE / "candidates.json")):  # a paper listed twice (workshop + main version): keep the main one
+        if p["paper_id"] not in cands or cands[p["paper_id"]]["track"] != "main":
+            cands[p["paper_id"]] = p
     rows, checks, papers, new_datasets, new_metrics = [], [], [], {}, {}
     n_unnamed = 0
     refs = []
@@ -115,8 +120,8 @@ def main():
             if d["name"] == PLACEHOLDER:
                 n_unnamed += 1
                 d = dict(d, name=f"{PLACEHOLDER}-{n_unnamed}")
-            elif d["name"] in known_datasets:
-                problem(f"new dataset {d['name']!r} already exists in the catalogue")
+            elif d["name"] in known_datasets:  # proposed again although the catalogue has it: link to the existing record
+                continue
             for u in d.get("url", []):
                 if norm(re.sub(r"^\w+://(www\.)?", "", u)) not in text:
                     problem(f"dataset {d['name']!r}: URL not in the paper, verify: {u}")
@@ -127,9 +132,8 @@ def main():
             names.append(d["name"])
         datasets = [n for n in x["datasets"] if n != PLACEHOLDER] + [n for n in names if n.startswith(PLACEHOLDER)]
         for m in x.get("new_metrics", []):
-            if m["name"] in known_metrics:
-                problem(f"new metric {m['name']!r} already exists in the catalogue")
-            new_metrics.setdefault(m["name"], m)
+            if m["name"] not in known_metrics:
+                new_metrics.setdefault(m["name"], m)
         refs.append((pid, p["title"], datasets, x["metrics"]))  # checked once every proposal is known
         for v in x["area_of_slp"]:
             if v not in AREAS:
@@ -161,6 +165,9 @@ def main():
     for pid, title, datasets, metrics in refs:
         checks += [(pid, title, f"unknown dataset {n!r}") for n in datasets if n not in known_datasets and n not in new_datasets]
         checks += [(pid, title, f"unknown metric {n!r}") for n in metrics if n not in known_metrics and n not in new_metrics]
+    used = {n for p in papers for n in p["datasets"] + p["metrics"]}
+    new_datasets = {k: v for k, v in new_datasets.items() if k in used}
+    new_metrics = {k: v for k, v in new_metrics.items() if k in used}
     out = HERE / "import"
     out.mkdir(exist_ok=True)
     dataset_fields = ("name", "license", "url", "comments", "signed_languages", "spoken_languages")

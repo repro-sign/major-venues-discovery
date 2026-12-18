@@ -41,7 +41,6 @@
   "what_to_reproduce": "Table 1 (Logistic Regression, 20 classes: 5-fold validation and 80/20 test accuracy for manual-only and manual + non-manual feature combinations); plus 2-class statement vs question test accuracies 77.5% / 80.25% (Section 4.1, Figure 4).",
   "compute_requirements": "N/A",
   "textual_conclusion": "And as expected, non-manual features improved recognition accuracy by 6% on average (from 66.75% accuracy to 73% accuracy) mainly between these signs (“Which2” pair had a decrease to 10% confusion, “Which” pair decreased to 20% confusion, “How” pair decreases its confusion to 55%).",
-  "comments": "",
-  "notes": ""
+  "comments": ""
  }
 }

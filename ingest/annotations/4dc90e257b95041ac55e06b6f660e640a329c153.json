@@ -1,0 +1,39 @@
+{
+ "paper_id": "4dc90e257b95041ac55e06b6f660e640a329c153",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Isolated sign recognition from HRNet whole-body keypoints (Slovo: MediaPipe hand landmarks supplied by the dataset authors). Four benchmarks of equal weight, so all four main tables are covered. Metrics: top-1/top-5 accuracy, reported per-instance (P-I) and per-class (P-C). I mapped P-C to the proposed 'Per-class accuracy'. NMFs-CSL and Slovo use the names proposed earlier in this ingest. Ethics: 'help deaf and mute individuals communicate more easily in daily life' (Sec. 2.1), so set to yes. Code URL is from the abstract.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/atinyboy/VSNet"
+  ],
+  "datasets": [
+   "MS-ASL",
+   "WLASL",
+   "NMFs-CSL",
+   "Slovo"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "Per-class accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Tables 1-4, rows 'Ours' and 'Ours(4-crops)' vs. baselines: MSASL1000/200/100 and WLASL2000/300/100 (P-I and P-C, Top-1/Top-5), NMFs-CSL (Top-1/Top-5), Slovo (Top-1/Top-5).",
+  "compute_requirements": "All experiments were performed with NVIDIA A100.",
+  "textual_conclusion": "We conduct extensive experiments to validate the effectiveness of the proposed VSNet, achieving state-of-the-art performance across four benchmarks.",
+  "comments": ""
+ }
+}

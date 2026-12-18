@@ -1,0 +1,37 @@
+{
+ "paper_id": "958662d640577066ff0d70b3426319e0cf6c5312",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we manually annotate instances of fingerspelling within FLEURS-ASL and use them to evaluate the effect of two simple measures to improve fingerspelling recognition within American Sign Language to English translation",
+ "notes": "Main experiment = Table 3 (zero-shot ASL-to-English translation on FLEURS-ASL: T5 (YT), ByT5 (YT), ByT5 (YT+FS); BLEURT overall/with FS/without FS and within-translation CER on fingerspelled spans extracted by Gemini 1.5 Pro), plus the overall BLEU in Table 7. Table 2 (FSboard fingerspelling recognition, RQ1/RQ4) is a second set of ablations; treated as secondary but FSboard is listed anyway since it is in the YT+FS training mixture. How2Sign (Appendix C, Table 8) secondary -> not listed. Datasets: 'noisy YouTube-ASL' (~2800 h internal superset) = proposed record 'YT-ASL' (its comment explicitly cites this paper); finetuning on clean YouTube-ASL caption/multitask mixture -> 'Youtube-ASL'; evaluation FLEURS-ASL (the paper's FLEURS-ASL-FS fingerspelling annotations were added to the FLEURS-ASL release, so not a separate record). Metrics: BLEURT, CER (within-translation, paper's naming), BLEU (Table 7, sacreBLEU intl tokenization). 'Human' rows in Table 5 are FLEURS-ASL's human baseline translations, not a human evaluation. One web search found no code repository. Single author (Google).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "YT-ASL",
+   "Youtube-ASL",
+   "FSboard",
+   "FLEURS-ASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEURT",
+   "CER",
+   "BLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: rows T5 (YT), ByT5 (YT), ByT5 (YT+FS); FLEURS-ASL zero-shot, BLEURT overall (with FS / without FS) and CER of fingerspelled spans; plus overall BLEU from Table 7 (first column).",
+  "compute_requirements": "Each 10k steps took about 64 TPUv3-hours. (translation pretraining, 1m steps); fingerspelling recognition: Each 10k steps took about 24 TPUv4-hours.",
+  "textual_conclusion": "We find that 1) substantially improves understanding of fingerspelling (and translation quality overall), but the effect of 2) is mixed.",
+  "comments": "Main experiment: FLEURS-ASL translation (Table 3/7). FSboard fingerspelling recognition results (Table 2) and How2Sign results (Appendix C) are secondary."
+ }
+}

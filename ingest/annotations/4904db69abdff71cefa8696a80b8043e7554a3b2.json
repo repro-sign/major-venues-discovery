@@ -1,0 +1,57 @@
+{
+ "paper_id": "4904db69abdff71cefa8696a80b8043e7554a3b2",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Coreference resolution does not fit the listed areas; used free-form 'Coreference resolution' / 'Gloss coreference resolution' as already done for another DGS gloss coreference paper (443241e5...). Model works on DGS glosses plus pose-derived spatial features (not raw video). Single unsupervised system, rows of Table 1 are subsets of signs (all, I/YOU, INDEX) -> ranking=no. 'Mean F1' = average of MUC/B3/CEAFe F1 -> CoNLL F1. DGS-Coref license not stated (repo URL from paper's footnote: 'Our code, data and signed coreference annotation software are publicly available'). Possibly worth a look: annotators were 'ASL students' annotating German Sign Language coreference (with English translations and glosses shown) - validity rather than ethics, set potential_ethical_concerns=no.",
+ "fields": {
+  "area_of_slp": [
+   "Coreference resolution"
+  ],
+  "sub_area_of_slp": [
+   "Gloss coreference resolution"
+  ],
+  "code_repos": [
+   "https://github.com/kayoyin/scr"
+  ],
+  "datasets": [
+   "DGS-Coref",
+   "DGS Corpus"
+  ],
+  "new_datasets": [
+   {
+    "name": "DGS-Coref",
+    "license": "",
+    "url": [
+     "https://github.com/kayoyin/scr"
+    ],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu",
+     "eng"
+    ],
+    "comments": "Yin, DeHaan & Alikhani (CMU / Gallaudet / Pitt), EMNLP 2021 'Signed Coreference Resolution': subset of the Public DGS Corpus with gold coreference annotations for pronominal indexing signs; 16 min 30 s of signing from 3 conversations, 5 signers, 288 sentences, 1,457 glosses (95 I, 8 YOU, 93 INDEX signs). Annotated with the authors' web tool by paid ASL students; inter-annotator agreement 93.93 MUC. Released with code and annotation software on GitHub."
+   }
+  ],
+  "metrics": [
+   "MUC",
+   "B3",
+   "CEAFe",
+   "Recall",
+   "Precision",
+   "F1",
+   "CoNLL F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: unsupervised continuous multigraph on DGS-Coref, rows all / <I>/<YOU> / <INDEX>, MUC, B3, CEAFe recall/precision/F1 and mean F1 (official CoNLL scorer)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We achieve a mean F1 of 50.54 across all indexing signs. Overall, we achieve a high mean F1 of 92.2 on ⟨I⟩ and ⟨YOU⟩ signs, which is expected as they contain low ambiguity in meaning.",
+  "comments": "Unsupervised heuristic model; no training. Input is DGS glosses and pose-based spatial features from the Public DGS Corpus."
+ }
+}

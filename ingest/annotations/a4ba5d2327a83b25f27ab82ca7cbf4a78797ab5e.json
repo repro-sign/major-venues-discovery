@@ -1,0 +1,36 @@
+{
+ "paper_id": "a4ba5d2327a83b25f27ab82ca7cbf4a78797ab5e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we benchmark the created dataset with a transformer-based model for ISL translation.",
+ "notes": "Resource paper; main experiment taken as the Pose-SLT baseline (Table 4). Table 3 (BLEU/METEOR/WER/ROUGE-L of dataset English text vs. ISL instructor translations on 291 pairs) is a dataset-validation check, not a system evaluation, so not counted as main experiment or human evaluation. Input is MediaPipe pose extracted from video -> Video-to-text. GitHub repo Exploration-Lab/ISLTranslate (linked in paper) holds only data/README (checked: .gitignore, README.md, data, thumbnail.png), no model code -> code_repos N/A; training followed the SLT codebase (Camgoz et al. 2020). Repo README now points to HF dataset Exploration-Lab/iSign. Paper uses 'hard-of-hearing' throughout; not flagged.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ISLTranslate"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4, Pose-SLT baseline on ISLTranslate (test split), BLEU-1..4 and ROUGE-L",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our experiments highlight the poor performance of the baseline model, pointing towards a significant scope for improvement for end-to-end Indian sign language translation systems.",
+  "comments": ""
+ }
+}

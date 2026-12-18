@@ -45,7 +45,6 @@
   "what_to_reproduce": "Table 2: all rows (Discrete with/without CTC loss and quantizer dropout, and Continuous baseline), 'Levenshtein distance' column = (N-D)/N on the authors' test split.",
   "compute_requirements": "N/A",
   "textual_conclusion": "We showed that an RVQ quantizer can result in minor loss of information, and proposed a method to improve learned representations. Our results indicate that these tokens can be used as a drop-in replacement for their continuous counterpart, and they can be useful for architectures that assume discrete representations on continuous multimodal signals.",
-  "comments": "Main results in Table 2; mutual information (Table 3), probing (Table 5) and LM generation (App. C) are secondary. Train/test split is the authors' own random split of the Kaggle data.",
-  "notes": ""
+  "comments": "Main results in Table 2; mutual information (Table 3), probing (Table 5) and LM generation (App. C) are secondary. Train/test split is the authors' own random split of the Kaggle data."
  }
 }

@@ -1,0 +1,8 @@
+{
+ "paper_id": "56ade3cf7a2c291601ad18d7e011a0a7147cf17a",
+ "decision": "exclude",
+ "reason": "The paper is not in English",
+ "evidence": "Démonstration d’un logiciel d’édition d’AZVD, un formalisme graphique pour la langue des signes française.",
+ "notes": "French-language TALN demo paper (only title/abstract also given in English). Would also fail: no quantitative experiments (software editor demo).",
+ "fields": {}
+}

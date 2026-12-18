@@ -1,0 +1,39 @@
+{
+ "paper_id": "95c466170f60cc5a652b51ec23814320666a4f73",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment chosen = Table 4 (sign recognition on BSL-1K Test^Rec_37K with MLP trained on different automatic annotation sets, incl. the proposed attention spottings A); this carries the SOTA claim. Alternative: Table 2 localisation accuracy on Test^Loc_7K (direct evaluation of the attention localisation) - checker may want to add it. Table 4 values read from rendered page 7. Rows marked dagger are re-trained by the authors with others' annotations, so copied_scores=no. BslDict listed because dictionary spottings (D, via method of Momeni et al.) are part of the training labels (borderline). Kinetics only for I3D initialisation, not listed. PHOENIX-2014-T only qualitative. Code: project page https://www.robots.ox.ac.uk/~vgg/research/bslattend/ releases model weights and points to https://github.com/gulvarol/bsl1k (authors' ECCV'20 BSL-1K code needed to use the models); no separate repo for the Transformer attention-localisation code was found.",
+ "fields": {
+  "area_of_slp": [
+   "Spotting / glossing",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Sign spotting",
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/gulvarol/bsl1k"
+  ],
+  "datasets": [
+   "BSL-1K",
+   "BslDict"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "Per-class accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4: sign recognition on BSL-1K Test^Rec_37K, rows A, M, M+A, D, D+A, M+D, M+D+A; per-instance and per-class top-1/top-5 accuracy (mean +- std over 3 seeds).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We automatically annotate hundreds of thousands of new signing instances through our learned attention and validate their quality by using them to train a sign language recognition model that surpasses the state of the art on the BSL-1K benchmark as well as a more robust sign language benchmark which is 18 times larger.",
+  "comments": "Test^Rec_37K is a new manually verified BSL-1K test set (37K instances, 950 classes) introduced in this paper. Localisation accuracy (Table 2) and BSL-1K spotting mAP (0.174, text) are secondary."
+ }
+}

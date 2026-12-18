@@ -1,0 +1,57 @@
+{
+ "paper_id": "e6a60f10736d7054b16db5053d80810ca3aabd11",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We introduce SignBind-LLM, a modular framework that addresses these limitations through three dedicated expert streams: one for continuous signing, one for fingerspelling, and one for lipreading.",
+ "notes": "Main experiment covers Tables 1-3 since abstract and conclusion stress all three: How2Sign translation (Table 1), BOBSL translation (Table 2), ChicagoFSWild+ fingerspelling letter accuracy (Table 3). Hence areas Translation + Recognition (continuous fingerspelling). Prior-method rows cite other papers -> copied_scores yes. Datasets: YouTube-ASL (pre-training), How2Sign, ChicagoFSWild+, BOBSL (uses improved alignments from Jang et al. [20], not listed separately). The ~2M GPT-4o-generated pseudo-gloss sequences that supervise all experts are said to be released -> added as unnamed new dataset (borderline: it is derived annotation over existing corpora; drop if not wanted). Code: paper says 'will be released on publication'; GitHub search found https://github.com/MarshallT-99/SignBind whose README names the paper and authors (Thomas, Fish, Bowden) and 'official PyTorch implementation' -> used. Metric 'L-Acc' -> 'Letter accuracy'. Compute: Sec 4.3 sentence; Sec 5.1 adds '216 A100 GPU hours to train the visual encoders and just 43 hours of fine-tuning on the LLM'.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Continuous fingerspelling videos"
+  ],
+  "code_repos": [
+   "https://github.com/MarshallT-99/SignBind"
+  ],
+  "datasets": [
+   "Youtube-ASL",
+   "How2Sign",
+   "ChicagoFSWild+",
+   "BOBSL",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase",
+     "bfi"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Approximately two million synthetic pseudo-gloss sequences generated with GPT-4o from the English subtitles of the training corpora (YouTube-ASL, How2Sign, BOBSL), in sign-language word order without function words, plus derived phoneme sequences. Created for 'SignBind-LLM: Multi-stage Modality Fusion for Sign Language Translation' (Thomas, Fish, Bowden; ECCV 2026); the paper says all generated pseudo-gloss data will be released on publication. Ad-hoc dataset created for this paper; data must be requested from the authors if not released."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L",
+   "Letter accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (How2Sign test, rows Ours_base / Ours_large / Ours_xl vs. prior methods, BLEU-1/BLEU-4/ROUGE-L); Table 2 (BOBSL test, row 'Ours', BLEU-1/BLEU-4/ROUGE-L); Table 3 (ChicagoFSWild+ test, row 'Ours', letter accuracy).",
+  "compute_requirements": "Total training cost is 259 GPU-hours on a single A100 GPU.",
+  "textual_conclusion": "This decomposition achieves state-of-the-art results on three benchmarks (23.1 B-4 on How2Sign, 7.0 B-4 on BOBSL, 73.6% letter accuracy on ChicagoFSWild+) while requiring only 259 GPU hours, significantly less than existing approaches.",
+  "comments": "Main results span How2Sign, BOBSL and ChicagoFSWild+ (Tables 1-3); Tables 5-8 are ablations on How2Sign."
+ }
+}

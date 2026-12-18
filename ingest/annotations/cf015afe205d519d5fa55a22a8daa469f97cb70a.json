@@ -1,0 +1,8 @@
+{
+ "paper_id": "cf015afe205d519d5fa55a22a8daa469f97cb70a",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We introduce ANNIS and its query language AQL, describe the structure of MY DGS – ANNIS, and give some example queries.",
+ "notes": "Corpus query portal description (ANNIS for the Public DGS Corpus); only query hit counts as examples, no computational method evaluated with metrics. Could equally be excluded as not SLP (no computational processing of sign language units).",
+ "fields": {}
+}

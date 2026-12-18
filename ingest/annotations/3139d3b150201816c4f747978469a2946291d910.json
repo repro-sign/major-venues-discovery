@@ -30,7 +30,6 @@
   "what_to_reproduce": "Table 2 (Codabench blind test set, n=526, Top-1 for all 15 system variants); for the final system 'Ensemble RRF' also Top-5 72.43 and Top-10 73.19 (Section 4.5 / Section 6 text).",
   "compute_requirements": "Experiments run on the SVNIT Aurora GPU cluster with offline Hugging Face caches on compute nodes.",
   "textual_conclusion": "The final Ensemble RRF achieves 66.16% Top-1, 72.43% Top-5, and 73.19% Top-10 accuracy on the blind test set. Although this improves over the 65.97% disagreement-gated RGB ensemble by only 0.19 percentage points and is not statistically significant, the experiments consistently show that unrestricted expert fusion can substantially degrade performance.",
-  "comments": "",
-  "notes": ""
+  "comments": ""
  }
 }

@@ -1,0 +1,33 @@
+{
+ "paper_id": "d59c636d8c877ee2ba2bb5771872d263bbb907fc",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "No code link in paper; one web search (ACL Anthology / sign-lang pages / NU thesis) found no repository -> N/A. AUTSL (226-label subset, 904 gallery/226 query) is a cross-dataset test of the best model only (Sec. 5.7, introduced as 'In addition to the primary WLASL experiments'), so not listed under datasets; add it if the checker considers it part of the main experiment. An internal Russian/Kazakh dataset is only 'examined' and not used in experiments. Recall@1/5/10/50 mapped to catalogue 'R@K'. Results are on the WLASL validation set only. Paper uses only classes with >=2 instances and reports 11,980 videos after removing unusable samples (exact filtered list not given). Acknowledges ChatGPT-assisted text.",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Dictionary sign search"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "R@K",
+   "mAP"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (WLASL validation set), all rows M1-M5 (Transformer / Two-Stream ST-GCN with SupCon, ProxyNCA, ArcFace, ArcFace+SupCon; Transformer with attention pooling), columns R@1, R@5, R@10, R@50, mAP",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experiments reveal that the temporal modeling using the Transformer architecture is an improvement over the graph-based modeling approach in the low-shot learning scenario. The attention-based temporal pooling approach further enhances the ranking quality, with the best-performing model achieving an mAP of 0.237 on the WLASL validation set.",
+  "comments": "Main results on WLASL validation set (Table 1); the AUTSL cross-dataset retrieval (Sec. 5.7, numbers in text only) is secondary."
+ }
+}

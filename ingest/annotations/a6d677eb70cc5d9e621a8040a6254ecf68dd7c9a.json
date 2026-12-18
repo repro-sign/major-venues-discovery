@@ -1,0 +1,39 @@
+{
+ "paper_id": "a6d677eb70cc5d9e621a8040a6254ecf68dd7c9a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Abstract stresses both PHOENIX14T and CSL-Daily, so both Tables 1 and 2 are main. Paper says 'Higher BLEU and ROUGE-L' -> ROUGE-L. Gloss-based/gloss-free baseline rows are taken from their papers (some marked as reproduced by [35]/[41]) -> copied yes; TSPNet on CSL-Daily (†) re-run by authors. ResNet18 ImageNet init and mBART CC25 init not listed as datasets. No hardware/training time stated beyond epochs (80 pretraining, 200 SLT) -> N/A. Code URL from paper footnote.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/zhoubenjia/GFSLT-VLP"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14T) and Table 2 (CSL-Daily), rows 'GFSLT (ours)' and 'GFSLT-VLP (ours)' plus the gloss-free baselines, dev and test, BLEU-1..4 and ROUGE(-L).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In particular, we have achieved unprecedented improvements in terms of BLEU-4 score on the PHOENIX14T dataset (≥+5) and the CSL-Daily dataset (≥+3) compared to state-of-the-art gloss-free SLT methods.",
+  "comments": ""
+ }
+}

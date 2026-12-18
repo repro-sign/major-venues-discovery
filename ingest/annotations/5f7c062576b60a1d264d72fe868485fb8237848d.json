@@ -19,7 +19,7 @@
   "new_datasets": [],
   "metrics": [
    "FGD",
-   "MAEJ",
+   "MAE",
    "BLEU-1",
    "BLEU-2",
    "BLEU-3",
@@ -31,11 +31,6 @@
     "name": "FGD",
     "url": [],
     "comments": "Fréchet Gesture Distance (Yoon et al. 2020): Fréchet distance between Gaussian fits of latent features (from a pose autoencoder) of real vs generated pose sequences; lower is better."
-   },
-   {
-    "name": "MAEJ",
-    "url": [],
-    "comments": "Mean Absolute Error of Joint coordinates between generated and ground-truth sign poses (Yoon et al. 2020); here scaled by 100, lower is better."
    }
   ],
   "main_experiment_has_ranking": "yes",

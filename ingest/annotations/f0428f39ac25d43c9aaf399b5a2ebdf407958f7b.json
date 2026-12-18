@@ -1,0 +1,40 @@
+{
+ "paper_id": "f0428f39ac25d43c9aaf399b5a2ebdf407958f7b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Both PHOENIX14T and CSL-Daily are equally prominent (abstract, Table 1), so both included. Facial encoder is an off-the-shelf ViT fine-tuned on FER2013 (HF trpakov/vit-face-expression) used frozen, so FER2013 not listed. BLEU computed with sacrebleu (zh tokenizer for Chinese, 13a for German); BLEURT-20 checkpoint. Interrogative-subset Precision/Recall/F1 (Table 19, appendix) is secondary and not listed. Table 1 baseline rows are taken from the respective papers (some marked as reproduced by Zhou et al. 2023 / Yin et al. 2023); SpaMo in Table 2 reproduced by the authors.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/TuGuobin/FEA-SLT"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (test set, PHOENIX14T and CSL-Daily, B-1 to B-4 and ROUGE-L; row 'FEA-SLT (Ours)' vs. the gloss-free baselines) and Table 2 (BLEURT on both datasets).",
+  "compute_requirements": "All experiments are conducted on a single NVIDIA A100 (80GB) GPU. [...] The model converges efficiently, typically reaching near-optimal performance within 4K and 8K training steps without needing to reach the maximum number of epochs, corresponding to approximately 12 and 24 hours on PHOENIX14T and CSL-Daily, respectively.",
+  "textual_conclusion": "Experiments on PHOENIX14T and CSL-Daily show that FEA-SLT achieves state-of-the-art BLEU performance among gloss-free methods, while targeted analyses support improved translation of facial-sensitive utterances.",
+  "comments": ""
+ }
+}

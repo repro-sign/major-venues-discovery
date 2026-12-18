@@ -64,7 +64,6 @@
   "what_to_reproduce": "Table 3: mean CHRF, CLIPScore, SymbolsDistances, TokenizedBLEU for the four conditions (Original, Speed, Cut, Both) on Tegnbanken single-sign videos vs SignPuddle reference SignWriting.",
   "compute_requirements": "N/A",
   "textual_conclusion": "Our analysis shows that the automatically produced transcriptions rarely correspond to the ground truth and that the model is sensitive to minor variations in speed and length.",
-  "comments": "Pilot experiment uses pretrained, language-independent tools (pose, sign segmentation, signwriting-transcription) zero-shot on Norwegian Sign Language; reference dictionary built by matching simplified glosses between Tegnbanken videos and SignPuddle (5694 rows, 519 unique glosses).",
-  "notes": ""
+  "comments": "Pilot experiment uses pretrained, language-independent tools (pose, sign segmentation, signwriting-transcription) zero-shot on Norwegian Sign Language; reference dictionary built by matching simplified glosses between Tegnbanken videos and SignPuddle (5694 rows, 519 unique glosses)."
  }
 }

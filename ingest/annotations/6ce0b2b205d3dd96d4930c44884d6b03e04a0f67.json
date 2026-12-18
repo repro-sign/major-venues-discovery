@@ -1,0 +1,35 @@
+{
+ "paper_id": "6ce0b2b205d3dd96d4930c44884d6b03e04a0f67",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "WLASL used with the authors' own corrected gloss labels (18,141 videos, 1,449 lexical signs); the modified label set is not stated to be released, which hampers reproduction. ASLLVD listed because the start/end-frame detector (part of the main system) is trained on it; AUTSL listed because the final model is pre-trained on it. SLR500 (Chinese, Zhang et al. 2016) appears only in the transfer-learning ablation (Table 6) and was not listed; if added, it would map to USTC-CSL. Baselines in Table 4 appear re-run on the modified WLASL (paper says it compares 'on the same modified WLASL dataset'), hence copied_scores=no. Code: no link in paper; one web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WLASL",
+   "ASLLVD",
+   "AUTSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (comparison on the modified WLASL test set: TRN, SL-GCN (SAM-SLR-v2), Ours; top-1 and top-5 accuracy); the 'Ours' bidirectional result is also Table 3 row 'Bidirectional stream'.",
+  "compute_requirements": "The experiments were conducted using Pytorch 1.7.0 and 1 NVIDIA Quadro RTX8000.",
+  "textual_conclusion": "The proposed framework outperforms the state-of-the-art methods in isolated sign recognition on the challenging WLASL dataset (with modifications of gloss labeling), as shown in Fig. 8.",
+  "comments": "WLASL with the authors' corrected gloss labels restricted to 1,449 lexical signs (18,141 videos), not the original WLASL2000 split."
+ }
+}

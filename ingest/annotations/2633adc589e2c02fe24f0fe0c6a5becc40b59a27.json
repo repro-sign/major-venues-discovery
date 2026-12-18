@@ -30,7 +30,6 @@
   "what_to_reproduce": "Table 1, row 'TRACE (ours)' (3xRDM + 3xMTI) and the baselines; 5-fold nested cross-validation on MultiMeDaLIS radar data; Acc., Sens., Spec., F-score (mean ± std).",
   "compute_requirements": "N/A",
   "textual_conclusion": "Through a comprehensive evaluation on the MultiMeDaLIS dataset, TRACE achieved state-of-the-art results, surpassing both radar- and vision-based baselines.",
-  "comments": "Input is radar Range-Doppler maps only (no video); 126 classes (100 medical signs + 26 letters), single signer. Ablations in Tables 2-4 are secondary.",
-  "notes": ""
+  "comments": "Input is radar Range-Doppler maps only (no video); 126 classes (100 medical signs + 26 letters), single signer. Ablations in Tables 2-4 are secondary."
  }
 }

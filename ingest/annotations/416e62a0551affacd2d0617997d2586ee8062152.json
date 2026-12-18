@@ -1,0 +1,53 @@
+{
+ "paper_id": "416e62a0551affacd2d0617997d2586ee8062152",
+ "decision": "include",
+ "reason": "",
+ "evidence": "A series of experiments using three state-of-the-art translation algorithms is presented. The aim is to establish a baseline for this dataset and evaluate its usefulness and the proposed pipeline for data processing.",
+ "notes": "Dataset paper with baseline translation experiments. Main experiment: Tables III-VI (SLT, STLCU, GASLT x two I3D feature extractors on four data configurations: whole dataset and Sources 1-3). Table III (whole dataset) could be taken as the primary table if the checker wants fewer. The I3D extractors are pre-trained on WLASL (I3D-ASL2k) and BSL-1K (I3D-BSL5k) and used frozen; following the rule for pre-trained models, I did not list those datasets. BLEU is computed with SacreBLEU, n=1..4 named. BERTScore appears only in the qualitative Table VII, so I did not list it. Ethics: 'People without hearing impairment generally do not know sign language' is mild, so no.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/ariel-e-stassi/iLSU-T"
+  ],
+  "datasets": [
+   "iLSU-T"
+  ],
+  "new_datasets": [
+   {
+    "name": "iLSU-T",
+    "license": "restricted use license for research and educational purposes (see repository)",
+    "url": [
+     "https://github.com/ariel-e-stassi/iLSU-T"
+    ],
+    "signed_languages": [
+     "ugy"
+    ],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "Stassi, Boria, Di Martino, Randall (Universidad de la Republica et al.), FG 2025. Interpreted Uruguayan Sign Language (LSU) RGB videos from public TV broadcasting (Canal 5, TV Ciudad) and Uruguayan Parliament sessions: 571 episodes, ~187 hours, 18 interpreters, with Spanish text from WhisperX transcriptions of the audio. 86,550 automatically clipped video-sentence pairs (random delays); >20 hours manually aligned by experts. Topic and discourse genre labels. Access via GitHub repository under a restricted-use license."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables III-VI: SLT, STLCU and GASLT with I3D-ASL2k / I3D-BSL5k features on the whole iLSU-T dataset (Table III) and on Source-1/2/3 subsets (Tables IV-VI), DEV and TEST, BLEU-1..4 and ROUGE-L.",
+  "compute_requirements": "All the SOTA methods were trained for a maximum of 100 epochs with a batch size of 128 samples, except for the GASLT method on the whole dataset, which used a 64-sample batch size due to RAM restrictions. Some of the experiments were carried out using ClusterUY.",
+  "textual_conclusion": "BLEU-N and ROUGE-L metrics values show that iLSU-T presents significant challenges when performing automatic translations to Spanish, the written or spoken language commonly used by hearing people in Uruguay.",
+  "comments": ""
+ }
+}

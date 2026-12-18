@@ -1,0 +1,41 @@
+{
+ "paper_id": "a1bdbc204274d3b8deec372d9d56f7908b90c013",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiments: SLT (Table 1 CSL-Daily, Table 2 How2Sign) and SLG (Table 3 How2Sign and CSL-Daily), both equally stressed in title/abstract. OpenASL (App. C, Table 12), WLASL100 ISLR and CSL-Daily CSLR (Tables 5-6) are secondary, not listed. CSL-News and YouTube-ASL used for large-scale pretraining -> listed. Tables report 'ROUGE' but text says ROUGE-L -> 'ROUGE-L'. Input is RTMPose keypoints extracted from RGB video -> Video-to-text per instructions. Human evaluation: 2 professional ASL/CSL signers rated 15 generated pose samples (Table 4) -> yes. Copied scores: Tables 1/2 baselines are prior work numbers (dagger rows 'reproduced by Zhou et al.'); Table 3 baselines retrained by the authors. No code repo in paper (only Google Drive video samples) and none found in one web search.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "CSL-Daily",
+   "How2Sign",
+   "CSL-News",
+   "Youtube-ASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE-L",
+   "BLEURT",
+   "DTW",
+   "DTW-MJE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (CSL-Daily SLT, row SignFLIP, dev/test BLEU-4 and ROUGE), Table 2 (How2Sign SLT, row SignFLIP, test BLEU-4/ROUGE/BLEURT), Table 3 (SLG on How2Sign and CSL-Daily: DTW, DTW-MJE, back-translation BLEU-4, rows Progressive Transformer, Teach Me Sign, SignFLIP).",
+  "compute_requirements": "We use mT5- Base (Xue et al., 2021) as the pretrained LLM and conduct all experiments on four NVIDIA H100 GPUs.",
+  "textual_conclusion": "The experimental results demonstrate that the stage-wise training enhances translation and generation performance, delivering competitive results on several benchmarks.",
+  "comments": "SLG semantic accuracy is back-translation BLEU-4. OpenASL (Appendix C) and SLR transfer (Tables 5-6, WLASL100 and CSL-Daily CSLR) are secondary."
+ }
+}

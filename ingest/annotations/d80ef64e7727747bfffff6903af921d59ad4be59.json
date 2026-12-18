@@ -1,0 +1,7 @@
+{
+ "paper_id": "d80ef64e7727747bfffff6903af921d59ad4be59",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "While we had asked the participant to submit a video to simulate a search query, our prototype did not actually use recognition technology.",
+ "notes": "Wizard-of-Oz user study; only human Likert judgements, shown as figures without numbers. Arguably also 'Paper is not on Sign Language Processing' (no computational method actually used)."
+}

@@ -32,7 +32,6 @@
   "what_to_reproduce": "Table 1 (PHOENIX-2014T) and Table 2 (CSL-Daily), row IP-SLT vs. baselines, dev and test, ROUGE and BLEU-1..4",
   "compute_requirements": "N/A",
   "textual_conclusion": "In inference, the autoregressive decoding process is required once to generate the translation based on the final prototype, applying IP-SLT does not significantly affect efficiency. The experimental results demonstrate the effectiveness of the IP-SLT.",
-  "comments": "",
-  "notes": ""
+  "comments": ""
  }
 }

@@ -1,0 +1,8 @@
+{
+ "paper_id": "85a229ae581c9257402991686db9dd3bf80c157f",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper provides an introduction to the Sign Language Phonetic Annotator-Analyzer (SLP-AA) software, a free and open-source tool currently under development, for facilitating detailed form-based transcription of signs.",
+ "notes": "GUI software for manual phonetic transcription, with no automatic processing of sign data. It also has no experiments or numbers, so 'Does not have quantitative experiments' applies too. I chose the earlier reason in the list.",
+ "fields": {}
+}

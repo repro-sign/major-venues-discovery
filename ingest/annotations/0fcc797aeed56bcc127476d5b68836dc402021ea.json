@@ -1,0 +1,53 @@
+{
+ "paper_id": "0fcc797aeed56bcc127476d5b68836dc402021ea",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Three downstream tasks presented as equally important (isolated SLR, continuous SLR, SLT), so main experiment = SOTA comparison Tables 12-17. Table 11 (pre-training strategy comparison) and ablations on MSASL are secondary; HANDS17 (Table 1) is a feasibility check only, not listed. SLR500 mapped to USTC-CSL (isolated 500-word subset). Pre-training data (230k videos) = training data of all downstream datasets plus NMFs-CSL [84] and How2Sign [85], so those are listed. Per-instance vs per-class top-k accuracy: listed top-1/top-5 accuracy plus 'Per-class accuracy'; checker may prefer only top-k. A deaf user study (Table 18, 10 deaf volunteers) evaluates pre-training reconstruction, not the main experiment -> includes_human_evaluation 'no'. No code link in paper; web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Translation",
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos",
+   "Continuous signing videos",
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "MS-ASL",
+   "WLASL",
+   "USTC-CSL",
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "NMFs-CSL",
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "Per-class accuracy",
+   "Accuracy",
+   "WER",
+   "Deletion rate",
+   "Insertion rate",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 12-14 (isolated SLR on MSASL, WLASL, SLR500; rows 'Ours' and 'Ours (+R)' vs. baselines; per-instance/per-class top-1/top-5 accuracy), Tables 16-17 (continuous SLR on RWTH-Phoenix and RWTH-PhoenixT, dev/test del/ins/WER), Table 15 (SLT on RWTH-PhoenixT, dev/test ROUGE, BLEU-1..4)",
+  "compute_requirements": "In our experiment, all the models are implemented by PyTorch [82] and trained on NVIDIA RTX 3090.",
+  "textual_conclusion": "Experimental results demonstrate the effectiveness of our method, achieving new state-of-the-art performance with a notable gain.",
+  "comments": "Main results span three tasks: isolated SLR (MSASL, WLASL, SLR500 = USTC-CSL isolated), continuous SLR (PHOENIX-2014, PHOENIX-2014-T) and SLT (PHOENIX-2014-T). Pose-only 'Ours' and RGB-fused 'Ours (+R)' rows."
+ }
+}

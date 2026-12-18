@@ -1,0 +1,39 @@
+{
+ "paper_id": "644602c65a5d8f30e62be027eb7b47f7c335191a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "To measure our translation performance we utilize BLEU [49] and ROGUE [42] scores",
+ "notes": "Main experiment taken as Table 6 (comparison of G2T, S2T, S2G->G2T, S2G2T); Tables 2-5 are G2T/S2T hyperparameter ablations feeding into it. S2G2T tokenizer is Koller et al.'s CNN-RNN-HMM (re-used, reported 25.7/26.6 WER on PHOENIX14T). AlexNet ImageNet initialisation not listed as dataset. The paper also introduces PHOENIX-2014-T (already in catalogue). Paper writes 'ROGUE' in places; it states ROUGE-L F1, so ROUGE-L used. No compute/hardware stated (only ~30 epochs, NVIDIA GPU grant).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Gloss-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/neccam/nslt"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "ROUGE-L",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 6: all four rows (G2T, S2T, S2G→G2T, S2G2T), dev and test sets, ROUGE-L and BLEU-1..4.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The upper bound for translation performance is calculated at 19.26 BLEU-4, while our end-to-end frame-level and gloss-level tokenization networks were able to achieve 9.58 and 18.13 respectively.",
+  "comments": "Tables 2-5 (recurrent unit, attention, batch size ablations) and Figure 3 (beam width) are hyperparameter studies leading to the Table 6 configurations."
+ }
+}

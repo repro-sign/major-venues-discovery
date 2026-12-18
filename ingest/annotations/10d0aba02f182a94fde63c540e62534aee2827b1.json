@@ -1,0 +1,37 @@
+{
+ "paper_id": "10d0aba02f182a94fde63c540e62534aee2827b1",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Gloss-free SLT from skeleton sequences (CoSign-1s visual encoder), so 'Video-to-text' under the keypoints-count-as-video rule. All four benchmarks are given equal weight in the abstract, so Tables 1 and 2 are both main. 'R' is described only as ROUGE [26], so I used 'ROUGE' (it is likely ROUGE-L, but the paper does not say). The WER in Table 5 is an alignment-quality ablation, not part of the main experiment. mBART-large-cc25 (pretrained on CC25) is a starting model, not listed. Code: none in the paper, and one web search found none. 'VAP⋆' rows are results with the inconsistent-punctuation bug fixed.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "How2Sign",
+   "OpenASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14T and CSL-Daily, rows 'Baseline', 'VAP', 'VAP⋆' vs. listed methods; Dev/Test; R, B1, B4) and Table 2 (How2Sign and OpenASL, rows 'Baseline' and 'VAP'; Dev/Test; R, B1, B4).",
+  "compute_requirements": "The whole training process on the largest dataset OpenASL takes 4.5 days using a single NVIDIA RTX A800 GPU.",
+  "textual_conclusion": "Experimental results across four SLT benchmarks demonstrate the effectiveness of VAP, which can generate reasonable alignments and significantly narrow the performance gap with gloss-based methods.",
+  "comments": ""
+ }
+}

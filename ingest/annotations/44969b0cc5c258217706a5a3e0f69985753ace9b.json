@@ -1,0 +1,37 @@
+{
+ "paper_id": "44969b0cc5c258217706a5a3e0f69985753ace9b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = SLT comparison tables on CSL-Daily (Table 1) and How2Sign (Table 2). WLASL2000 ISLR (Table 3) is described as an 'auxiliary benchmark' and not listed; add 'WLASL' if checker considers it main. Pretraining corpora CSL-News and YouTube-ASL are used to initialize the backbone, so listed. Baseline rows are cited prior methods (copied). Input is pose keypoints (RTMPose) -> Video-to-text. No code link in paper; web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "CSL-Daily",
+   "How2Sign",
+   "CSL-News",
+   "Youtube-ASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (CSL-Daily dev and test, row CAPO-SLT (Ours) vs. listed gloss-based and gloss-free baselines) and Table 2 (How2Sign test, row CAPO-SLT vs. baselines); B-1, B-4, R-L",
+  "compute_requirements": "All experiments are implemented in PyTorch (Paszke et al., 2019) and trained on a distributed system comprising eight nodes, each equipped with four NVIDIA L40s GPUs.",
+  "textual_conclusion": "Experiments on Chinese and American sign language benchmarks show that CAPO-SLT consistently improves over corresponding baselines under pose-based settings.",
+  "comments": "Main results on CSL-Daily (Table 1) and How2Sign (Table 2); WLASL2000 isolated recognition (Table 3) is an auxiliary benchmark; RL-variant comparison (GRPO/DAPO) in Table 4 is an ablation on CSL-Daily."
+ }
+}

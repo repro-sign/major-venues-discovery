@@ -1,0 +1,33 @@
+{
+ "paper_id": "a274fcf985aaec1f009cfe4b4042733321a5a8b4",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments are carried out on two large scale datasets. Experimental results demonstrate the effectiveness of the proposed framework.",
+ "notes": "Main experiment taken as Table 2 (new CSL continuous dataset, baselines re-run on the new data) plus Table 3 (RWTH-PHOENIX-Weather, rows with citations copied -> copied_scores yes). If the checker considers only Table 2 main, copied_scores would be 'no' and PHOENIX-2014 should be dropped. 'Accuracy' here is defined as 1-(S+I+D)/N, i.e. 1-WER (can be negative); kept as 'Accuracy', could alternatively be mapped to WER. The two-stream 3D CNN is pre-trained on an isolated CSL dataset (Pu, Zhou, Li 2016), most likely the isolated subset of USTC-CSL, already covered by the USTC-CSL record. PHOENIX corpus used is Koller et al. 2015 with 5,672/540/629 splits = PHOENIX-2014. Paper uses 'hearing impaired people' (not derogatory per rules). No official code found (one web search). Dataset URL in paper: http://mccipc.ustc.edu.cn/mediawiki/index.php/SLR Dataset (not opened).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "USTC-CSL",
+   "PHOENIX-2014"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (all rows, CSL continuous dataset, Accuracy) and Table 3 (row 'LS-HAN (with hand sequence)' vs cited methods, RWTH-PHOENIX-Weather test, Accuracy)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experiments are carried out on two large scale datasets. Experimental results demonstrate the effectiveness of the proposed framework.",
+  "comments": "Accuracy is defined as 1 - (S+I+D)/N (i.e. 1 - WER). Main results on the authors' new CSL continuous dataset (Table 2); Table 3 compares on RWTH-PHOENIX-Weather with scores of other methods taken from the literature."
+ }
+}

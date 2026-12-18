@@ -1,13 +1,49 @@
-{"paper_id": "e5fe41a7752789b92af758e2af12cc8516e2f437", "decision": "include", "reason": "", "evidence": "",
+{
+ "paper_id": "e5fe41a7752789b92af758e2af12cc8516e2f437",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
  "notes": "Main experiment = Table 2 (SLR, WER) and Table 3 (SLT, ROUGE + BLEU-1..4) over Phoenix-2014, Phoenix-2014T, CSL-Daily and the new SCOPE dataset; abstract names all, so all kept. Baselines on public datasets are evidently taken from their papers (caption: 'We train other methods ... on our SCOPE dataset') -> copied_scores yes. Human evaluation: 40 Deaf respondents rated a real-time app incl. SLR/SLT result accuracy (4.15/3.96/3.98 of 5) -> set yes, but it is a user-experience survey of a demo app rather than a rating of the test-set outputs; checker should confirm. Table header says 'R: ROUGE' while text names ROUGE-L -> used ROUGE-L. SCOPE dataset URL not stated separately; paper only says it 'will be made publicly available' and gives the code repo (not opened). Input is DWPose keypoints from video -> Video-to-text / Continuous signing videos. Uses OpenAI text-embedding-ada-002 and Qwen2.",
  "fields": {
-  "area_of_slp": ["Recognition", "Translation"],
-  "sub_area_of_slp": ["Continuous signing videos", "Video-to-text"],
-  "code_repos": ["https://github.com/Godheritage/SCOPE"],
-  "datasets": ["PHOENIX-2014", "PHOENIX-2014-T", "CSL-Daily", "SCOPE"],
-  "new_datasets": [{"name": "SCOPE", "license": "", "url": [], "signed_languages": ["csl"], "spoken_languages": ["zho"],
-    "comments": "SCOPE dataset (Liu, Zhang, Ren, Huang, Yu, Xu; ShanghaiTech University; AAAI 2025): Chinese Sign Language dialogue dataset with context, 59,231 dialogue sequences, 72.4 hours, 12 Deaf signers, ~5k gloss vocabulary; video, gloss annotations and Chinese dialogue texts; recorded in lab at 640x480, 30 fps, four signers per text; random 80/5/15 train/dev/test split. Announced as public; code/supplement at https://github.com/Godheritage/SCOPE (dataset location not verified)."}],
-  "metrics": ["WER", "ROUGE-L", "BLEU-1", "BLEU-2", "BLEU-3", "BLEU-4"],
+  "area_of_slp": [
+   "Recognition",
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos",
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/Godheritage/SCOPE"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "SCOPE"
+  ],
+  "new_datasets": [
+   {
+    "name": "SCOPE",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "csl"
+    ],
+    "spoken_languages": [
+     "zho"
+    ],
+    "comments": "SCOPE dataset (Liu, Zhang, Ren, Huang, Yu, Xu; ShanghaiTech University; AAAI 2025): Chinese Sign Language dialogue dataset with context, 59,231 dialogue sequences, 72.4 hours, 12 Deaf signers, ~5k gloss vocabulary; video, gloss annotations and Chinese dialogue texts; recorded in lab at 640x480, 30 fps, four signers per text; random 80/5/15 train/dev/test split. Announced as public; code/supplement at https://github.com/Godheritage/SCOPE (dataset location not verified)."
+   }
+  ],
+  "metrics": [
+   "WER",
+   "ROUGE-L",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
   "new_metrics": [],
   "main_experiment_has_ranking": "yes",
   "copied_scores": "yes",
@@ -16,6 +52,6 @@
   "what_to_reproduce": "Table 2 (SLR WER, dev/test, all four datasets, rows 'Ours-SLR* w/o Context' and 'Ours-SLR*' plus baselines) and Table 3 (SLT, ROUGE and BLEU-1..4, dev/test, P-2014T, CSL-Daily, SCOPE, rows 'Ours* w/o Context', 'Ours*' and baselines).",
   "compute_requirements": "All experiments are executed on 8 NVIDIA A800 GPUs.",
   "textual_conclusion": "Experimental results demonstrate that our SCOPE framework achieves state-of-the-art performance on multiple datasets, including Phoenix-2014T, CSL-Daily, and our SCOPE dataset.",
-  "comments": "Main contribution includes the new SCOPE dialogue dataset; SLT is a gloss-to-text LLM (Qwen2, Q-LoRA) on top of predicted glosses.",
-  "notes": ""
- }}
+  "comments": "Main contribution includes the new SCOPE dialogue dataset; SLT is a gloss-to-text LLM (Qwen2, Q-LoRA) on top of predicted glosses."
+ }
+}

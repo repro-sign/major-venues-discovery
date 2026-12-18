@@ -1,0 +1,33 @@
+{
+ "paper_id": "05f1dd0aaa06abf2c2028b1b000c49c9d3ed9883",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Preprocessing methods proposed in this work show a 6.05% improvement in accuracy and achieved 83.26% accuracy with data augmentation on the WLASL dataset, which is the highest among pose-based approaches.",
+ "notes": "Main experiment: Table 2 (ablation of the preprocessing steps for SPOTER and the encoder-only Transformer on WLASL-100 and AUTSL). The abstract stresses WLASL, but the introduction and Table 2 treat both datasets equally, so I listed both. Training details mention top-1 accuracy, but only one accuracy is reported, so I used 'Accuracy'. Table 3 and Table 4 (comparison with prior work) contain copied scores but are secondary. 'Ours w/ Augment' 83.26 comes from Table 5. Table 4 calls the dataset 'AUTSL-100', but the text describes the full 226-class AUTSL. Code: none in the paper; one web search found no repo. 'communication for the deaf' is not flagged.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WLASL",
+   "AUTSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: accuracy of SPOTER and the encoder-only Transformer under combinations of hand normalisation, hand initialisation/reconstruction and fixed length, on WLASL-100 and AUTSL test sets (mean of 5+ seeds).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our proposed methods improve the accuracy of recognizing sign language keypoints by 6.05%, and with basic augmentation, we achieve an accuracy of 83.26% on the WLASL-100 dataset, the highest among pose-based approaches.",
+  "comments": ""
+ }
+}

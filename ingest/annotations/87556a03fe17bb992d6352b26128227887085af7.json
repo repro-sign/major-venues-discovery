@@ -1,0 +1,49 @@
+{
+ "paper_id": "87556a03fe17bb992d6352b26128227887085af7",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our best system achieved 5 ± 1 BLEU points on the development set, but the performance on the test dropped to 0.11 ± 0.06 BLEU points.",
+ "notes": "Main experiment: Table 5 (official WMT-SLT22 test results of the 5 submissions + UZH baseline, scores as provided by the organizers / Müller et al. 2022 -> copied_scores yes, debatable since the paper's own submissions were scored by the organizers) plus Table 4 (dev set, 3D ResNet sizes). The WMT-SLT 2022 test set has no catalogue record and I do not know an official name, so it is proposed as 'unnamed-needs-pocketbase-id'; the dev set (420 sentences) is part of the shared-task training/validation data (FocusNews + SRF). No code in the paper; one web search found no repository. DFKI-MLT.4/.5 are random-walk outputs. chrF2++ mapped to the proposed 'chrF++'.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WMT-SLT 2022 SRF",
+   "WMT-SLT FocusNews",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "sgg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Official test set of the WMT 2022 shared task on sign language translation (WMT-SLT22, Müller et al. 2022, 'Findings of the First WMT Shared Task on Sign Language Translation'): Swiss German Sign Language videos to German text, with SRF and FocusNews subsets; scored by the organizers. Distributed by the shared-task organizers; may already exist under an official name - check."
+   }
+  ],
+  "metrics": [
+   "BLEU",
+   "chrF++",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 5 (rows DFKI-MLT.1-.5 and UZH baseline; BLEU, chrF2++, BLEURT on WMT-SLT test all/SRF/FN; DFKI-MLT.2 is primary) and Table 4 (dev set, 3D ResNet10/34/50)",
+  "compute_requirements": "Using few workers (<=5) on a single GPU",
+  "textual_conclusion": "Our best system achieved 5 ± 1 BLEU points on the development set, but the performance on the test dropped to 0.11 ± 0.06 BLEU points.",
+  "comments": "Test scores in Table 5 were computed by the shared-task organizers; BLEU and chrF2++ via SacreBLEU (signatures in footnotes), BLEURT-20."
+ }
+}

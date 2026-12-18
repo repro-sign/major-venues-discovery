@@ -1,0 +1,7 @@
+{
+ "paper_id": "623d7c4ea3e2444b227b5e298c1d6a6910c281af",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "we describe a method for mapping the phonological feature location of Swedish Sign Language (SSL) signs to the meanings in the Swedish semantic dictionary SALDO. By doing so, we observe clear differences in the distribution of meanings associated with different locations on the body.",
+ "notes": "Sign-linguistic iconicity study on the SSL dictionary using lookup + PMI counts; results only as figures (heatmaps/jitter plots), no automatic-metric evaluation, so 'Does not have quantitative experiments' would also apply. Chose 'not SLP' as first applicable (no recognition/translation/etc. task)."
+}

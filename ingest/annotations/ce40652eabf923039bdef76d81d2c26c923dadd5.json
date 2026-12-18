@@ -1,0 +1,32 @@
+{
+ "paper_id": "ce40652eabf923039bdef76d81d2c26c923dadd5",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Data: signer-independent split of Isharah from Task 1 Track 1 of the SignEval 2025 challenge (ICCV workshop); mapped to catalogue 'Isharah CSLR' (Saudi SL). Number inconsistencies: abstract says 13.5% WER (single model), Sec. 4.3 says 9.5%, Table 1 shows 9.6% (Multi-GNN fusion ensemble) and 13.5% (pose-only). RGB baseline rows in Table 1 are copied from the Isharah paper and were evaluated on Isharah-1000, whose signer split 'may differ'. Code: no link in paper; one web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Isharah CSLR"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, rows 'Ours (pose-only)' and 'Ours + Multi-GNN Fusion' (and the RGB baselines), signer-independent dev and test WER.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Compared to prior RGB-based systems, our pose-only approach achieves lower word error rates on signer-independent splits of the Isharah dataset.",
+  "comments": ""
+ }
+}

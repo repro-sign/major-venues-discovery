@@ -1,0 +1,36 @@
+{
+ "paper_id": "e89b06f0b04e77c93322fd15eb153cdab69ecacb",
+ "decision": "include",
+ "reason": "",
+ "evidence": "With the aim of stimulating research in SL understanding, we also provide a baseline for the recognition of lexical signs and non-lexical structures on this corpus.",
+ "notes": "Main experiment: Dicta-Sign-LSF-v2 baselines, i.e. Table 3 (framewise accuracy into 3-6 manual unit types, signer-dependent/independent) and Table 4 (F1 detection of specific signs/unit types, 2D OpenPose vs 3D+HS). The NCSLGR comparison in the top half of Table 3 is secondary, but it is in the same table and I added NCSLGR as borderline. That block includes Yanovich et al. (2016) scores taken from their paper (0.913 claimed; 0.440 recomputed on all frames), hence copied_scores=yes. MOCAP1 was used to train the 2D-to-3D pose lifting in the input pipeline, so I listed it as part of the system (borderline). Deep Hand is used as a pre-trained hand-shape classifier, so I did not list its data. Table 3 was garbled in the text; I read it from the rendered page 7. Area tagged Recognition (frame classification of continuous signing) plus Spotting / glossing (detection of 'Same'/'Line' and of unit types). A checker might prefer Segmentation. Code: none in the paper; one web search found no repo (only data/preprocessed features on Ortolang).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Dicta-Sign-LSF-v2",
+   "NCSLGR",
+   "MOCAP1"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy",
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3, bottom block 'Ours' on Dicta-Sign (framewise accuracy, SD and SI, 3-6 categories), plus Table 4 (best F1 for detection of 'Same', 'Line', PT, DS, FBUOY, FS; 2D (OP) vs 3D+HS) on the Dicta-Sign-LSF-v2 test set.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "A first baseline was established, showing that video frames can be accurately classified into the main annotation categories of the corpus. The classification network was also tested with state-of-the-art performance on NCSLGR, an ASL corpus.",
+  "comments": "Main results on Dicta-Sign-LSF-v2; NCSLGR rows in Table 3 are a comparison with Yanovich et al. (2016)."
+ }
+}

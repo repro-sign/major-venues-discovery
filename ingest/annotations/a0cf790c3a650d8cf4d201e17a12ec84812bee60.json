@@ -33,7 +33,6 @@
   "what_to_reproduce": "Table 2, row 'Ours' (FN,Srf training data) vs. the Sockeye baselines, development set, ROUGE and BLEU-1 to BLEU-4.",
   "compute_requirements": "N/A",
   "textual_conclusion": "Our model outperforms Sockeye baselines, which are models based on the pre-extracted human pose. However, the overall values in different metrics are very low.",
-  "comments": "Results in the main table are on the WMT-SLT 2022 development set; official test scores only quoted in the abstract.",
-  "notes": ""
+  "comments": "Results in the main table are on the WMT-SLT 2022 development set; official test scores only quoted in the abstract."
  }
 }

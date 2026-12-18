@@ -1,0 +1,47 @@
+{
+ "paper_id": "da9b61f2f3c899c2bcd33f7bb28bd94460d6651f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We compare our model to alternative approaches exploiting different modalities and representations of the data and show improved video gesture recognition accuracy on GMU-ASL51 benchmark dataset.",
+ "notes": "GMU-ASL51 was recorded with a Kinect (RGB + skeleton), which is not specialized hardware. FineHand itself uses only RGB. The 3D baselines use Kinect skeletons. FoaNet baseline was re-implemented by the authors, not copied. Tables III-V are ablations (secondary). No code repo was found by web search. The GMU-ASL51 URL is the arXiv page of its dataset paper (Hosain et al. 2019, arXiv:1909.11232); the dataset size (13,107 samples) comes from search-result snippets of that paper, not from FineHand. DeepHand (trained on the 1 Million Hands data) is used only as a pre-trained feature extractor in the baselines, so it is not listed.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "GMU-ASL51"
+  ],
+  "new_datasets": [
+   {
+    "name": "GMU-ASL51",
+    "license": "",
+    "url": [
+     "https://arxiv.org/abs/1909.11232"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "George Mason University isolated ASL dataset (Hosain, Santhalingam, Pathak, Kosecka, Rangwala, 'Sign Language Recognition Analysis using Multimodal Data', 2019): 51 word-level ASL signs by 12 subjects, recorded with a Kinect (RGB video + 3D skeleton), ~13k samples. FineHand (FG 2020) adds per-frame hand-shape annotations (41 hand-shape classes) that the authors say they release."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table II: all rows (3D CNN, FoaNet-style, 3D/2D PoseLSTM/RgbLSTM/FusionLSTM, FineHand), cross-subject (leave-one-subject-out) test accuracy per subject S01-S12 and Average column.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We compare our model to alternative approaches exploiting different modalities and representations of the data and show improved video gesture recognition accuracy on GMU-ASL51 benchmark dataset.",
+  "comments": ""
+ }
+}

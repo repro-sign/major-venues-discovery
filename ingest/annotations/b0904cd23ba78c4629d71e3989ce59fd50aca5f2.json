@@ -1,0 +1,61 @@
+{
+ "paper_id": "b0904cd23ba78c4629d71e3989ce59fd50aca5f2",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our model trained on this dataset performs well on automatic metrics for sign-to-sign translation and generation.",
+ "notes": "Sign-to-sign (pose-to-pose) translation, evaluated by back-translating the poses to text with BLEU/ROUGE. I tagged it Translation + Generation / production and used a new sub-area tag 'Pose-to-pose'. The paper calls the metric 'ROUGE' in the tables but 'ROUGE-L' / 'ROUGE-L F1' in the text, so I used ROUGE-L. Table 7 (GPT-4 gloss-to-gloss) and Table 6 (back-translation upper bounds) are secondary. ASLG-PC12 is borderline: it is used only to train the text-to-gloss model that makes predicted ASL glosses for How2Sign (Appendix B). I listed it because those glosses feed the multitasking model. The new aligned corpus has no name in the paper. The paper says its data is at the sign2sign repo, but I did not open the repo.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/Merterm/sign2sign"
+  ],
+  "datasets": [
+   "CSL-Daily",
+   "How2Sign",
+   "PHOENIX-2014-T",
+   "ASLG-PC12",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://github.com/Merterm/sign2sign"
+    ],
+    "signed_languages": [
+     "ase",
+     "csl",
+     "gsg"
+    ],
+    "spoken_languages": [
+     "eng",
+     "zho",
+     "deu"
+    ],
+    "comments": "Automatically aligned multilingual sign-to-sign parallel corpus (Inan, Zhong, Alikhani, NAACL 2025). Sentence pairs across CSL-Daily, How2Sign and PHOENIX-2014-T were matched by paraphrase detection on English-translated transcripts (Opus-MT + Sentence-BERT), then converted to 3D skeletal poses (OpenPose + 2D-to-3D lifting). Pairs (train/test): CSL-Daily-PHOENIX 2,274/669, How2Sign-PHOENIX 317/435, CSL-Daily-How2Sign 630/677. Paper says code and data are at the GitHub repo (not verified). Source corpora keep their own licenses."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 5: all six source->target pairs (ASL/CSL/DGS), rows 'baseline' and 'multitasking', test set, back-translation BLEU1, BLEU3, BLEU4, ROUGE.",
+  "compute_requirements": "The model takes 3 hours to train on 1 NVIDIA RTX 5000 GPU. [...] The model takes 4 hours to train on 1 NVIDIA RTX 5000 GPU. [...] Back-translation models take around 1-3 hours for training and evaluation for all three languages.",
+  "textual_conclusion": "Our model trained on this dataset performs well on automatic metrics for sign-to-sign translation and generation.",
+  "comments": "Scores are computed by back-translating generated poses to text with an SLT model (upper bounds in Table 6). Table 7 (GPT-4 gloss-to-gloss) is secondary."
+ }
+}

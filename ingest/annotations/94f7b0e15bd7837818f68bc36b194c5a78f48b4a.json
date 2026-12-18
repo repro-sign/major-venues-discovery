@@ -44,7 +44,7 @@
    "METEOR",
    "ROUGE-L",
    "TER",
-   "Spearman rank correlation coefficient",
+   "correlation",
    "Kendall's Tau-b"
   ],
   "new_metrics": [

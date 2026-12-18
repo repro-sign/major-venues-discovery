@@ -1,0 +1,46 @@
+{
+ "paper_id": "331dffe8474b960d5d009ee3f42099f78b27bc80",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Table 2. Quantitative evaluation of the proposed and the baseline methods on the How2Sign test dataset.",
+ "notes": "Main experiment Table 2 (text-to-3D SMPL-X pose generation on How2Sign with their own SMPL-X annotations; baselines retrained, so copied_scores no). The 3D annotation of How2Sign is described as a dataset contribution but has no name, so listed as How2Sign only; checker may want a separate record. Table 1 (fitting pipeline on SGNify mocap dataset) and Table 3 (ablations) secondary. Paper reports 'ROUGE' without specifying variant. Back-translation model trained on their curated How2Sign. MPVPE added as new metric (catalogue only has PA-MPVPE / TR-V2V, different alignments); no URL given. User study with 15 ASL-fluent subjects -> human eval yes (paper calls them 'Hard of Hearing individuals'; deafness status of raters unclear). No official code repo found (project page https://baltatzisv.github.io/neural-sign-actors/ only, given in paper). No compute stated.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "MPVPE",
+   "MPJPE",
+   "FID",
+   "DTW",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [
+   {
+    "name": "MPVPE",
+    "url": [],
+    "comments": "Mean Per Vertex Position Error: mean Euclidean distance (mm) between corresponding mesh vertices of generated/reconstructed and ground-truth SMPL-X meshes, without Procrustes alignment."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all rows (Saunders et al. [49], Saunders et al. [48], Hwang et al., Stoll et al., Proposed), How2Sign test set; MPVPE/MPJPE/FID/DTW for body, left hand, right hand, and back-translation BLEU-1..4 and ROUGE.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Through quantitative and qualitative experiments, we show that the proposed method considerably outperforms previous methods of SLP.",
+  "comments": "Main results on How2Sign with the authors' SMPL-X annotations; Table 1 (3D fitting on SGNify mocap) and Table 3 (ablations) are secondary; user study (Fig. 7) complements Table 2."
+ }
+}

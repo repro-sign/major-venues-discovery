@@ -1,0 +1,8 @@
+{
+ "paper_id": "e8a3ee1c241704b2c70ed9c0a64b6664dd6e7a22",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We do not propose any new algorithms in this paper, but advocate for a standardised methodology for producing interoperable high-quality aligned datasets for SL and SpL (SSL) data using linked data",
+ "notes": "Position/resource-modelling paper on RDF/OntoLex-Lemon linking of sign language lexical resources via Open Multilingual Wordnet; only RDF listings, no metrics or experiments.",
+ "fields": {}
+}

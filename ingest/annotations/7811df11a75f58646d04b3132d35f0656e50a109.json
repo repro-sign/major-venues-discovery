@@ -44,7 +44,6 @@
   "what_to_reproduce": "Table 13 (CSL-Daily, Dev and Test, ROUGE and BLEU-1..4), rows 'BN-TIN-Transf. (baseline)' and 'BN-TIN-Transf.+SignBT (ours)' in the S2T block (plus the S2G2T block and SL-Luong / Joint-SLRT rows).",
   "compute_requirements": "Experiments are run on 4 Titan RTX GPUs. [sign embedding pre-training] ... Experiments are run on 1 Titan RTX GPU. [transformer SLT]",
   "textual_conclusion": "Extensive experimental results and analysis of SLT methods are reported on CSL-Daily. With the proposed sign back-translation method, we obtain a substantial improvement over previous state-of-the-art SLT methods.",
-  "comments": "Main results on CSL-Daily (introduced in this paper); PHOENIX-2014-T results in Table 12 are secondary. Monolingual text (Wikipedia, CLUE) used for synthetic back-translated training pairs.",
-  "notes": ""
+  "comments": "Main results on CSL-Daily (introduced in this paper); PHOENIX-2014-T results in Table 12 are secondary. Monolingual text (Wikipedia, CLUE) used for synthetic back-translated training pairs."
  }
 }

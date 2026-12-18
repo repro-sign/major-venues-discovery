@@ -11,6 +11,11 @@
    "comments": "Reduced BLEU: BLEU computed after removing a blacklist of frequent low-content words (articles, prepositions, pronouns) from reference and hypothesis (Dey et al., WMT 2022)."
   },
   {
+   "name": "Unique lemmas",
+   "url": [],
+   "comments": "Number of unique lemmas (spaCy de_core_news_sm lemmatisation, lowercased, alphabetic tokens) in the generated translations, compared with the references, as a measure of vocabulary diversity."
+  },
+  {
    "name": "RMSE",
    "url": [],
    "comments": "Root mean squared error between predicted and reference values (here spine rotation angles in degrees)."
@@ -34,6 +39,16 @@
    "name": "CLIPScore",
    "url": [],
    "comments": "Cosine similarity between CLIP embeddings; used here for style alignment between generated and ground-truth illustrations, higher is better."
+  },
+  {
+   "name": "OpenPose confidence score (Ctotal)",
+   "url": [],
+   "comments": "Mean OpenPose keypoint detection confidence on generated video frames, averaged per body region (pose, face, left hand, right hand) and over regions; higher = more detailed/human-like video (Stoll et al., SignSynth, ECCVW 2020)."
+  },
+  {
+   "name": "DTW cluster distance (Dtotal)",
+   "url": [],
+   "comments": "Mean per-keypoint dynamic-time-warping distance between OpenPose trajectories of a generated sign video and hierarchical clusters of ground-truth sign sequences, averaged over body regions (Stoll et al., SignSynth, ECCVW 2020)."
   },
   {
    "name": "mF1",
@@ -70,6 +85,21 @@
    "comments": "Dynamic-time-warping-aligned joint position error (no Procrustes alignment) between generated and ground-truth 3D sign motion, for body and hands."
   },
   {
+   "name": "PCP",
+   "url": [],
+   "comments": "Percentage of Correct Parts: share of limbs/body parts whose estimated endpoints lie within a threshold of the reference."
+  },
+  {
+   "name": "PDJ",
+   "url": [],
+   "comments": "Percentage of Detected Joints: share of joints whose predicted position is within a threshold distance (fraction of torso/shoulder size) of the reference."
+  },
+  {
+   "name": "OKS",
+   "url": [],
+   "comments": "Object Keypoint Similarity (COCO keypoint metric): Gaussian-weighted similarity between predicted and reference keypoints normalised by object scale, in [0,1]."
+  },
+  {
    "name": "MMDseq",
    "url": [],
    "comments": "Sequence-level Maximum Mean Discrepancy between generated and real pose sequences, summed over classes and sequences (kernel/feature-space MMD, Tolstikhin et al. 2016)."
@@ -100,19 +130,16 @@
    "comments": "Percentage of generated queries whose execution yields the same result (visualization) as the ground truth (Zhong et al., 2017, Seq2SQL)."
   },
   {
-   "name": "quadratic-weighted Cohen's kappa",
-   "url": [],
-   "comments": "Cohen's kappa with quadratic weights measuring ordinal agreement between model ratings and (rounded) mean human ratings on a 1-7 scale."
+   "name": "CometKiwi",
+   "url": [
+    "https://aclanthology.org/2022.wmt-1.60/"
+   ],
+   "comments": "Reference-free neural quality-estimation metric for MT (Rei et al., WMT 2022, Unbabel/IST) scoring a translation given only the source."
   },
   {
    "name": "AUPRC",
    "url": [],
    "comments": "Area under the precision-recall curve (average precision) for binary detection."
-  },
-  {
-   "name": "Pearson correlation coefficient",
-   "url": [],
-   "comments": "Linear correlation between predicted scores and reference values (here reliability vs CHAIR hallucination rate)."
   },
   {
    "name": "ISO",
@@ -133,6 +160,11 @@
    "name": "Mean Opinion Score",
    "url": [],
    "comments": "Average of human ratings on a five-level scale (Bad, Poor, Fair, Good, Excellent)."
+  },
+  {
+   "name": "MPVPE",
+   "url": [],
+   "comments": "Mean Per Vertex Position Error: mean Euclidean distance (mm) between corresponding mesh vertices of generated/reconstructed and ground-truth SMPL-X meshes, without Procrustes alignment."
   },
   {
    "name": "R-Precision",
@@ -228,11 +260,6 @@
    "name": "Identity Similarity (IDS)",
    "url": [],
    "comments": "Cosine similarity of face embeddings (YOLO5Face detection + Arc2Face embeddings) between generated and ground-truth videos; measures signer identity preservation."
-  },
-  {
-   "name": "MAE",
-   "url": [],
-   "comments": "Mean absolute error between predicted and gold sequences of SignWriting (FSW) positional numbers (x, y), zero-padded when lengths differ; lower is better."
   },
   {
    "name": "General IoU",
@@ -393,11 +420,6 @@
    "comments": "Fréchet Gesture Distance (Yoon et al. 2020): Fréchet distance between Gaussian fits of latent features (from a pose autoencoder) of real vs generated pose sequences; lower is better."
   },
   {
-   "name": "MAEJ",
-   "url": [],
-   "comments": "Mean Absolute Error of Joint coordinates between generated and ground-truth sign poses (Yoon et al. 2020); here scaled by 100, lower is better."
-  },
-  {
    "name": "Per-class accuracy",
    "url": [],
    "comments": "Accuracy averaged over classes (macro-averaged), as opposed to per-instance accuracy averaged over samples; reported at top-1 and top-5."
@@ -485,6 +507,11 @@
    "comments": "Change in token-level negative log-likelihood of the reference token (teacher-forced) when a model component/input stream is suppressed, averaged over tokens; higher means the component matters more."
   },
   {
+   "name": "Signer identification probability",
+   "url": [],
+   "comments": "Softmax probability, given by a pre-trained automatic signer-identification classifier (linear model on motion statistics, Bigand et al. 2021), that a (synthesized) mocap excerpt was produced by each signer; used to check identity conversion/anonymization."
+  },
+  {
    "name": "Coverage (UTD)",
    "url": [],
    "comments": "Unsupervised term discovery coverage: total duration of non-overlapping discovered segments divided by the duration of all discoverable target segments (glosses occurring more than once)."
@@ -567,6 +594,21 @@
    "comments": "F-beta score with beta=2: (1+4)PR/(4P+R), weighting recall higher than precision."
   },
   {
+   "name": "Spatial Coreference Accuracy (SCA)",
+   "url": [],
+   "comments": "Proportion of spatial references (IX-3p:i etc., excluding first definitions) in ASL gloss output that keep the entity's earlier spatial index and match an English coreference chain mention (DiscoSign)."
+  },
+  {
+   "name": "Concept-Gloss Consistency (CGC)",
+   "url": [],
+   "comments": "Proportion of English concepts repeated across sentences that keep the same ASL gloss throughout the discourse (DiscoSign)."
+  },
+  {
+   "name": "QAC Appropriateness (QACAp)",
+   "url": [],
+   "comments": "Precision-style share of sentences using an ASL question-answer clause where it is appropriate: not answering a genuine question, and causal/topic/emphasis context present (DiscoSign)."
+  },
+  {
    "name": "Wrong-clip sensitivity (Δsw)",
    "url": [],
    "comments": "Accuracy on a forced-choice diagnostic with the target clip minus mean accuracy when the clip is replaced by duration-matched clips from other held-out paragraphs (percentage points)."
@@ -580,6 +622,21 @@
    "name": "Pseudo-Gloss Entity Recall (PGER)",
    "url": [],
    "comments": "Fraction of content-word entities (nouns, verbs, adjectives via FLAIR POS tagging) in the reference that also appear in the prediction; proposed in 'Can Small Vision-Language Models Perform Sign Language Translation?'."
+  },
+  {
+   "name": "Target kNN impurity",
+   "url": [],
+   "comments": "Mean proportion of a clip's k=10 nearest (cosine) neighbours in the target set whose sign-type label differs from the clip's label (lower is better)."
+  },
+  {
+   "name": "Target Fisher separation",
+   "url": [],
+   "comments": "Ratio tr(S_B)/tr(S_W) of between-class to within-class scatter of sign-type clusters in embedding space (higher is better)."
+  },
+  {
+   "name": "Visual-to-context density ratio",
+   "url": [],
+   "comments": "Median within sign type of the log ratio between local density (inverse mean cosine distance to 10 nearest neighbours) in visual embedding space and in English sentence-context (BERT) space; values near 0 are best."
   },
   {
    "name": "Segment content overlap",
@@ -600,11 +657,6 @@
    "name": "Standardised beta coefficient",
    "url": [],
    "comments": "Coefficient of a linear regression between z-scored system scores and z-scored human ratings (range -1 to +1)."
-  },
-  {
-   "name": "Spearman rank correlation coefficient",
-   "url": [],
-   "comments": "Rank-based correlation between system scores and human ratings (monotonic, not necessarily linear association)."
   },
   {
    "name": "PCK@150mm",

@@ -1,0 +1,8 @@
+{
+ "paper_id": "bcb0f152d09d375e96da1637ba4e686a202af213",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In its current state our corpus has not been through post-processing yet. The process has been tested and validated, post-processing of the data is in progress, and annotation should begin shortly.",
+ "notes": "Corpus description (LSF-SHELVES, Kinect Azure mocap); no models or numerical results. Kinect Azure is a depth camera, so hardware is not the exclusion reason.",
+ "fields": {}
+}

@@ -1,0 +1,36 @@
+{
+ "paper_id": "a3e941538d80058ea15d38902c2cb30ff14fe43c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Sign language production (text-to-pose) evaluated by back-translation with the SLT model of Camgoz et al. 2020; area set to Generation / production + Translation following earlier records of this type. Main experiment = T2S (title 'Text-to-Sign'), Table 1; G2S Table 2 is also a baseline comparison in Sec. 5.1 - mentioned in comments, not covered (checker may want to add Gloss-to-pose). Baselines are re-trained under their protocol ('instead of relying on the scores reported in the original papers, we re-evaluate the baselines') -> copied_scores no. ROUGE variant not specified -> 'ROUGE'. Poses extracted with MMPose RTMW-X from PHOENIX14T videos. No code URL in paper; web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (T2S on PHOENIX14T): all rows (GT, PT, PT+GN, Codebook + MLP + Masked self-supervised), dev and test, back-translation BLEU-1..4 and ROUGE.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We test our proposed SLP method on the PHOENIX14T dataset and achieve a BLUE score equal to 9.91 on the dev set and 9.35 on the test set, yielding 3.44% and 7.35% improvement over baselines (PT+GN), respectively.",
+  "comments": "Main experiment is text-to-sign (Table 1); gloss-to-sign comparison (Table 2) and ablations (Tables 3-4) are secondary."
+ }
+}

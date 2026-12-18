@@ -1,0 +1,7 @@
+{
+ "paper_id": "ad6f7243119cdabebcdc909bcf50443b9870a51a",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "Here we presented an approach to supporting access of Deaf students to university level educational material via incorporation of GSL elements in a content presentation platform",
+ "notes": "Description of an e-learning platform / crowdsourced GSL terminology lexicon; no computational SL method and no experiments either (\"Does not have quantitative experiments\" would also apply)."
+}

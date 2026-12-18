@@ -1,0 +1,36 @@
+{
+ "paper_id": "308adbd809496303ad69960c8b1df366b313db83",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Sign language production (gloss/text -> 3D pose), evaluated by back-translation BLEU with their own pose-to-text model trained on PHOENIX-2014-T. Main = Table II (comparison incl. cited baselines) and Table III (with/without metric loss). DTW is described as a training/selection metric but no DTW numbers are reported, so not listed. Abstract claims text-to-pose BLEU-1 31->39 and BLEU-4 10.43->11.84, but in Table II 39.14/11.84 are the G2P row (T2P is 36.76/10.66): inconsistency worth checking. Uses the 3D poses released with Progressive Transformers (Saunders et al.). No code found.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose",
+   "Gloss-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table II (back-translation BLEU 1-4 on PHOENIX14T test for SignNet G2P and T2P vs. PT G2P/T2P, 2D pose, facial expressions, mixture of motion primitives) and Table III (SignNet G2P/T2P with vs. without metric-based loss)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In the task of gloss to pose, SignNet performed as well as its state-of-the-art (SoTA) counterparts and outperformed them in the task of text to pose, by showing noteworthy enhancements in BLEU 1 - BLEU 4 scores (BLEU 1: 31 → 39; ≈26% improvement and BLEU 4: 10.43 → 11.84; ≈14% improvement) when tested on the popular RWTH PHOENIX-Weather-2014T benchmark dataset",
+  "comments": "BLEU scores are computed by back-translating generated poses with the authors' own pose-to-text model."
+ }
+}

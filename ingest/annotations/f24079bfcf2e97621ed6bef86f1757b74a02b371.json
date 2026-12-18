@@ -1,0 +1,4 @@
+{"paper_id": "f24079bfcf2e97621ed6bef86f1757b74a02b371", "decision": "exclude", "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This article presents the De-Sign platform, a web-based psychometric tool specifically designed for screening dementia in Deaf older adults (50+) who use Austrian Sign Language and Greek Sign Language",
+ "notes": "Web platform hosting signed video instructions for a cognitive screening test; no computational processing of sign language and no automatic-metric experiments either (would also fail 'Does not have quantitative experiments').",
+ "fields": {}}

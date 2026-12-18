@@ -1,0 +1,52 @@
+{
+ "paper_id": "0d5bde7e55e92685203c345b66631feaf43b8c33",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Table 2: Backbone comparison on the BanglaGov test set. Both use the same SpaMo-BdSL pipeline; only the language model differs.",
+ "notes": "Main experiment: Table 2 (mT0-XL vs BanglaT5 in SpaMo-BdSL on BanglaGov test). Table 3 PHOENIX-2014T runs are context only (original SpaMo numbers copied + own reproduction), so PHOENIX-2014-T not listed. Dataset: paper cites it as 'BanglaGov dataset' with URL huggingface.co/datasets/banglagov/Ban-Sign-Sent-9K-V1; I used the HF dataset id as name (README title is 'Continuous Bangla Sign Language Dataset') - checker may prefer another name. License not stated on HF card. ROUGE-L reported as Precision/Recall/F1; listed only as ROUGE-L. 'Inference time' added for the test-set translation time (40 s vs 2 min 43 s) stated in text/abstract, not in Table 2. No code link in paper; gh search for SpaMo-BdSL found nothing -> N/A. Signed language code qac (generic Bangla SL) per catalogue convention.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Ban-Sign-Sent-9K-V1"
+  ],
+  "new_datasets": [
+   {
+    "name": "Ban-Sign-Sent-9K-V1",
+    "license": "",
+    "url": [
+     "https://huggingface.co/datasets/banglagov/Ban-Sign-Sent-9K-V1"
+    ],
+    "signed_languages": [
+     "qac"
+    ],
+    "spoken_languages": [
+     "ben"
+    ],
+    "comments": "Continuous Bangla Sign Language dataset released on Hugging Face by the 'banglagov' account (cited as 'BanglaGov, 2025' / 'BanglaGov dataset'): 1,922 unique Bangla sentences, each signed by 5 signers, 9,610 videos, with gloss sentences and natural Bangla translations; narrow domain (eating-related activities), clean backgrounds. Used for gloss-free BdSL translation in SpaMo-BdSL (WSLP 2026) with an 80/10/10 split by sentence ID."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "Inference time"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, both columns (SpaMo-BdSL with mT0-XL and with BanglaT5), BanglaGov test set, BLEU-1..4 and ROUGE-L P/R/F1; plus test-set inference time (40 s vs 2 min 43 s, Section 4)",
+  "compute_requirements": "We used one NVIDIA RTX 5060 Ti GPU with 16GB VRAM. ... Running the full pipeline on our machine took a total of four days.",
+  "textual_conclusion": "First, a small language-specific model (BanglaT5, 247M parameters) matches the translation quality of a much larger multilingual model (mT0-XL, 3.7B parameters) on our Bangla dataset, while being far cheaper to run; for example, it translates the test set in 40 seconds versus 2 minutes 43 seconds for mT0-XL.",
+  "comments": "Main results on BanglaGov (Ban-Sign-Sent-9K-V1); PHOENIX-2014-T numbers in Table 3 are context only."
+ }
+}

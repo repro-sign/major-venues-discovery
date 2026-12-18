@@ -1,0 +1,111 @@
+{
+ "paper_id": "c8ff64218608a12e991b8276eff6da2ec01cc52c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Languages included: American Sign Language, Finnish Sign Language, Spanish Sign Language, Sign Language of The Netherlands.",
+ "notes": "Main experiment = Table 4 (best model per setup, 8 settings x 4 language pairs x 2 directions, test sets; Table 5 in appendix gives mean/std over 3 runs). Metrics: paper says 'BLEU-4 is calculated' via sacreBLEU -> BLEU-4; CHrF -> chrF; METEOR via nltk. Paired bootstrap significance testing not listed as metric. Datasets: ASL gold = NCSLGR + 'ASLLRP Corpora (Neidle et al., 2022)' accessed via ASLLRP DAI; I mapped the latter to the proposed 'ASLLRP Sentences (ASLLRP-S)' record (same ASLLRP continuous signing corpora, but that record describes version 3 / 2025, so check). LSE gold = iSignos corpus from CORLSE (reused proposed 'iSignos'; CORLSE lexicon used for embeddings comes from the same iSignos web resource, so not listed separately). NGT gold = Corpus NGT -> 'Corpus Nederlandse Gebarentaal (CNGT)'. FinSL gold = Corpus FinSL (Salonen et al. 2020) -> new record, no URL in paper. Silver data: ASLG-PC12 sample set (HF aslg_pc12), Tatoeba (Finnish/Spanish monolingual sentences, pseudo-glossed by rules), and a subset of the 'SONAR dataset for Dutch' (paper's spelling; probably the SoNaR Dutch reference corpus, but the paper's appendix also confusingly cites 'SONAR embeddings (Duquenne et al., 2023)' for the Dutch word2vec model - unverified, check). Signbanks used to build the gloss embeddings that are part of the main systems (borderline, added): ASL Signbank, ASLLRP Sign Bank, Suomen Signbank, NGT dataset in Global Signbank. Pre-trained word2vec models (GoogleNews, Finnish Text Collection, Spanish Billion Words) not listed as datasets. Code URL: paper footnote shows 'github.com/euan-mcgill/gloss embeddings' (underscore lost); verified https://github.com/euan-mcgill/gloss_embeddings exists via GitHub API. Language codes: NGT given as 'dse' to match catalogue; FinSL 'fse'; LSE 'ssp'. 'disabled internal tokenisation' grep hit is not an ethics issue.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text",
+   "Text-to-gloss"
+  ],
+  "code_repos": [
+   "https://github.com/euan-mcgill/gloss_embeddings"
+  ],
+  "datasets": [
+   "NCSLGR",
+   "ASLLRP Sentences (ASLLRP-S)",
+   "ASLG-PC12",
+   "Corpus FinSL",
+   "iSignos",
+   "Corpus Nederlandse Gebarentaal (CNGT)",
+   "Tatoeba",
+   "SONAR",
+   "ASL Signbank",
+   "ASLLRP SignBank",
+   "Suomen Signbank",
+   "NGT dataset in Global Signbank"
+  ],
+  "new_datasets": [
+   {
+    "name": "Corpus FinSL",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "fse"
+    ],
+    "spoken_languages": [
+     "fin"
+    ],
+    "comments": "Corpus of Finnish Sign Language (Salonen, Kronqvist & Jantunen, LREC 2020 sign language workshop; University of Jyväskylä). Continuous FinSL signing annotated with glosses and Finnish translations. McGill et al. (EAMT 2024) use it as gold parallel gloss/Finnish data (4,463 utterances, split 78/10/12). Availability/URL not given in the paper."
+   },
+   {
+    "name": "SONAR",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [
+     "nld"
+    ],
+    "comments": "Called 'the SONAR dataset for Dutch' in McGill et al. (EAMT 2024): a subset of Dutch monolingual text used as source for rule-based NGT pseudo-gloss silver data (161k pairs). Most likely the SoNaR Dutch reference corpus, but the paper gives no citation/URL for it (unverified). Spoken language only."
+   },
+   {
+    "name": "ASL Signbank",
+    "license": "",
+    "url": [
+     "https://aslsignbank.haskins.yale.edu/"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "ASL Signbank (Haskins Laboratories / Yale), lexical database of ASL ID-glosses with English senses and sign videos. Used by McGill et al. (EAMT 2024), together with the ASLLRP Sign Bank, to map ASL glosses to English word2vec embeddings."
+   },
+   {
+    "name": "ASLLRP SignBank",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "ASLLRP Sign Bank (Neidle, Opoku & Metaxas 2022, Boston University / Rutgers), lexicon of ASL glosses with English translations, accessed via the ASLLRP Data Access Interface. Used by McGill et al. (EAMT 2024) for gloss-to-English sense mapping. No URL given in the paper."
+   },
+   {
+    "name": "Suomen Signbank",
+    "license": "",
+    "url": [
+     "https://signbank.csc.fi/"
+    ],
+    "signed_languages": [
+     "fse"
+    ],
+    "spoken_languages": [
+     "fin"
+    ],
+    "comments": "Finnish Signbank (Suomen Signbank), lexical database of Finnish Sign Language ID-glosses with Finnish translations (3,120 signs used). Used by McGill et al. (EAMT 2024) to build bootstrapped FinSL gloss embeddings."
+   }
+  ],
+  "metrics": [
+   "BLEU-4",
+   "chrF",
+   "METEOR"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (Text2Gloss and Gloss2Text blocks), all 8 setups (Baseline, Baseline+enc/dec/both, PT+FT, PT+FT+enc/dec/both) for LSE, NGT, ASL, FinSL, test sets, BLEU / CHrF / METEOR; optionally Table 5 (mean/std BLEU over 3 runs).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "In two translation settings (one including data augmentation-based pre-training and a baseline), we find that bootstrapped word embeddings for glosses improve translation across four Signed/spoken language pairs.",
+  "comments": "All four language pairs and both directions are equally part of the main experiment (Table 4)."
+ }
+}

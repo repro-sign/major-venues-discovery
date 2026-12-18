@@ -16,7 +16,7 @@
    "Signs of Ireland",
    "Corpus VGT",
    "MS-ASL",
-   "Google - Isolated Sign Language Recognition"
+   "Google ASL Signs (GISLR)"
   ],
   "new_datasets": [
    {
@@ -46,7 +46,7 @@
     "comments": "Corpus VGT (Van Herreweghe et al. 2015), open-access digital corpus of videos and annotations of Flemish Sign Language, Ghent University with KU Leuven; continuous signing for linguistic research with Dutch glosses. Holmes et al. cut it into isolated gloss clips: 24,967 samples, 292 classes, 111 participants."
    },
    {
-    "name": "Google - Isolated Sign Language Recognition",
+    "name": "Google ASL Signs (GISLR)",
     "license": "",
     "url": [
      "https://www.kaggle.com/competitions/asl-signs"

@@ -1,0 +1,33 @@
+{
+ "paper_id": "d54e747c3f1efabc578879094a0116b20ad90f03",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment taken as AUTSL (stressed in title/abstract/contributions): Tables 2 (single streams) and 3 (ensembles), validation set. The transfer-learning experiments (Tables 6-7, using WLASL2000 and LSE UVIGO LSE-Lex40) are also in the abstract; I treated them as secondary and did not list WLASL / LSE UVIGO. If the checker counts them as main, add WLASL and a new LSE UVIGO record. Kinetics-400 (S3D init) and COCO (OpenPose) were only used through pre-trained models, so they are not listed. Copied scores: the Table 2 baseline (42.58) comes from the ChaLearn challenge leaderboard [42]/[41]. Code: the paper uses third-party implementations (github.com/kylemin/S3D, github.com/kenziyuliu/MS-G3D), and those are not its own code. One web search found only a truncated lead (a ChaLearn fact sheet lists a repo under github.com/ManuelGTM/...), which I could not confirm, so N/A. AUTSL was recorded with Kinect v2, but only RGB/OpenPose from RGB are used.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "AUTSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (baseline, S3D RGB, MS-G3D joints/bones/joint-motion/bone-motion) and Table 3 (non-weighted and weighted multi-stream ensembles), top-1 and top-5 accuracy on the AUTSL validation set.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The performance achieved on the AUTSL dataset shows that MS-G3D alone stands out as a viable technique for ISLR. In fact, the improvement after fusing with a 3D-CNN approach, at least on this medium-scale dataset, appears marginal.",
+  "comments": "Main results on AUTSL (validation set); the transfer-learning results with WLASL2000 and LSE UVIGO (Tables 6-7) are secondary."
+ }
+}
