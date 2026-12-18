@@ -1,0 +1,36 @@
+{
+ "paper_id": "b8bc9c1b89e8b7a63cf97efdfb8e8f4954accf92",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Main experiment = state-of-the-art comparisons on three CSLR benchmarks (Tables 1-3); ablations (Tables 4-8) on PHOENIX-2014 are secondary. Tables 1 and 3 have del/ins columns, Table 2 only WER. Baseline rows are cited (copied). No official code found: paper has no link; one web search found none (sotaverified lists it unverified). Wording 'deaf and hearing-impaired people hardly communicate normally with hearing people' is mildly problematic but not on the derogatory list; set no. ResNet18 presumably ImageNet-pretrained (not stated), BERT used frozen for the linguistic module during training only.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX-2014), Table 2 (PHOENIX-2014-T) and Table 3 (CSL-Daily): row 'CTCA(Ours)' vs. baselines, dev and test WER (plus del/ins in Tables 1 and 3).",
+  "compute_requirements": "The CTCA is implemented in PyTorch with one A100 GPU.",
+  "textual_conclusion": "Extensive experimental results demonstrated that our CTCA effectively enhances the generalization of the spatial perception module while achieving the leading accuracy with fewer parameters and higher efficiency.",
+  "comments": "Main results on PHOENIX-2014 (Table 1), PHOENIX-2014-T (Table 2) and CSL-Daily (Table 3); ablations in Tables 4-8 on PHOENIX-2014 are secondary."
+ }
+}

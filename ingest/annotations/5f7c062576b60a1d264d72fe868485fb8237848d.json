@@ -1,0 +1,50 @@
+{
+ "paper_id": "5f7c062576b60a1d264d72fe868485fb8237848d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "As shown in Table 1, all types of our models, NSLP-G, outperform the baselines which works in an autoregressive manner.",
+ "notes": "Main experiment = Table 1 (FGD, MAEJ) and Table 2 (back-translation BLEU-1..4, ROUGE) on PHOENIX-2014-T dev/test, G2P and T2P. Baselines (Progressive Transformers) re-run by the authors ('we have re-assessed the back-translation scores of the baselines, not using the reported scores'), so copied_scores no. Table 2 is garbled in the text extraction; numbers not needed here. 'ROUGE' kept unspecified as the paper does not say which ROUGE. FGD and MAEJ added as new metrics; MAEJ could alternatively map to catalogue 'MAE'. Not labelled 'Translation' although back-translation BLEU is used, since the output is poses; checker may add it. No code link in paper; one web search found no official NSLP-G repo (author has SignVQNet repo, different paper). Ack. mentions 'for the hearing impaired' only (not flagged).",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-pose",
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "FGD",
+   "MAEJ",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [
+   {
+    "name": "FGD",
+    "url": [],
+    "comments": "Fréchet Gesture Distance (Yoon et al. 2020): Fréchet distance between Gaussian fits of latent features (from a pose autoencoder) of real vs generated pose sequences; lower is better."
+   },
+   {
+    "name": "MAEJ",
+    "url": [],
+    "comments": "Mean Absolute Error of Joint coordinates between generated and ground-truth sign poses (Yoon et al. 2020); here scaled by 100, lower is better."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (FGD and MAEJ, dev and test, all rows: Real, G2P Saunders et al./Ours, T2P Saunders et al./Ours T2P/T2PG/+finetuning) and Table 2 (back-translation BLEU-1..4 and ROUGE, dev and test, same rows) on PHOENIX-2014-T.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experimental results show that NSLP-G outperforms the state-of-the-art model on the RWTH-PHOENIX-Weather 2014T dataset.",
+  "comments": "Ablations in Tables 3-5 (G2P only) are secondary."
+ }
+}

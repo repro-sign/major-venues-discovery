@@ -1,0 +1,50 @@
+{
+ "paper_id": "58ee265a5708fcba886827ed46e10f9579632937",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate our approach on the MM-WLAuslan dataset, the first benchmark for CV-ISLR, and on our extended protocol MTV-Test",
+ "notes": "code_repos: the paper's project page link (PDF hyperlink) is https://github.com/XinS0909/CV_ISLR_MTV, but when opened it contains only a README and images (MTV-Test Google Drive links), no CMVSR code; so 'N/A'. One web search found no other official code. copied_scores set to no but uncertain: baseline rows cite method papers (KVNet/NLA-SLR [71], STC-SLR [66], DSTA-SLR [16]); their STU/ITW/SYN/TED numbers may be taken from the MM-WLAuslan paper [39] (same group) - MTV column must have been newly run. Checker should compare with MM-WLAuslan (NeurIPS 2024) tables. MM-WLAuslan catalogue record has empty language fields (Auslan = asf). MTV-Test license not stated. Training is on MM-WLAuslan front view plus synthesized views from SMPLer-X 3D keypoints (pretrained model, not a dataset). No compute hardware stated.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "MM-WLAuslan",
+   "MTV-Test"
+  ],
+  "new_datasets": [
+   {
+    "name": "MTV-Test",
+    "license": "",
+    "url": [
+     "https://github.com/XinS0909/CV_ISLR_MTV",
+     "https://drive.google.com/drive/folders/1kkxoCDwlPzYVLiD6NIqL3tJe9LlZdvR-"
+    ],
+    "signed_languages": [
+     "asf"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Multi-view test set extending MM-WLAuslan for cross-view isolated Auslan sign recognition, by Shen et al. (University of Queensland), ICCV 2025 'Cross-View Isolated Sign Language Recognition via View Synthesis and Feature Disentanglement'. 12.9k videos of MM-WLAuslan glosses recorded by 36 participants (Auslan experts, Deaf signers, volunteers reviewed by 5 Auslan experts) with consumer devices (iPhone, Samsung, Logitech C922 Pro webcams; 10-60 fps), left/right/upward/downward viewpoints, 30 backgrounds. Data and labels via Google Drive links on the project GitHub README."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all rows (KVNet-V, NLA-SLR, STC-SLR, DSTA-SLR, KVNet-K, CMVSR), front-view (F) and multi-view (MV) test, STU/ITW/SYN/TED/MTV and AVG, Top-1 and Top-5 accuracy",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Extensive experiments on MM-WLAuslan and our new MTV-Test set demonstrate our method’s robustness against diverse camera viewpoints and complex backgrounds, outperforming pixel-based and skeleton-based CV-ISLR baselines.",
+  "comments": "Ablations (Tables 3-6, Figure 4) are secondary."
+ }
+}

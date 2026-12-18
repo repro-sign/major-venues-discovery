@@ -1,0 +1,36 @@
+{
+ "paper_id": "d715a0fc2d6a9752a2e0fc647a0756ae6b5d3311",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We conduct extensive empirical studies on RWTH-PHOENIX-Weather-2014T dataset with both signer-dependent and signer-independent conditions.",
+ "notes": "Main experiment = Table 2 (signer-dependent, standard split) and Table 3 (signer-independent re-split: signers 8,9 as test, own split). No code link in paper; one web search found no official repo. Table 2 baselines appear copied from prior papers (no citation in rows, but no '*' reimplementation marker, unlike Table 3 where '*' = reimplemented). Paper does not say whether Table 2 numbers are dev or test. PET in Table 2 is 'gloss-based' (CTC gloss supervision in encoder). No compute info given.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (PHOENIX14T signer-dependent, row 'PET' vs baselines) and Table 3 (PHOENIX14T signer-independent re-split, PET vs reimplemented NSLT*, TSPNet*, SL-Trans.*); BLEU-1..4 and ROUGE-L",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The experimental results reveal the effectiveness and generalization of PET.",
+  "comments": "Signer-independent setting (Table 3) uses the authors' own re-split of PHOENIX-2014-T: signers 8 and 9 (1235 samples) as test."
+ }
+}

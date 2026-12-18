@@ -1,0 +1,7 @@
+{
+ "paper_id": "1f1f1a9cd290ee1f76a8fad4b6583a7cbabc0355",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "Unlike prior work that focuses on building computational models for sign recognition or translation (...), our objective is to perform a detailed analytical study of phonological similarity patterns.",
+ "notes": "Linguistic analysis of HamNoSys strings (Dicta-Sign, BSL/DGS/LSF/GSL) with normalized edit distance, clustering, PMI; no recognition/translation task or system evaluated with metrics. Borderline: uses computational methods; alternative reason 'Does not have quantitative experiments'."
+}

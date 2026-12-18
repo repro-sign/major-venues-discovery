@@ -1,0 +1,35 @@
+{
+ "paper_id": "19092c41bcd712c6bc5348d1fece950b88781ff3",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We observed a significant improvement in translation for both languages.",
+ "notes": "Main experiment = Table 4 (both PHOENIX-2014T and Mediapi-RGB, both stressed in abstract). copied_scores=yes is uncertain: the PHOENIX Baseline (49.02 BLEURT / 20.85 BLEU) and FPT (49.42 / 21.29) rows are identical to the SLRT and BERT2BERT numbers the authors list as reported scores in their Table 1, which suggests they were taken from the papers rather than re-run; the text does not say so explicitly. BLEU: Table 4 says 'BLEU' (Table 1 calls the same numbers BLEU-4); sacreBLEU is mentioned only for paraphrase similarity -> listed as 'BLEU'. BOBSL added as borderline: Mediapi-RGB features come from a Video Swin model 'fine-tuned on a large-scale dataset of isolated signs in British Sign Language (Momeni et al., 2022)', and the authors say they 'decided to redo the fine-tuning ... starting from the videos' - unclear whether they fine-tuned on BSL data themselves; drop if only a pre-trained checkpoint. PHOENIX features: 2D CNN fine-tuned on PHOENIX. Glosses are used through the CTC loss of the Camgoz et al. baseline. Paraphrases generated with GPT-4o-mini (closed model). Statistical significance by t-test. Compute: only a GTX 1080 Ti carbon estimate. Code: none in paper, one web search found none -> N/A. Human-in-the-loop is future work only.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "Mediapi-RGB",
+   "BOBSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEURT",
+   "BLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4: PHOENIX-2014T (Baseline, Bas. + Data aug., Bas. + Data aug. + BERT tok., FPT, FPT + Data aug.) and Mediapi-RGB (Baseline, Bas. + Data aug., Bas. + Data duplication, FPT, FPT + Data aug.), BLEURT and BLEU on the test sets.",
+  "compute_requirements": "Each run of a model was estimated to produce about 262.88 gCO2e on an NVIDIA GTX 1080 Ti.",
+  "textual_conclusion": "We showed that paraphrasing the target text improves translation performance on two datasets (German and French SL), even with limited training resources.",
+  "comments": "Paraphrases produced with GPT-4o-mini via the OpenAI API; reproducing the augmentation requires API access and the outputs will differ."
+ }
+}

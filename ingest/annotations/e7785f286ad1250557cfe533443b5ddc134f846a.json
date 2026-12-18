@@ -1,0 +1,41 @@
+{
+ "paper_id": "e7785f286ad1250557cfe533443b5ddc134f846a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Two equally important parts: FS-NET (Gloss-to-pose; back translation on PHOENIX14T, Table 2) and SignGAN (Pose-to-video on C4A, Table 6). Table 3 (text-to-pose) and Table 1 (text-to-gloss, also on mDGS) were left as secondary; the reviewer may add them. The paper does not say which C4A subset was used, so both SWISSTXT-NEWS and VRT-NEWS are listed. mDGS (-> 'DGS Corpus') is listed as borderline: FS-NET/text-to-gloss are trained on it and its main use is the human evaluation; the dictionary-sign source is unspecified. copied_scores=yes is an assumption: the Table 2/3 baseline rows carry citations (all the authors' own earlier work) and match their earlier papers; the text does not say whether they were re-run. Table 6 baselines appear to be re-trained on C4A. A web search found no official code; the only repo in the paper is translation protocols (data): https://github.com/BenSaunders27/meineDGS-Translation-Protocols",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-pose",
+   "Pose-to-video"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "SWISSTXT-NEWS",
+   "VRT-NEWS",
+   "DGS Corpus"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE",
+   "SSIM",
+   "Hand SSIM",
+   "Hand Pose",
+   "FID"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (Gloss-to-pose back translation on PHOENIX14T, all rows incl. FS-NET and Interpolated Dictionary Sequence, dev/test BLEU-4 and ROUGE) and Table 6 (SignGAN vs EDN, vid2vid, Pix2PixHD, Stoll et al. on C4A; SSIM, Hand SSIM, Hand Pose, FID).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Additionally, we achieve state-of-the-art back translation performance on RWTH-PHOENIX-Weather-2014T (PHOENIX14T) with a 43% improvement over baselines, highlighting the understandable nature of our approach. Furthermore, we evaluate SIGNGAN using the high quality Content4All (C4A) dataset [5], outperforming state-of-the-art synthesis methods [6, 54, 62, 63] for quantitative evaluation and human perception studies.",
+  "comments": "Main quantitative results are in Table 2 (PHOENIX14T back translation) and Table 6 (C4A video synthesis). User studies (Tables 4, 5, 8) are human evaluation. A licence from the University of Hamburg is needed for mDGS."
+ }
+}

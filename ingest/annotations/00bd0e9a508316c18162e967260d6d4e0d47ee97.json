@@ -1,0 +1,8 @@
+{
+ "paper_id": "00bd0e9a508316c18162e967260d6d4e0d47ee97",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This article presents Typannot, a formal transcription system, and in particular its application to mouth gestures",
+ "notes": "Transcription-system / typeface design paper; no computational method or experiments (would also fail the quantitative-experiments criterion).",
+ "fields": {}
+}

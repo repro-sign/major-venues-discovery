@@ -1,0 +1,7 @@
+{
+ "paper_id": "4b59c02b1334568130ce351e1ce329ab60e4b562",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We present the requirements, design guidelines, and the software architecture of an open-source toolkit dedicated to the pre-processing of sign language video material.",
+ "notes": "Video pre-processing toolkit (face bounds, cropping, face landmarks, trimming): below the linguistic level. Only quantitative result is a speed test (Table 1, frames/sec on one PHOENIX video), so 'Does not have quantitative experiments' (system description) would also apply. Code: https://github.com/DFKI-SignLanguage/VideoProcessingTools."
+}

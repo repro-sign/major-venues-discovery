@@ -1,0 +1,7 @@
+{
+ "paper_id": "8dd60a2091b16dab17d0c88c48484ecd40f07d45",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper presents a transcription and annotation scheme introduced specifically for L1 and L2 continuous data of Swiss German Sign Language",
+ "notes": "Annotation scheme for a DSGS learner corpus; only numbers are inter-annotator agreement (kappa, alpha, Gwet) between human annotators, no computational model."
+}

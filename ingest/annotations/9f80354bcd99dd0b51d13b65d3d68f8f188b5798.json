@@ -1,0 +1,8 @@
+{
+ "paper_id": "9f80354bcd99dd0b51d13b65d3d68f8f188b5798",
+ "decision": "exclude",
+ "reason": "Requires specialized hardware",
+ "evidence": "379 sentence structures were signed in 2 to 3 different speeds by one fluent signer (Child of Deaf Adults) and si- multaneously recorded utilizing a dense Vicon optical mo- tion capture system of 42 cameras",
+ "notes": "Continuous JSL sentence recognition (Seq2Seq LSTM) on optical motion-capture data from the authors' own Deep JSLC corpus (Brock & Nakadai, LREC 2018); Table 1 does report train/test accuracies per bucket, so criteria 1-3 would hold. Excluded because input is Vicon mocap data and the paper does not release the data; a quick web search (sign-lang@LREC page for Deep JSLC) found no public download of the corpus. If the checker finds Deep JSLC is publicly available, this should flip to include (Recognition / Continuous signing videos-like mocap input, metric Accuracy, Table 1).",
+ "fields": {}
+}

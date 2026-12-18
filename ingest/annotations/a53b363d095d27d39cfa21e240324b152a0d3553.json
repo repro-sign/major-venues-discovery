@@ -1,0 +1,39 @@
+{
+ "paper_id": "a53b363d095d27d39cfa21e240324b152a0d3553",
+ "decision": "include",
+ "reason": "",
+ "evidence": "As shown in Table 1, our proposed ILRSLP and ILRSLP-KL models achieve state-of-the-art results across all evaluation metrics on the PHOENIX14T TEST set.",
+ "notes": "Abstract names both PHOENIX14T and CSL-Daily, so I included Table 1 (PHOENIX14T test) and Table 2 (CSL-Daily test); conclusion stresses PHOENIX14T, so Table 2 could be treated as secondary. BLEU/ROUGE/chrF are back-translation scores computed with the back-translation model shared in SLRTP-Sign-Production-Evaluation (Walsh et al. 2025); ROUGE variant not specified, so 'ROUGE'. Baseline rows in Table 1 carry citations and many have '-' entries -> copied_scores=yes (DARSLP rows marked with dagger may be re-evaluated). Text says ILRSLP-KL BLEU-4 11.38 but Table 1 shows 11.37. Pose autoencoder is a pretrained one from their prior work [38] trained on the same datasets. Ablations (Tables 3-7) are on PHOENIX14T dev, secondary. Code: none in paper; one web search found none -> N/A. Compute: only inference timing hardware stated, plus an acknowledgement of the Vega supercomputer.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "DTW-MJE",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE",
+   "chrF"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14T test; rows ILRSLP (Ours) and ILRSLP-KL (Ours) vs. baselines; DTW-MJE, back-translation BLEU-1..4, ROUGE, chrF) and Table 2 (CSL-Daily test; ILRSLP, ILRSLP-KL vs. DARSLP, DARSLP-KL).",
+  "compute_requirements": "These measurements represent per-sample averages in milliseconds, computed over batches of 32 using a system equipped with an Intel Core i7-12700K CPU and an NVIDIA RTX A4000 GPU. (Acknowledgements: access to the Vega supercomputer at IZUM, Slovenia.)",
+  "textual_conclusion": "The proposed model achieves SOTA performance on the PHOENIX14T benchmark across all evaluation metrics, validating the effectiveness of our design choices. On CSL-Daily, while the model maintains competitive performance, further gains could potentially be achieved through dataset-specific parameter tuning and refinement scheduling.",
+  "comments": "Text-side metrics are computed via back-translation with the SLRTP 2025 challenge back-translation model."
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "paper_id": "4d4a8517a94572e376061c5f411cd3ef887cdfce",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We find that a combination of tag-enhanced glosses and pretraining the neural model positively impacts performance in the translation tasks.",
+ "notes": "There are two experiments: automatic PoS tagging of glosses (Table 1; accuracy 70.88%, plus per-tag precision/recall/F1) and T2G/G2T translation with PoS features (Table 2). I took Table 2 as the main experiment because it is described in more detail and the abstract's main finding is about it. A checker may want Table 1 added; its metrics would be Accuracy, Precision, Recall, F1. chrF, METEOR and ROUGE-L are reported on a 0-1 scale. Pretraining uses synthetic LSE glosses generated from AnCora (catalogue entry 'AnCora'). The data split is 64/18/18 of iSignos. iSignos license unknown.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss",
+   "Gloss-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/LaSTUS-TALN-UPF/nmt-lse-es"
+  ],
+  "datasets": [
+   "iSignos",
+   "AnCora"
+  ],
+  "new_datasets": [
+   {
+    "name": "iSignos",
+    "license": "",
+    "url": [
+     "http://isignos.uvigo.es/"
+    ],
+    "signed_languages": [
+     "ssp"
+    ],
+    "spoken_languages": [
+     "spa",
+     "eng"
+    ],
+    "comments": "iSignos: Interfaz de datos de Lengua de Signos Española (Cabeza and García-Miguel, 2019, Universidade de Vigo). Parallel LSE video / gloss data with Spanish (and English) translations, annotated per the RADIS guidelines. 12 signers in spontaneous conversation, storytelling, elicitation and a web drama: 24 videos, 2h45, 2.7k utterances, 7.5k glosses (1,356 unique). In this paper, glosses were linearised and manually PoS-tagged (UD tags)."
+   }
+  ],
+  "metrics": [
+   "BLEU",
+   "chrF",
+   "METEOR",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all rows (T2G, G2T with manual PoS, G2T with NCRF++-predicted PoS; PoS use none/concat/sum/mlp; with and without AnCora pretraining + fine-tuning), BLEU, ChrF, METEOR, ROUGE-L on the iSignos test split",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We find that a combination of tag-enhanced glosses and pretraining the neural model positively impacts performance in the translation tasks.",
+  "comments": "The automatic PoS-tagging experiment (Table 1, NCRF++ on iSignos glosses) is secondary."
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "paper_id": "b40d4679e213ec2787fe2884e5d30cba7d507477",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In future work, we intend to evaluate the system more thoroughly",
+ "notes": "System description of a text-to-NGT phrase translation tool (videos + JASigning avatar via gloss-to-SiGML); evaluation only via consultation with one deaf community member; the 179-person questionnaire is a needs survey, not an evaluation of the system.",
+ "fields": {}
+}

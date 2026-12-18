@@ -1,0 +1,7 @@
+{
+ "paper_id": "75668acde9f0add99067f3b056d2eaada8650c9b",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Participants were asked to rate the performance of each avatar in each signing occurrence in a 5-scale rating (Bad / Rather Bad / Average / Good / Very Good).",
+ "notes": "Questionnaire-based evaluation methodology for signing avatars (PAULA vs FRANCOISE) with a GSL pilot; only human judgements (ratings, preferences, Mann-Whitney tests), no automatic metrics. Excluded under 'main experiment evaluated only by human judgement'."
+}

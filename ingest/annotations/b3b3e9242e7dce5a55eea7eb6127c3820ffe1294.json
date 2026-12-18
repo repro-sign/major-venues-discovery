@@ -1,0 +1,7 @@
+{
+ "paper_id": "b3b3e9242e7dce5a55eea7eb6127c3820ffe1294",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "For the purposes of the study, we designed a questionnaire to understand MSL users’ attitude towards avatars.",
+ "notes": "User survey (80 participants) on attitudes to MSL signing avatars, analysed with regression/correlation; only human judgement, no automatic-metric evaluation of a system. 'Paper is not on Sign Language Processing' would also be defensible."
+}

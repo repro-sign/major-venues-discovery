@@ -1,0 +1,7 @@
+{
+ "paper_id": "56fb6afa7def8263eddf5308e7f5dc9ec148b78a",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We propose a system capable of translating speech into sign language avatar.",
+ "notes": "IJCAI demo paper: system description (BART text-to-gloss, mocap gloss retrieval, transformer transition) with no evaluation numbers at all."
+}

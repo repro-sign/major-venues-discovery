@@ -1,0 +1,37 @@
+{
+ "paper_id": "1df56af79696fef734f26d495aaf888d4b2bff6f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Challenge report, but it has a numeric leaderboard (Table 2), so included. The RGB+D track uses Kinect v2 depth, which counts as standard. Recognition rate is defined as plain accuracy (Eq. 1), so 'Accuracy' is used, not 'recognition rate (??)'. code_repos holds the verified top-3 participants' repos given in the paper, not the organisers' code (the AUTSL baseline has no link); drop them if only organiser code counts. USTC-CSL is listed as borderline because the top-1 team pre-trained on the isolated CSL dataset (ref [42]); Kinetics is only a pre-trained backbone and is not listed. copied_scores=no: leaderboard scores come from challenge submissions, not other papers.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/jackyjsy/CVPR21Chal-SLR",
+   "https://github.com/ustc-slr/ChaLearn-2021-ISLR-Challenge",
+   "https://github.com/Koooko96/Chalearn2021code"
+  ],
+  "datasets": [
+   "AUTSL",
+   "USTC-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, RGB and RGB+D track test-phase leaderboards (recognition rate), in particular the code-verified top-3 (smilelab2021, rhythmblue, wenbinwuee) and the Baseline, on the signer-independent AUTSL challenge split (31/6/6 signers).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Winning teams achieved more than 96% recognition rate, and their approaches benefited from pose/hand/face estimation, transfer learning, external data, fusion/ensemble of modalities and different strategies to model spatio-temporal information. However, methods still fail to distinguish among very similar signs, in particular those sharing similar hand trajectories.",
+  "comments": "Challenge summary: the results are participants' submissions. The challenge validation split differs from the original AUTSL paper's split (signer-independent here)."
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "paper_id": "5d249e944564fcfac53ee2556eeaa90a00a0a195",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we use the ASLKG to train neuro-symbolic models on ASL video input tasks, achieving accuracies of 91% for iso- lated sign recognition, 14% for predicting the semantic features of unseen signs, and 36% for classifying the topic of Youtube-ASL videos.",
+ "notes": "Abstract gives the three tasks equal weight, so all three result tables are covered (Table 3 ISR, Table 5 semantic feature recognition, Table 4 topic classification); a checker could narrow the main experiment to ISR (Table 3) only, which is the most detailed and first-reported. Dataset assignment: ISR/SFR use the ASLKG video observations from Sem-Lex and ASL Citizen with ASL-LEX 2.0 phonological labels; topic classification uses Youtube-ASL (11k videos, own 80/10/10 split, LDA topics). The KG itself (ASLKG) is added as a new dataset; its other component sources (ASLLVD, IPSL, ASL Phono, Semantic Associations, WordNet, Empath, LIWC, Lancaster Sensorimotor Norms) are not listed individually because they enter only through the KG; WordNet/ASLLVD exist in the catalogue if the checker wants them. Paper says ISR accuracy 91% in abstract but Table 3 best is 0.92. Code: the paper's only repo link (https://github.com/leekezar/ASLKG/blob/main/aslkg.tsv, PDF hyperlink) points to the KG data file, not code; the repo returns 404 on the GitHub API now; one web search found no code repo -> N/A. Table 5 reports F1 and ACC only (text also mentions precision/recall, not reported). No ethical issues ('deaf and hard-of-hearing' wording).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos",
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ASLKG",
+   "Sem-Lex",
+   "ASL Citizen",
+   "ASL-LEX 2.0",
+   "Youtube-ASL"
+  ],
+  "new_datasets": [
+   {
+    "name": "ASLKG",
+    "license": "CC BY-NC-SA 4.0",
+    "url": [
+     "https://github.com/leekezar/ASLKG/blob/main/aslkg.tsv"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "American Sign Language Knowledge Graph (Kezar, Munikote, Zeng, Sehyr, Caselli, Thomason; Findings of NAACL 2025): RDF-style knowledge graph of 71,768 facts, 22,931 entities and 160 relations about 5,802 ASL signs and 2,438 English words (phonological, morphological, syntactic, lexical-semantic features), merged from ASL-LEX 2.0, ASL semantic associations, Sem-Lex, ASL Phono, ASLLVD, IPSL, ASL Citizen, WordNet, Empath, LIWC and Lancaster Sensorimotor Norms; links to 174,547 sign video examples from Sem-Lex and ASL Citizen. URL from the paper's hyperlink (data file); repo currently appears unavailable."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "F1",
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (isolated sign recognition, top-1 accuracy, all model rows); Table 5 (semantic feature recognition phi->sigma and inverse sigma->phi, F1 and ACC, all rows); Table 4 (Youtube-ASL topic classification, top-1 accuracy for MLPt/KNNt over window/step and Ms settings).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "On isolated sign recognition, we show that grounding video data to the graph and inferring the sign probabilistically is an accurate, scalable, and interpretable option for large sign vocabularies. Additionally, we show that pretraining on fact verification to produce node embeddings adds an additional 1-7% points of accuracy.",
+  "comments": "Three downstream tasks of equal weight: ISR (Table 3), semantic feature recognition of unseen signs (Table 5), topic classification on Youtube-ASL (Table 4). Topic classification is video-level, not sign-level."
+ }
+}

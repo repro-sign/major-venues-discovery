@@ -55,6 +55,16 @@
    "comments": "Dynamic-time-warping-aligned joint position error (no Procrustes alignment) between generated and ground-truth 3D sign motion, for body and hands."
   },
   {
+   "name": "Exact Match Rate",
+   "url": [],
+   "comments": "Percentage of generated visualization queries that exactly match the ground-truth query (Luo et al., 2021, ncNet)."
+  },
+  {
+   "name": "Execution Accuracy",
+   "url": [],
+   "comments": "Percentage of generated queries whose execution yields the same result (visualization) as the ground truth (Zhong et al., 2017, Seq2SQL)."
+  },
+  {
    "name": "quadratic-weighted Cohen's kappa",
    "url": [],
    "comments": "Cohen's kappa with quadratic weights measuring ordinal agreement between model ratings and (rounded) mean human ratings on a 1-7 scale."
@@ -187,6 +197,11 @@
    "comments": "Like MATCH SYNG but synonyms of both ground-truth and predicted signs are considered for matching."
   },
   {
+   "name": "DCG",
+   "url": [],
+   "comments": "Discounted Cumulative Gain of the rank of the correct dictionary entry in retrieval, following the ASL Citizen evaluation protocol (Desai et al., 2023)."
+  },
+  {
    "name": "Overlap percentage",
    "url": [],
    "comments": "Percentage of intersection between the score distributions of two pair sets (e.g. correct vs. random video-text pairs) under a metric; lower means better discrimination."
@@ -207,9 +222,24 @@
    "comments": "Ratio of the number of predicted sign segments to the number of ground-truth sign segments (ideal value 1.0), as in Moryossef et al. (EMNLP 2023) 'Linguistically motivated sign language segmentation'."
   },
   {
+   "name": "FGD",
+   "url": [],
+   "comments": "Fréchet Gesture Distance (Yoon et al. 2020): Fréchet distance between Gaussian fits of latent features (from a pose autoencoder) of real vs generated pose sequences; lower is better."
+  },
+  {
+   "name": "MAEJ",
+   "url": [],
+   "comments": "Mean Absolute Error of Joint coordinates between generated and ground-truth sign poses (Yoon et al. 2020); here scaled by 100, lower is better."
+  },
+  {
    "name": "Per-class accuracy",
    "url": [],
    "comments": "Accuracy averaged over classes (macro-averaged), as opposed to per-instance accuracy averaged over samples; reported at top-1 and top-5."
+  },
+  {
+   "name": "Perplexity",
+   "url": [],
+   "comments": "Exponential of the cross-entropy of a language model on held-out text (lower is better)."
   },
   {
    "name": "LAcc",
@@ -220,6 +250,11 @@
    "name": "TR-V2V",
    "url": [],
    "comments": "Translation-aligned mean per-vertex error (mm) between reconstructed and ground-truth SMPL-X meshes, after centering each frame's meshes; computed over chosen body regions (upper body, left hand, right hand)."
+  },
+  {
+   "name": "Synonym-aware top-1 accuracy",
+   "url": [],
+   "comments": "Top-1 exact-match accuracy where a predicted gloss also counts as correct if it is a WordNet synonym of the ground-truth gloss (or another WLASL gloss synonymous with it)."
   },
   {
    "name": "AP@IoU",
@@ -284,6 +319,11 @@
    "comments": "Mean of per-class recall (accuracy averaged over classes), robust to class imbalance."
   },
   {
+   "name": "Cohen's kappa",
+   "url": [],
+   "comments": "Agreement between predicted and true labels corrected for chance agreement: (p_o - p_e)/(1 - p_e), unweighted."
+  },
+  {
    "name": "F2",
    "url": [],
    "comments": "F-beta score with beta=2: (1+4)PR/(4P+R), weighting recall higher than precision."
@@ -332,6 +372,11 @@
    "name": "Retention rate",
    "url": [],
    "comments": "Streaming policy BLEU divided by oracle (ground-truth-segmented batch) BLEU, in percent."
+  },
+  {
+   "name": "Acc-w",
+   "url": [],
+   "comments": "Word accuracy: ratio of correctly recognized words (glosses) to the number of reference words."
   },
   {
    "name": "chrF++",

@@ -1,0 +1,35 @@
+{
+ "paper_id": "35d9a4812e325eec9a8993e9a8d9e96234f1c323",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The proven multi-head attention mechanism used in transformers is applied to recognize isolated signs in the Flemish Sign Language corpus.",
+ "notes": "Dataset: Corpus VGT, 100 classes (104 glosses), 18,730 isolated sign samples from 67 signers, cut from the corpus by the authors (70/10/20 split); the exact subset is not released per the paper. Reused '[proposed in this ingest]' name 'Corpus VGT'. ResNet-34 pre-trained on ImageNet only used as initialization, so ImageNet not listed. No code link in paper; one web search found none (author's later ChaLearn 2021 repo m-decoster/ChaLearn-2021 is a different project, not listed). Pigou et al. (2016) result on older corpus version is only mentioned in text, not in Table 1.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Corpus VGT"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-3 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: PoseLSTM, PTN, VTN, MTN rows, Corpus VGT 100-class test set, top-1/3/5/10 accuracy",
+  "compute_requirements": "All neural networks are trained and evaluated using PyTorch 1.3 (Paszke et al., 2017) on two Nvidia GeForce GTX 1080 Ti GPUs.",
+  "textual_conclusion": "By using attention to combine both feature sets (learned features and OpenPose keypoints), the network accuracy can further be improved beyond what is possible when considering either feature set in isolation. Our best method, which we name the “Multimodal Transformer Network”, obtains 74.7% accuracy on the unseen test set for a vocabulary of 100 classes.",
+  "comments": ""
+ }
+}

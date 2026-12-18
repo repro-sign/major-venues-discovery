@@ -1,0 +1,7 @@
+{
+ "paper_id": "869cf45c0c77db3f513e11770f33375c43c6d86a",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We gave an overview of the dataset and then presented the processing steps we applied for the collection and preparation.",
+ "notes": "Dataset paper (39 h interpreted LSF). Abstract claims 'some experimental results' but the paper only contains corpus statistics and a perspectives section; no model experiments or metrics."
+}

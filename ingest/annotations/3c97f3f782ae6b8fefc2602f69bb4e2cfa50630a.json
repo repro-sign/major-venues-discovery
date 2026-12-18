@@ -1,0 +1,7 @@
+{
+ "paper_id": "3c97f3f782ae6b8fefc2602f69bb4e2cfa50630a",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper describes the overall architecture of the Signbank system and its representation of lexical entries and associated entities.",
+ "notes": "Software/system description of a web dictionary; no recognition/translation etc. and no quantitative experiments. 'Does not have quantitative experiments' would also apply."
+}

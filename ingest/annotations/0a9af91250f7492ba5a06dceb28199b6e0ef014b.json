@@ -1,0 +1,32 @@
+{
+ "paper_id": "0a9af91250f7492ba5a06dceb28199b6e0ef014b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Combining the results from all experiments, the best results are achieved with the pretrained model when using the 'lower face' ROI together with the continuous sampling method and a duration of 29 frames",
+ "notes": "Mouth gesture (non-manual) classification on clips from the DGS Corpus, 10 classes, 2842 examples, 10-fold cross-validation, no test set (peak accuracy on combined validation folds). Area chosen as Recognition / 'Isolated signing videos' because inputs are pre-segmented clips; alternative would be a free tag like 'Non-manual marker detection' - checker please decide. The dataset is a mouth-gesture subset of the DGS Corpus with the authors' own annotations (not stated as released); listed as 'DGS Corpus' - could alternatively be a new unnamed ad-hoc dataset. LRW only used for the pretrained model (not listed). No code mentioned in paper; one web search found none. Main experiment covers Tables 2-4 (the paper is a set of preprocessing ablations); Table 5 (from scratch) is secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "DGS Corpus"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (ROI x with/without pretraining), Table 3 (frame sampling), Table 4 (clip duration, mouth gesture cut and hand gesture cut, pretrained model); peak accuracy, 10-fold cross-validation. Best setting: lower-face ROI, continuous 29 frames = 70.47% / 68.04%.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Combining the results of all our experiments we achieve the highest accuracy when using the ‘lower face’ ROI and a duration of 29 continuous frames. If the clips are centred with the information of the exact mouth gesture we achieve an accuracy of 70.47%.",
+  "comments": "Mouth gesture classification (10 classes) from DGS Corpus clips; results are on validation folds of 10-fold cross-validation (no test set)."
+ }
+}

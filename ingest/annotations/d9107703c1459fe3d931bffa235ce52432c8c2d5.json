@@ -1,0 +1,7 @@
+{
+ "paper_id": "d9107703c1459fe3d931bffa235ce52432c8c2d5",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper presents a semi-automatic annotation tool for sign languages namely SLAN-tool.",
+ "notes": "Tool/system description. Only vague numbers for failed handshape strategies ('training and validation accuracy was not higher than 30%', 'did not exceed 40%'); no results reported for the final segmentation or handshape models; usability test is qualitative with 3 annotators."
+}

@@ -1,0 +1,8 @@
+{
+ "paper_id": "7d26b1efdc882982c5f5327ee76ec52a32006a1c",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The success of the VisSE project in achieving its goals serves as an initial evaluation of Quevedo as useful software for the processing of graphical languages",
+ "notes": "Software/tool description (annotation and processing of graphical languages, SignWriting use case). The only numbers are a toy usage example (accuracy 0.963 on 136 toy 'shape' annotations); no SignWriting recognition results, which are deferred to forthcoming work. Also borderline on criterion 2 (SignWriting images, not sign language video).",
+ "fields": {}
+}

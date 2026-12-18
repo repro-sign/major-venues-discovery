@@ -1,0 +1,8 @@
+{
+ "paper_id": "420fb23cb549b82bebb1ef5853de1cbaced8634e",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This phenomenon makes sign language indispensable to the objectives of the current study, and we therefore used it as our main inspiration for developing graphic representations of abstract verbs classes.",
+ "notes": "Manual verb classification inspired by signs in dictionaries (SpreadTheSign, BSL SignBank), evaluated by an online human survey; no sign language data processed computationally. Would also fail criterion 3 (human judgement only).",
+ "fields": {}
+}

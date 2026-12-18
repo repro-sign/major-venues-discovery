@@ -1,0 +1,63 @@
+{
+ "paper_id": "a7737f318b02fc16a1d6c3a734ac3f74fa6f62ad",
+ "decision": "include",
+ "reason": "",
+ "evidence": "DexAvatar achieves strong performance in the SGNify motion capture dataset, the only benchmark available for this task, reaching an improvement of 35.11% in the estimation of body and hand poses compared to the state-of-the-art.",
+ "notes": "BORDERLINE on criterion 2. This is 3D whole-body pose and mesh reconstruction from sign language videos ('3D signing avatars'), with sign-language-specific priors and a one-/two-handed sign classifier. It is not recognition or production of sign units, so it could be read as below the linguistic level. I included it because the catalogue already has the metric TR-V2V from an earlier paper in this ingest, which suggests similar work was included before. Please check. Hardware (criterion 4): a Vicon mocap system and Manus gloves were used only to record the fingerspelling training data for the hand prior. That data is not released (the repo has no download link), but the trained SignHPoser/SignBPoser priors are released on Google Drive (per the repo README), and the method itself needs only monocular video. So it is not excluded for hardware. copied_scores=yes is a guess: Table 1 baseline rows carry citations and the text gives no explicit 're-run' statement; only EVA* is explicitly the authors' modification. The body prior is trained on SignAvatars 3D data derived from How2Sign; How2Sign itself is not listed. I took the SGNify dataset URL from the DexAvatar repo README (sgnify.is.tue.mpg.de/download.php). The repo is MIT-licensed.",
+ "fields": {
+  "area_of_slp": [
+   "Avatar systems"
+  ],
+  "sub_area_of_slp": [
+   "3D sign reconstruction"
+  ],
+  "code_repos": [
+   "https://github.com/kaustesseract/DexAvatar"
+  ],
+  "datasets": [
+   "unnamed-needs-pocketbase-id",
+   "SignAvatars"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://sgnify.is.tue.mpg.de/download.php"
+    ],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "SGNify motion-capture evaluation dataset (Forte et al., CVPR 2023, 'Reconstructing signing avatars from video using linguistic priors', MPI-IS): monocular videos of 57 German Sign Language signs with SMPL-X ground truth from motion capture. The standard protocol evaluates the central frames of each sign (2,872 frames). The data has no proper name of its own and is called 'the SGNify motion capture dataset'. Download from the SGNify site."
+   },
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "asf",
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "In-house fingerspelling motion-capture data recorded with a 9-camera Vicon setup and Manus gloves: 8 signers (6 Auslan, 2 ASL) each fingerspelling a curated list of 93 words, retargeted to SMPL-X. Used to train the SignHPoser hand prior. Ad-hoc dataset created for 'DexAvatar: 3D Sign Language Reconstruction with Hand and Body Pose Priors'; data must be requested from the authors (only the trained priors are released)."
+   }
+  ],
+  "metrics": [
+   "TR-V2V"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: all methods incl. DexAvatar (Ours), TR-V2V (mm) for UBody(-F), LHand, RHand on the SGNify evaluation dataset",
+  "compute_requirements": "All experiments are performed on NVIDIA-RTX 4090 with 24 GB GPU memory and 64 GB CPU memory.",
+  "textual_conclusion": "DexAvatar achieves strong performance in the SGNify motion capture dataset, the only benchmark available for this task, reaching an improvement of 35.11% in the estimation of body and hand poses compared to the state-of-the-art.",
+  "comments": "Tables 2 and 3 (prior ablations) are secondary."
+ }
+}

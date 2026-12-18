@@ -1,0 +1,33 @@
+{
+ "paper_id": "d97d2fe18aa00be936fa8492a0c394f3b6791ed4",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we perform isolated sign language recognition experiments and report classification accuracies on the test set with only one signer.",
+ "notes": "Dataset paper with baselines (IDT Table 4, MC3 3D ResNet Table 5); both treated as main experiment. MC3 fine-tuned from Kinetics-400 pre-training, so Kinetics not listed. Kinect v2 recording is standard RGB-D, and the data is released (EULA). No code repo in paper or on dataset page (https://ogulcanozdemir.github.io/bosphorussign22k/, checked); IDT uses Wang & Schmid public implementation. Table 4 only reports Top-1. No ethics issues found.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "BosphorusSign22k"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (IDT feature combinations, Top-1 accuracy) and Table 5 (MC3 3D ResNet training/fine-tuning variants, Top-1 and Top-5 accuracy), signer-independent test set (one held-out signer).",
+  "compute_requirements": "After preprocessing, we train our network using Adam optimizer (Kingma and Ba, 2014) with batch size of 32 on a NVIDIA Tesla V100 GPU.",
+  "textual_conclusion": "Although the 88.53% Top-1 accuracy achieved by IDT is quite high for a 744 class problem, there is certainly still room for improvement. On the other hand, 3D ResNets, which are general-purpose video classification algorithms perform worse.",
+  "comments": ""
+ }
+}

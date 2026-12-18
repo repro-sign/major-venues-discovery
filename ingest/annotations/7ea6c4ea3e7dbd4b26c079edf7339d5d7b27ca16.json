@@ -1,0 +1,7 @@
+{
+ "paper_id": "7ea6c4ea3e7dbd4b26c079edf7339d5d7b27ca16",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "Linear mixed-effects models revealed a dissociation between gross movement patterning and fine-grained velocity profile structure in learner productions.",
+ "notes": "Sign-linguistic / motor-learning study: kinematic parameters from 12-camera infrared motion capture (Qualisys) analysed with LME statistics; no computational recognition/translation/etc. method. Would also fail on specialized hardware (mocap) and has no automatic-metric experiment."
+}

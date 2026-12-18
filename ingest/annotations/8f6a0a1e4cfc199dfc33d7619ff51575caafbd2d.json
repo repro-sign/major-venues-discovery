@@ -1,0 +1,51 @@
+{
+ "paper_id": "8f6a0a1e4cfc199dfc33d7619ff51575caafbd2d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Pose-to-video sign language video generation. Main experiment: Table 2 (regional MPJPE/LPIPS/SSIM on NVSign, Phoenix14T, BSL Corpus test samples, 100 videos each); text extraction of Table 2 is garbled (not needed for fields; render page 11 if numbers matter). Human evaluation: perceptual user study with 15 BSL users of varying proficiency (Table 3, Fig. 4) and a comprehension study with 6 fluent BSL signers on 10 YouTube-SL-25 clips (Table 4; BLEURT, keyword recall, LLM adequacy, failure rate). YouTube-SL-25 is used only in the human comprehension study, so not listed. NVSign: new dataset (78.1 h, 44,759 segments, ~2,184 signers, natively signed web content); signed language BSL (verified on rendered Table 1, page 5). The project page (from the paper) describes NVSign but has no download link; its 'Code' button has no target, so code_repos N/A. Baselines (SignGAN, SignViP, Wan-FC, Wan-VACE) were re-run by the authors -> copied_scores no.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-video"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "NVSign",
+   "PHOENIX-2014-T",
+   "BSL Corpus"
+  ],
+  "new_datasets": [
+   {
+    "name": "NVSign",
+    "license": "",
+    "url": [
+     "https://cogvis-cvssp.github.io/papers/signrefine/"
+    ],
+    "signed_languages": [
+     "bfi"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Introduced by Pelykh, Fish, Mercanoglu Sincan & Bowden (University of Surrey, ECCV 2026, 'SignRefine'). Large-scale dataset of video content natively produced in sign language by Deaf signers (web sources): 44,759 signing segments from 317 longer videos, 78.1 hours of high-resolution video, ~2,184 signers, ~40% multi-party conversational scenes, varied environments and dynamic cameras. Annotations: time-aligned English transcripts, 2D keypoints, per-signer activity scores, depth maps, SMPL/MANO/FLAME parameters; three partitions (incl. appearance-independent test set). British Sign Language (per the paper's Table 1), 12K text vocabulary. No download link found on the project page."
+   }
+  ],
+  "metrics": [
+   "MPJPE",
+   "LPIPS",
+   "SSIM"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all methods (SignGAN, SignViP, Wan-VACE, Wan-FC, Ours) on NVSign, Phoenix14T and BSL Corpus; regional (Face, Right Hand, Left Hand) MPJPE, LPIPS and SSIM.",
+  "compute_requirements": "The model is trained on 4 NVIDIA GH200 GPUs in mixed precision mode.",
+  "textual_conclusion": "Trained on this data, our model shows up to 30% improvement in hand pose precision metrics over the strongest baseline and is preferred by sign language users for visual quality and comprehensibility in more than 80% of comparisons.",
+  "comments": "Trained on ~40,000 NVSign train clips; evaluated on 100 random videos each from NVSign appearance-independent test set, Phoenix14T and BSL Corpus. Table 5 is an ablation (secondary)."
+ }
+}

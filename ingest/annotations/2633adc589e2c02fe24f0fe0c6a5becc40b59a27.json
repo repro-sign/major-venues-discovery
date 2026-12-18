@@ -1,0 +1,36 @@
+{
+ "paper_id": "2633adc589e2c02fe24f0fe0c6a5becc40b59a27",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate our method on the MultiMeDaLIS dataset [24], which contains radar recordings of isolated LIS signs",
+ "notes": "HARDWARE CHECK FIRST: method uses only 60 GHz FMCW radar (Infineon BGT60TR13C) signals, i.e. specialized hardware, but included because an existing dataset (MultiMeDaLIS, Mineo et al. 2024, same group; catalogue lists a Kaggle ICCV MSLR 2025 track 2 release) is used and no new recording is done. Reconsider if the policy is meant to exclude radar-only methods. Baselines on RGB/RGB-D presumably use MultiMeDaLIS' other modalities (not stated explicitly). Backbone is 'pretrained on radar data' (Table 3) without saying which data; text says visual encoder 'optionally initialized from Kinetics-400'. Mineo et al. [25] (same authors, MICCAI 2025) row may be copied rather than re-run; paper only says methods without public code were reimplemented, so copied_scores=no is uncertain. No code found (one web search).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "MultiMeDaLIS"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy",
+   "Sensitivity",
+   "Specificity",
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'TRACE (ours)' (3xRDM + 3xMTI) and the baselines; 5-fold nested cross-validation on MultiMeDaLIS radar data; Acc., Sens., Spec., F-score (mean ± std).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Through a comprehensive evaluation on the MultiMeDaLIS dataset, TRACE achieved state-of-the-art results, surpassing both radar- and vision-based baselines.",
+  "comments": "Input is radar Range-Doppler maps only (no video); 126 classes (100 medical signs + 26 letters), single signer. Ablations in Tables 2-4 are secondary.",
+  "notes": ""
+ }
+}

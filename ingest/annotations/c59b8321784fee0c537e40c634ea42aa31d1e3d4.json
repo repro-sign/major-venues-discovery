@@ -1,0 +1,37 @@
+{
+ "paper_id": "c59b8321784fee0c537e40c634ea42aa31d1e3d4",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments show consistent BLEURT gains over text-only sentence embedding supervision, with larger improvements in low-resource settings.",
+ "notes": "Main experiment = Table 2 (comparison with gloss-free models on PHOENIX-2014T and CSL-Daily, BLEU/BLEURT/ROUGE). Table 3 (multilingual targets, NLLB-translated references) and Table 4 (visual block variants) treated as secondary. ROUGE footnote signature is 'ROUGE|L' -> ROUGE-L. BLEU via SacreBLEU -> 'BLEU'. Baseline rows are taken from their papers (many blanks), so copied_scores yes. Compute statement is only about GPU counts/batching, no GPU type or time.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/DFKI-SignLanguage/sonar-slt"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU",
+   "BLEURT",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, row 'SONAR-SLT (Ours)' (and baselines), PHOENIX-2014T and CSL-Daily test, BLEU, BLEURT, ROUGE (RG).",
+  "compute_requirements": "Batching: batch size 4, gradient accumulation 2, on 8 GPUs in parallel [visual block training]; Batching & schedule: batch size 8 on a single GPU [translation model training].",
+  "textual_conclusion": "Experiments show consistent BLEURT gains over text-only sentence embedding supervision, with larger improvements in low-resource settings. Our results demonstrate that language-agnostic embedding supervision, combined with coupled augmentation, provides a scalable and semantically robust alternative to traditional SLT training.",
+  "comments": "Main results in Table 2; multilingual target-language results (Table 3, references machine-translated with NLLB) and Visual Block ablations (Table 4) are secondary. Hugging Face models: https://huggingface.co/mtmlt"
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "31607b788c7cc02a4de8630dc8ce72e0b98efa2d",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "searches and views that have proven useful for our work are exemplified in this paper with regard to dictionary entries.",
+ "notes": "Corpus-based lexicography (database queries/views in iLex); no automatic SLP method, no quantitative experiments. 'Does not have quantitative experiments' also applies."
+}

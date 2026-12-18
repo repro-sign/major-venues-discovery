@@ -1,0 +1,67 @@
+{
+ "paper_id": "b4480bcdd3f8915cadf1d5262ca50edce116e593",
+ "decision": "include",
+ "reason": "",
+ "evidence": "our approach halves the character error rate (CER) on the CSLR dataset compared to the prior state of the art on fingerspelling recognition.",
+ "notes": "Code URL from the authors' project page (https://taeinkwon.com/projects/fs23k), not from the paper text; repo itself not opened. FS23K dataset link on that page points to the BOBSL page; licence unknown. 'CSLR' test set (Raude et al. 2024) mapped to catalogue 'BOBSL-CSLR' (alternative: 'CSLR-TEST', 0 uses); CSLR training set (1.8K words) also used for training/seeding. 'Transpeller' is the name this paper uses for the Prajwal et al. BMVC 2022 annotations (repo calls them fingerspelling-data-bmvc2022); used for pseudo-labels (FS23K source) and as second test set. Average Class Accuracy (-> catalogue 'Per-class accuracy') appears only in the Table 4 ablation, so not listed under metrics. Table 3 test sets: CSLR uses a selected reliable 0.8K subset.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous fingerspelling videos"
+  ],
+  "code_repos": [
+   "https://github.com/chan-alyssa/Fingerspelling-Recognition/"
+  ],
+  "datasets": [
+   "FS23K",
+   "BOBSL-CSLR",
+   "Transpeller",
+   "BOBSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "FS23K",
+    "license": "",
+    "url": [
+     "https://taeinkwon.com/projects/fs23k"
+    ],
+    "signed_languages": [
+     "bfi"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Chan, Kwon & Zisserman (VGG Oxford, BMVC 2026): BSL fingerspelling annotations on BOBSL BBC broadcast videos, built by iterative semi-supervised re-annotation of the Transpeller pseudo-labels seeded with CSLR annotations: 133,909 fingerspelling temporal boundaries, 23,073 words with letter-level frame annotations, 139K letters, ~10 hours, 27 signers. Project page links to BOBSL page for data; requires BOBSL access."
+   },
+   {
+    "name": "Transpeller",
+    "license": "Same terms as BOBSL (per repository README)",
+    "url": [
+     "https://github.com/prajwalkr/transpeller"
+    ],
+    "signed_languages": [
+     "bfi"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "BSL fingerspelling annotations on BOBSL from Prajwal et al., 'Weakly-supervised fingerspelling recognition in British Sign Language videos' (BMVC 2022): ~157K automatically obtained (mouthing-based) pseudo-labelled fingerspelled words for training and ~5K semi-manually verified test words; downloaded via script in the Transpeller repo with BOBSL credentials."
+   }
+  ],
+  "metrics": [
+   "CER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: rows Transpeller, Transpeller fine-tuned on FS23K, and Ours; CER on the CSLR test set (0.8K reliable subset) and on the Transpeller test set.",
+  "compute_requirements": "Training took approximately 5 hours using a NVIDIA GeForce RTX 2080 Ti GPU.",
+  "textual_conclusion": "Moreover, by incorporating robust hand keypoints, explicit modeling of bi-manual relationships, and lip features, our approach outperforms Transpeller by 0.331 and 0.144 on the CSLR and Transpeller testing datasets respectively in terms of character error rate (CER) on BSL fingerspelling recognition.",
+  "comments": "Main results in Table 3; Table 4 ablation (CER and average class accuracy on CSLR test) is secondary. Model input: HaMeR 3D hand keypoints + Auto-AVSR lip features.",
+  "notes": ""
+ }
+}

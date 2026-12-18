@@ -1,0 +1,7 @@
+{
+ "paper_id": "f8094f8a4910c2fd26108fa167bad259efc6a448",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "2017 marked the release of a new version of SignStream® software, designed to facilitate linguistic analysis of ASL video.",
+ "notes": "Software/corpus/Sign Bank description. The only numbers (93.3% recognition accuracy on 350 Sign Bank signs) are cited from prior work (Metaxas, Dilsizian, and Neidle, 2018), not an experiment of this paper."
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "eee05fad72aaa6c14e14525e74f35a923c0077ff",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper introduces the dataset, which will be made available to the research community.",
+ "notes": "Dataset description paper (SMILE DSGS dataset, already proposed as 'SMILE' in the catalogue); no experiments or numerical results. Recording used Kinect v2/GoPro but data is released, so hardware is not the reason."
+}

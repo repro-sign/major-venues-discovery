@@ -1,0 +1,38 @@
+{
+ "paper_id": "86b3fec9bad5a8bcafd96b416ff98bbf9a6d0040",
+ "decision": "include",
+ "reason": "",
+ "evidence": "All our experiments are assessed based on the BLEU scores computed using sacrebleu v2.4.3 on the How2Sign dataset",
+ "notes": "Pose-based (MediaPipe) T5 SLT, trained on YouTube-ASL (custom 90:10 split) and evaluated zero-shot on How2Sign test; four ablation tables (normalization, interpolation, individual augmentations, augmentation protocols), each best of 3 seeds. Attention analysis is qualitative. Code repo from paper footnote.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/zeleznyt/T5_for_SLT"
+  ],
+  "datasets": [
+   "Youtube-ASL",
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 1-4 (normalization, interpolation, individual augmentations, augmentation protocols), all rows, BLEU-1..4 on How2Sign after training on YouTube-ASL.",
+  "compute_requirements": "The training was conducted using 4 AMD MI250x GPU modules, split into 8 GCD for each experiment.",
+  "textual_conclusion": "In extensive ablation studies, we demonstrated the importance of normalization, interpolation, and augmentation techniques. These techniques can significantly impact model robustness, mitigating signer variability and spatial inconsistencies.",
+  "comments": "Models trained 200k iterations (not fully trained, per the authors); each setting is the best of three seeds."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "paper_id": "f02cd20d0261d7e09f0d4c0050c5dfe8527ae9dc",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "The only GitHub link in the paper is the data splits repo (https://github.com/aashakadesai/asl-dict-expansion-splits/), which is data, not code; a web search found no code repo, so code_repos is N/A. Rec@1/Rec@10 (the text also calls them top-1/top-10 accuracy) are mapped to 'R@K'; 'top-1 accuracy'/'top-10 accuracy' would also fit. DCG is a new metric. ASL-LEX 2.0 is used only in the confusion analysis (secondary) and is not listed. The main experiment spans several settings (Figure 2, appendix Tables 1-9); I chose the large-dictionary tables as the core.",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ASL Citizen"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "DCG",
+   "R@K"
+  ],
+  "new_metrics": [
+   {
+    "name": "DCG",
+    "url": [],
+    "comments": "Discounted Cumulative Gain of the position of the correct sign in the ranked list returned for a query video, averaged over queries (dictionary-retrieval metric)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Appendix Tables 1, 2, 4, 5 and 6 (core baseline, adding one sign, adding many signs with many / one example; added and core signs), DCG, Rec@1, Rec@10, mean ± std over 3 core-unseen splits of ASL Citizen; ST-GCN on MediaPipe keypoints with centroid nearest-neighbour retrieval. Tables 3 and 7-9 (per-contributor, small dictionaries) are secondary.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We find that our method performs well when adding a small number of new signs (∼ 1 − 100), each with many examples (∼ 15 per sign), to a dictionary with an existing large vocabulary – maintaining performance compared to the pre-expansion for both new and old signs. However, performance degrades substantially when we constrain the number of examples for new signs, or attempt to add many new signs to the vocabulary, which we argue are likely scenarios for real-world dictionary expansion.",
+  "comments": "Core/unseen splits: https://github.com/aashakadesai/asl-dict-expansion-splits/"
+ }
+}

@@ -1,0 +1,4 @@
+{"paper_id": "c9dd4d383a14c9e6699c4d426d0952ad58ab35dd", "decision": "exclude", "reason": "Does not have quantitative experiments",
+ "evidence": "Annotators recently started working with the new synonym-based suggestion feature. Initial observations were that it clearly helps discover senses that were not covered through the spoken language pivot of gloss-based suggestions",
+ "notes": "Resource/annotation-interface report for the Multilingual Sign Language Wordnet; only dataset counts (Table 1) and qualitative annotator feedback, no automatic-metric evaluation. Could also be argued as not SLP (lexical resource work).",
+ "fields": {}}

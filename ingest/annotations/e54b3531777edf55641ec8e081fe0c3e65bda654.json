@@ -1,0 +1,36 @@
+{
+ "paper_id": "e54b3531777edf55641ec8e081fe0c3e65bda654",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We perform a case study on the subtasks of Continuous Sign Language Recognition and Sign Language Translation by applying the Uni-Sign model to Isharah-1000, a Saudi Sign Language dataset.",
+ "notes": "This is a diagnostic paper. Its quantitative main experiment is Table 2: pose-only Uni-Sign fine-tuned on Isharah-1000, with CSLR WER and SLT BLEU on Control / SI / US partitions. Exact-match accuracy and unigram overlap appear only in figures (Figs. 2-3), and integrated-gradients attribution shares are in Tables 3-5; both are analyses and not listed as metrics. INCONSISTENCY: the text says 'Uni-Sign reaches 55.69 BLEU', but Table 2 gives 52.19 (SI) and 81.56 (Control). I checked this on the rendered page. Baseline rows (Swin-MSTP, SMKD, GFSLT-VLP, MMTLB) appear copied from the Isharah benchmark paper. CSL-News is listed as borderline: the authors fine-tune Uni-Sign weights pretrained on CSL-News and do not pretrain themselves. 'Isharah CSLR' is the catalogue name; the paper uses its Isharah-1000 subset. No code found: the Uni-Sign code (github.com/ZechengLi19/Uni-Sign) is third-party, and a web search found no repo by the authors. The paper discusses veiled (niqab-wearing) signers neutrally; no ethics concern.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos",
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Isharah CSLR",
+   "CSL-News"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "BLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: Uni-Sign rows (Control, SI, US partitions), CSLR WER and SLT BLEU on Isharah-1000 test sets",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We found that despite the fact that both models reached competitive prediction accuracy, they encountered several challenges in proper non-manual representation.",
+  "comments": "Main numbers in Table 2; the text reports 55.69 BLEU, which does not match Table 2."
+ }
+}

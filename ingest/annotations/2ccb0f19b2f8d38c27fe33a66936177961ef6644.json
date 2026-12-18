@@ -1,0 +1,7 @@
+{
+ "paper_id": "2ccb0f19b2f8d38c27fe33a66936177961ef6644",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Additionally, we will provide baselines on Isolated Sign Language Recognition.",
+ "notes": "Dataset description (DGS-BIGEKO, 14 sentences + 108 signs, one deaf interpreter) with feature extraction and corpus statistics only; no model experiments."
+}

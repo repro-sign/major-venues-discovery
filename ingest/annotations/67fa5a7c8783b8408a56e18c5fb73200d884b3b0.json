@@ -1,0 +1,52 @@
+{
+ "paper_id": "67fa5a7c8783b8408a56e18c5fb73200d884b3b0",
+ "decision": "include",
+ "reason": "",
+ "evidence": "In this paper, we examine two transfer learning techniques of fine-tuning and layer substitution for language modelling of British Sign Language.",
+ "notes": "Borderline on criterion 2: BSL data is only gloss text from the BSL Corpus (no video), and the task is gloss-level language modelling meant to support transcription. Included because glosses are meaningful SL units and the main result is numeric (perplexity). area_of_slp 'Transcription' is a loose fit (none of the fixed strings fits well); sub-area is a new free-form tag. Main experiment: Table 2 (transfer learning) compared with the BSL row of Table 1 (no transfer). Penn Treebank is listed because the models are pre-trained on it in the main experiment (Mikolov's preprocessed PTB); URL from paper footnote. The PTB perplexities quoted from Merity et al. / Audhkhasi et al. are in the text only, not in the tables, so copied_scores=no. No code in paper; web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Transcription"
+  ],
+  "sub_area_of_slp": [
+   "Gloss language modelling"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "BSL Corpus",
+   "Penn Treebank"
+  ],
+  "new_datasets": [
+   {
+    "name": "Penn Treebank",
+    "license": "",
+    "url": [
+     "https://catalog.ldc.upenn.edu/ldc99t42"
+    ],
+    "signed_languages": [],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Penn Treebank (LDC99T42), English text corpus; the paper uses the standard preprocessed language-modelling version (Mikolov 2010; 10,002-word vocabulary, no numbers/punctuation) to pre-train English language models before transfer to BSL glosses. Spoken-language-only dataset."
+   }
+  ],
+  "metrics": [
+   "Perplexity"
+  ],
+  "new_metrics": [
+   {
+    "name": "Perplexity",
+    "url": [],
+    "comments": "Exponential of the cross-entropy of a language model on held-out text (lower is better)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (FFNN and stacked LSTM, fine-tuning vs. substitution, perplexity on the BSL test set) together with the 'The BSL Corpus Project' row of Table 1 (same models trained on BSL only).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The results show that transfer learning can achieve superior quality of the generated language models.",
+  "comments": "Data are BSL Corpus gloss sequences (810 sentences extracted by the authors, 85/7.5/7.5 split); no video is used."
+ }
+}

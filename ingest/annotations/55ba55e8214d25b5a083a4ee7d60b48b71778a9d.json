@@ -1,0 +1,38 @@
+{
+ "paper_id": "55ba55e8214d25b5a083a4ee7d60b48b71778a9d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We report word error rate (WER; lower is better) for recognition and BLEU (higher is better) for translation, with mean and standard deviation over three seeds",
+ "notes": "Main experiment = Table 1 (largest budget per setting, all selectors, CSLR WER and SLT BLEU on PHOENIX14T and Isharah); Appendix Tables 3-7 give all budgets. Models are pose-based (MediaPipe from RGB video), so sub-areas use 'videos'. Isharah mapped to catalogue 'Isharah CSLR' (Saudi SL, Alyami et al.); the paper uses a 10,000-clip signer-independent pool - check that it is the same release. BLEU variant not specified -> 'BLEU'. No compute hardware stated (models 4.1M params). Translation is a research focus as one of two tasks, so both Recognition and Translation listed.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos",
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/gyan-shrestha/WSLP-2026"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "Isharah CSLR"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "BLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: all selector rows (Representativeness, k-center, Articulatory + repr., Full obj., Random, Articulatory only, privileged oracles), columns PHX CSLR WER (11.0h), Isharah CSLR WER (28.4h), PHX SLT BLEU (5h), Isharah SLT BLEU (28.4h); mean +/- std over three seeds.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Selecting clips to maximize pose-derived coverage or lexical type coverage, as operationalized by the objectives tested here, is not reliably better than random sampling in low-resource sign-language annotation. Across two corpora and two tasks, pose-based coverage underperforms, and privileged lexical coverage does not rescue the underlying idea.",
+  "comments": "Study of annotation-subset selection strategies; downstream tasks are pose-based CSLR (WER) and SLT (BLEU). Full per-budget results in Appendix Tables 3-7."
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "a1e33e20ecf185b4a201cae6d1260db7e1e418a5",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This paper presents a study that compares non-manual markers of polar and wh-questions to statements in Kazakh-Russian Sign Language (KRSL) in a dataset collected for NLP tasks.",
+ "notes": "Borderline. Sign-linguistic study of question non-manuals in KRSL; computer vision (OpenFace) plus a small ridge regression correcting eyebrow distance for head tilt (MSE ~1.4-1.6 in Table 1) are measurement tools, and the main results are mixed-effects regression statistics on linguistic variables. No recognition/translation/segmentation of meaningful units. If a checker counts the bias-correction model (Table 1, MSE) as the main experiment, it could be included as 'Non-manual marker detection'; I judged it secondary."
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "ce51cd18b4cc02e4322a4e2ca43e83f18cf03dbd",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper presents a new dataset for Kazakh-Russian Sign Language (KRSL) created for the purposes of Sign Language Processing.",
+ "notes": "Dataset description only (collection, annotation, word/gloss frequency statistics); no recognition/translation experiments or automatic-metric results."
+}

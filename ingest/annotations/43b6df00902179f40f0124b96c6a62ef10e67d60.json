@@ -1,0 +1,21 @@
+{"paper_id": "43b6df00902179f40f0124b96c6a62ef10e67d60", "decision": "include", "reason": "", "evidence": "",
+ "notes": "Dataset paper with a model baseline: main experiment = Figure 6 table (ByT5-Small on MediaPipe Holistic landmarks, CER and top-1 accuracy, with ablations); Figure 8 human baseline is secondary. Human baseline = humans performing the task, not judging model output -> includes_human_evaluation no. Dataset URL missing in extracted text; Kaggle URL https://www.kaggle.com/datasets/googleai/fsboard taken from the arXiv version via web search (page not opened directly) -> checker please verify. FSboard is related to but not the same as the catalogue entry 'Google - American Sign Language Fingerspelling Recognition' (Kaggle competition 'based on FSboard'); proposed as new. No code repo in paper or found by one web search. Top-1 accuracy here = exact-match sequence accuracy; mapped to 'top-1 accuracy' per naming convention.",
+ "fields": {
+  "area_of_slp": ["Recognition"],
+  "sub_area_of_slp": ["Continuous fingerspelling videos"],
+  "code_repos": "N/A",
+  "datasets": ["FSboard"],
+  "new_datasets": [{"name": "FSboard", "license": "CC BY 4.0", "url": ["https://www.kaggle.com/datasets/googleai/fsboard"], "signed_languages": ["ase"], "spoken_languages": ["eng"],
+    "comments": "FSboard (Georg, Tanzer, Uboweja, Hassan, Shengelia, Sepah, Forbes, Starner; Google & DPAN; CVPR 2025): ASL fingerspelling dataset for mobile text entry, 147 Deaf signers recorded with Pixel 4A selfie cameras; >3.2M characters, 266 hours; phrases = MacKenzie phrase set, random URLs, addresses, phone numbers, names; train/val/test split with unique signers (117/15/15) and no phrase overlap. Faces unblurred. Basis of the Kaggle 'Google - American Sign Language Fingerspelling Recognition' competition."}],
+  "metrics": ["CER", "top-1 accuracy"],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Figure 6 (table): FSboard test set, CER and top-1 accuracy, row 'Baseline' (ByT5 Small, 30 Hz, Holistic) and ablation rows (Scratch, ByT5 Base, frame rates, -Face, -Face -Pose).",
+  "compute_requirements": "We train each run using 32 TPUv3 with a batch size of 64 and Adafactor optimizer with base learning rate 0.001 for up to 200k steps per run (or convergence), which takes up to 16 hours.",
+  "textual_conclusion": "Our baseline achieves 11.1% CER on FSboard's test set (with unique phrases and signers) and degrades minimally with compromises to frame rate and body tracking that could help maintain real-time on-device performance.",
+  "comments": "",
+  "notes": ""
+ }}

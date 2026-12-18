@@ -1,0 +1,7 @@
+{
+ "paper_id": "e452ac1031ba5aae574c4dbaa9cafaab91c55dce",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this paper we survey the state of the art for the anonymisation of sign language corpora.",
+ "notes": "Survey of corpus anonymisation practices (DGS, NGT, Rudge corpora); no experiments or numbers."
+}

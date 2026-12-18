@@ -1,0 +1,8 @@
+{
+ "paper_id": "9e6baebb2cfbb82bb8f7ae6f72e7ab752256943d",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "This work addresses the intersection of hands by exploiting an occupancy network that represents the hand’s volume as a continuous manifold.",
+ "notes": "3D interacting-hand pose estimation (MPJPE, intersection counts) on InterHand2.6M/Re:InterHand; sign language datasets (SMILE, Phoenix, BOBSL, DSGS) only used as 'in the wild' test domain for counting hand intersections. Below the linguistic level: no signs/glosses recognised.",
+ "fields": {}
+}

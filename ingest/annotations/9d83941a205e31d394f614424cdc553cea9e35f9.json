@@ -1,0 +1,36 @@
+{
+ "paper_id": "9d83941a205e31d394f614424cdc553cea9e35f9",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our system obtains 0.50 BLEU score for the test set, improving the organizers’ baseline by 0.38 BLEU.",
+ "notes": "Main experiment = Tables 2 (FocusNews-trained) and 3 (SRF-trained), both evaluated on WMT-SLT22 dev/test (FocusNews+SRF). PHOENIX-2014-T used only for pretraining in Table 2 rows 6-8; listed because it is part of the main-experiment systems. Paper states 'we refer to BLEU-4 score as BLEU score', hence BLEU-4. chrF++/BLEURT are only mentioned as computed by organizers, not reported, so not listed. Row 1 baseline scores in both tables are taken from the organizers (Müller et al., 2022), hence copied_scores yes. Input are MediaPipe poses extracted from video -> Video-to-text.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/mt-upc/fairseq/tree/wmt-slt22"
+  ],
+  "datasets": [
+   "WMT-SLT FocusNews",
+   "WMT-SLT 2022 SRF",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (models trained on FocusNews, rows 1-8) and Table 3 (models trained on SRF, rows 1-5), BLEU on the WMT-SLT22 dev and test partitions.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our fresh implementation with Fairseq slightly improved the baseline provided by the organizers.",
+  "comments": "Test BLEU scores were computed by the shared-task organizers; test set is not public-labelled. Row 1 of Tables 2 and 3 is the organizers' baseline."
+ }
+}

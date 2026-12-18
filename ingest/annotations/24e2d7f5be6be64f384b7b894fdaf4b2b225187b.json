@@ -1,0 +1,63 @@
+{
+ "paper_id": "24e2d7f5be6be64f384b7b894fdaf4b2b225187b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Borderline include: sign data are synthetic ASL pose videos generated from nvBench text (refined with GPT-3.5) by a text-to-pose model (sign.mt, Moryossef 2024), not real signing; task is pose-to-visualization-query (Vega-Zero) translation. Sub-area 'Pose-to-text' chosen as nearest fixed tag (output is a query language, not natural text). Dataset quality was rated by 5 master's students with only ~10 h of online ASL learning (not signers) - consider whether that is an ethics/design concern; I set potential_ethical_concerns=no. User study with 15 DHH participants (watching recorded demos translated into a local Chinese sign language) evaluates the interface, not the main-experiment outputs, so includes_human_evaluation=no; checker may disagree. Table 1 has two blocks (w/o and w/ chart template); the text extraction of Table 1 is garbled, I did not read numbers from it. code_repos: paper says dataset and source code are hosted at https://sign2vis.github.io/; that page loaded as an empty React app for me, no GitHub repo found in one search. nvBench (text-only source of the queries) not listed as a dataset since the systems are trained on the derived Sign2Vis data; add if checker considers it used. Language: 'individuals with hearing disabilities', 'hearing impairments', 'people who are physically disabled' - set no. Copied scores: all baselines appear re-run by the authors -> no.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-text"
+  ],
+  "code_repos": [
+   "https://sign2vis.github.io/"
+  ],
+  "datasets": [
+   "Sign2Vis"
+  ],
+  "new_datasets": [
+   {
+    "name": "Sign2Vis",
+    "license": "",
+    "url": [
+     "https://sign2vis.github.io/"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Created by Wan et al. (Huazhong University of Science and Technology et al.) for 'Sign2Vis: Automated Data Visualization from Sign Language' (Findings of ACL 2025). 4,007 instances (2,804 train / 601 val / 602 test) pairing synthetic ASL pose videos with Vega-Zero visualization queries and table schemas. Built from the nvBench text-to-vis dataset: English queries refined by GPT-3.5 (text-davinci-003) and converted to pose videos with a pre-trained text-to-pose model (sign.mt). Paper states data and code are hosted at the project homepage."
+   }
+  ],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE-L",
+   "Exact Match Rate",
+   "Execution Accuracy"
+  ],
+  "new_metrics": [
+   {
+    "name": "Exact Match Rate",
+    "url": [],
+    "comments": "Percentage of generated visualization queries that exactly match the ground-truth query (Luo et al., 2021, ncNet)."
+   },
+   {
+    "name": "Execution Accuracy",
+    "url": [],
+    "comments": "Percentage of generated queries whose execution yields the same result (visualization) as the ground truth (Zhong et al., 2017, Seq2SQL)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: all systems (pipeline SIGN2TEXT+Transformer/ncNet/GPT-3, end-to-end GPT-4o, Transformer, SIGN2VISNET), test set, BLEU-4, ROUGE-L, EMR and Execution Accuracy, both 'w/o Template' and 'w/ Template' blocks.",
+  "compute_requirements": "We implement SIGN2VISNET and all the baseline approaches using the PyTorch library (pyt, 2019), and run all experiments on a Linux server, with 128GB memory, and a single 32GB Tesla V100 GPU.",
+  "textual_conclusion": "Our technical evaluation shows that the system achieves 76.08% execution accuracy and is 4.7× more efficient than pipeline-based approaches.",
+  "comments": "Sign language input is synthetic ASL pose video generated from text (sign.mt); inference latency comparison (Table 2) is secondary."
+ }
+}

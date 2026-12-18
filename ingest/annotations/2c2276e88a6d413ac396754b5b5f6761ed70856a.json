@@ -1,0 +1,50 @@
+{
+ "paper_id": "2c2276e88a6d413ac396754b5b5f6761ed70856a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we establish two baselines adapted from American Sign Language fingerspelling recognition: a Squeezeformer-based encoder-decoder, reaching a character-level accuracy (1 − CER) of 0.932 and a sequence accuracy of 0.596",
+ "notes": "Dataset paper with a baseline experiment (Table 3). code_repos: the only repo in the paper is footnote 1 (ai-forever/HandReader), attached to the dataset name; the repo page holds authors' HandReader fingerspelling code (Apache-2.0) and a Znaki-trained HandReader model, but Znaki section 'TBA' and no dataset download. The two baselines in Table 3 were run with unmodified third-party repos (Henkel 2023 Kaggle 1st place: https://github.com/ChristofHenkel/kaggle-asl-fingerspelling-1st-place-solution; Fingerspelling-PoseNet by Fayyazsanavi et al.), not the authors' code - checker should decide whether HandReader belongs in code_repos. 'Accuracy' here is sequence-level accuracy (fully correct sequences / total); mapped to catalogue 'Accuracy' since no sequence-accuracy metric exists - could instead be a new 'Sequence accuracy' metric. 1-CER mapped to 'Letter accuracy' per naming convention. Znaki license: paper only says 'restricted-use license', research purposes only.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous fingerspelling videos"
+  ],
+  "code_repos": [
+   "https://github.com/ai-forever/HandReader"
+  ],
+  "datasets": [
+   "Znaki"
+  ],
+  "new_datasets": [
+   {
+    "name": "Znaki",
+    "license": "",
+    "url": [
+     "https://github.com/ai-forever/HandReader"
+    ],
+    "signed_languages": [
+     "rsl"
+    ],
+    "spoken_languages": [
+     "rus"
+    ],
+    "comments": "Russian Sign Language continuous fingerspelling dataset by Surovtsev et al. (DAIMLD/ai-forever), WSLP 2026. 37,252 videos (35.4 h) of 1,593 unique proper names (16 categories, GPT-4o-generated and expert-verified) fingerspelled in Cyrillic by 68 native RSL signers (37 Deaf, 29 hard-of-hearing, 2 interpreters), crowdsourced via TagMe platform with signer qualification and expert validation; sequence-level start/end time annotations; signer- and phrase-disjoint train/val/test split (58/23/19%). Released for research under a restricted-use license (per paper); paper footnote points to https://github.com/ai-forever/HandReader (dataset section marked TBA when checked)."
+   }
+  ],
+  "metrics": [
+   "Letter accuracy",
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: FS-PoseNet and Transformer-Based rows, Znaki test split, 1−CER and Acc (sequence accuracy)",
+  "compute_requirements": "All experiments were conducted on a single H100 80 GB GPU with 12 CPU cores and 244 GB RAM. Training each model required approximately 14 GPU hours.",
+  "textual_conclusion": "To validate the usability of the proposed dataset, we trained two publicly available strong baselines previously developed for ASL fingerspelling recognition. The successful transfer of these architectures to RSL fingerspelling demonstrates the suitability of the proposed dataset for training and evaluating modern fingerspelling recognition models.",
+  "comments": "Baselines are unmodified public implementations (Henkel 2023; Fayyazsanavi et al. 2023) with only the output vocabulary changed to 33 Cyrillic letters."
+ }
+}

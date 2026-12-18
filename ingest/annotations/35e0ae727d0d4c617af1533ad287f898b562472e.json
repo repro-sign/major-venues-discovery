@@ -1,0 +1,49 @@
+{
+ "paper_id": "35e0ae727d0d4c617af1533ad287f898b562472e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Code: paper footnote 'Url anonimized for review purposes'; one web search found no repo -> N/A (check camera-ready on ACL Anthology / github.com/midusi). GSL ambiguity: intro cites Voskou et al. 2023 (Greek Elementary School dataset), dataset section cites Adaloglou et al. 2020; Table 2 stats (7 signers, 10,295 clips, 331 unique sentences, lab-recorded) match Adaloglou's GSL, so catalogue 'GSL' used. Paper calls it a 'GSL subset'. LSA-T: new record; URL github.com/midusi/LSA-T from arXiv 2211.15481 comments field (opened). Paper uses a 'reduced LSA-T subset' (size not stated precisely; Table 2 lists 8,459 samples). Only one score per condition, baseline vs +augmentation -> ranking yes. Pose input via MediaPipe -> Video-to-text. 'bridging communication between deaf signers and hearing people' - fine. Abstract mentions ISL augmented release but no ISL experiments.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "GSL",
+   "LSA-T"
+  ],
+  "new_datasets": [
+   {
+    "name": "LSA-T",
+    "license": "",
+    "url": [
+     "https://github.com/midusi/LSA-T"
+    ],
+    "signed_languages": [
+     "aed"
+    ],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "LSA-T (Dal Bianco et al., IBERAMIA 2022, III-LIDI UNLP): first continuous Argentinian Sign Language translation dataset; 14,880 sentence-level videos (~21.78 h, 103 signers) extracted from the CN Sordos YouTube news channel, with Spanish subtitles and keypoint annotations; full and reduced versions downloadable via the 'lsat' Python package."
+   }
+  ],
+  "metrics": [
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3, Baseline and +Augmentation columns, test BLEU-4 on PHOENIX14T, GSL and LSA-T",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Across multiple sign languages, this strategy yields a modest improvement on a medium-complexity dataset (Phoenix14T), but negligible or negative effects on extremely simple (GSL subset) or extremely sparse (reduced LSA-T subset) settings. These results suggest that LLM-based target output augmentation is not a one-size-fits-all solution; its usefulness depends on properties like vocabulary diversity and data sufficiency.",
+  "comments": "Augmentation uses GPT-4 paraphrases of target sentences (proprietary API); pose-based Signformer-like model."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "paper_id": "9947567ffa7680e7bc227c59bd193ea13993373b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We conduct a variety of experiments on the PHOENIX-2014T (Camgoz et al., 2018) benchmark to verify the effectiveness of our model.",
+ "notes": "Main experiment: Table 2 (signer-independent splits of PHOENIX-2014T, test signers 3/4/7/8, average). Ablation Table 3 is on the same splits and could be included. copied_scores=yes is uncertain: baseline rows carry citations and the CDM (w/o id) numbers equal Table 1, but the paper does not say whether baselines were re-run or taken from Jin & Zhao 2021. No code link in the paper; one web search found no official repository. Paper says 'deaf or hearing-impaired' (not enough for an ethics flag). Visual feature extractor is MMTLB (Chen et al. 2022b) pre-trained for SLR on 'a dataset without unseen signers' (presumably the PHOENIX-2014T training split; not stated).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all rows (Neural-SLT, TSPNet, Joint-SLRT, CDM (w/o. id), MMTLB, SDDA), B@1, B@4 and ROUGE-L for unseen signers 3, 4, 7, 8 and the average; splits as in Table 7.",
+  "compute_requirements": "SDDA requires to be trained on 1 NVIDIA TITAN RTX GPU with 24 GB memory for 30 hours.",
+  "textual_conclusion": "Our experimental results demonstrate our model significantly enhances the performance of SLT in the signer-independent setting, achieving state-of-the-art results without relying on signer identity labels.",
+  "comments": "Uses custom signer-independent re-splits of PHOENIX-2014T (Table 7), not the standard split."
+ }
+}

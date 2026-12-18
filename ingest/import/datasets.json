@@ -1,6 +1,25 @@
 {
  "datasets": [
   {
+   "name": "unnamed-needs-pocketbase-id-1",
+   "license": "",
+   "url": [],
+   "comments": "250 short Russian sentences with expert-annotated Kazakh-Russian Sign Language (K-RSL) conceptual glosses, in three subsets (text-like glosses; merged/omitted prepositions; K-RSL word order only), plus Alice in Wonderland paragraphs glossed in K-RSL by one professional interpreter. Sentences come from data used in Kuznetsova et al. (2022) and Imashev et al. (2020, K-RSL corpus), Nazarbayev University. Text only, no video. Ad-hoc dataset created for 'Evaluating Large Language Models for Text-to-Gloss Translation in Kazakh-Russian Sign Language: A Pilot Study'. The paper says it is public, but no URL is given, so data must be requested from the authors.",
+   "signed_languages": [
+    "rsl"
+   ],
+   "spoken_languages": [
+    "rus"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
    "name": "Matignon-LSF",
    "license": "",
    "url": [
@@ -106,7 +125,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-1",
+   "name": "unnamed-needs-pocketbase-id-2",
    "license": "",
    "url": [],
    "comments": "Kazakh-Russian Sign Language (K-RSL) dataset recorded at Nazarbayev University: 2000 RGB videos (Logitech C920 webcam, green background) by three native-signer professional interpreters; 10 question signs ('what for', 'who', 'which', 'which-2', 'when', 'where (direction)', 'where (location)', 'why', 'how', 'how much') each in statement and question phrases (20 classes), each phrase repeated ten times. ad-hoc dataset created for 'Towards Real-time Sign Language Interpreting Robot: Evaluation of Non-manual Components on Recognition Accuracy'; data must be requested from the authors. K-RSL has no own ISO code; coded as rsl (Russian SL) - check.",
@@ -202,7 +221,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-2",
+   "name": "unnamed-needs-pocketbase-id-3",
    "license": "",
    "url": [
     "https://www.ceskatelevize.cz/ivysilani"
@@ -265,7 +284,26 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-3",
+   "name": "unnamed-needs-pocketbase-id-4",
+   "license": "",
+   "url": [],
+   "comments": "Korean-Korean Sign Language (KSL) parallel corpus of weather forecasts and government emergency announcements (37 emergency subcategories), built in a data project with EQ4ALL (KAIST / EQ4ALL, Kim et al., LREC 2022). Korean text scraped from the web and augmented with GPT-2-based generators, translated into KSL by Deaf signers (studio and crowdsourced videos), annotated with glosses for dominant/non-dominant hand, fingerspelling and non-manual signals. 22,875 unique Korean-KSL pairs, 7,949 unique glosses; split 90:5:5 (21,415/730/730). Paper says the full corpus would be publicly released in late 2022; no URL given. Ad-hoc dataset created for Sign Language Production With Avatar Layering: A Critical Use Case over Rare Words; data must be requested from the authors.",
+   "signed_languages": [
+    "kvk"
+   ],
+   "spoken_languages": [
+    "kor"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "unnamed-needs-pocketbase-id-5",
    "license": "",
    "url": [],
    "comments": "Test set of 100 (98 after removing 2 outliers) sign types randomly selected from the Public DGS Corpus release 3 type list, manually coded in the SL CatForm coding schema (42 variables) from reference videos, independently of HamNoSys, by one annotator (Loy & Morgan, Universität Hamburg). Ad-hoc dataset created for 'HNS2CF: A Mapping Tool from HamNoSys to SL CatForm'; data must be requested from the authors.",
@@ -343,6 +381,27 @@
    "assignees": []
   },
   {
+   "name": "Sign2Vis",
+   "license": "",
+   "url": [
+    "https://sign2vis.github.io/"
+   ],
+   "comments": "Created by Wan et al. (Huazhong University of Science and Technology et al.) for 'Sign2Vis: Automated Data Visualization from Sign Language' (Findings of ACL 2025). 4,007 instances (2,804 train / 601 val / 602 test) pairing synthetic ASL pose videos with Vega-Zero visualization queries and table schemas. Built from the nvBench text-to-vis dataset: English queries refined by GPT-3.5 (text-davinci-003) and converted to pose videos with a pre-trained text-to-pose model (sign.mt). Paper states data and code are hosted at the project homepage.",
+   "signed_languages": [
+    "ase"
+   ],
+   "spoken_languages": [
+    "eng"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
    "name": "Noema+",
    "license": "",
    "url": [],
@@ -383,6 +442,64 @@
    "assignees": []
   },
   {
+   "name": "Znaki",
+   "license": "",
+   "url": [
+    "https://github.com/ai-forever/HandReader"
+   ],
+   "comments": "Russian Sign Language continuous fingerspelling dataset by Surovtsev et al. (DAIMLD/ai-forever), WSLP 2026. 37,252 videos (35.4 h) of 1,593 unique proper names (16 categories, GPT-4o-generated and expert-verified) fingerspelled in Cyrillic by 68 native RSL signers (37 Deaf, 29 hard-of-hearing, 2 interpreters), crowdsourced via TagMe platform with signer qualification and expert validation; sequence-level start/end time annotations; signer- and phrase-disjoint train/val/test split (58/23/19%). Released for research under a restricted-use license (per paper); paper footnote points to https://github.com/ai-forever/HandReader (dataset section marked TBA when checked).",
+   "signed_languages": [
+    "rsl"
+   ],
+   "spoken_languages": [
+    "rus"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "MVSign",
+   "license": "",
+   "url": [
+    "https://huggingface.co/datasets/naaaaapi/MVSign",
+    "https://naaapi.github.io/PHOSA"
+   ],
+   "comments": "Multi-view Chinese Sign Language dataset from PHOSA (Wang, Hu, Zhou, Li; USTC/UT Austin, ECCV 2026). 16 synchronized RGB cameras (2048x2448, 25 fps), 5 native CSL signers, ~23,000 frames (~15 min per signer: 109 basic hand shapes from the Chinese Sign Language Tutorial - 26 letters, 22 numbers, 61 words - plus ~50 daily-life sentences per signer). Annotations: matting, body-part segmentation, 3D keypoints, SMPL-X parameters. IRB approved; released on Hugging Face.",
+   "signed_languages": [
+    "csl"
+   ],
+   "spoken_languages": [
+    "zho"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "unnamed-needs-pocketbase-id-6",
+   "license": "Creative Commons (per paper; variant not stated)",
+   "url": [],
+   "comments": "Monocular in-the-wild sign language videos collected from the Web (CC license), 4 individuals (2 male, 2 female), 1920x1080; 150 training and 150 test frames. Ad-hoc dataset created for 'PHOSA: Photorealistic 3D Sign Avatar Modeling and Benchmark'; data must be requested from the authors. Sign language not stated in the paper.",
+   "signed_languages": [],
+   "spoken_languages": [],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
    "name": "BUTID",
    "license": "",
    "url": [],
@@ -402,7 +519,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-4",
+   "name": "unnamed-needs-pocketbase-id-7",
    "license": "",
    "url": [
     "https://osf.io/q3h6r/"
@@ -412,6 +529,48 @@
     "isr"
    ],
    "spoken_languages": [],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "Bukva",
+   "license": "",
+   "url": [
+    "https://github.com/ai-forever/bukva"
+   ],
+   "comments": "Russian Sign Language fingerspelling (dactyl) alphabet video dataset by Surovtsev et al. (DAIMLD), WSLP 2026 'Bukva: Russian Sign Language Alphabet'. 3,757 HD/FullHD videos of all 33 RSL alphabet letters (incl. 8 dynamic) by 155 signers, crowdsourced via ABC Elementary and Yandex Toloka with an RSL proficiency exam, plus 660 videos from Slovo. Signer-disjoint split: 3,097 train / 660 test (20 test signers). There is an untrimmed version and a trimmed version with an extra 'no sign' class. The authors say it will be released at the GitHub URL.",
+   "signed_languages": [
+    "rsl"
+   ],
+   "spoken_languages": [
+    "rus"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "LSA-T",
+   "license": "",
+   "url": [
+    "https://github.com/midusi/LSA-T"
+   ],
+   "comments": "LSA-T (Dal Bianco et al., IBERAMIA 2022, III-LIDI UNLP): first continuous Argentinian Sign Language translation dataset; 14,880 sentence-level videos (~21.78 h, 103 signers) extracted from the CN Sordos YouTube news channel, with Spanish subtitles and keypoint annotations; full and reduced versions downloadable via the 'lsat' Python package.",
+   "signed_languages": [
+    "aed"
+   ],
+   "spoken_languages": [
+    "spa"
+   ],
    "available": "",
    "on_modal": "",
    "correspondence": "",
@@ -442,7 +601,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-5",
+   "name": "unnamed-needs-pocketbase-id-8",
    "license": "",
    "url": [],
    "comments": "Query set of 105 webcam videos: 20 hearing inexperienced/first-time signers imitating 10 VGT dictionary signs (5 seen in pre-training, 5 unseen), recorded at the 2022 HRI Winterschool in Ghent. Ad-hoc dataset created for 'Querying a sign language dictionary with videos using dense vector search'; data must be requested from the authors.",
@@ -540,7 +699,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-6",
+   "name": "unnamed-needs-pocketbase-id-9",
    "license": "",
    "url": [],
    "comments": "150 English sentences (first 150 sentences of at most 45 characters from the DailyDialog dialogue dataset) manually translated into BSL gloss sequences by the first author (Pinney & Batista-Navarro, University of Manchester). Text-to-gloss test set. Ad-hoc dataset created for 'English2BSL: A Rule-Based System for Translating English into British Sign Language'; data must be requested from the authors.",
@@ -589,6 +748,27 @@
    "signed_languages": [],
    "spoken_languages": [
     "spa"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "FSboard",
+   "license": "CC BY 4.0",
+   "url": [
+    "https://www.kaggle.com/datasets/googleai/fsboard"
+   ],
+   "comments": "FSboard (Georg, Tanzer, Uboweja, Hassan, Shengelia, Sepah, Forbes, Starner; Google & DPAN; CVPR 2025): ASL fingerspelling dataset for mobile text entry, 147 Deaf signers recorded with Pixel 4A selfie cameras; >3.2M characters, 266 hours; phrases = MacKenzie phrase set, random URLs, addresses, phone numbers, names; train/val/test split with unique signers (117/15/15) and no phrase overlap. Faces unblurred. Basis of the Kaggle 'Google - American Sign Language Fingerspelling Recognition' competition.",
+   "signed_languages": [
+    "ase"
+   ],
+   "spoken_languages": [
+    "eng"
    ],
    "available": "",
    "on_modal": "",
@@ -789,6 +969,28 @@
    "assignees": []
   },
   {
+   "name": "iSignos",
+   "license": "",
+   "url": [
+    "http://isignos.uvigo.es/"
+   ],
+   "comments": "iSignos: Interfaz de datos de Lengua de Signos Española (Cabeza and García-Miguel, 2019, Universidade de Vigo). Parallel LSE video / gloss data with Spanish (and English) translations, annotated per the RADIS guidelines. 12 signers in spontaneous conversation, storytelling, elicitation and a web drama: 24 videos, 2h45, 2.7k utterances, 7.5k glosses (1,356 unique). In this paper, glosses were linearised and manually PoS-tagged (UD tags).",
+   "signed_languages": [
+    "ssp"
+   ],
+   "spoken_languages": [
+    "spa",
+    "eng"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
    "name": "1 Million Hands",
    "license": "",
    "url": [
@@ -850,7 +1052,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-7",
+   "name": "unnamed-needs-pocketbase-id-10",
    "license": "",
    "url": [
     "https://tinyurl.com/429hzc85"
@@ -858,6 +1060,44 @@
    "comments": "50 sentence videos (112 sign tokens) extracted from a YouTube Indian Sign Language tutorial by CADREE (2020), 'Simple Sentences in Indian Sign Language part 1', with English translations; segmented with moviepy. Ad-hoc dataset created for 'A Machine Learning-based Segmentation Approach for Measuring Similarity between Sign Languages'; data must be requested from the authors.",
    "signed_languages": [
     "ins"
+   ],
+   "spoken_languages": [
+    "eng"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "ChaLearn OSLWL",
+   "license": "",
+   "url": [],
+   "comments": "One-Shot Learning and Weak Labels (OSLWL) track data of the ECCV 2022 Sign Spotting Challenge (Vazquez Enriquez et al., ECCVW 2022): Spanish Sign Language continuous videos in which occurrences of isolated dictionary query signs must be localised; evaluated with the official average F1. Likely drawn from the LSE_UVIGO dataset (not stated in this paper).",
+   "signed_languages": [
+    "ssp"
+   ],
+   "spoken_languages": [
+    "spa"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "ASLDict",
+   "license": "",
+   "url": [],
+   "comments": "Large-scale ASL dictionary resource collected by Wong et al. (SignMatch, BMVC 2026) from SignASL (www.signasl.org): 48K isolated sign videos covering 24K words/phrases. Release status not stated in the paper; data must be requested from the authors.",
+   "signed_languages": [
+    "ase"
    ],
    "spoken_languages": [
     "eng"
@@ -880,6 +1120,49 @@
    "comments": "iSign: A benchmark for Indian Sign Language processing (Joshi et al., Findings of ACL 2024). 127,237 parallel ISL video / English sentence pairs from Deaf signers and interpreters across India (news, daily conversation, education). Hosted on Hugging Face by Exploration-Lab (IIT Kanpur).",
    "signed_languages": [
     "ins"
+   ],
+   "spoken_languages": [
+    "eng"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "MTV-Test",
+   "license": "",
+   "url": [
+    "https://github.com/XinS0909/CV_ISLR_MTV",
+    "https://drive.google.com/drive/folders/1kkxoCDwlPzYVLiD6NIqL3tJe9LlZdvR-"
+   ],
+   "comments": "Multi-view test set extending MM-WLAuslan for cross-view isolated Auslan sign recognition, by Shen et al. (University of Queensland), ICCV 2025 'Cross-View Isolated Sign Language Recognition via View Synthesis and Feature Disentanglement'. 12.9k videos of MM-WLAuslan glosses recorded by 36 participants (Auslan experts, Deaf signers, volunteers reviewed by 5 Auslan experts) with consumer devices (iPhone, Samsung, Logitech C922 Pro webcams; 10-60 fps), left/right/upward/downward viewpoints, 30 backgrounds. Data and labels via Google Drive links on the project GitHub README.",
+   "signed_languages": [
+    "asf"
+   ],
+   "spoken_languages": [
+    "eng"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "ASLKG",
+   "license": "CC BY-NC-SA 4.0",
+   "url": [
+    "https://github.com/leekezar/ASLKG/blob/main/aslkg.tsv"
+   ],
+   "comments": "American Sign Language Knowledge Graph (Kezar, Munikote, Zeng, Sehyr, Caselli, Thomason; Findings of NAACL 2025): RDF-style knowledge graph of 71,768 facts, 22,931 entities and 160 relations about 5,802 ASL signs and 2,438 English words (phonological, morphological, syntactic, lexical-semantic features), merged from ASL-LEX 2.0, ASL semantic associations, Sem-Lex, ASL Phono, ASLLVD, IPSL, ASL Citizen, WordNet, Empath, LIWC and Lancaster Sensorimotor Norms; links to 174,547 sign video examples from Sem-Lex and ASL Citizen. URL from the paper's hyperlink (data file); repo currently appears unavailable.",
+   "signed_languages": [
+    "ase"
    ],
    "spoken_languages": [
     "eng"
@@ -1072,7 +1355,26 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-8",
+   "name": "Penn Treebank",
+   "license": "",
+   "url": [
+    "https://catalog.ldc.upenn.edu/ldc99t42"
+   ],
+   "comments": "Penn Treebank (LDC99T42), English text corpus; the paper uses the standard preprocessed language-modelling version (Mikolov 2010; 10,002-word vocabulary, no numbers/punctuation) to pre-train English language models before transfer to BSL glosses. Spoken-language-only dataset.",
+   "signed_languages": [],
+   "spoken_languages": [
+    "eng"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "unnamed-needs-pocketbase-id-11",
    "license": "",
    "url": [],
    "comments": "ASL RGB-D dataset recorded with Kinect 2.0 (RGB, depth, skeleton, HD face) at CUNY/RIT (Ye, Tian, Huenerfauth, Liu) with ASL linguists. Sequence videos: 27 videos from 15 fluent signers each performing a sequence of 99 isolated ASL signs; Sentence videos: 100 videos from 14 people (6 ASL students, 8 fluent signers) answering prompts in 1-5 sentences. Annotated by ASL linguists with time spans of each sign (English ID-gloss labels); 27 words used in experiments, 7:3 train/test. Ad-hoc dataset created for 'Recognizing American Sign Language Gestures From Within Continuous Videos' (CVPRW 2018); data must be requested from the authors (release announced 'at the conclusion of our project').",
@@ -1091,7 +1393,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-9",
+   "name": "unnamed-needs-pocketbase-id-12",
    "license": "",
    "url": [],
    "comments": "Greek Sign Language webcam corpus recorded in the SL-ReDu project (Univ. of Thessaly / Athena RC) with a Logitech C615 (640x480, 30 Hz), non-studio conditions: isolated numerals (18 signs, 20 signers x 5 reps, 1,800 videos), isolated non-numerals (36 signs, 17 signers x 5 reps; combined with 7 ITI GSL signers = 4,320 videos), continuous fingerspelling of the 24 Greek letters (12 signers, 1,071 videos). Paper says it 'will become publicly available in the future'; possibly part of the later SL-REDU GSL corpus on Zenodo (https://zenodo.org/records/10211112), unverified. Ad-hoc dataset created for 'Greek Sign Language Recognition for the SL-ReDu Learning Platform'; data must be requested from the authors.",
@@ -1100,6 +1402,27 @@
    ],
    "spoken_languages": [
     "ell"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "2M-Flores-ASL",
+   "license": "",
+   "url": [
+    "https://huggingface.co/datasets/facebook/2M-Flores-ASL"
+   ],
+   "comments": "ASL translations with glosses of FLORES sentences released by Meta (related to 2M-Belebele, Costa-jussà et al. 2024, arXiv:2412.08274); hosted on HuggingFace. In this paper only 20 text-gloss pairs are sampled as in-context examples for LLM pseudo-gloss generation.",
+   "signed_languages": [
+    "ase"
+   ],
+   "spoken_languages": [
+    "eng"
    ],
    "available": "",
    "on_modal": "",
@@ -1173,7 +1496,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-10",
+   "name": "unnamed-needs-pocketbase-id-13",
    "license": "",
    "url": [],
    "comments": "Myanmar Sign Language (MSL) gloss – Myanmar Written Language parallel corpus, 3,136 sentence pairs of basic daily conversation, collected from 30 sign language trainers and deaf people (apparently the corpus of Moe, Thu et al. 2018, UCSY/NECTEC); split 2,836 train / 300 test in 'Enhancing Translation of Myanmar Sign Language by Transfer Learning and Self-Training' (MT Summit 2023). No URL given; data must be requested from the authors.",
@@ -1267,7 +1590,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-11",
+   "name": "unnamed-needs-pocketbase-id-14",
    "license": "",
    "url": [],
    "comments": "Synthetic ASL fingerspelling hand pose training sequences generated with the OpenFS frame-wise letter-conditioned generator for words from the Kaggle '479k English words' list (excluding test words); used as additional training data (dagger rows). ad-hoc dataset created for OpenFS: Multi-Hand-Capable Fingerspelling Recognition with Implicit Signing-Hand Detection and Frame-Wise Letter-Conditioned Synthesis; data must be requested from the authors (possibly in the OpenFS repository, unverified).",
@@ -1307,7 +1630,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-12",
+   "name": "unnamed-needs-pocketbase-id-15",
    "license": "",
    "url": [
     "https://sgnify.is.tue.mpg.de"
@@ -1421,7 +1744,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-13",
+   "name": "unnamed-needs-pocketbase-id-16",
    "license": "",
    "url": [],
    "comments": "Official test set of the DSGS-to-German track of the WMT-SLT 2023 shared task on sign language translation (Müller et al., WMT 2023 findings). Not described in detail in the TTIC submission paper; see the findings paper for composition.",
@@ -1483,7 +1806,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-14",
+   "name": "unnamed-needs-pocketbase-id-17",
    "license": "",
    "url": [],
    "comments": "Large corpus of TV broadcast footage (~25 million high-quality frames of human motion) used by Jiang, Camgoz and Bowden (University of Surrey) to train the Skeletor pose-refinement model; 2D poses from OpenPose, uplifted to 3D (50 upper-body joints) with Zelinka et al.'s method. Sign language / source not specified in the paper. Ad-hoc dataset created for Skeletor: Skeletal Transformers for Robust Body-Pose Estimation; data must be requested from the authors.",
@@ -1498,7 +1821,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-15",
+   "name": "unnamed-needs-pocketbase-id-18",
    "license": "",
    "url": [],
    "comments": "Repository of static and dynamic hand gestures of 21 ISL words (11 dynamic, 10 static) under various illumination, 320x240 resolution, created July 2009 at the Robotics and AI Lab, IIIT-Allahabad (Nandy et al., 2010, 'Recognition of isolated Indian sign language gesture in real time'). Mistree et al. (ICON 2020) use 10 dynamic classes: 79 train / 15 val / 27 test videos. No URL given in the paper.",
@@ -1557,7 +1880,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-16",
+   "name": "unnamed-needs-pocketbase-id-19",
    "license": "",
    "url": [],
    "comments": "2,891 Japanese Sign Language syllables taken from Yonekawa (1997) Japanese-JSL dictionary and the 'Our Sign Language' book series (Japanese Federation of the Deaf). 25 JSL natives hand-coded each syllable with Hara's (2016b) coding scheme (type, handshape, location, movement, contact, palm and wrist direction) and labeled it well-formed or ill-formed. Split: train 2,053 well-formed + 538 ill-formed; test 238 + 52. Ad-hoc dataset created for 'Analyzing Well-Formedness of Syllables in Japanese Sign Language' (Yawata et al., IJCNLP 2017); data must be requested from the authors (last author, Daisuke Hara, Toyota Technological Institute).",
@@ -1602,6 +1925,27 @@
     "gsg"
    ],
    "spoken_languages": [],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "NVSign",
+   "license": "",
+   "url": [
+    "https://cogvis-cvssp.github.io/papers/signrefine/"
+   ],
+   "comments": "Introduced by Pelykh, Fish, Mercanoglu Sincan & Bowden (University of Surrey, ECCV 2026, 'SignRefine'). Large-scale dataset of video content natively produced in sign language by Deaf signers (web sources): 44,759 signing segments from 317 longer videos, 78.1 hours of high-resolution video, ~2,184 signers, ~40% multi-party conversational scenes, varied environments and dynamic cameras. Annotations: time-aligned English transcripts, 2D keypoints, per-signer activity scores, depth maps, SMPL/MANO/FLAME parameters; three partitions (incl. appearance-independent test set). British Sign Language (per the paper's Table 1), 12K text vocabulary. No download link found on the project page.",
+   "signed_languages": [
+    "bfi"
+   ],
+   "spoken_languages": [
+    "eng"
+   ],
    "available": "",
    "on_modal": "",
    "correspondence": "",
@@ -1693,7 +2037,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-17",
+   "name": "unnamed-needs-pocketbase-id-20",
    "license": "",
    "url": [
     "https://github.com/Merterm/Modeling-Intensification-for-SLG"
@@ -1853,7 +2197,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-18",
+   "name": "unnamed-needs-pocketbase-id-21",
    "license": "",
    "url": [],
    "comments": "Spanish to Mexican Sign Language glosses corpus (Lara-Ortiz, Fuentes-Aguilar and Chairez, 2025, Scientific Data vol. 12): 3,000 aligned Spanish sentence / MSL gloss sequence pairs with simplified gloss annotations; very short sentences (MSL median ~3 tokens). Described as the only publicly available Spanish-MSL parallel corpus; see the Scientific Data article for access.",
@@ -1914,6 +2258,47 @@
    "assignees": []
   },
   {
+   "name": "unnamed-needs-pocketbase-id-22",
+   "license": "",
+   "url": [
+    "https://sgnify.is.tue.mpg.de/download.php"
+   ],
+   "comments": "SGNify motion-capture evaluation dataset (Forte et al., CVPR 2023, 'Reconstructing signing avatars from video using linguistic priors', MPI-IS): monocular videos of 57 German Sign Language signs with SMPL-X ground truth from motion capture. The standard protocol evaluates the central frames of each sign (2,872 frames). The data has no proper name of its own and is called 'the SGNify motion capture dataset'. Download from the SGNify site.",
+   "signed_languages": [
+    "gsg"
+   ],
+   "spoken_languages": [
+    "deu"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "unnamed-needs-pocketbase-id-23",
+   "license": "",
+   "url": [],
+   "comments": "In-house fingerspelling motion-capture data recorded with a 9-camera Vicon setup and Manus gloves: 8 signers (6 Auslan, 2 ASL) each fingerspelling a curated list of 93 words, retargeted to SMPL-X. Used to train the SignHPoser hand prior. Ad-hoc dataset created for 'DexAvatar: 3D Sign Language Reconstruction with Hand and Body Pose Priors'; data must be requested from the authors (only the trained priors are released).",
+   "signed_languages": [
+    "asf",
+    "ase"
+   ],
+   "spoken_languages": [
+    "eng"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
    "name": "Ghanaian Sign Language Lexicon",
    "license": "CC BY 4.0",
    "url": [
@@ -1933,7 +2318,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-19",
+   "name": "unnamed-needs-pocketbase-id-24",
    "license": "",
    "url": [],
    "comments": "Webcam recordings of 10 participants (many with little or no signing experience) each performing the same 20 signs from the Ghanaian Sign Language lexicon; collected by Fragkiadakis, Nyst & van der Putten (2020, 'Signing as input for a dictionary query', LREC SL workshop); used as query set (8 participants kept) in 'Sign and Search: Sign Search Functionality for Sign Language Lexica'; availability unknown, data must be requested from the authors.",
@@ -2040,7 +2425,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-20",
+   "name": "unnamed-needs-pocketbase-id-25",
    "license": "",
    "url": [
     "https://github.com/Merterm/signed-dialogue"
@@ -2072,6 +2457,27 @@
    ],
    "spoken_languages": [
     "ben"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "FSL-NM Corpus",
+   "license": "",
+   "url": [
+    "https://www.sign-lang.uni-hamburg.de/lrec/data/fslnmcorpus.html"
+   ],
+   "comments": "Filipino Sign Language Non-Manuals Corpus (Rivera & Ong, De La Salle University, sign-lang@LREC 2018): Kinect v2 recordings (color, depth, face tracking AUs) of 5 FSL signers each signing 50 sentences (5 per class) labelled with non-manual signal types: sentence types (statement, question, exclamation), degrees of adjectives (absence, presence, high presence) and emotions (happy, sad, stationary danger, fast-approaching danger), annotated by an FSL expert. No public download found; ad-hoc dataset created for 'Recognizing Non-manual Signals in Filipino Sign Language'; data must be requested from the authors.",
+   "signed_languages": [
+    "psp"
+   ],
+   "spoken_languages": [
+    "eng"
    ],
    "available": "",
    "on_modal": "",
@@ -2114,6 +2520,48 @@
    ],
    "spoken_languages": [
     "zho"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "FS23K",
+   "license": "",
+   "url": [
+    "https://taeinkwon.com/projects/fs23k"
+   ],
+   "comments": "Chan, Kwon & Zisserman (VGG Oxford, BMVC 2026): BSL fingerspelling annotations on BOBSL BBC broadcast videos, built by iterative semi-supervised re-annotation of the Transpeller pseudo-labels seeded with CSLR annotations: 133,909 fingerspelling temporal boundaries, 23,073 words with letter-level frame annotations, 139K letters, ~10 hours, 27 signers. Project page links to BOBSL page for data; requires BOBSL access.",
+   "signed_languages": [
+    "bfi"
+   ],
+   "spoken_languages": [
+    "eng"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "Transpeller",
+   "license": "Same terms as BOBSL (per repository README)",
+   "url": [
+    "https://github.com/prajwalkr/transpeller"
+   ],
+   "comments": "BSL fingerspelling annotations on BOBSL from Prajwal et al., 'Weakly-supervised fingerspelling recognition in British Sign Language videos' (BMVC 2022): ~157K automatically obtained (mouthing-based) pseudo-labelled fingerspelled words for training and ~5K semi-manually verified test words; downloaded via script in the Transpeller repo with BOBSL credentials.",
+   "signed_languages": [
+    "bfi"
+   ],
+   "spoken_languages": [
+    "eng"
    ],
    "available": "",
    "on_modal": "",
@@ -2287,7 +2735,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-21",
+   "name": "unnamed-needs-pocketbase-id-26",
    "license": "",
    "url": [],
    "comments": "Swiss German Sign Language (DSGS) Sentence Repetition Test dataset: 12 sentences of varying difficulty, repeated by 10 native signers (training) and 14 learners (evaluation), multi-view video recordings; learner videos rated by 8 native DSGS raters on six criteria with a 3-point scale (SMILE II project, University of Surrey / UZH / HfH Zurich). Ad-hoc dataset created for 'Modelling the Distribution of Human Motion for Sign Language Assessment'; data must be requested from the authors.",
@@ -2348,7 +2796,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-22",
+   "name": "unnamed-needs-pocketbase-id-27",
    "license": "",
    "url": [
     "https://github.com/imics-lab/tlas-gloss2text"
@@ -2631,7 +3079,26 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-23",
+   "name": "SCOPE",
+   "license": "",
+   "url": [],
+   "comments": "SCOPE dataset (Liu, Zhang, Ren, Huang, Yu, Xu; ShanghaiTech University; AAAI 2025): Chinese Sign Language dialogue dataset with context, 59,231 dialogue sequences, 72.4 hours, 12 Deaf signers, ~5k gloss vocabulary; video, gloss annotations and Chinese dialogue texts; recorded in lab at 640x480, 30 fps, four signers per text; random 80/5/15 train/dev/test split. Announced as public; code/supplement at https://github.com/Godheritage/SCOPE (dataset location not verified).",
+   "signed_languages": [
+    "csl"
+   ],
+   "spoken_languages": [
+    "zho"
+   ],
+   "available": "",
+   "on_modal": "",
+   "correspondence": "",
+   "contact_dates": [],
+   "permission_to_reproduce": "",
+   "permission_model_weights": "",
+   "assignees": []
+  },
+  {
+   "name": "unnamed-needs-pocketbase-id-28",
    "license": "",
    "url": [],
    "comments": "LIBRAS (Brazilian Sign Language) fingerspelling landmark dataset created by Medronha, Lima, Claudio, Kupssinskü, Barros (PUCRS) for LERMO (AAAI-24 student abstract). Five actors performed each alphabet letter (25 classes) plus two control signs (thumbs up/down) for 20 s each. MediaPipe hand landmarks (21 points, x/y) were extracted from the images. Includes flipped images and augmentation (rotation, inclination, resizing), undersampled to 500 samples per class per version. Actor 5 is the test set. Ad-hoc dataset created for 'LERMO: A Novel Web Game for AI-Enhanced Sign Language Recognition'; data must be requested from the authors.",
@@ -2734,7 +3201,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-24",
+   "name": "unnamed-needs-pocketbase-id-29",
    "license": "",
    "url": [],
    "comments": "Subtitled ASL sign news videos collected from the web by Li, Yu, Xu, Petersson, Li (ANU) for 'Transferring Cross-Domain Knowledge for Video Sign Language Recognition' (CVPR 2020). The videos have English subtitles, about 300 frames per video on average. Sign clips are mined with a sliding-window I3D classifier for the WLASL/MSASL vocabularies. The paper gives no source, size or availability. Ad-hoc dataset created for 'Transferring Cross-Domain Knowledge for Video Sign Language Recognition'; data must be requested from the authors.",
@@ -2753,7 +3220,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-25",
+   "name": "unnamed-needs-pocketbase-id-30",
    "license": "",
    "url": [],
    "comments": "DGS mouthing dataset 'M' by Pham & Avramidis (DFKI): video clips of the 15 most frequent-enough mouthings extracted from the Public DGS Corpus (3rd release) using its mouthing annotation timestamps; 500 clips per class (7,500 total), split 8:1:1 (400/50/50 per class; 397 train after balancing), 640x360 at 50 fps, cropped to 96x96 mouth region; labels are German words. Ad-hoc dataset created for 'Transfer Learning from Visual Speech Recognition to Mouthing Recognition in German Sign Language'; data must be requested from the authors (or re-extracted from the DGS Corpus).",
@@ -2806,7 +3273,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-26",
+   "name": "unnamed-needs-pocketbase-id-31",
    "license": "",
    "url": [],
    "comments": "BSL evaluation benchmark introduced in 'BackTranslation2.0' (Cory et al., Univ. of Surrey, ECCV 2026). Four subsets: Human Sentence Repetition Task recordings (6 signers of differing proficiency x 6 sentences), Known Corruptions (6 sentences x 6 signers x 3 corruption types: missing non-manuals, wrong word order, wrong handshape), Synthetic Productions from 6 systems (SignGAN, SignSplat, SignStream, SignSparK, GUAVA, Wan2.1), and a directionality/topographic spatial-grammar set. Rated by 20 deaf and hearing participants on 5-point Likert scales (understandability, overall quality) plus anomaly flags. ad-hoc dataset created for BackTranslation2.0 - A Linguistically Motivated Metric to Assess Sign Language Production; data must be requested from the authors.",
@@ -2891,7 +3358,7 @@
    "assignees": []
   },
   {
-   "name": "unnamed-needs-pocketbase-id-27",
+   "name": "unnamed-needs-pocketbase-id-32",
    "license": "",
    "url": [],
    "comments": "Japanese - Japanese Sign Language news corpus built by NHK Science and Technology Research Laboratories from daily NHK sign language news programs (from April 2009): ~133k sentence pairs of Japanese transcriptions, JSL videos and JSL gloss transcriptions (incl. Nodding, Pointing, Classifier markers) by native JSL transcribers; 18 casters (11 deaf, 7 hearing interpreters). Split 130,215/1,000/2,000 at random. Ad-hoc dataset created for 'Machine Translation from Spoken Language to Sign Language using Pre-trained Language Model as Encoder'; data must be requested from the authors.",

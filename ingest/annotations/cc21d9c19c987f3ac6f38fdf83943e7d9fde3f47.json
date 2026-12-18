@@ -1,0 +1,39 @@
+{
+ "paper_id": "cc21d9c19c987f3ac6f38fdf83943e7d9fde3f47",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experimental results on How2Sign and OpenASL benchmarks show that our proposed AttnSign consistently outperforms existing methods.",
+ "notes": "The abstract stresses both benchmarks, so Tables 1 (How2Sign) and 2 (OpenASL) are both main. Table 1 reports B-1 to B-4; Table 2 reports only B-1 and B-4. BLEU is computed with SacreBLEU. YouTube-ASL is used for SFT in the '+YT' settings (catalogue spelling 'Youtube-ASL'). Baseline rows carry citations and dashes for missing values, so they are clearly copied, while zero-shot VLM rows were presumably run by the authors. The paper says 'Code will be released'; a web search found no repo. Table 5 (OOD transfer and 100 in-the-wild YouTube clips) is secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "How2Sign",
+   "OpenASL",
+   "Youtube-ASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (How2Sign; AttnSign rows in the H2S-only and H2S+YT blocks vs. baselines; B-1..B-4, ROUGE-L, BLEURT) and Table 2 (OpenASL; AttnSign with and without YouTube-ASL; B-1, B-4, ROUGE-L, BLEURT)",
+  "compute_requirements": "SFT: batch size of 64 on 8× NVIDIA A100 GPUs, taking approximately 12 hours in the H2S-only setting and 6 days in the full H2S+YT setting. RL: Training runs for 2 epochs on the 10K in-domain samples take approximately 8 hours.",
+  "textual_conclusion": "AttnSign achieves competitive performance on both How2Sign and OpenASL, showing that explicitly steering visual attention toward where and when sign-linguistic content occurs is a useful strategy for adapting a general-purpose VLM to SLT.",
+  "comments": "Backbone InternVL-2.5-1B. Table 5 generalization results are secondary."
+ }
+}

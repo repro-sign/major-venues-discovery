@@ -1,0 +1,8 @@
+{
+ "paper_id": "e5536a1d62a225eb8f7e69159a276557d5339754",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this paper we focus on linking the published products in order to provide users access to corpus and corpus-based dictionary in various, interrelated ways.",
+ "notes": "Resource-linking report on the Public DGS Corpus and the DW-DGS dictionary; no computational method, no experiments. 'Paper is not on Sign Language Processing' would also fit; chose the no-experiments reason because the instructions list corpus reports under criterion 3.",
+ "fields": {}
+}

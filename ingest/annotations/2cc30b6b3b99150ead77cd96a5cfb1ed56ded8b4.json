@@ -1,0 +1,60 @@
+{
+ "paper_id": "2cc30b6b3b99150ead77cd96a5cfb1ed56ded8b4",
+ "decision": "include",
+ "reason": "",
+ "evidence": "As shown in Table 10, our method outperforms the baselines across all evaluation metrics.",
+ "notes": "Photorealistic 3D Gaussian sign avatar driven by SMPL-X (rendering task, image metrics). Borderline on 'below linguistic level' but matches the existing 'Pose-to-video' tag, so included. Data captured with a 16-camera synchronized RGB rig (specialized), but MVSign is released (Hugging Face link on project page) and monocular web videos are also evaluated, so not excluded for hardware. Project page https://naaapi.github.io/PHOSA says 'Code (coming soon)' - no code link, so code_repos N/A. MVSign license unknown. In-the-wild web videos: 4 signers, CC-licensed, sign language not stated (left signed_languages empty). SGNify mocap dataset used only for Table 3 (SMPL-X fitting, secondary), not listed. Human evaluation with Deaf participants (Tables 8, 9).",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production",
+   "Avatar systems"
+  ],
+  "sub_area_of_slp": [
+   "Pose-to-video"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "MVSign",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "MVSign",
+    "license": "",
+    "url": [
+     "https://huggingface.co/datasets/naaaaapi/MVSign",
+     "https://naaapi.github.io/PHOSA"
+    ],
+    "signed_languages": [
+     "csl"
+    ],
+    "spoken_languages": [
+     "zho"
+    ],
+    "comments": "Multi-view Chinese Sign Language dataset from PHOSA (Wang, Hu, Zhou, Li; USTC/UT Austin, ECCV 2026). 16 synchronized RGB cameras (2048x2448, 25 fps), 5 native CSL signers, ~23,000 frames (~15 min per signer: 109 basic hand shapes from the Chinese Sign Language Tutorial - 26 letters, 22 numbers, 61 words - plus ~50 daily-life sentences per signer). Annotations: matting, body-part segmentation, 3D keypoints, SMPL-X parameters. IRB approved; released on Hugging Face."
+   },
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "Creative Commons (per paper; variant not stated)",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [],
+    "comments": "Monocular in-the-wild sign language videos collected from the Web (CC license), 4 individuals (2 male, 2 female), 1920x1080; 150 training and 150 test frames. Ad-hoc dataset created for 'PHOSA: Photorealistic 3D Sign Avatar Modeling and Benchmark'; data must be requested from the authors. Sign language not stated in the paper."
+   }
+  ],
+  "metrics": [
+   "PSNR",
+   "SSIM",
+   "LPIPS"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 10, all rows (SplattingAvatar, GaussianAvatar, AnimatableGS, EVA, Mmlphuman, Ours), multi-view MVSign and monocular web-video settings, PSNR/SSIM/LPIPS on full, hand and face regions.",
+  "compute_requirements": "Our framework is implemented with PyTorch and all experiments are performed on a single NVIDIA 3090 GPU.",
+  "textual_conclusion": "Extensive experiments on MVSign dataset and in-the-wild sign videos demonstrate that our method achieves strong performance both quantitatively and qualitatively.",
+  "comments": "Ablations (Tables 2-7) and SMPL-X fitting comparison on SGNify mocap data (Table 3) are secondary. User study with Deaf participants in Tables 8-9."
+ }
+}

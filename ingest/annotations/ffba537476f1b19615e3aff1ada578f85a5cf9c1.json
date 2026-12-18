@@ -1,0 +1,7 @@
+{
+ "paper_id": "ffba537476f1b19615e3aff1ada578f85a5cf9c1",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper presents a first step towards a multilingual display system in the form of a case study, and as such is limited in scope",
+ "notes": "Avatar synthesis case study (LSF/DGS/GSL via AZee + Paula); results are a video and informal expert feedback on classifiers; no numbers. Conclusion says testing with the Deaf community is still needed."
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "c0070f58db5b0c775035de40cf81475e6ec63ea1",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We present the current status of a new ontology for representing constitutive elements of Sign Languages (SL).",
+ "notes": "Ontology/Linked Data resource paper; no computational SL processing and no experiments either."
+}

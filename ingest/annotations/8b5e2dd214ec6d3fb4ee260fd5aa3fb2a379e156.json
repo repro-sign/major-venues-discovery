@@ -1,0 +1,8 @@
+{
+ "paper_id": "8b5e2dd214ec6d3fb4ee260fd5aa3fb2a379e156",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper outlines the iterative development of the Kazakh-Russian Sign Language interpreting avatar, ongoing improvements to the evaluation instrument, and a comparative analysis of this instrument with another evaluation method designed to attain the same objective.",
+ "notes": "All results are from user studies with deaf participants (Godspeed questionnaire, thermometer scales, sorting tasks, eye tracking, Friedman tests); no automatic metrics. Excluded because the main experiment is human evaluation only.",
+ "fields": {}
+}

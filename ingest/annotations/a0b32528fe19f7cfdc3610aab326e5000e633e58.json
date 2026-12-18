@@ -1,0 +1,8 @@
+{
+ "paper_id": "a0b32528fe19f7cfdc3610aab326e5000e633e58",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We annotated syntactic, semantic, and prosodic properties of the found instances of quotation.",
+ "notes": "Purely linguistic corpus study of quotation in RSL (manual ELAN annotation, frequency counts); no computational method.",
+ "fields": {}
+}

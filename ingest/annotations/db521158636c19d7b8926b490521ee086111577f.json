@@ -1,0 +1,7 @@
+{
+ "paper_id": "db521158636c19d7b8926b490521ee086111577f",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "In general, form observations are done on videos with the naked eye, which is the case in the work reported here",
+ "notes": "Manual linguistic analysis deriving AZee production rules for LSF multiplicity (Mocap1, Rosetta-LSF); coverage percentages are manual counts, no computational method/system."
+}

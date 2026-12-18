@@ -1,0 +1,50 @@
+{
+ "paper_id": "1c0b401f9b393a8c0f5d9ecd342e7b577e281ed2",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our SLT model achieves an 8.77 higher BLEU-4 score and a 4.57 higher ROUGE-L score over those of our baseline model.",
+ "notes": "Main experiment = Table 4: Korean text -> KSL gloss translation (Baseline Transformer, A = named entity transformation, B = KLUE-BERT encoder, A+B), validation and test. The avatar part has only a human evaluation (4 KSL users, Likert naturalness/accuracy, named-entity identification rate, Figure 6 / Tables 5-6); I set includes_human_evaluation=yes because that evaluation judges the output of the same SLT model (via the avatar). 'Avatar systems' added to area since the paper's framing is avatar-based SLP; checker may drop it. Dataset: new Korean-KSL weather/emergency corpus (EQ4ALL data project, 22,875 pairs), not named in the paper; it may be identical or related to the later AI Hub disaster-safety KSL release, but this could not be verified, so a new unnamed record was added. Code: none in paper; one web search found no official repo. Acknowledgement uses 'hearing impaired' (grant title) only -> ethical concerns no. KLUE-BERT is a pretrained model only, not listed as a dataset.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Avatar systems"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "kvk"
+    ],
+    "spoken_languages": [
+     "kor"
+    ],
+    "comments": "Korean-Korean Sign Language (KSL) parallel corpus of weather forecasts and government emergency announcements (37 emergency subcategories), built in a data project with EQ4ALL (KAIST / EQ4ALL, Kim et al., LREC 2022). Korean text scraped from the web and augmented with GPT-2-based generators, translated into KSL by Deaf signers (studio and crowdsourced videos), annotated with glosses for dominant/non-dominant hand, fingerspelling and non-manual signals. 22,875 unique Korean-KSL pairs, 7,949 unique glosses; split 90:5:5 (21,415/730/730). Paper says the full corpus would be publicly released in late 2022; no URL given. Ad-hoc dataset created for Sign Language Production With Avatar Layering: A Critical Use Case over Rare Words; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4, all rows (Baseline, A, B, A+B), validation and test columns, BLEU-1 to BLEU-4 and ROUGE-L.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Through the experiments, we obtained high translation scores (41.46 BLEU-4 and 66.03 ROUGE-L), though there is still some gap with user evaluation scores.",
+  "comments": "Translation output is KSL gloss sequences; avatar animation is produced by EQ4ALL's proprietary avatar player and evaluated only by humans."
+ }
+}

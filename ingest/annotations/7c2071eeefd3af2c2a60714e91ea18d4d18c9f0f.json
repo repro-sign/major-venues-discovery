@@ -1,0 +1,7 @@
+{
+ "paper_id": "7c2071eeefd3af2c2a60714e91ea18d4d18c9f0f",
+ "decision": "exclude",
+ "reason": "Requires specialized hardware",
+ "evidence": "To amass this corpus, we design a wearable data glove equipped with 2 Inertial Measurement Units (IMUs) and 10 flex sensors.",
+ "notes": "Main system relies on custom data-glove sensor data (fused with skeletons from USTC-CSL videos). The paper gives no URL or statement that the WW-CSL glove data is released, so the hardware exception does not apply. If the data turns out to be public, reconsider (it has quantitative results: Table 3, accuracy/precision/recall/F1). The paper also says 'hearing-impaired people' (not enough for an ethics flag)."
+}

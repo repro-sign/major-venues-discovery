@@ -1,0 +1,7 @@
+{
+ "paper_id": "28cba809cde1cddbf1a40a30009f1234c1a73b3e",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper reports on an innovative method to create more realistic lip postures.",
+ "notes": "Avatar lip rig method description; no evaluation at all (future work: test animations with the Deaf community). Could arguably also be 'not SLP' (animation rigging, no sign language data), but no-quantitative-experiments clearly applies."
+}

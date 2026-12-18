@@ -1,0 +1,40 @@
+{
+ "paper_id": "e8dd2e6a9f155fb17b153594f71deb91a29f5b07",
+ "decision": "include",
+ "reason": "",
+ "evidence": "SSVP-SLT achieves state-of-the-art finetuned and zero-shot gloss-free SLT per- formance on the How2Sign dataset, outper- forming the strongest respective baselines by over 3 BLEU-4.",
+ "notes": "Main experiment = Table 2 (How2Sign test, 'We present our main results in Table 2'). Youtube-ASL is used for pretraining and finetuning in Table 2, so listed. DailyMoth-70h (new dataset introduced by the paper, CC BY-NC, released at the repo) is used only in Table 3 (blurring ablation) and was NOT listed; add it as a new dataset if the checker considers the blurring study part of the main experiment. 'BLEU' column is SacreBLEU (= BLEU-4 per abstract) -> 'BLEU' per naming convention. Area: considered adding 'Unsupervised / representation learning' (self-supervised MAE pretraining) but evaluation is purely translation; left out. Copied scores: baseline rows (Lin et al., Tarres et al., Uthus et al.) carry citations and no re-run is described, so 'yes' (not explicitly stated). Repo URL extracted as 'ssvp slt' in text (underscore lost); verified https://github.com/facebookresearch/ssvp_slt resolves.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/facebookresearch/ssvp_slt"
+  ],
+  "datasets": [
+   "How2Sign",
+   "Youtube-ASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU",
+   "ROUGE-L",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (How2Sign test set, BLEU-1/2/3, BLEU, ROUGE-L, BLEURT): all 'Ours' rows (SSVP-SLT pretrained on H2S, YT, YT+H2S with each finetuning configuration, and SSVP-SLT-LSP YT+H2S 600->200, best 15.5 BLEU); baseline rows are from cited papers.",
+  "compute_requirements": "Our longest pretraining run in full precision (fp32) took approximately two weeks on 64 A100 GPUs. On Youtube-ASL (+ How2Sign), pretraining took ∼20 minutes (SSVP-SLT) / 30 minutes (SSVP-SLT-LSP) per effective epoch on 64 A100 or 128 V100 GPUs. On How2sign or DailyMoth-70h, an effective epoch of SSVP-SLT pretraining took ∼3 minutes. Finetuning and evaluating T5 and BART on Youtube-ASL (+ How2Sign) took ∼8 and 4 minutes, respectively, per epoch on 32 V100 GPUs.",
+  "textual_conclusion": "We introduce SSVP-SLT, a novel, scalable, and privacy-aware SLT method that leverages masked autoencoding on anonymized video. It achieves state-of-the-art ASL-to-English translation performance on the How2Sign benchmark, outperforming the best previous models in the finetuned and zero-shot setting by over 3 BLEU.",
+  "comments": "Main results on How2Sign (Table 2); DailyMoth-70h blurring study (Table 3) and ablations (Tables 4-7) are secondary."
+ }
+}

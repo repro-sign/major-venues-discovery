@@ -1,0 +1,41 @@
+{
+ "paper_id": "7eb99db8175579472dd5d09da5704fade9f53e38",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate several open-source and proprietary VLMs on the WLASL300 benchmark.",
+ "notes": "Main experiment taken as Table 1 (zero-shot multi-class ISLR on WLASL300 test, 668 videos); Table 2 (binary yes/no with HandSpeak gloss descriptions, F1/TP/FP...) and Table 3 (dataset-knowledge prompting, PID metric) treated as secondary follow-up analyses. Handspeak (catalogue 'Handspeak') is only used in Table 2, so not listed. Princeton WordNet (Miller 1994) is used to build synonym lists for the synonym-aware metric in Table 1; not listed as a dataset because it is an English lexical resource and the catalogue 'WordNet' record points to the Sign WordNet (different resource) - checker may decide otherwise. Table 1 also reports runtime (time/video, total hours); not added as a metric. No training: pure zero-shot prompting of off-the-shelf VLMs incl. proprietary APIs (GPT-5, Gemini) - reproduction of those rows depends on API model versions. SOTA 89.97% (DSLNet) is only cited in the caption, not a table row, hence copied_scores no.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/VaJavorek/WLASL_LLM"
+  ],
+  "datasets": [
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "Synonym-aware top-1 accuracy"
+  ],
+  "new_metrics": [
+   {
+    "name": "Synonym-aware top-1 accuracy",
+    "url": [],
+    "comments": "Top-1 exact-match accuracy where a predicted gloss also counts as correct if it is a WordNet synonym of the ground-truth gloss (or another WLASL gloss synonymous with it)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: all VLM rows and input formats, WLASL300 test split (668 videos), Top-1 and Top-1 + Syn. accuracy",
+  "compute_requirements": "All open-source VLMs were executed locally on a single NVIDIA H100 GPU using Hugging Face transformers [38] with mixed precision and automatic device placement. (Proprietary models GPT-5/Gemini queried via official APIs; per-video and total runtimes given in Table 1.)",
+  "textual_conclusion": "Our experiments on the WLASL300 benchmark show that current open-source VLMs perform poorly on direct multi-class sign recognition when used purely with prompt-based inference.",
+  "comments": "Zero-shot evaluation only (no training); Tables 2-3 (binary matching, dataset-knowledge prompting) are secondary analyses."
+ }
+}

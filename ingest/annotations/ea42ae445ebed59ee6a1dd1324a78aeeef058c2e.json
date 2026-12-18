@@ -1,0 +1,34 @@
+{
+ "paper_id": "ea42ae445ebed59ee6a1dd1324a78aeeef058c2e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Two task-specific models: Signer-Invariant Conformer (SI split, Table 1) and Multi-Scale Fusion Transformer (US split, Table 2), both on Isharah-1000 (subset of Isharah). Prior-work rows marked * are copied from the Isharah paper [7]; own baselines re-implemented. Table extraction garbled; numbers quoted only from prose (SI test WER 13.07, dev 7.31; US test 47.78, dev 55.08). Code URL from abstract (spaces removed): https://github.com/rezwanh001/MSLR-Pose86K-CSLR-Isharah - not opened. Keypoint extractor (86 landmarks) not named.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/rezwanh001/MSLR-Pose86K-CSLR-Isharah"
+  ],
+  "datasets": [
+   "Isharah CSLR"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (Isharah-1000 Signer-Independent split) and Table 2 (Isharah-1000 Unseen-Sentences split): rows 'Signer-Invariant Conformer' (Table 1) and 'Multi-Scale Fusion Transformer' (Table 2) plus own baselines, dev and test WER.",
+  "compute_requirements": "All models were trained for 100 to 675 epochs with a batch size of 16, distributed across two NVIDIA A6000 GPUs.",
+  "textual_conclusion": "Our findings on the Isharah-1000 benchmark reveal the efficiency of this approach, with both models achieving new standards. The proposed conformer model significantly reduced absolute WER by 13.53% on the SI challenge.",
+  "comments": "Uses the Isharah-1000 subset (1,000 sentences, 15,000 videos) with the official SI and US splits of the SignEval 2025 challenge."
+ }
+}

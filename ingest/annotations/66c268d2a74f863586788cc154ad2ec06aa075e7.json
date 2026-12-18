@@ -1,0 +1,7 @@
+{
+ "paper_id": "66c268d2a74f863586788cc154ad2ec06aa075e7",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "we propose a compact graph representation for NVS. We couple this with novel residual graph CNN architectures and show that, when trained on spatio-temporal NVS data for object classification",
+ "notes": "Neuromorphic (event camera) object classification; ASL-DVS (24 static ASL letters recorded with a DAVIS240c event camera) is one of six benchmark datasets (with N-MNIST, MNIST-DVS, N-Caltech101, CIFAR10-DVS, N-CARS). Sign language is peripheral. Would also fail on specialized hardware were it SLP, but the dataset is released (https://github.com/PIX2NVS/NVS2Graph)."
+}

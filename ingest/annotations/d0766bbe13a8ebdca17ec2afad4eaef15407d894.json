@@ -1,0 +1,34 @@
+{
+ "paper_id": "d0766bbe13a8ebdca17ec2afad4eaef15407d894",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We trained a DenseNet-121 using this type of in- put and compared it with other skeleton-based deep learn- ing methods using a large-scale American Sign Language (ASL) dataset, WLASL.",
+ "notes": "Main experiment taken as WLASL-100 (Table 2), since title/abstract stress WLASL and AUTSL/LSM are introduced as 'We evaluated the effectiveness of our model on...'. If the checker considers AUTSL (Table 3) and the LSM dataset of Mejia-Perez et al. 2022 (Table 4) part of the main experiment, add AUTSL (catalogue name 'AUTSL') and a new record for the LSM dataset (not in catalogue). Metric: paper says 'categorical top-1 accuracy' (only top-1 reported) -> 'top-1 accuracy'. Used 'WLASL' (convention covers WLASL100 subset). Copied scores: baseline rows carry citations and no re-run is described. ImageNet pre-trained init not listed (rule). Code URL from abstract, checked it resolves.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/davidlainesv/SL-TSSI-DenseNet"
+  ],
+  "datasets": [
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (WLASL-100 test set, top-1 accuracy): rows 'SL-TSSI-DenseNet (ours)' (73.02) and 'SL-TSSI-DenseNet (ours) + DA' (81.47); baseline rows are copied from cited papers. Table 5 (ablation on WLASL-100, pre-training/augmentation) gives the same two numbers as models C and D.",
+  "compute_requirements": "The experiments were carried out using an NVIDIA DGX workstation with a V100 GPU.",
+  "textual_conclusion": "Our model offers superior performance than other skeleton-based models in the WLASL-100 dataset. Furthermore, using data augmentation, it can overcome RGB-based models while being less complex, in terms of size.",
+  "comments": "Main results on WLASL-100 (Table 2); AUTSL (Table 3) and the Mexican Sign Language dataset (Table 4) are secondary."
+ }
+}

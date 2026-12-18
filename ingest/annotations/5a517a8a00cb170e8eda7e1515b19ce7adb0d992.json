@@ -1,0 +1,7 @@
+{
+ "paper_id": "5a517a8a00cb170e8eda7e1515b19ce7adb0d992",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "we present HandX, a unified foundation spanning data, annotation, and evaluation",
+ "notes": "Text-to-bimanual hand motion generation from mocap/egocentric/HOI data; sign language appears only in related work (BOBSL3DT, sign language datasets cited), no sign language data used in experiments."
+}

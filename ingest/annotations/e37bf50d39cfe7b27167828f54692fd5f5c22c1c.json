@@ -1,0 +1,46 @@
+{
+ "paper_id": "e37bf50d39cfe7b27167828f54692fd5f5c22c1c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experimental results show that MS-MAE achieves competitive or superior performance on a range of isolated sign language recognition benchmarks and gloss-free sign language translation tasks across several sign languages.",
+ "notes": "Main experiment covers both downstream tasks named in the abstract: ISLR (Table 1: WLASL, ASL Citizen, Slovo, JSL Corpus) and gloss-free SLT (Table 3: PHOENIX14T, CSL-Daily; Table 5: How2Sign), all after self-supervised pretraining on YouTube-ASL (subtitles not used). Tables 2, 4, 8, 9 and Fig. 2 are secondary analyses. ISLR metric is called 'top-k recall' (Rec@1/Rec@5) = top-1/top-5 accuracy for single-label classification. Slovo results are on the validation set (no test set). JSL Corpus = Bono et al. 2014 colloquial corpus; authors extracted their own word-level ISLR subset (not released, as far as stated) - matched to existing 'JSL Corpus' record. Copied scores: baselines SignBERT, MASA, Sign2GPT, VAP, C2RL, SignLLMs, SSVP-SLT, SHuBERT, T5 carry citations (ST-GCN/ST-GCN++ re-run) -> yes. Compute statement inconsistent: Sec 4.1 says 8 H100 GPUs, Appendix D says 8 nodes each with an NVIDIA GH200; both copied. Table 3 reports punctuation-corrected scores with uncorrected in parentheses. Code: none in paper, one web search found none -> N/A.",
+ "fields": {
+  "area_of_slp": [
+   "Unsupervised / representation learning",
+   "Recognition",
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos",
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Youtube-ASL",
+   "WLASL",
+   "ASL Citizen",
+   "Slovo",
+   "JSL Corpus",
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (ISLR top-1/top-5 on WLASL, ASL Citizen, JSL Corpus test and Slovo validation; rows Ours (DiffMask, MR=0.5), Ours (SameMask, MR=0.5) vs. ST-GCN*, ST-GCN++, SignBERT, MASA); Table 3 (gloss-free SLT on P14T and CSL-Daily test, BLEU-1, BLEU-4, ROUGE-L; rows Ours (Flat Concatenation), Ours (Per-time-step averaging) vs. baselines); Table 5 (How2Sign, same metrics).",
+  "compute_requirements": "Our pretraining takes approximately 14 hours with 8 H100 GPUs. (Appendix D: We conducted pretraining on 8 nodes, each equipped with an NVIDIA GH200 Grace Hopper Superchip, for approximately 14 hours.)",
+  "textual_conclusion": "Experimental results demonstrate that pretraining solely on ASL videos significantly boosts performance in both ISLR and SLT tasks across different sign languages. In ISLR, our approach outperforms other methods trained only on the target data.",
+  "comments": "Slovo ISLR results are on the validation split."
+ }
+}

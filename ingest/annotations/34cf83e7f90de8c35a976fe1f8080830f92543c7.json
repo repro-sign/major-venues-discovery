@@ -1,0 +1,51 @@
+{
+ "paper_id": "34cf83e7f90de8c35a976fe1f8080830f92543c7",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We use a TSM (Temporal Shift Module) block to handle static and dynamic signs effectively, achieving 83.6% top-1 accuracy with real-time inference on CPU only.",
+ "notes": "Mainly a dataset paper, but Table 2 is a real baseline experiment with numbers, so included. The experiments use the trimmed Bukva version with an extra 'no sign' class (34 classes; 3,182 train / 680 test). Bukva includes 660 dactyl videos taken from Slovo, so Slovo is listed as borderline. The dataset-capacity ablation (Sec. 5.2) gives numbers only in the text and is secondary. 'Latency' refers to the inference time column (ms on a MacBook M1 Pro, single core). The paper says it will be released 'upon acceptance'. The code repo URL comes from the paper's footnote; I did not open it to check its content. Bukva's license is unknown.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated fingerspelling videos"
+  ],
+  "code_repos": [
+   "https://github.com/ai-forever/bukva"
+  ],
+  "datasets": [
+   "Bukva",
+   "Slovo"
+  ],
+  "new_datasets": [
+   {
+    "name": "Bukva",
+    "license": "",
+    "url": [
+     "https://github.com/ai-forever/bukva"
+    ],
+    "signed_languages": [
+     "rsl"
+    ],
+    "spoken_languages": [
+     "rus"
+    ],
+    "comments": "Russian Sign Language fingerspelling (dactyl) alphabet video dataset by Surovtsev et al. (DAIMLD), WSLP 2026 'Bukva: Russian Sign Language Alphabet'. 3,757 HD/FullHD videos of all 33 RSL alphabet letters (incl. 8 dynamic) by 155 signers, crowdsourced via ABC Elementary and Yandex Toloka with an RSL proficiency exam, plus 660 videos from Slovo. Signer-disjoint split: 3,097 train / 660 test (20 test signers). There is an untrimmed version and a trimmed version with an extra 'no sign' class. The authors say it will be released at the GitHub URL."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "Latency"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all six models (ResNet-18, ResNet-50, MobileNetV2, MobileOne S0/S1/S2 with TSM), top-1 accuracy on the Bukva test set (trimmed version with 'no sign' class); inference time optional",
+  "compute_requirements": "The models are trained on two Tesla V100 with 32GB VRAM, using a batch size of 16 for each card. It is sufficient for all models to converge in 80 epochs. (Inference: All models are tested on a MacBook M1 Pro using a single core.)",
+  "textual_conclusion": "Baseline experiments with the TSM block demonstrated that a lightweight MobileNetV2 model achieves 83.6% top-1 accuracy with real-time CPU inference, while the ablation study confirmed the importance of both the number of samples and the diversity of signers.",
+  "comments": ""
+ }
+}

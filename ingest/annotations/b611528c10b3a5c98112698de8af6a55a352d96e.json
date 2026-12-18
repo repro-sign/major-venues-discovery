@@ -1,0 +1,32 @@
+{
+ "paper_id": "b611528c10b3a5c98112698de8af6a55a352d96e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our model achieves a Word Error Rate (WER) of 49.4% on the validation set",
+ "notes": "Pose-only CSLR on the MSLR 2025 challenge Task 2 (unseen sentences), a subset of Isharah (Isharah-1000, Saudi SL). Mapped to catalogue 'Isharah CSLR'. Table 1 RGB baselines are 'results reported in the original Isharah dataset paper' (copied, and on possibly different splits). Test-set WER 55.28% only in text (Sec. 4.5, challenge server). No code in paper; one web search found no official repo.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Isharah CSLR"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (row 'Ours', dev WER 49.4) and Table 2 (ablation rows), unseen-sentence dev set of MSLR 2025 Task 2 (Isharah subset), WER. Optionally test WER 55.28 (Sec. 4.5, challenge server).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our ablation studies demonstrate that localized temporal decoding significantly improves performance in data-sparse and sentence-disjoint scenarios, and that multi-stream encoding provides complementary benefits by capturing fine-grained motion patterns. On a large-scale benchmark, our method achieves validation performance that is competitive with prior RGB-based systems, underlining the potential of pose-only inputs in efficient CSLR.",
+  "comments": "Baseline rows in Table 1 are copied from the Isharah paper and use different splits; only 'Ours' and Table 2 are re-runnable."
+ }
+}

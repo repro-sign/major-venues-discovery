@@ -1,0 +1,36 @@
+{
+ "paper_id": "8c81b84b904b16aea5324efa8f8c1441a98243e4",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We fine-tune a pose-based model from Amer- ican Sign Language (ASL) to Indian Sign Language (ISL) and decompose the transfer across its encoder, decoder, and articulator streams.",
+ "notes": "Main experiment taken as Table 1 (ASL->ISL transfer decomposition, headline 3.61 BLEU-4). Table 2 (ASL vs CSL source with fixed decoder; uses OpenASL and CSL-Daily checkpoints) is also stressed in the abstract; I kept it secondary - add OpenASL/CSL-Daily if the checker counts Table 2 as main. How2Sign and CSL-News are listed because the transferred Uni-Sign checkpoint was pre-trained on them (by Li et al., not the authors) - borderline. chrF for Table 1 is only in Appendix A ('Per-condition chrF'). Training on a 23,921-clip subsample of iSign with self-made video-level splits (19,093/2,396/2,432). No code link in paper; one web search found none.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "iSign",
+   "How2Sign",
+   "CSL-News"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "chrF"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (all rows: Encoder + decoder, Encoder only (frozen), Decoder only, Hand/Body/Face stream only, Neither (scratch)), iSign test split (own video-level split of a 23,921-clip subsample), BLEU-4 mean ± std over seeds; matching chrF in Appendix A 'Per-condition chrF'.",
+  "compute_requirements": "Every condition trains for 20 epochs with AdamW (Loshchilov and Hutter, 2019) under a one-cycle schedule at peak learning rate 3 × 10−4, effective batch 8, and bf16 autocast, on a single 16 GB or 24 GB consumer GPU.",
+  "textual_conclusion": "The matched encoder-decoder pair reaches 3.61 ± 0.12 BLEU-4 over three seeds, while either component alone performs close to training from scratch.",
+  "comments": "Uses public Uni-Sign pose-only checkpoints (how2sign/openasl/csl_daily) fine-tuned on iSign; Table 2 (source-language comparison) and later analyses are secondary.",
+  "notes": ""
+ }
+}

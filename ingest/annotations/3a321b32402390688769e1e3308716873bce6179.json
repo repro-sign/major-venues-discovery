@@ -1,0 +1,7 @@
+{
+ "paper_id": "3a321b32402390688769e1e3308716873bce6179",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Our current choice of models for each module or task is primarily opportunistic, driven by availability rather than performance metrics or user evaluations.",
+ "notes": "System demo paper (sign.mt app); only usage statistics (users, GitHub stars, search clicks), no evaluation of translation quality."
+}

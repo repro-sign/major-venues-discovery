@@ -1,0 +1,55 @@
+{
+ "paper_id": "023ae29b936bc880c0134f75bf25b4d76370122a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "The paper says the 'dataset and code' are publicly available but gives no URL; a web search found no repository, so code_repos is N/A and the dataset URL is empty. Dataset has no name: 250 Russian sentences with K-RSL glosses from Kuznetsova et al. (2022) / Imashev et al. (2020, the K-RSL corpus), plus Alice in Wonderland paragraphs. K-RSL has no ISO 639-3 code of its own, so rsl (Russian SL) is used; please check. The 'Exact Match' column (sentence-level, all 0.000 on paragraphs) is mapped to 'Sentence Correct Rate'. It is NOT the catalogue's 'EXACT MATCH' (a gloss-overlap measure); add a new metric if that mapping is wrong. Table 2 is the full table and Table 1 a subset of it. Copilot was only tried informally on the first 20 sentences and is left out.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "rsl"
+    ],
+    "spoken_languages": [
+     "rus"
+    ],
+    "comments": "250 short Russian sentences with expert-annotated Kazakh-Russian Sign Language (K-RSL) conceptual glosses, in three subsets (text-like glosses; merged/omitted prepositions; K-RSL word order only), plus Alice in Wonderland paragraphs glossed in K-RSL by one professional interpreter. Sentences come from data used in Kuznetsova et al. (2022) and Imashev et al. (2020, K-RSL corpus), Nazarbayev University. Text only, no video. Ad-hoc dataset created for 'Evaluating Large Language Models for Text-to-Gloss Translation in Kazakh-Russian Sign Language: A Pilot Study'. The paper says it is public, but no URL is given, so data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "METEOR",
+   "chrF",
+   "BERTScore",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "WER",
+   "Sentence Correct Rate",
+   "TER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (consolidated results; Table 1 is a subset), all four LLMs (GPT-4-turbo, Grok 3, Deepseek-V3, Gemini 20 Flash) on Set 1, Set 2, Set 3 and Fairytale paragraphs; METEOR, chrF, BERTScore, BLEU-1..4, ROUGE-L, WER, Exact Match, TER. Prompt: 'Convert each Russian sentence into a conceptual K-RSL gloss, preserving all punctuation'.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "This pilot study is the first to evaluate LLMs for K-RSL Text2Gloss, demonstrating Gemini 20 Flash’s efficacy for short glosses and Deepseek-V3’s strength for complex texts. These findings highlight LLMs’ potential to automate gloss production, improving accessibility for deaf signers in Kazakhstan.",
+  "comments": "Zero-shot prompting of commercial LLMs (GPT-4-turbo, Grok 3, Deepseek-V3, Gemini 2.0 Flash); model versions and dates are not given."
+ }
+}

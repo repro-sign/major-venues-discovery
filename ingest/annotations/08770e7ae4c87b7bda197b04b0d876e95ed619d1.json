@@ -1,0 +1,4 @@
+{"paper_id": "08770e7ae4c87b7bda197b04b0d876e95ed619d1", "decision": "exclude", "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We created a web-based tool for annotating the articulatory features of signs (handshape, location, movement and orientation). [...] We used the SL adaptation of the Swadesh list (Woodward, 2000) and applied lexicostatistic and phylogenetic methods to a sample of 23 SLs coded using the web-based tool",
+ "notes": "Manual annotation tool + lexicostatistics/cluster analysis of manually coded signs (sign-linguistic typology). No automatic processing of sign units and no automatic-metric evaluation, so 'Does not have quantitative experiments' would also apply.",
+ "fields": {}}

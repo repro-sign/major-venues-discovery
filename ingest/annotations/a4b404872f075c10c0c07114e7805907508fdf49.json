@@ -1,0 +1,37 @@
+{
+ "paper_id": "a4b404872f075c10c0c07114e7805907508fdf49",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Sub-area: Text-to-gloss from the fixed list; the paper's novel Text-to-HamNoSys (T2H) task and Text-to-Gloss-to-HamNoSys (T2G2H) have no fixed tag (could add 'Text-to-HamNoSys' if the platform allows). mDGS/MineDGS is a subset of the Public DGS Corpus (Meine DGS) created following Saunders et al. 2022, mapped to catalogue 'DGS Corpus'; HamNoSys comes from the corpus providers' gloss dictionary (not clearly DW-DGS, not listed). Metrics: paper says 'Rouge (F1-score)' without saying ROUGE-L -> 'ROUGE'. Table 4 copies baseline scores of Stoll 2018, Saunders 2020, Li 2021, Moryossef 2021; Table 5 copies Saunders 2022. Text tables are garbled (Table 5 numbers at bottom of page 7); did not need numbers. Code: no repository in paper; one web search found none. Uses 'Sign language production aims to bridge the gap between hearing and Deaf communities' - not flagged.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "DGS Corpus",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 5 (mDGS: T2G, T2G2H, T2H best models vs. Saunders et al. 2022; dev and test, BLEU-1..4 and ROUGE) and Table 4 (PHOENIX14T Text-to-Gloss: baseline and best model vs. prior work, dev and test). Tables 1-3 are the mDGS ablations (embeddings, tokenizers, hand-shape supervision) that lead to the best models.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Additionally, we have shown that translation can be improved by training the model to jointly predict hand shape and HamNoSys. We achieved a BLEU-4 score of 26.99 and 25.09, a new state-of-the-arts for SLT on the mDGS and PHOENIX14T datasets.",
+  "comments": "mDGS (MineDGS) is a sentence-aligned subset of the Public DGS Corpus with glosses and HamNoSys, built following Saunders et al. (CVPR 2022). T2H results only on mDGS (no HamNoSys for PHOENIX14T)."
+ }
+}

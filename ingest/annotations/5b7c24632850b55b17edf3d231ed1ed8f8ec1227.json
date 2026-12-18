@@ -1,0 +1,4 @@
+{"paper_id": "5b7c24632850b55b17edf3d231ed1ed8f8ec1227", "decision": "exclude", "reason": "Does not have quantitative experiments",
+ "evidence": "Testing sessions with professionals highlight relevant use cases for their professional practices.",
+ "notes": "System description of a French-LSF concordancer over a manually aligned database (40 brèves); only qualitative use cases, no numeric results.",
+ "fields": {}}

@@ -1,0 +1,80 @@
+{
+ "paper_id": "5391c3001dcc61a97a2f669622fb07848750e433",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Experiments on ASL-Citizen dictionary retrieval, ChaLearn OSLWL dictionary-to-continuous sign matching, and using BOBSL's CSLR2 evaluation for automatic sign annotation demonstrate strong generalisation across datasets, tasks and sign languages.",
+ "notes": "Three equally weighted evaluations (Tables 5, 6, 7) form the main experiment; Table 4/8/9/11 are ablations. Training data: BSL Corpus annotations + BSL SignBank (Phase 1), pseudo-labels on BOBSL, YouTube-SL-25 BSL/ASL subsets incl. YouTube-ASL, with BslDict and ASLDict dictionaries (Phase 2). 'YouTube-SL-25' catalogue entry was proposed for the JSL subset only; here the BSL and ASL subsets are used - checker may want to update languages. Paper treats YouTube-ASL and YouTube-SL-25 (ASL portion) somewhat interchangeably; both listed. ChaLearn OSLWL: the paper names it only via the ECCV 2022 Sign Spotting Challenge; I believe the underlying data is LSE_UVIGO but the paper does not say so, so I used the paper's name; no URL given. ASLDict is a new author-collected resource from signasl.org; paper gives no release URL. BOBSL CSLR2 test annotations mapped to 'BOBSL-CSLR' (alternative catalogue entry 'CSLR-TEST'). Metrics: R@1/R@5 mapped to 'R@K'; DCG new; avg F1 -> 'F1'; F1@0.1/0.25/0.5 -> 'Segmental F1@IoU'. Code URL taken from the project page (opened). Compute: only acknowledges Isambard-AI resources, no hardware/time.",
+ "fields": {
+  "area_of_slp": [
+   "Spotting / glossing",
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Dictionary-based sign spotting"
+  ],
+  "code_repos": [
+   "https://github.com/ryanwongsa/signmatch"
+  ],
+  "datasets": [
+   "ASL Citizen",
+   "ChaLearn OSLWL",
+   "BOBSL",
+   "BOBSL-CSLR",
+   "BSL Corpus",
+   "BSL SignBank",
+   "BslDict",
+   "ASLDict",
+   "YouTube-SL-25",
+   "Youtube-ASL"
+  ],
+  "new_datasets": [
+   {
+    "name": "ChaLearn OSLWL",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ssp"
+    ],
+    "spoken_languages": [
+     "spa"
+    ],
+    "comments": "One-Shot Learning and Weak Labels (OSLWL) track data of the ECCV 2022 Sign Spotting Challenge (Vazquez Enriquez et al., ECCVW 2022): Spanish Sign Language continuous videos in which occurrences of isolated dictionary query signs must be localised; evaluated with the official average F1. Likely drawn from the LSE_UVIGO dataset (not stated in this paper)."
+   },
+   {
+    "name": "ASLDict",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Large-scale ASL dictionary resource collected by Wong et al. (SignMatch, BMVC 2026) from SignASL (www.signasl.org): 48K isolated sign videos covering 24K words/phrases. Release status not stated in the paper; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "DCG",
+   "R@K",
+   "F1",
+   "WER",
+   "mean intersection over union (mIoU)",
+   "Segmental F1@IoU"
+  ],
+  "new_metrics": [
+   {
+    "name": "DCG",
+    "url": [],
+    "comments": "Discounted Cumulative Gain of the rank of the correct dictionary entry in retrieval, following the ASL Citizen evaluation protocol (Desai et al., 2023)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 5 (ASL-Citizen dictionary retrieval, rows Ours (Pose)/Ours (RGB) vs. baselines, DCG, R@1, R@5); Table 6 (ChaLearn OSLWL, Ours (RGB)/Ours (Pose), avg F1); Table 7 (BOBSL test vs. CSLR2 annotations, Ours rows with/without subtitle, mIoU, F1@0.1/0.25/0.5, WER).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Across ASL-Citizen dictionary retrieval, ChaLearn OSLWL sign matching, and BOBSL automatic annotation evaluated using CSLR2 labels, we showed that the learned representation transfers beyond the initial supervised vocabulary to new datasets, tasks, and sign languages. The model generalises from BSL and ASL supervision to Spanish Sign Language sign matching, while also supporting large-scale automatic annotation through dictionary-guided retrieval.",
+  "comments": "Three evaluation tasks of equal weight (Tables 5, 6, 7), all zero-shot with the Phase-2 model; Phase 2 training relies on pseudo-labels on BOBSL and YouTube-SL-25 (BSL/ASL subsets)."
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "paper_id": "39c6076a1284324282d6234c033ef1539c959039",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we perform extensive experiments on four public benchmark datasets, i.e., NMFs-CSL, SLR500, MSASL and WLASL.",
+ "notes": "Main experiment = comparison with state of the art on the four benchmarks (Tables 3, 8, 9, 10). SLR500 mapped to catalogue 'USTC-CSL' (its comments say the record covers the isolated 500-word subset); '(redundant) CSL-500' also exists, avoid it. STB and HANDS17 (hand-pose feasibility, Tables 1-2) and MSASL ablations (Tables 4-7) are secondary. Pre-training uses the training data of the same four datasets. Baseline rows carry citations and several have '-' entries, so copied_scores=yes. No code in paper; one web search found no official repository (only the SignBERT+ follow-up paper). Table text was readable from extraction; did not render pages.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "NMFs-CSL",
+   "USTC-CSL",
+   "MS-ASL",
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-2 accuracy",
+   "top-5 accuracy",
+   "Per-class accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (NMFs-CSL, Total/Confusing/Normal, top-1/2/5), Table 8 (MSASL100/200/1000, per-instance and per-class top-1/5), Table 9 (WLASL100/300/2000, per-instance and per-class top-1/5), Table 10 (SLR500 accuracy); rows Ours (H), Ours (H + P), Ours (H + R) and baselines.",
+  "compute_requirements": "In our experiment, all the models are implemented by PyTorch [39] and trained on NVIDIA RTX 3090.",
+  "textual_conclusion": "Experiment results demonstrate the effectiveness of both self-supervised learning and imported hand prior. Furthermore, we achieve state-of-the-art performance on all benchmarks with a notable gain.",
+  "comments": "Main results are the four benchmark comparisons; hand-pose feasibility on STB/HANDS17 and MSASL ablations are secondary."
+ }
+}

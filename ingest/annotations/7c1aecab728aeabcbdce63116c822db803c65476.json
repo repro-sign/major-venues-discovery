@@ -1,0 +1,8 @@
+{
+ "paper_id": "7c1aecab728aeabcbdce63116c822db803c65476",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This work has so far resulted in a publicly available data- set of 1819 GSL signs and 2230 DGS signs from existing language resources being linked to 4214 and 969 OMW synsets respectively",
+ "notes": "Resource-creation paper (semi-automatic linking of GSL/DGS lexicon entries to Open Multilingual Wordnet synsets, manually validated). Only coverage statistics (Table 1), no evaluation of a method with automatic metrics. Could arguably also fail criterion 2 (lexicographic work, video not processed computationally).",
+ "fields": {}
+}

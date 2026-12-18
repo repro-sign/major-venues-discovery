@@ -1,0 +1,40 @@
+{
+ "paper_id": "5a65e6184d18cd93ccbaa4d940a27749358ef824",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Area: Generation / production (text/gloss to 3D skeleton pose); also tagged Translation since whole sentences are transformed and evaluated with BLEU/ROUGE via back-translation (Text-to-pose is in the Translation sub-area list) - drop Translation if production-only is preferred. Main experiment taken as Table 3 (T2P vs T2G2P, end-to-end is the title focus) plus Table 2 (Gloss-to-Pose augmentation ablation). Table 1 (Text-to-Gloss symbolic transformer, with copied Stoll et al. scores) treated as secondary, so copied_scores=no. Back-translation SLT model (Camgoz et al. 2020) is retrained on PHOENIX14T poses. 'ROUGE' unspecified in paper. No compute stated (only an NVIDIA GPU grant thanks). Code URL from paper abstract, not opened.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production",
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose",
+   "Gloss-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/BenSaunders27/ProgressiveTransformersSLP"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (T2P vs T2G2P, PHOENIX14T dev and test, back-translation BLEU-1..4 and ROUGE) and Table 2 (Gloss-to-Pose progressive transformer with data augmentation variants: Base, Future Prediction, Just Counter, Gaussian Noise, FP&GN).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our experiments showed the importance of several data augmentation techniques to reduce model drift and improve SLP performance. Furthermore, we have shown that a direct text to pose translation configuration can outperform a gloss intermediary model, meaning SLP models are not limited to only training on data where expensive gloss annotation is available.",
+  "comments": "Evaluation is by back-translation: a sign-to-text SLT model (Camgoz et al. 2020) trained on PHOENIX14T skeleton poses translates the produced poses back to German text. Table 1 (Text-to-Gloss) is secondary."
+ }
+}

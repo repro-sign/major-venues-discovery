@@ -1,0 +1,20 @@
+{"paper_id": "ff03fe2efa8e0283f06098e9f1ae41b76e66efec", "decision": "include", "reason": "", "evidence": "",
+ "notes": "Main experiment = Table 1 (PHOENIX-2014, WER + DEL/INS) and Table 2 (PHOENIX-2014T, WER only), Group 1/2 baseline rows cite references -> copied. PHOENIX-2014T used here for recognition (glosses), catalogue name PHOENIX-2014-T. VAE pretrained on PHOENIX-14 training glosses only; ResNet18 pretrained visual module not listed. Deletion/Insertion rate only in Table 1. 'deaf community' wording only -> no ethics flag.",
+ "fields": {
+  "area_of_slp": ["Recognition"],
+  "sub_area_of_slp": ["Continuous signing videos"],
+  "code_repos": ["https://github.com/binbinjiang/CVT-SLR"],
+  "datasets": ["PHOENIX-2014", "PHOENIX-2014-T"],
+  "new_datasets": [],
+  "metrics": ["WER", "Deletion rate", "Insertion rate"],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX-2014, dev/test DEL/INS and WER) and Table 2 (PHOENIX-2014T, dev/test WER), rows Ours1-Ours4 vs the baselines; headline row Ours4 (w/ VAE+Contra).",
+  "compute_requirements": "And 1 NVIDIA A100 80GB GPU is used.",
+  "textual_conclusion": "To prove the proposed CVT-SLR framework, extensive quantitative experiments and qualitative analysis are conducted, showing that our single-cue CVT-SLR not only outperforms single-cue baselines by a large margin but also surpasses SOTA multi-cue methods.",
+  "comments": "",
+  "notes": ""
+ }}

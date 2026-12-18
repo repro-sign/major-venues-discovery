@@ -1,0 +1,53 @@
+{
+ "paper_id": "6e7bc8d9f9c1183ab6d95874ff78d79ba163d6a5",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Despite its simplicity, our approach outperforms previous state-of-the-art gloss-free frameworks on two SLT benchmarks and achieves competitive results compared to gloss-based methods.",
+ "notes": "Main experiment = Table 4 (PHOENIX14T) and Table 5 (How2Sign); abstract stresses 'two SLT benchmarks', so both covered. CSL-Daily (Appendix Table 12) treated as secondary. 2M-Flores-ASL only supplies 20 text-gloss in-context examples for prompting the LLM on How2Sign (Appendix A.1); listed because borderline. Papers states ROUGE [Lin 2004] without specifying variant -> 'ROUGE'. BLEU1-4 columns reported. No code URL in paper; one web search found no official repo; NeurIPS checklist claims open access but gives no link. Paper uses 'deaf and hard-of-hearing', no ethical issue. Compute only 'All experiments are conducted using 8 GPUs' (NeurIPS checklist), GPU type not given.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "How2Sign",
+   "2M-Flores-ASL"
+  ],
+  "new_datasets": [
+   {
+    "name": "2M-Flores-ASL",
+    "license": "",
+    "url": [
+     "https://huggingface.co/datasets/facebook/2M-Flores-ASL"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "ASL translations with glosses of FLORES sentences released by Meta (related to 2M-Belebele, Costa-jussà et al. 2024, arXiv:2412.08274); hosted on HuggingFace. In this paper only 20 text-gloss pairs are sampled as in-context examples for LLM pseudo-gloss generation."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (PHOENIX14T, rows PGG-SLT (mBART) and PGG-SLT (Gemma2), dev and test, BLEU1-4 and ROUGE) and Table 5 (How2Sign, same rows and metrics); baseline rows are cited from other papers.",
+  "compute_requirements": "All experiments are conducted using 8 GPUs.",
+  "textual_conclusion": "Despite its simplicity, our approach outperforms previous state-of-the-art gloss-free frameworks on two SLT benchmarks and achieves competitive results compared to gloss-based methods.",
+  "comments": "Main results on PHOENIX-2014-T (Table 4) and How2Sign (Table 5); CSL-Daily results in Appendix Table 12 are secondary. Pseudo glosses are generated with Gemini 1.5 Pro (closed LLM)."
+ }
+}

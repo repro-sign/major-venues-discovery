@@ -1,0 +1,55 @@
+{
+ "paper_id": "b2c1eab0def122da62ce9f44915a6f750de72b0b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "In this research, an analysis and recognition of non-manual signals in Filipino Sign Language are performed.",
+ "notes": "Kinect v2 is not specialized hardware. Area: classification of facial non-manual signals (sentence type, degree of adjective, emotion) from peak frames; I used Recognition with free tag 'Non-manual marker detection' rather than one of the Recognition sub-areas - checker may prefer 'Continuous signing videos'. Emotion classes are borderline linguistic, but sentence types/degrees are linguistic. Main experiment spread over three categories: Tables 6/9/12 plus best GA results reported only in text (Sec. 5.1-5.4). Which cross-validation partitioning (by participants 5-fold or by sentences 10-fold) gives the summary numbers is not stated. 'Kappa' not specified; assumed Cohen's kappa (new metric). Dataset name FSL-NM Corpus taken from the sign-lang@LREC Anthology page (https://www.sign-lang.uni-hamburg.de/lrec/data/fslnmcorpus.html), not from the paper itself; no download/licence found. Signers were 5 third-year FSL students (2-4 yrs experience), not stated to be Deaf in Sec 2.2 although abstract says 'Deaf participants'. No code found.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Non-manual marker detection"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "FSL-NM Corpus"
+  ],
+  "new_datasets": [
+   {
+    "name": "FSL-NM Corpus",
+    "license": "",
+    "url": [
+     "https://www.sign-lang.uni-hamburg.de/lrec/data/fslnmcorpus.html"
+    ],
+    "signed_languages": [
+     "psp"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Filipino Sign Language Non-Manuals Corpus (Rivera & Ong, De La Salle University, sign-lang@LREC 2018): Kinect v2 recordings (color, depth, face tracking AUs) of 5 FSL signers each signing 50 sentences (5 per class) labelled with non-manual signal types: sentence types (statement, question, exclamation), degrees of adjectives (absence, presence, high presence) and emotions (happy, sad, stationary danger, fast-approaching danger), annotated by an FSL expert. No public download found; ad-hoc dataset created for 'Recognizing Non-manual Signals in Filipino Sign Language'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "Cohen's kappa"
+  ],
+  "new_metrics": [
+   {
+    "name": "Cohen's kappa",
+    "url": [],
+    "comments": "Agreement between predicted and true labels corrected for chance agreement: (p_o - p_e)/(1 - p_e), unweighted."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Feature-based setups with ANN and SVM: Table 6 (Types of Sentences), Table 9 (Degrees of Adjectives), Table 12 (Emotions), Acc. and Kappa; plus the best results after Genetic Algorithm feature selection reported in text (Sec. 5.1-5.4): 76.00%/0.619 ANN for Types of Sentences, 70.89%/0.562 SVM for Degrees of Adjectives, 72.91%/0.639 for Emotions; k-fold cross-validation.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Based on the experiments conducted, AUs are effective in representing different facial structures of the signers, but motions, intensities, and co-occurrences of classes from other categories must also be well-represented. Representing the intensities and co-occurrences by adding classes from other categories as features yielded better performances.",
+  "comments": "Class-based experiments (Tables 5, 8, 11: one-vs-many / one-class-removed) are secondary.",
+  "notes": ""
+ }
+}

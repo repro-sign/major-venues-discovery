@@ -1,0 +1,34 @@
+{
+ "paper_id": "ad9d96b2871afed5c016f6da95da8cbb55e12bcd",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Through extensive evaluations, we show substantial improvements over existing alignment baselines that do not make use of subtitle text embeddings for learning.",
+ "notes": "The main experiment is Table 2 on the BSL-1Kaligned test set: a manually subtitle-aligned subset of BSL-1K (24 programmes; 20 train / 4 test videos). I listed it under BSL-1K because its manual alignments do not appear to be released; the paper releases only the BOBSL test alignment annotations. BslDict is listed as borderline: word pretraining and the I3D features rely on sparse spottings from mouthings and dictionary exemplars (Momeni et al. 2020). BSL Corpus (Table 7) and BOBSL (Table 8) are secondary. 'frame-acc' is mapped to 'Accuracy' (frame-level); create a separate metric if preferred. F1@.10/.25/.50 are mapped to 'Segmental F1@IoU'. No official code found: the project page (robots.ox.ac.uk/~vgg/research/bslalign/) links only the paper, and a web search found no repo by the authors. Baselines appear to be re-run by the authors, e.g. Bull et al. with their public pretrained model. Table 2 numbers are garbled in the text extraction but not needed here.",
+ "fields": {
+  "area_of_slp": [
+   "Alignment"
+  ],
+  "sub_area_of_slp": [
+   "Subtitle alignment"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "BSL-1K",
+   "BslDict"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy",
+   "Segmental F1@IoU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all rows (Saudio, S+audio, sign-spotting heuristics, Bull et al., SAT random subtitle, SAT w/out DTW, SAT), frame-acc and F1@.10/.25/.50 on the BSL-1Kaligned test set",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We presented a Transformer-based approach to synchronise subtitles with sign language video content in interpreted data. We showed that knowledge of subtitle content is essential to effectively align subtitles to signing.",
+  "comments": "Main results on BSL-1Kaligned (Table 2); BSL Corpus (Table 7) and BOBSL (Table 8) results are secondary."
+ }
+}

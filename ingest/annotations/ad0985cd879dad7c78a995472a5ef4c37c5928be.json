@@ -1,0 +1,8 @@
+{
+ "paper_id": "ad0985cd879dad7c78a995472a5ef4c37c5928be",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "At this early stage, the ASL-English parallel corpus has not been used to investigate any research questions and has only recently been introduced to interpreting and translation students.",
+ "notes": "Corpus construction report (importing SRT subtitles into ELAN for the GUDA project); only a qualitative concordance example, no automatic metrics or computational model. Could also be argued 'not SLP' (no computational method beyond scripting).",
+ "fields": {}
+}

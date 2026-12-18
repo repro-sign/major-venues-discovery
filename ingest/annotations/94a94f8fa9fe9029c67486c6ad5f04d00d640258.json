@@ -1,0 +1,4 @@
+{"paper_id": "94a94f8fa9fe9029c67486c6ad5f04d00d640258", "decision": "exclude", "reason": "Does not have quantitative experiments",
+ "evidence": "We provide an account of our work in progress in the development of sign language lexicon entries and sign language lexeme repository entries for SLMT.",
+ "notes": "Work-in-progress description of an RRG + Sign_A XML lexicon and a BML extension for ISL avatar synthesis; no experiments or numerical results anywhere in the paper.",
+ "fields": {}}

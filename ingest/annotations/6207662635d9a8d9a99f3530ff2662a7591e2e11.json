@@ -1,0 +1,36 @@
+{
+ "paper_id": "6207662635d9a8d9a99f3530ff2662a7591e2e11",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our approach achieves promising results, obtaining a BLEU-4 score of 8.58 on the iSign test set, establishing a strong baseline for future ISL translation research.",
+ "notes": "Title stresses Indian SL, so main experiment = Table 1 iSign-10k block only; the Phoenix-14T block of Table 1 and the iSign-Full SLT(GF) run (BLEU-4 0.32) are secondary. iSign-10k is the authors' curated 10K-sample subset of iSign (sentences of 5-15 words, rare-word prioritised), split files released at github.com/Analroy/SpaMo-OF; I listed it under the existing 'iSign' record rather than as a new dataset - checker may prefer a separate record. Code: the paper's only link (https://github.com/Analroy/SpaMo-OF) is given as the dataset link; the README (opened) says it 'contains only the curated dataset splits' and points to upstream SpaMo/MMFlow/GMA for model code, so code_repos=N/A. All baselines re-run by the authors -> copied_scores=no. Metrics: BLEU-1..4 via SacreBLEU and ROUGE-L (table header says 'ROUGH-L'). Table read from rendered page.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "iSign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, iSign-10k block (test set): SLT (GF), GFSLT-VLP, SpaMo, SpaMo-OF (ours); BLEU-1..4 and ROUGE-L.",
+  "compute_requirements": "All experiments are conducted on a single NVIDIA A100 GPU.",
+  "textual_conclusion": "Our experiments on the iSign-10k subset suggest that incorporating optical flow maps enables the model to leverage occluded motion cues more effectively, as captured by GMA (Jiang et al., 2021). As shown in Table 1, our method achieves a BLEU-4 score of 8.58, the highest among all evaluated approaches.",
+  "comments": "Main results on the iSign-10k subset (split files at https://github.com/Analroy/SpaMo-OF); Phoenix-14T results in Table 1 are secondary."
+ }
+}
