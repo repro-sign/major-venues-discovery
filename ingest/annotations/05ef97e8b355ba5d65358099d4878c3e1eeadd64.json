@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "Table 3 is garbled in the text extraction; its rows are prior methods (scores taken from original papers) plus three HandReader variants, columns ChicagoFSWild / ChicagoFSWild+. Letter accuracy = 1 - (S+D+I)/N, i.e. 1 - CER; proposed as a new metric rather than mapping to CER. Code repo from the paper.",
+ "notes": "Table 3 is garbled in the text extraction; its rows are prior methods (scores taken from original papers) plus three HandReader variants, columns ChicagoFSWild / ChicagoFSWild+. Letter accuracy = 1 - (S+D+I)/N, i.e. 1 - CER; proposed as a new metric rather than mapping to CER. Code repo from the paper. [Table re-check: rendered p8; Table 3 confirmed (8 cited prior-method rows copied, 3 HandReader rows; letter accuracy on ChicagoFSWild/ChicagoFSWild+ test), no change]",
  "fields": {
   "area_of_slp": [
    "Recognition"

@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "we perform extensive experiments on four public benchmark datasets, i.e., NMFs-CSL, SLR500, MSASL and WLASL.",
- "notes": "Main experiment = comparison with state of the art on the four benchmarks (Tables 3, 8, 9, 10). SLR500 mapped to catalogue 'USTC-CSL' (its comments say the record covers the isolated 500-word subset); '(redundant) CSL-500' also exists, avoid it. STB and HANDS17 (hand-pose feasibility, Tables 1-2) and MSASL ablations (Tables 4-7) are secondary. Pre-training uses the training data of the same four datasets. Baseline rows carry citations and several have '-' entries, so copied_scores=yes. No code in paper; one web search found no official repository (only the SignBERT+ follow-up paper). Table text was readable from extraction; did not render pages.",
+ "notes": "Main experiment = comparison with state of the art on the four benchmarks (Tables 3, 8, 9, 10). SLR500 mapped to catalogue 'USTC-CSL' (its comments say the record covers the isolated 500-word subset); '(redundant) CSL-500' also exists, avoid it. STB and HANDS17 (hand-pose feasibility, Tables 1-2) and MSASL ablations (Tables 4-7) are secondary. Pre-training uses the training data of the same four datasets. Baseline rows carry citations and several have '-' entries, so copied_scores=yes. No code in paper; one web search found no official repository (only the SignBERT+ follow-up paper). Table text was readable from extraction; did not render pages. [Table re-check: rendered p7, p8; Tables 3, 8, 9, 10 confirmed as described (Table 10 has a single 'Accuracy' column, top-1 per text); baseline rows cite other papers and have '-' entries. No change]",
  "fields": {
   "area_of_slp": [
    "Recognition",

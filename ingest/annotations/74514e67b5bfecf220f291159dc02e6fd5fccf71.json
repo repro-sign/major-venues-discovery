@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "The four datasets are weighted equally in the abstract (Tables 1-4), so all four are listed. The paper gives no code link, and one web search found no official repository. Metric naming: the paper defines ROUGE-L in Sec. 4.1 but labels the table columns 'ROUGE', so I used ROUGE-L. Prior-method rows cite other papers and the caption says some are 'reproduced by [48]/[57]', so the scores are copied. Gray rows (Uni-Sign, YouTube-ASL pretrained) use external data such as CSL-News and YouTube-ASL; RVLF itself does not train on them, so they are not listed. The text extraction garbles the tables; check the PDF. Uses 'deaf and hearing communities' wording, which is fine.",
+ "notes": "The four datasets are weighted equally in the abstract (Tables 1-4), so all four are listed. The paper gives no code link, and one web search found no official repository. Metric naming: the paper defines ROUGE-L in Sec. 4.1 but labels the table columns 'ROUGE', so I used ROUGE-L. Prior-method rows cite other papers and the caption says some are 'reproduced by [48]/[57]', so the scores are copied. Gray rows (Uni-Sign, YouTube-ASL pretrained) use external data such as CSL-News and YouTube-ASL; RVLF itself does not train on them, so they are not listed. The text extraction garbles the tables; check the PDF. Uses 'deaf and hearing communities' wording, which is fine. [Table re-check: rendered p6, p7; Tables 1-4 confirmed: columns ROUGE, B@1-B@4; Tables 1-2 also have a gloss-based section; prior rows cited; no change]",
  "fields": {
   "area_of_slp": [
    "Translation"

@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "All four datasets reported in main comparison tables (abstract lists all four, though highlights PHOENIX14/14-T). 'CSL' = Huang et al. 2018 continuous CSL -> USTC-CSL. Baseline rows cite other papers (likely copied). FLOPs/params reported but no hardware or training time. Text extraction of Table 1 is jumbled; not rendered (no numbers needed for fields).",
+ "notes": "All four datasets reported in main comparison tables (abstract lists all four, though highlights PHOENIX14/14-T). 'CSL' = Huang et al. 2018 continuous CSL -> USTC-CSL. Baseline rows cite other papers (likely copied). FLOPs/params reported but no hardware or training time. Text extraction of Table 1 is jumbled; not rendered (no numbers needed for fields). [Table re-check: rendered p5, p6; Tables 1-3 confirmed (Table 1 PHOENIX14 DEV/TEST del/ins + WER, PHOENIX14-T DEV/TEST WER; Table 2 CSL WER; Table 3 CSL-Daily DEV/TEST WER; baseline rows cite other papers, TCNet (ours) bottom row); no change]",
  "fields": {
   "area_of_slp": [
    "Recognition"

@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "Self-supervised pre-training (MUM) on pose of all four datasets' training sets, then fine-tuned for isolated SLR; area kept as Recognition only (could also add 'Unsupervised / representation learning'). SLR500 = isolated subset of Huang et al. 2018, mapped to USTC-CSL (catalogue entry covers isolated subset; '(redundant) CSL-500' entry avoided). MSASL reported on MSASL100/200/1000 subsets, WLASL on WLASL100/300/2000. Per-instance vs per-class accuracy mapped to top-1/top-5 accuracy + Per-class accuracy. 'Ours (+R)' fuses with I3D / 3D-R50 RGB models. Code: no repo in paper; one web search found none (arXiv/paperswithcode pages only). Text extraction of Tables 2-5 is scrambled; not rendered, no numbers were read for any field.",
+ "notes": "Self-supervised pre-training (MUM) on pose of all four datasets' training sets, then fine-tuned for isolated SLR; area kept as Recognition only (could also add 'Unsupervised / representation learning'). SLR500 = isolated subset of Huang et al. 2018, mapped to USTC-CSL (catalogue entry covers isolated subset; '(redundant) CSL-500' entry avoided). MSASL reported on MSASL100/200/1000 subsets, WLASL on WLASL100/300/2000. Per-instance vs per-class accuracy mapped to top-1/top-5 accuracy + Per-class accuracy. 'Ours (+R)' fuses with I3D / 3D-R50 RGB models. Code: no repo in paper; one web search found none (arXiv/paperswithcode pages only). Text extraction of Tables 2-5 is scrambled; not rendered, no numbers were read for any field. [Table re-check: rendered p6-7; what_to_reproduce made precise: Tables 2-3 have P-I/P-C top-1/top-5, but Table 4 (SLR500) reports only a single top-1 'Accuracy' and Table 5 (NMFs-CSL) only top-1 on Total/Confusing/Normal; baseline rows carry citations so copied_scores=yes confirmed; metrics unchanged]",
  "fields": {
   "area_of_slp": [
    "Recognition"
@@ -29,7 +29,7 @@
   "copied_scores": "yes",
   "includes_human_evaluation": "no",
   "potential_ethical_concerns": "no",
-  "what_to_reproduce": "Tables 2-5 (comparison with state of the art on MSASL, WLASL, SLR500, NMFs-CSL), rows 'Ours' (pose-only) and 'Ours (+R)'; per-instance and per-class top-1/top-5 accuracy on test sets.",
+  "what_to_reproduce": "Tables 2-5 (comparison with state of the art), rows 'Ours' (pose-only) and 'Ours (+R)': Table 2 MSASL100/200/1000 and Table 3 WLASL100/300/2000, per-instance (P-I) and per-class (P-C) top-1/top-5 accuracy; Table 4 SLR500, top-1 accuracy; Table 5 NMFs-CSL, top-1 accuracy on Total/Confusing/Normal.",
   "compute_requirements": "All experiments are implemented by PyTorch and trained on NVIDIA RTX 3090.",
   "textual_conclusion": "Extensive experiments validate the effectiveness of our method, achieving new state-of-the-art performance on all four benchmarks.",
   "comments": "SLR500 in the paper = isolated 500-word subset of USTC-CSL (Huang et al. 2018). Ablations (Tables 6-8, MSASL) are secondary."

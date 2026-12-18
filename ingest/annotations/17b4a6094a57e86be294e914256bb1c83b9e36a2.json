@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "Figure 4 is the results table (Top-1 classification accuracies, rows = K-means cluster sizes, columns = Baseline / Random / Rotate1-3 / Zoom1-3 x SYN amounts); text extraction lost it and the PDF could not be rendered (pdftoppm missing), so the exact layout was not checked. Metric mapped to 'Accuracy' (paper says 'Top 1 Classification accuracies'; catalogue also has 'top-1 accuracy'). Code URL https://github.com/Dragonfly-ASL is a GitHub org given in the paper; not opened. DeepHand model (pre-trained on 1 Million Hands) is only used as a frozen feature extractor, so not listed. Kinect baseline system was replaced by OpenPose on RGB video, so no special hardware.",
+ "notes": "Figure 4 is the results table (Top-1 classification accuracies, rows = K-means cluster sizes, columns = Baseline / Random / Rotate1-3 / Zoom1-3 x SYN amounts); text extraction lost it and the PDF could not be rendered (pdftoppm missing), so the exact layout was not checked. Metric mapped to 'Accuracy' (paper says 'Top 1 Classification accuracies'; catalogue also has 'top-1 accuracy'). Code URL https://github.com/Dragonfly-ASL is a GitHub org given in the paper; not opened. DeepHand model (pre-trained on 1 Million Hands) is only used as a frozen feature extractor, so not listed. Kinect baseline system was replaced by OpenPose on RGB video, so no special hardware. [Table re-check: rendered p7; what_to_reproduce made precise: Random is run at SYN1/3/5/10, Rotate1-3 and Zoom1-3 only at SYN10; cluster sizes K=1,000/2,000/3,000/5,000. Metric kept as 'Accuracy' (only top-1 reported)]",
  "fields": {
   "area_of_slp": [
    "Recognition"
@@ -26,7 +26,7 @@
   "copied_scores": "no",
   "includes_human_evaluation": "no",
   "potential_ethical_concerns": "no",
-  "what_to_reproduce": "Figure 4 (table of top-1 classification accuracies %): Baseline vs. Random, Rotate1-3, Zoom1-3 synthetic-data configurations (SYN1/3/5/10) for each K-means cluster size; leave-one-signer-out cross-validation over 6 signers, 50 ASLLVD signs, front view.",
+  "what_to_reproduce": "Figure 4 (table of top-1 classification accuracies %): rows = K-means cluster sizes K=1,000/2,000/3,000/5,000; columns = Baseline, Random at SYN1/SYN3/SYN5, and at SYN10 Random, Rotate1-3, Zoom1-3; leave-one-signer-out cross-validation over 6 signers, 50 ASLLVD signs, front view.",
   "compute_requirements": "Due to the limited computing resource capacity (256G of RAM) and the way the baseline system was implemented, we could not utilize more than 1,000% synthetic data.",
   "textual_conclusion": "We demonstrated that creating synthetic training data through the simple image manipulation of each frame in ASL video clips helped improve ASLR performance.",
   "comments": "Subset of ASLLVD: 50 hand-picked signs x 6 signers (300 videos), front view only."

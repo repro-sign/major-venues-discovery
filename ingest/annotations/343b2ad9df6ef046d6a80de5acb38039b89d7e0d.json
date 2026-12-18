@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "Two equally weighted contributions (HSG module for CSLR, TCTC pre-training for gloss-free SLT), so main experiment covers both the CSLR comparison tables (5, 6) and the SLT comparison tables (7-10) on all five datasets. Could be narrowed to the CSLR part (PHOENIX14/14T) if a single experiment is preferred. Table 1/2 and appendix tables are ablations. How2Sign/OpenASL use precomputed I3D features from prior work (Tarrés et al.). ROUGE reported as 'ROUGE-L F1 Score' in text, so ROUGE-L. Gloss-to-text included because the Sign2Gloss2Text setting is reported. Table numbers partly garbled in text extraction but structure is clear; not rendered.",
+ "notes": "Two equally weighted contributions (HSG module for CSLR, TCTC pre-training for gloss-free SLT), so main experiment covers both the CSLR comparison tables (5, 6) and the SLT comparison tables (7-10) on all five datasets. Could be narrowed to the CSLR part (PHOENIX14/14T) if a single experiment is preferred. Table 1/2 and appendix tables are ablations. How2Sign/OpenASL use precomputed I3D features from prior work (Tarrés et al.). ROUGE reported as 'ROUGE-L F1 Score' in text, so ROUGE-L. Gloss-to-text included because the Sign2Gloss2Text setting is reported. Table numbers partly garbled in text extraction but structure is clear; not rendered. [Table re-check: rendered p8, p9, p10; Tables 5-10 structure as recorded, baselines carry citations (copied_scores=yes confirmed). Table 5 reports del/ins only for PHOENIX14 (PHOENIX14T has WER only), what_to_reproduce adjusted; table headers say 'ROUGE', kept ROUGE-L per text]",
  "fields": {
   "area_of_slp": [
    "Recognition",
@@ -40,7 +40,7 @@
   "copied_scores": "yes",
   "includes_human_evaluation": "no",
   "potential_ethical_concerns": "no",
-  "what_to_reproduce": "CSLR: Table 5 (PHOENIX14 and PHOENIX14T, dev/test WER and del/ins, row MixSignGraph vs. baselines) and Table 6 (CSL-Daily); SLT: Table 7 (PHOENIX14T, Sign2Gloss2Text, Sign2Text and Gloss-free SLT blocks), Table 8 (CSL-Daily), Table 9 (How2Sign, gloss-free) and Table 10 (OpenASL, gloss-free), dev/test ROUGE and BLEU-1..4, row MixSignGraph/Ours(I3D) vs. baselines.",
+  "what_to_reproduce": "CSLR: Table 5 (PHOENIX14 dev/test WER and del/ins, PHOENIX14T dev/test WER; row MixSignGraph vs. baselines) and Table 6 (CSL-Daily, dev/test WER and del/ins); SLT: Table 7 (PHOENIX14T, Sign2Gloss2Text, Sign2Text and Gloss-free SLT blocks), Table 8 (CSL-Daily), Table 9 (How2Sign, gloss-free) and Table 10 (OpenASL, gloss-free), dev/test ROUGE and BLEU-1..4, row MixSignGraph/Ours(I3D) vs. baselines.",
   "compute_requirements": "In addition, to ensure the model can be trained end-to-end on three 3090 GPUs with 24GB memory, the entire model is trained in half-precision.",
   "textual_conclusion": "Extensive experiments conducted on the current five sign language datasets demonstrate that MixSignGraph surpasses the most current models on multiple sign language tasks across several datasets, without relying on any additional cues.",
   "comments": "Main results cover CSLR (Tables 5-6) and SLT (Tables 7-10) on five datasets; Tables 1-2 and Appendix Tables 13-14 are ablations."

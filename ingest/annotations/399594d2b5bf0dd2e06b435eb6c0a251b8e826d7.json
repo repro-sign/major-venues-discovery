@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "The proposed method achieves a Segmental F1-score of 75.43% at IoU = 0.10 and 57.52% at IoU = 0.50",
- "notes": "Main experiment = full MS-TCN model on PJM Corpus test set (Tables 2/3) plus modality ablation (Table 4), all stressed in abstract. Table 2 (frame-wise per-class P/R/F1) is garbled in text extraction; check PDF. Abstract says fusion gains +13.6 pp, conclusion says +10 pp in F1@50 (inconsistent in paper). Segmental F1@tau is close to the proposed 'mF1S' but not averaged over thresholds, so proposed as a separate metric; merge if preferred. Data: 40-video subset (25 signers) of the PJM Corpus with CLU annotations; unclear whether the CLU tier is in the public Open Repository release. No code found (one web search). Paper mentions LLM-assisted coding.",
+ "notes": "Main experiment = full MS-TCN model on PJM Corpus test set (Tables 2/3) plus modality ablation (Table 4), all stressed in abstract. Table 2 (frame-wise per-class P/R/F1) is garbled in text extraction; check PDF. Abstract says fusion gains +13.6 pp, conclusion says +10 pp in F1@50 (inconsistent in paper). Segmental F1@tau is close to the proposed 'mF1S' but not averaged over thresholds, so proposed as a separate metric; merge if preferred. Data: 40-video subset (25 signers) of the PJM Corpus with CLU annotations; unclear whether the CLU tier is in the public Open Repository release. No code found (one web search). Paper mentions LLM-assisted coding. [Table re-check: rendered p7; Tables 2-4 confirmed (Table 3: F1@10/25/50 = 75.43/69.96/57.52; Table 4: Face Only, Hands Only, Full). Table 2 holds per-class Precision/Recall/F1/Support for Out/Beg/In plus a Macro Average row (0.656/0.700/0.660); Global Accuracy 83.51% and weighted F1 84.95% are only in the text, not in the table. Updated what_to_reproduce accordingly; metrics unchanged]",
  "fields": {
   "area_of_slp": [
    "Segmentation / tokenization"
@@ -51,7 +51,7 @@
   "copied_scores": "no",
   "includes_human_evaluation": "no",
   "potential_ethical_concerns": "no",
-  "what_to_reproduce": "Table 3 (Segmental F1@10/25/50, full model, test set) and Table 4 (modality ablation: Face Only, Hands Only, Full); frame-wise metrics in Table 2 (Accuracy 83.51%, weighted F1 84.95%, per-class P/R/F1).",
+  "what_to_reproduce": "Table 3 (Segmental F1@10/25/50, full model, test set) and Table 4 (modality ablation: Face Only, Hands Only, Full; F1@10/25/50); frame-wise per-class Precision/Recall/F1 and macro average in Table 2 (Global Accuracy 83.51% and weighted F1 84.95% are stated only in the text of Sect. 6.1).",
   "compute_requirements": "N/A",
   "textual_conclusion": "Our experiments demonstrate that a lightweight model operating on skeleton data can effectively localize Clause-Like Units (CLUs). The proposed model achieves a Segmental F1@10 of 75.43% and an F1@50 of 57.52%.",
   "comments": ""

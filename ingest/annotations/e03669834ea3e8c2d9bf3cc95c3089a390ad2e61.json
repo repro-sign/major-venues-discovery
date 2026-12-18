@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "Experimental results conducted on three datasets, Phoenix-2014, Phoenix-2014T, and CSL-Daily, demonstrate that SignVTCL achieves state-of-the-art results compared with previous methods.",
- "notes": "Project page https://jiazewang.com/projects/signvtcl.html given in paper returns 404; web search found no official repo -> N/A. mBART text encoder pre-trained on CC25 is only used frozen, not listed. Prior-method rows in Table 1 have citations and are copied. Table 1 garbled in text; I did not render it, but no numbers were copied into fields. Uses 'hearing-impaired community' (not derogatory per rules). No compute stated in main paper (supplementary not checked).",
+ "notes": "Project page https://jiazewang.com/projects/signvtcl.html given in paper returns 404; web search found no official repo -> N/A. mBART text encoder pre-trained on CC25 is only used frozen, not listed. Prior-method rows in Table 1 have citations and are copied. Table 1 garbled in text; I did not render it, but no numbers were copied into fields. Uses 'hearing-impaired community' (not derogatory per rules). No compute stated in main paper (supplementary not checked). [Table re-check: rendered p7; Table 1 confirms DEL/INS and WER for Phoenix-2014 dev/test, WER for Phoenix-2014T and CSL-Daily dev/test, cited prior rows -> no change]",
  "fields": {
   "area_of_slp": [
    "Recognition"

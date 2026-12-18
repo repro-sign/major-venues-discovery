@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "Our model outperforms the state-of-the-art results by 1.1%/0.7% on the dev set and the test set of the PHOENIX-2014 dataset, and achieves competitive results on the PHOENIX-2014-T dataset.",
- "notes": "Main experiment = Table 2 (PHOENIX-2014) and Table 3 (PHOENIX-2014-T), both stressed in abstract/conclusion. Prior-work rows are cited (copied). Table 2 has del/ins columns -> Deletion rate / Insertion rate. Ablations in Figs 2-3 / Table 1 are secondary. No code link in paper; one web search found no official repo. ResNet18 pre-trained on ImageNet only (not listed). Table 3 garbled in text extraction; numbers not needed here but reviewer should check page 14 of PDF.",
+ "notes": "Main experiment = Table 2 (PHOENIX-2014) and Table 3 (PHOENIX-2014-T), both stressed in abstract/conclusion. Prior-work rows are cited (copied). Table 2 has del/ins columns -> Deletion rate / Insertion rate. Ablations in Figs 2-3 / Table 1 are secondary. No code link in paper; one web search found no official repo. ResNet18 pre-trained on ImageNet only (not listed). Table 3 garbled in text extraction; numbers not needed here but reviewer should check page 14 of PDF. [Table re-check: rendered p13, p14; Tables 2 and 3 confirmed (Table 3: SFD+SGS+SFL dev/test WER 25.1/26.1, other rows cited); no change]",
  "fields": {
   "area_of_slp": [
    "Recognition"

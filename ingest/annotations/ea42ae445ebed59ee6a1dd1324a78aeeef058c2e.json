@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "Two task-specific models: Signer-Invariant Conformer (SI split, Table 1) and Multi-Scale Fusion Transformer (US split, Table 2), both on Isharah-1000 (subset of Isharah). Prior-work rows marked * are copied from the Isharah paper [7]; own baselines re-implemented. Table extraction garbled; numbers quoted only from prose (SI test WER 13.07, dev 7.31; US test 47.78, dev 55.08). Code URL from abstract (spaces removed): https://github.com/rezwanh001/MSLR-Pose86K-CSLR-Isharah - not opened. Keypoint extractor (86 landmarks) not named.",
+ "notes": "Two task-specific models: Signer-Invariant Conformer (SI split, Table 1) and Multi-Scale Fusion Transformer (US split, Table 2), both on Isharah-1000 (subset of Isharah). Prior-work rows marked * are copied from the Isharah paper [7]; own baselines re-implemented. Table extraction garbled; numbers quoted only from prose (SI test WER 13.07, dev 7.31; US test 47.78, dev 55.08). Code URL from abstract (spaces removed): https://github.com/rezwanh001/MSLR-Pose86K-CSLR-Isharah - not opened. Keypoint extractor (86 landmarks) not named. [Table re-check: rendered p7, p8; Tables 1 and 2 confirmed: Dev/Test WER only, prior-work rows marked * 'results come from [7]', own baselines plus proposed model; no change]",
  "fields": {
   "area_of_slp": [
    "Recognition"

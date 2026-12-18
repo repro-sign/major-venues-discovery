@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "Table 1 was garbled in text; read from rendered page 5. Paper gives no code link (only the baseline https://github.com/neccam/slt in a footnote, which is not the authors' code); web search found no repo -> N/A. Paper calls ROUGE 'Rouge-L F1 (ROUGE)' so listed as ROUGE-L. The 9.93 WER/4.24 BLEU/4.65 ROUGE gains in the conclusion are dev-set numbers. Sign embedding is SMKD retrained (presumably on PHOENIX14T, not stated explicitly).",
+ "notes": "Table 1 was garbled in text; read from rendered page 5. Paper gives no code link (only the baseline https://github.com/neccam/slt in a footnote, which is not the authors' code); web search found no repo -> N/A. Paper calls ROUGE 'Rouge-L F1 (ROUGE)' so listed as ROUGE-L. The 9.93 WER/4.24 BLEU/4.65 ROUGE gains in the conclusion are dev-set numbers. Sign embedding is SMKD retrained (presumably on PHOENIX14T, not stated explicitly). [Table re-check: rendered p5; no change. Table 1 confirmed: 'Previous research' rows (Joint-SLRT, Sign Back Translation, STMC-T, STMC-Transformer) cite other papers; 'Ours (end-to-end)' rows as listed; DEV/TEST x WER, BLEU-4, ROUGE.]",
  "fields": {
   "new_datasets": [],
   "new_metrics": [],

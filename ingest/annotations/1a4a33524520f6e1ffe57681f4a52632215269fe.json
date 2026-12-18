@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "We use a collection of popular SLT datasets (RWTH-PHOENIX-14T, SIGNUM, and ASLG-PC12) and evaluate performance using standard machine translation metrics.",
- "notes": "Bidirectional is in the title, so both Table 2 (G2T) and Table 3 (T2G) are main. Table 3 rows/values are garbled in text extraction (Llama row for ASLG-PC12 T2G displaced); render page 5 before checking numbers. Code: paper says 'anonymized' and promises release; one web search found no repository. No hardware/compute stated (only optimizer settings). 'SIGNUM' used as dataset name (catalogue entry SIGNUM, no URL there). Text uses 'Deaf and Hard-of-Hearing (DHH)' - fine.",
+ "notes": "Bidirectional is in the title, so both Table 2 (G2T) and Table 3 (T2G) are main. Table 3 rows/values are garbled in text extraction (Llama row for ASLG-PC12 T2G displaced); render page 5 before checking numbers. Code: paper says 'anonymized' and promises release; one web search found no repository. No hardware/compute stated (only optimizer settings). 'SIGNUM' used as dataset name (catalogue entry SIGNUM, no URL there). Text uses 'Deaf and Hard-of-Hearing (DHH)' - fine. [Table re-check: rendered p5; no field change (Tables 2-3 columns BLEU-1..4, ROUGE-L, METEOR, WER confirmed; in Table 3 the PHOENIX/SIGNUM rows are labelled T5, Flan-T5, mBART, Llama and ASLG-PC12 rows T5-base, Flan-T5-base, mBART, Llama)]",
  "fields": {
   "area_of_slp": [
    "Translation"

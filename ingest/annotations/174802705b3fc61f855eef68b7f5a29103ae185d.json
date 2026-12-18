@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "Our method achieves state-of-the-art accuracy compared to previous skeleton-aware methods on four large-scale SLR benchmarks.",
- "notes": "Main experiment = isolated SLR on four benchmarks (Tables 5-8: WLASL, MSASL, SLR500, NMFs-CSL), all equally weighted. SLR500 mapped to 'USTC-CSL' (catalogue record covers the isolated 500-word subset). Tables are garbled in text extraction; values not needed for the record but check row structure on PDF pages 6-7. WLASL/MSASL report per-instance (P-I) and per-class (P-C) accuracy; SLR500/NMFs-CSL report Top-1 -> 'top-1 accuracy' + 'Per-class accuracy'. Baseline rows cite prior papers with '-' for missing values, so copied. No derogatory language found ('deaf individuals', 'hearing people').",
+ "notes": "Main experiment = isolated SLR on four benchmarks (Tables 5-8: WLASL, MSASL, SLR500, NMFs-CSL), all equally weighted. SLR500 mapped to 'USTC-CSL' (catalogue record covers the isolated 500-word subset). Tables are garbled in text extraction; values not needed for the record but check row structure on PDF pages 6-7. WLASL/MSASL report per-instance (P-I) and per-class (P-C) accuracy; SLR500/NMFs-CSL report Top-1 -> 'top-1 accuracy' + 'Per-class accuracy'. Baseline rows cite prior papers with '-' for missing values, so copied. No derogatory language found ('deaf individuals', 'hearing people'). [Table re-check: rendered p6, p7, p8; no change (Tables 5-6 P-I/P-C, Tables 7-8 Top-1; baseline rows cite prior papers with '-' gaps)]",
  "fields": {
   "area_of_slp": [
    "Recognition"

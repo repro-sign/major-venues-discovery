@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "Code repo comes from the paper's 'Our dataset is available here' hyperlink (PDF annotation). The README says it has the Scene-PHOENIX generation code and a PHOENIX-2014/Scene-PHOENIX loader; I saw no training code for BR+DAE in the top-level listing (README, assets, examples, generate_scene_phoenix), so reproducing the trained models may need reimplementation. LSUN and SUN397 listed because the main experiment uses them: LSUN images for Background Randomization training, and both to build the Scene-PHOENIX test sets. Their URLs come from the repo README. Table 1 text extraction is garbled; check the PDF for exact numbers. Compute not stated (only batch size 2, 100 epochs).",
+ "notes": "Code repo comes from the paper's 'Our dataset is available here' hyperlink (PDF annotation). The README says it has the Scene-PHOENIX generation code and a PHOENIX-2014/Scene-PHOENIX loader; I saw no training code for BR+DAE in the top-level listing (README, assets, examples, generate_scene_phoenix), so reproducing the trained models may need reimplementation. LSUN and SUN397 listed because the main experiment uses them: LSUN images for Background Randomization training, and both to build the Scene-PHOENIX test sets. Their URLs come from the repo README. Table 1 text extraction is garbled; check the PDF for exact numbers. Compute not stated (only batch size 2, 100 epochs). [Table re-check: rendered p8; Table 1 confirmed (WER only; VAC-Oracle [41] is retrained by the authors, not copied), no change]",
  "fields": {
   "area_of_slp": [
    "Recognition"

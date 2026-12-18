@@ -24,6 +24,10 @@ Scholar id, already on the platform).
 - `screening.tsv`: every paper's decision, reason, evidence and notes.
 - `import/datasets.json`, `import/metrics.json`, `import/papers.json`: in the format of the backend's `seed.py`.
 - `checks.tsv`: values a human should look at first (see below).
+- `borderline.tsv`: the 55 included papers whose inclusion was a borderline call, with the reason. Each of them gets
+  "Borderline call because <reason>." in its `comments`. All pre-filled `comments` start with "Discovery agent:".
+  Radar papers are not counted as borderline: their experiments run on the released MultiMeDaLIS recordings and need
+  no radar equipment.
 
 ## Importing
 
@@ -55,7 +59,9 @@ Tested against a local PocketBase with the backend's migrations, loaded with the
 2. Annotation agents (Claude), six papers each, following written instructions derived from the project's basic
    criteria and annotation guidelines, matching names against the platform's catalogues and against names proposed
    earlier in the run.
-3. `consolidate.py`: merges names proposed twice, shortens free-form sub-areas, applies conventions decided during
+3. Table re-check: the 82 papers whose notes said a table or figure was garbled in the extracted text were checked
+   again against rendered page images. 17 got more precise `what_to_reproduce` pointers; no other field changed.
+4. `consolidate.py`: merges names proposed twice, shortens free-form sub-areas, applies conventions decided during
    the run to earlier papers.
-4. `build.py`: writes the import files and runs the checks (quotes and table references against the paper text,
+5. `build.py`: writes the import files and runs the checks (quotes and table references against the paper text,
    names, ISO 639-3 codes, URLs).

@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "As shown in Table 3, compared to LSTM&CTC, our model achieves better performance with higher precision and less WER.",
- "notes": "Dataset is the 100-sentence continuous CSL (50 signers, 5000 videos, vocab 179) = USTC-CSL (footnote URL mccipc.ustc.edu.cn). Labelled 'Translation' per instructions (sentence-level output, BLEU/ROUGE/METEOR/CIDEr used), but target sentences follow sign order (gloss-like), so it is really close to continuous recognition; reviewer may want to add Recognition / Continuous signing videos. Their 'Precision' = ratio of fully correct sentences -> mapped to 'Sentence Correct Rate'. Table text extraction is garbled (could not render PDF); check Table 8 column order (Precision, CIDEr, BLEU-4..1, ROUGE-L, METEOR, WER). Baselines appear re-run by the authors ('we adopt the same features ... in our experiments'), so copied_scores=no. Ethics: 'bridges the communication gap between the deaf mute and normal people'. No code found (paper or quick search).",
+ "notes": "Dataset is the 100-sentence continuous CSL (50 signers, 5000 videos, vocab 179) = USTC-CSL (footnote URL mccipc.ustc.edu.cn). Labelled 'Translation' per instructions (sentence-level output, BLEU/ROUGE/METEOR/CIDEr used), but target sentences follow sign order (gloss-like), so it is really close to continuous recognition; reviewer may want to add Recognition / Continuous signing videos. Their 'Precision' = ratio of fully correct sentences -> mapped to 'Sentence Correct Rate'. Table text extraction is garbled (could not render PDF); check Table 8 column order (Precision, CIDEr, BLEU-4..1, ROUGE-L, METEOR, WER). Baselines appear re-run by the authors ('we adopt the same features ... in our experiments'), so copied_scores=no. Ethics: 'bridges the communication gap between the deaf mute and normal people'. No code found (paper or quick search). [Table re-check: rendered p5, p7; Table 8 columns are Precision, CIDEr, BLEU-4..1, ROUGE-L, METEOR (no WER column); WER is only in Table 3 (rows LSTM+CTC, HLSTM, HLSTM-atten). Table 3 Precision block has rows LSTM-E, LSTM-Attention, LSTM-global-Attention with method citations (authors say they re-ran with same features, copied_scores kept no). Updated what_to_reproduce accordingly; metrics unchanged]",
  "fields": {
   "area_of_slp": [
    "Translation"
@@ -38,7 +38,7 @@
   "copied_scores": "no",
   "includes_human_evaluation": "no",
   "potential_ethical_concerns": "yes",
-  "what_to_reproduce": "Table 8 (and Table 3): Split I (signer-independent, seen sentences), all rows (LSTM&CTC, S2VT, S2VT(3-layer), HLSTM (SYS sampling), HLSTM, HLSTM-attn), Precision (sentence correct rate), WER, BLEU-1..4, ROUGE-L, METEOR, CIDEr.",
+  "what_to_reproduce": "Table 8 (Split I, signer-independent, seen sentences): all rows (LSTM&CTC, S2VT, S2VT(3-layer), HLSTM (SYS sampling), HLSTM, HLSTM-attn), columns Precision (sentence correct rate), CIDEr, BLEU-4..1, ROUGE-L, METEOR; plus Table 3 (Split I): Precision for all models and WER for LSTM+CTC, HLSTM, HLSTM-atten.",
   "compute_requirements": "N/A",
   "textual_conclusion": "The experiments show that our model achieves promising performance, especially under the independent tests for seen sentences with discriminative capability.",
   "comments": "Main results: Split I (signer-independent) of the 100-sentence USTC-CSL; Split II unseen-sentence results (Table 9, incl. Acc-w) are presented as an extended experiment."

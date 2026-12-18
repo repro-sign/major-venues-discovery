@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "On the Phoenix-2014T benchmark, our dual encoder architecture consistently outperforms its single-stream variants and achieves the highest BLEU-4 score among existing gloss-free SLT approaches.",
- "notes": "DGS Corpus listed as borderline: the I3D encoder is initialised with weights pre-trained on MeineDGS (from the authors' earlier work), not trained on it here. Table 1 text extraction is garbled; check PDF. No code found (one web search).",
+ "notes": "DGS Corpus listed as borderline: the I3D encoder is initialised with weights pre-trained on MeineDGS (from the authors' earlier work), not trained on it here. Table 1 text extraction is garbled; check PDF. No code found (one web search). [Table re-check: rendered p5; no change. Table 1 confirmed: columns BLEU-1..4, ROUGE-L, BLEURT; all rows except DVE-SLT (Ours) carry citations (copied); DVE-SLT 49.29/36.68/28.96/23.81/48.89/53.59 (BLEURT only for Ours). Tables 2-3 ablations on same page.]",
  "fields": {
   "area_of_slp": [
    "Translation"

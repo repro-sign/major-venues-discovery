@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "Code: paper gives only a project page (https://slpdiffusier.github.io/g2p-ddm, opened: no code link); one web search found no official repo -> N/A. Human eval: section 'Deaf User Evaluation' — 7 participants compared 50 sequences vs PTR baseline (319/350 preferred ours); paper does not explicitly state participants are Deaf beyond the heading, set yes. Copied scores: PTR row marked † 'results is provided by Huang et al.'; NAT-AT/NAT-EA rows are presumably also from Huang et al. 2021 (not stated). Table 1 text is garbled in extraction: columns WER, BLEU-1..4, DTW-MJE; G2P-DDM row = WER 77.26, BLEU-1 16.11, BLEU-4 7.50, DTW-MJE 0.116 (my reading). No ethical-language issues found.",
+ "notes": "Code: paper gives only a project page (https://slpdiffusier.github.io/g2p-ddm, opened: no code link); one web search found no official repo -> N/A. Human eval: section 'Deaf User Evaluation' — 7 participants compared 50 sequences vs PTR baseline (319/350 preferred ours); paper does not explicitly state participants are Deaf beyond the heading, set yes. Copied scores: PTR row marked † 'results is provided by Huang et al.'; NAT-AT/NAT-EA rows are presumably also from Huang et al. 2021 (not stated). Table 1 text is garbled in extraction: columns WER, BLEU-1..4, DTW-MJE; G2P-DDM row = WER 77.26, BLEU-1 16.11, BLEU-4 7.50, DTW-MJE 0.116 (my reading). No ethical-language issues found. [Table re-check: rendered p6; Table 1 confirms columns WER, BLEU-1..4, DTW-MJE and G2P-DDM row 77.26/16.11/11.37/9.22/7.50/0.116; NAT-AT/NAT-EA rows cite Huang et al. 2021 -> no change]",
  "fields": {
   "area_of_slp": [
    "Generation / production"

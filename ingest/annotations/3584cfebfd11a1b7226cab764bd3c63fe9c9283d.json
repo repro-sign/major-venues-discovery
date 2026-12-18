@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "Main experiment choice: abstract/title stress end-to-end text to continuous pose, so Table 8/9 (T2P) chosen; G2P tables (3-7) are ablations and could also be considered main. Code repo found via web search: it is the authors' official repo for the ECCV 2020 preliminary version (Progressive Transformers), not explicitly stated to contain the IJCV MDN/adversarial extensions - checker please verify. Paper itself gives no code URL. 'Back-translation' is an evaluation protocol, recorded as BLEU-n/ROUGE (paper does not specify ROUGE variant). Poses: OpenPose 2D + 2D-to-3D lifting (Zelinka & Kanis) on PHOENIX-2014-T videos. Table 9 test-column text garbled; not needed for fields.",
+ "notes": "Main experiment choice: abstract/title stress end-to-end text to continuous pose, so Table 8/9 (T2P) chosen; G2P tables (3-7) are ablations and could also be considered main. Code repo found via web search: it is the authors' official repo for the ECCV 2020 preliminary version (Progressive Transformers), not explicitly stated to contain the IJCV MDN/adversarial extensions - checker please verify. Paper itself gives no code URL. 'Back-translation' is an evaluation protocol, recorded as BLEU-n/ROUGE (paper does not specify ROUGE variant). Poses: OpenPose 2D + 2D-to-3D lifting (Zelinka & Kanis) on PHOENIX-2014-T videos. Table 9 test-column text garbled; not needed for fields. [Table re-check: rendered p17; Tables 8 and 9 legible, dev/test BLEU-1..4 and ROUGE, no citation markers; no change]",
  "fields": {
   "area_of_slp": [
    "Generation / production"

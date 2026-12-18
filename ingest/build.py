@@ -88,6 +88,21 @@ def load_catalog(path, key):
     return {r["name"] for r in (d.get(key, d) if isinstance(d, dict) else d)}
 
 
+def borderline():
+    """ingest/borderline.tsv: paper_id, reason (completes "Borderline call because ...") for papers kept as borderline calls."""
+    f = HERE / "borderline.tsv"
+    return {r["paper_id"]: r["reason"].strip().rstrip(".") for r in csv.DictReader(open(f), delimiter="\t")} if f.exists() else {}
+
+
+BORDERLINE = borderline()
+
+
+def comment(pid, text):
+    """Pre-filled comments say where they come from; borderline inclusions say why they were kept. Platform limit 1000."""
+    parts = ([f"Borderline call because {BORDERLINE[pid]}."] if pid in BORDERLINE else []) + ([text.strip()] if text.strip() else [])
+    return ("Discovery agent: " + " ".join(parts))[:1000] if parts else ""
+
+
 def main():
     known_datasets, known_metrics = load_catalog(sys.argv[1], "datasets"), load_catalog(sys.argv[2], "metrics")
     iso = set(re.findall(r'\["([a-z]{3})",', open(sys.argv[3]).read())) if len(sys.argv) > 3 else None
@@ -161,7 +176,7 @@ def main():
             main_experiment_has_ranking=x["main_experiment_has_ranking"], what_to_reproduce=x["what_to_reproduce"],
             compute_requirements=x["compute_requirements"] or "N/A", textual_conclusion=x["textual_conclusion"],
             includes_human_evaluation=x["includes_human_evaluation"], finalized_by="", copied_scores=x["copied_scores"],
-            potential_ethical_concerns=x["potential_ethical_concerns"], comments=x.get("comments", "")[:1000]))
+            potential_ethical_concerns=x["potential_ethical_concerns"], comments=comment(pid, x.get("comments", ""))))
     for pid, title, datasets, metrics in refs:
         checks += [(pid, title, f"unknown dataset {n!r}") for n in datasets if n not in known_datasets and n not in new_datasets]
         checks += [(pid, title, f"unknown metric {n!r}") for n in metrics if n not in known_metrics and n not in new_metrics]

@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "In our experiments, we compare the gloss retrieval and cross language retrieval performance on RWTH-PHOENIX-Weather 2014T dataset.",
- "notes": "Main experiment = cross-lingual keyword search (German text queries in DGS videos) on PHOENIX14T, Tables 1 and 2 (Table 1 also has gloss search). Table 1 text extraction is garbled; check PDF. NSLT baseline comparison is only in Figure 5 (graph). maxF1 proposed as new metric (max over thresholds of F1 of term-averaged precision-recall); could alternatively map to 'F1'. mAP reported at IoU=0. No code found.",
+ "notes": "Main experiment = cross-lingual keyword search (German text queries in DGS videos) on PHOENIX14T, Tables 1 and 2 (Table 1 also has gloss search). Table 1 text extraction is garbled; check PDF. NSLT baseline comparison is only in Figure 5 (graph). maxF1 proposed as new metric (max over thresholds of F1 of term-averaged precision-recall); could alternatively map to 'F1'. mAP reported at IoU=0. No code found. [Table re-check: rendered p4, p6; no change. Table 1: 3 layouts x Gloss/Cross-Lingual x mAP(%)/maxF1 (cross-lingual columns are the MLP context model, same numbers as Table 2's MLP columns); Table 2: 3 layouts x {no C.M., statistical, MLP} x mAP/maxF1. No citations in rows.]",
  "fields": {
   "area_of_slp": [
    "Retrieval",

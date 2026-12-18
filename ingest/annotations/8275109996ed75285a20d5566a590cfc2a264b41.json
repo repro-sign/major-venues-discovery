@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "Short (3-page) workshop abstract. GSLL (Theodorakis et al. 2014, Greek Sign Language Lemmas) is NOT the catalogue 'GSL' (Adaloglou et al. 2020) dataset, so proposed as new; no URL in the paper. Table 1 values read from text (columns garbled but consistent with Table 2: SMPL-X subset 300 = 95.28%). Raw-image row = Conv3D-LSTM; VGG16-LSTM (<10%) only mentioned in text. No code found (one web search; author's slides page only). Train/val/test split not described.",
+ "notes": "Short (3-page) workshop abstract. GSLL (Theodorakis et al. 2014, Greek Sign Language Lemmas) is NOT the catalogue 'GSL' (Adaloglou et al. 2020) dataset, so proposed as new; no URL in the paper. Table 1 values read from text (columns garbled but consistent with Table 2: SMPL-X subset 300 = 95.28%). Raw-image row = Conv3D-LSTM; VGG16-LSTM (<10%) only mentioned in text. No code found (one web search; author's slides page only). Train/val/test split not described. [Table re-check: rendered p3; Table 1 values confirmed (Raw Image 88.59/84.58/71.98/55.37, Openpose 96.49/94.39/93.24/91.86, SMPL-X 96.52/95.87/95.41/95.28 on subsets 50/100/200/300); no change]",
  "fields": {
   "area_of_slp": [
    "Recognition"

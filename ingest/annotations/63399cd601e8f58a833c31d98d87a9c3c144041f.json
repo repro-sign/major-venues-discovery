@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "Main experiment = SOTA comparisons Tables 6-8 (three benchmarks stressed in abstract); Table 1 backbone ablation on PHOENIX-2014 is also prominent ('Experimental results over three representative backbones validate...'), add if reviewer wants. Code repo found via web search (arXiv extension 2212.13023 lists it; README confirms official C2SLR implementation). 'Hearing-impaired people' used in intro (not flagged). HRNet pretrained on MPII only used as off-the-shelf model, not listed. Table 7/8 text extraction garbled; copied scores evident from citations in method rows.",
+ "notes": "Main experiment = SOTA comparisons Tables 6-8 (three benchmarks stressed in abstract); Table 1 backbone ablation on PHOENIX-2014 is also prominent ('Experimental results over three representative backbones validate...'), add if reviewer wants. Code repo found via web search (arXiv extension 2212.13023 lists it; README confirms official C2SLR implementation). 'Hearing-impaired people' used in intro (not flagged). HRNet pretrained on MPII only used as off-the-shelf model, not listed. Table 7/8 text extraction garbled; copied scores evident from citations in method rows. [Table re-check: rendered p8; Tables 6-8 confirmed, baseline rows cited; Table 8 (CSL) has Test WER only, what_to_reproduce adjusted]",
  "fields": {
   "area_of_slp": [
    "Recognition"
@@ -28,7 +28,7 @@
   "copied_scores": "yes",
   "includes_human_evaluation": "no",
   "potential_ethical_concerns": "no",
-  "what_to_reproduce": "Table 6 (PHOENIX-2014), Table 7 (PHOENIX-2014-T) and Table 8 (CSL), row 'C2SLR (ours)' vs. prior methods, dev/test WER.",
+  "what_to_reproduce": "Table 6 (PHOENIX-2014) and Table 7 (PHOENIX-2014-T), row 'C2SLR (ours)' vs. prior methods, Dev/Test WER; Table 8 (CSL), row 'C2SLR (ours)' vs. prior methods, Test WER only.",
   "compute_requirements": "Sp.: inference speed measured on the same TITAN RTX GPU in seconds per video.",
   "textual_conclusion": "More remarkably, with a transformer-based backbone, our model achieves state-of-the-art or competitive performance on three benchmarks, PHOENIX-2014, PHOENIX-2014-T, and CSL.",
   "comments": "Baseline rows in Tables 6-8 are taken from the cited papers. Ablations (Tables 1-4) on PHOENIX-2014 are secondary.",

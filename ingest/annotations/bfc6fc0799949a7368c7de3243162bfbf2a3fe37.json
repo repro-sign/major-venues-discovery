@@ -3,7 +3,7 @@
  "decision": "include",
  "reason": "",
  "evidence": "",
- "notes": "Area choice uncertain: task is learning phonological-component embeddings (supervised ViT with PU-AUC loss) for isolated JSL signs, evaluated by continuity ranking and phonological component classification; I chose 'Unsupervised / representation learning' + 'Recognition'. No code URL in paper; one web search found no repo. ViT initialised from VideoMAE v2 (K710) weights, not listed as dataset. JSL Syllable Database spoken language 'jpn' is my assumption (Japanese labels visible in figure). Garbled Table 4 text; column alignment not verified but not needed for fields.",
+ "notes": "Area choice uncertain: task is learning phonological-component embeddings (supervised ViT with PU-AUC loss) for isolated JSL signs, evaluated by continuity ranking and phonological component classification; I chose 'Unsupervised / representation learning' + 'Recognition'. No code URL in paper; one web search found no repo. ViT initialised from VideoMAE v2 (K710) weights, not listed as dataset. JSL Syllable Database spoken language 'jpn' is my assumption (Japanese labels visible in figure). Garbled Table 4 text; column alignment not verified but not needed for fields. [Table re-check: rendered p7, p8; Tables 3 and 4 confirmed (CE vs PU-AUC, Table 4 columns D/ND = dominant/non-dominant hand); what_to_reproduce now names Table 4's D/ND columns, metrics unchanged]",
  "fields": {
   "area_of_slp": [
    "Unsupervised / representation learning",
@@ -57,7 +57,7 @@
   "copied_scores": "no",
   "includes_human_evaluation": "no",
   "potential_ethical_concerns": "no",
-  "what_to_reproduce": "Table 3 (Continuity Ranking Accuracy, CE vs PU-AUC, train and dev triplet splits, per component and average) and Table 4 (phonological component classification accuracy on dev set, CE vs PU-AUC).",
+  "what_to_reproduce": "Table 3 (Continuity Ranking Accuracy, CE vs PU-AUC, train and dev triplet splits, per component HS (Pre), HS (Post), Location, Movement and Average) and Table 4 (phonological component classification accuracy on dev set, CE vs PU-AUC, columns D (dominant hand) and ND (non-dominant hand)).",
   "compute_requirements": "All experiments were conducted using NVIDIA RTX 6000 Ada Generation, NVIDIA RTX PRO 6000 Blackwell Max-Q, and NVIDIA GeForce RTX 4060 Ti GPUs.",
   "textual_conclusion": "Our intrinsic evaluation on the new dataset shows that the learned continuous embeddings significantly outperform a cross-entropy baseline in ordering intermediate forms, improving the average accuracy on the continuity ranking task across phonological components from 81.52% to 91.71%.",
   "comments": "Main evaluation is intrinsic (Table 3); Table 4 classification is the second evaluation of the same models."
