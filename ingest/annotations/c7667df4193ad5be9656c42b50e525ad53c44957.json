@@ -1,0 +1,7 @@
+{
+ "paper_id": "c7667df4193ad5be9656c42b50e525ad53c44957",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "SignON, a 3-year Horizon 2020 project addressing the lack of technology and services for MT between sign languages (SLs) and spoken languages (SpLs) ended in December 2023.",
+ "notes": "2-page EAMT project abstract (end-of-project summary): describes framework, co-creation, data and code release; no experiments or numbers."
+}

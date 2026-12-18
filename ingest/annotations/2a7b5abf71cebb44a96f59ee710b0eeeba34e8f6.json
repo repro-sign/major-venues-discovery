@@ -1,0 +1,8 @@
+{
+ "paper_id": "2a7b5abf71cebb44a96f59ee710b0eeeba34e8f6",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The current implementation produces satisfactory utter- ances of simple descriptions but needs more testing and de- bugging for complex utterances.",
+ "notes": "Avatar synthesis algorithm for AZee scores implemented in Blender; results are only rendered snapshots and a comparison video, no numbers.",
+ "fields": {}
+}

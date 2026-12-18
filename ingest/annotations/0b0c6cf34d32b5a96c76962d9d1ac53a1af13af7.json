@@ -1,0 +1,8 @@
+{
+ "paper_id": "0b0c6cf34d32b5a96c76962d9d1ac53a1af13af7",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We observe significant improvements in the synthesis of hand shapes compared to the previous approach, which can be seen in figure 7.",
+ "notes": "Avatar/AZee morph methodology paper (Blender add-on). Results are only qualitative figures; no automatic metrics or numbers.",
+ "fields": {}
+}

@@ -1,0 +1,32 @@
+{
+ "paper_id": "a7caa78643684b8dc7e756307ce61e8b7744206f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The RGB-only model achieves 99.8 % Top-1 accuracy, nearly saturating task performance, while radar classifiers peak at merely 1.3 % accuracy.",
+ "notes": "Radar is specialized hardware, but only the existing released MultiMeDaLIS dataset (SignEval 2025 / ICCV MSLR Track 2, Kaggle) is used, so criterion 4 is satisfied. No results table: all numbers are in Section 5 text (RGB R3D-18: 99.73% val, 99.80% test; radar linear head 0.75%, GRU head 1.31%, approach 3 no number; fusion <0.02 pp difference). Inconsistency: method says 16-frame clips, results say 32-frame clips. Kinetics-400 only used as pretraining -> not listed. Language: 'hearing- and/or speaking-impaired' (not enough for yes). No code in paper, none found in one web search.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "MultiMeDaLIS"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 5 (text, no table): Top-1 accuracy of RGB-only R3D-18 (99.73% validation, 99.80% test), radar diffusion-feature heads (approach 1: 0.75%, approach 2: 1.31%), and RGB+radar late fusion with w_radar=0.1.",
+  "compute_requirements": "We used a batch size of 8 clips and run 15 epochs on a single NVIDIA P100 GPU, with loss curves recorded to TensorBoard and a CSV log at every iteration, with saving of the latest epoch loss weigths and additionally best epoch loss in separate .pt file.",
+  "textual_conclusion": "The RGB-only model achieves 99.8 % Top-1 accuracy, nearly saturating task performance, while radar classifiers peak at merely 1.3 % accuracy. Multimodal fusion experiments demonstrate that any radar weight exceeding 0.1 degrades performance, effectively reducing the ensemble to vision-only operation.",
+  "comments": "Shared-task system paper (SignEval 2025, ICCV MSLR Track 2); results reported only in running text."
+ }
+}

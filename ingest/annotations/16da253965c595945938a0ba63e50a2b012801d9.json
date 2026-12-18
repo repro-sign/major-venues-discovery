@@ -1,0 +1,45 @@
+{
+ "paper_id": "16da253965c595945938a0ba63e50a2b012801d9",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Across three standard datasets, M3T achieves state-of-the-art sign language production quality, and on NMFs-CSL, where signs are distinguishable only by non-manual features, our model reaches 58.3% accuracy",
+ "notes": "Main experiment = SLP Table 1 (DTW-PA-JPE / DTW-JPE) + back-translation Table 2 (BLEU-4, ROUGE-L); the NMFs-CSL recognition probe (Table 4) is also stressed in the abstract, so included. Table 3 (tokenizer ablation, PA-VPE, codebook %) treated as secondary. Face DTW-VPE (1.85/1.91/2.23) reported only in prose, not added as metric. Human evaluation: pairwise preference study with 16 BSL signers (2 native Deaf) - but outputs are ASL/CSL/DGS which no rater was fluent in; set yes, checker may disagree. Code: project page links https://github.com/ASH-FortyFive/M3T labelled 'Code Coming soon' (not verified that code is public). copied_scores: Table 1 rows marked ♦/♢ reported from [3] and SOKE [99]; Table 4 baselines also from literature. Tables 1, 2 and 4 are garbled in the text extraction; not rendered since no numbers are needed here.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose",
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/ASH-FortyFive/M3T"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "How2Sign",
+   "NMFs-CSL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "DTW-PA-JPE",
+   "DTW-JPE",
+   "BLEU-4",
+   "ROUGE-L",
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (all methods incl. M3T w/o SLT and w/ SLT; How2Sign, CSL-Daily, Phoenix14T; DTW-PA-JPE and DTW-JPE, body and hand), Table 2 (back-translation ROUGE-L and BLEU-4 for GT3DMM, M3T w/o SLT, M3T w/ SLT) and Table 4 (NMFs-CSL SLR, row M3T vs. baselines; overall/confusing/normal top-1 and top-5)",
+  "compute_requirements": "Our SMLM is trained on two NVIDIA RTX 3090 GPUs using the AdamW optimizer [46]. [...] Training spans 200 epochs at a batch size of 32, completing within 4 days. (FSQ-VAEs: Training is performed on a single NVIDIA RTX 3090 GPU [...] for 100 epochs; SLR: trained on a single NVIDIA RTX 3090 GPU [...] completing in 12 hours.)",
+  "textual_conclusion": "Across three standard datasets, M3T achieves state-of-the-art sign language production quality, and on NMFs-CSL, where signs are distinguishable only by non-manual features, our model reaches 58.3% accuracy against 49.0% for the strongest comparable baseline, without large-scale sign-language pre-training.",
+  "comments": "Production results (Tables 1-2) on Phoenix14T, CSL-Daily, How2Sign; NMFs-CSL recognition (Table 4) is a probe of token quality. Each SLP system is evaluated against its own pseudo-GT.",
+  "notes": ""
+ }
+}

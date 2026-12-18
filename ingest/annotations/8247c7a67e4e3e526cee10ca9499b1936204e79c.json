@@ -1,0 +1,76 @@
+{
+ "paper_id": "8247c7a67e4e3e526cee10ca9499b1936204e79c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we conduct extensive experiments without intricate design on diverse SLU tasks, achieving new state-of-the-art performance on multiple benchmarks.",
+ "notes": "Pre-training paper evaluated on 4 downstream tasks / 12 benchmarks with no single stressed one, so main experiment = all SOTA comparison tables (IV-XI); ablations (XII-XIX) secondary. SLR500 mapped to catalogue 'USTC-CSL' (isolated 500-word subset). BOBSL listed because it is part of the SL-1.5M pre-training data (not a downstream benchmark). Ethics: 'Sign language serves as the primary meaning of communication for the deaf-mute community' and 'communication between the deaf-mute and hearing people' (Introduction). No code link in the paper; one web search found no official repository. Extracted text header says IEEE TCSVT while batch says TPAMI; arXiv 2408.08544. Retrieval metrics mapped to R@K and MedianRank. Per-class accuracy reported for ISLR (Tables IV/V).",
+ "fields": {
+  "area_of_slp": [
+   "Unsupervised / representation learning",
+   "Recognition",
+   "Translation",
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos",
+   "Continuous signing videos",
+   "Video-to-text",
+   "Sign-text retrieval"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "SL-1.5M",
+   "WLASL",
+   "MS-ASL",
+   "NMFs-CSL",
+   "USTC-CSL",
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "How2Sign",
+   "BOBSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "SL-1.5M",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase",
+     "bfi",
+     "csl",
+     "gsg"
+    ],
+    "spoken_languages": [
+     "eng",
+     "zho",
+     "deu"
+    ],
+    "comments": "Text-labeled sign pose pre-training dataset (~1.56M samples, ~1780h, >=600 signers) curated by Zhou et al. (USTC) for 'Scaling up Multimodal Pre-training for Sign Language Understanding' (arXiv 2408.08544): MMPose/Interwild 2D keypoints extracted from WLASL, MS-ASL, NMFs-CSL, SLR500, PHOENIX-2014, PHOENIX-2014-T, CSL-Daily, How2Sign and BOBSL, paired with sentences/subtitles (isolated glosses turned into template sentences). No release URL given in the paper; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "Per-class accuracy",
+   "WER",
+   "Deletion rate",
+   "Insertion rate",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-4",
+   "ROUGE",
+   "R@K",
+   "MedianRank"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Tables IV-VII (ISLR: MSASL, WLASL, NMFs-CSL, SLR500; per-instance/per-class top-1/top-5), Table VIII (CSLR: PHOENIX-2014, PHOENIX-2014-T, CSL-Daily; del/ins, WER dev/test), Tables IX and XI (gloss-free SLT: PHOENIX-2014-T, CSL-Daily, How2Sign; BLEU-1/2/4, ROUGE dev/test), Table X (retrieval: PHOENIX-2014-T, CSL-Daily; T2V/V2T R@1/5/10, MedR); row 'Ours' vs. baselines.",
+  "compute_requirements": "The pre- training model is implemented by PyTorch [65] and trained on 8× NVIDIA A100 GPUs with a batch size of 512. In various downstream tasks, all mod- els are trained with the AdamW optimizer [66] on NVIDIA RTX 3090.",
+  "textual_conclusion": "Extensive experiments are conducted to validate the effectiveness of our pre-trained model among diverse sign language understanding tasks on 12 benchmarks, achieving remarkable performance with a notable margin.",
+  "comments": "Main results span four downstream tasks (ISLR, CSLR, gloss-free SLT, retrieval) after pre-training on SL-1.5M; ablations in Tables XII-XIX are secondary."
+ }
+}

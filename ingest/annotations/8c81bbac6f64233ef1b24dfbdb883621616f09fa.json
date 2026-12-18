@@ -1,0 +1,8 @@
+{
+ "paper_id": "8c81bbac6f64233ef1b24dfbdb883621616f09fa",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "We propose a protocol and two tasks with their elicitation material to allow cleaner long-discourse data, and evaluate the result of a recent test with LSF informants.",
+ "notes": "LSF corpus elicitation protocol; only manual disfluency counts per minute (Tables 1-3), no computational method and no automatic metrics.",
+ "fields": {}
+}

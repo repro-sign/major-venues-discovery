@@ -1,0 +1,38 @@
+{
+ "paper_id": "30c61521d00e32061753a520e71aeb7f5cde6eaa",
+ "decision": "include",
+ "reason": "",
+ "evidence": "The results of the two tasks in this track are presented in Table 1 (Singer-Independent task) and Table 2 (Unseen-Sentence task).",
+ "notes": "Challenge overview paper; included because it reports quantitative leaderboard results (WER, accuracy etc.) of baselines and participants. A checker may decide that a challenge report is closer to a 'system description/overview' and exclude. Both tracks treated as equally important main experiments (CSLR on Isharah pose data, Tables 1-2; ISLR on MultiMeDaLIS, Table 3). Track 2 uses 60 GHz radar (specialized hardware) together with RGB, but the radar data are released as part of MultiMeDaLIS (Kaggle competition data), so the hardware criterion does not exclude. Scores are participant submissions and baseline rows cite [6], [32], [33] -> copied_scores yes. Metrics: catalogue has both 'Sensitivity'/'sensitivity' and 'Specificity'/'specificity' (1 use each); chose capitalised. Code: challenge site (multimodal-sign-language-recognition.github.io/ICCV-2025/) claims baselines and development kits but page is JS-rendered and I could not see any repo link; one web search found only a participant repo (github.com/rezwanh001/MSLR-Pose86K-CSLR-Isharah), not the organisers' - so N/A. Compute: no hardware for organiser baselines; quoted sentences are from individual team descriptions. Track 1 'Isharah CSLR' catalogue entry = Isharah dataset; challenge uses Isharah-1000 subset (pose only).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos",
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Isharah CSLR",
+   "MultiMeDaLIS"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Accuracy",
+   "Sensitivity",
+   "Specificity",
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (Track 1 Task 1 Signer-Independent, Isharah-1000 pose data: dev and test WER for all teams and Baseline), Table 2 (Track 1 Task 2 Unseen-Sentences: dev and test WER), Table 3 (Track 2 ISLR on MultiMeDaLIS: Accuracy, Sensitivity, Specificity, F1 for baselines and leaderboard entries). Most reproducible rows: the organisers' Baseline (Tables 1-2) and R(2+1)d baselines (Table 3).",
+  "compute_requirements": "N/A for the organisers' baselines. Team descriptions: \"The RGB branch was trained for 15 epochs on a single NVIDIA P100 GPU\" (Former Human); \"The entire network was implemented in PyTorch and trained end-to-end on two NVIDIA A6000 GPUs.\" (CPAMI (UW)).",
+  "textual_conclusion": "The benchmark results and methodologies discussed in this paper offer valuable insights into the current state of SLR research. They underline the potential of pose-based representations for developing scalable CSLR systems and the effectiveness of multimodal fusion for achieving robust ISLR performance.",
+  "comments": "Challenge results paper (SignEval 2025, ICCV MSLR workshop): two tracks, CSLR on Isharah (pose input, WER) and ISLR on MultiMeDaLIS (RGB + radar, accuracy/sensitivity/specificity/F1). Scores are participant submissions."
+ }
+}

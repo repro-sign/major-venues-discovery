@@ -1,0 +1,37 @@
+{
+ "paper_id": "874063b6c71aef8382eb66a66d8a1c1188e78a9a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Abstract claims 'up to 62.63% at top-10 accuracy on 2,000 words', but Table 3 shows I3D top-10 on WLASL2000 = 66.31 (Pose-TGCN 62.24); inconsistency in the paper itself. Code URL confirmed via project page (links github.com/dxli94/WLASL with training code). Uses 'the deaf people' but no derogatory terms. Table 4 (cross-subset testing) treated as secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/dxli94/WLASL",
+   "https://dxli94.github.io/WLASL/"
+  ],
+  "datasets": [
+   "WLASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3, all rows (Pose-GRU, Pose-TGCN, VGG-GRU, I3D), top-1/top-5/top-10 accuracy on WLASL100, WLASL300, WLASL1000 and WLASL2000 test sets",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our results show that pose-based and appearance-based models achieve comparable performances up to 62.63% at top-10 accuracy on 2,000 words/glosses, demonstrating the validity and challenges of our dataset.",
+  "comments": "Paper introduces WLASL; main experiment is the baseline comparison on the four WLASL subsets. Table 4 (train on WLASL2000, test on smaller subsets) is secondary."
+ }
+}

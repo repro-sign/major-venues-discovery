@@ -1,0 +1,33 @@
+{
+ "paper_id": "3409a3cf047ff6b35cb5a8989824782c58af1e6b",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Hardware: dataset recorded with RADAR, RealSense D455, Kinect v1, ZED stereo cameras, but RADAR is explicitly excluded from experiments; models use RGB, depth (HHA), optical flow, skeleton -> not specialized hardware. Dataset release: paper does not state it; catalogue entry MultiMeDaLIS (Kaggle ICCV MSLR 2025 track 2) reused. Main experiment: Table 1 (SL-GCN streams) + Table 3 (methods comparison). Table 2 compares SL-GCN on AUTSL, ASLLVD, 'Alphabet' (unidentified) – unclear whether re-run or copied; treated as secondary and not listed. Table 3 labels SL-GCN as 'SS-CGN' with 'RGB' data, inconsistent with skeleton input in text. Split described as 70/15/15 'cross-validation'. 'deaf signers' wording fine.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "MultiMeDaLIS"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (SL-GCN streams Joints/Bones/Joint Motion/Bone Motion/Multi-stream, test set, Top-1 and Top-5 accuracy) and Table 3 (SL-GCN, SSTCN, ResNet(2+1)D on optical flow/RGB frames/HHA depth, accuracy)",
+  "compute_requirements": "The models were trained on a NVIDIA Tesla T4 16GB GPU using the Adam optimizer with an initial learning rate of 0.001 and a batch size of 8.",
+  "textual_conclusion": "As can be seen in Table 1, the SL-GCN multi-stream model achieved the best accuracy, with a Top-1 accuracy of 97.98% and a Top-5 accuracy of 99.94%, surpassing the performance of models using single data streams such as skeletal joints, bones, or motion alone. This demonstrates the advantage of combining multiple streams of information to capture both spatial and temporal dynamics of signs.",
+  "comments": "Table 2 (SL-GCN on AUTSL, ASLLVD, Alphabet) is a secondary comparison."
+ }
+}

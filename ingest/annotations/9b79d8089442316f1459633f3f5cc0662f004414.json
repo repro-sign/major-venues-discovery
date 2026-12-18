@@ -1,0 +1,7 @@
+{
+ "paper_id": "9b79d8089442316f1459633f3f5cc0662f004414",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We ran our model on 741 sentences with lengths of about 5-9 words per sentence. The results were manually evaluated.",
+ "notes": "Rule-based English text -> ISL gloss system. The only reported number (accuracy 95.83 in Table 1) comes from manual evaluation; no automatic metric. Also uses no sign language data beyond a dictionary lookup (could alternatively be excluded as not SLP)."
+}

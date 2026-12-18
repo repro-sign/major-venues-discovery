@@ -1,0 +1,8 @@
+{
+ "paper_id": "d35463f5507c086167cd14f90c86fc72b5a5f1bb",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We conducted a study involving Swiss German Sign Language (DSGS) users, presenting them with pose estimates from DSGS video samples. The participants' task was to identify the signers' language levels and identities from skeletal representations.",
+ "notes": "Main experiment is a human perception study (21 raters identifying signers / language levels from MediaPipe pose videos). The secondary SVM classifiers take the raters' comprehension/fluency ratings and gloss counts as features, not sign language data, so there is no automatic system processing sign data. Alternative reason 'Paper is not on Sign Language Processing' (purpose is person identification/anonymization, not linguistic units) is also defensible; checker should pick.",
+ "fields": {}
+}

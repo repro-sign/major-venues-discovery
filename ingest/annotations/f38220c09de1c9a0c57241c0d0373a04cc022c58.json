@@ -1,0 +1,70 @@
+{
+ "paper_id": "f38220c09de1c9a0c57241c0d0373a04cc022c58",
+ "decision": "include",
+ "reason": "",
+ "evidence": "TOP-1 ACCURACIES OF THE MODELS ON THE TEST SETS.",
+ "notes": "Task: classifying isolated DGS mouthing clips (15 classes) into German words; I mapped it to Recognition / 'Isolated signing videos' (closest listed sub-area; a free-form tag like 'Mouthing recognition' could be argued). Main mouthing dataset M is ad-hoc, extracted from the Public DGS Corpus (500 clips x 15 mouthings), so both 'DGS Corpus' and a new unnamed record are listed; not stated whether M itself is released (code repo may contain extraction scripts - unchecked). GLips and LRW are VSR (spoken-language lipreading) datasets used for training in the main experiment; no URLs in the paper, so url left empty. Metric: table titled 'top-1 accuracies' (no top-5 reported), so 'top-1 accuracy'; 'Accuracy' would also be defensible. Perturbed test set M-bar is a derived evaluation set (Gaussian noise + histogram equalization). No compute stated.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/NPhamDinh/transfer-learning-vsr-mouthing-sign-language"
+  ],
+  "datasets": [
+   "DGS Corpus",
+   "unnamed-needs-pocketbase-id",
+   "GLips",
+   "LRW"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "DGS mouthing dataset 'M' by Pham & Avramidis (DFKI): video clips of the 15 most frequent-enough mouthings extracted from the Public DGS Corpus (3rd release) using its mouthing annotation timestamps; 500 clips per class (7,500 total), split 8:1:1 (400/50/50 per class; 397 train after balancing), 640x360 at 50 fps, cropped to 96x96 mouth region; labels are German words. Ad-hoc dataset created for 'Transfer Learning from Visual Speech Recognition to Mouthing Recognition in German Sign Language'; data must be requested from the authors (or re-extracted from the DGS Corpus)."
+   },
+   {
+    "name": "GLips",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "German Lips (Schwiebert et al., LREC 2022, 'A multimodal German dataset for automatic lip reading systems and transfer learning'): German visual speech recognition (lipreading) dataset of 500 word classes x 500 instances, with predefined train/val/test splits. Spoken-language data, no signing; used here as a VSR source task (subsets GLipsM: 15 words matching the mouthings; GLipsR: 15 unrelated words)."
+   },
+   {
+    "name": "LRW",
+    "license": "",
+    "url": [],
+    "signed_languages": [],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Lip Reading in the Wild (Chung & Zisserman, ACCV 2016): English word-level lipreading dataset of 500 word classes with 800-1000 clips each from BBC TV. Spoken-language data, no signing; used here as a VSR source task (15 random words)."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table I, all rows (baselines, fine-tuning, DANN, MTL), top-1 accuracy, columns M and M-bar (mouthing test set and perturbed version); VSR columns are secondary",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Fine-tuning of VSR models provides slight improvements, whereas DANN fails to outperform the baseline. Multi-task learning significantly improves both mouthing recognition and German lipreading, demonstrating the benefit of treating mouthing recognition and lipreading as distinct tasks.",
+  "comments": ""
+ }
+}

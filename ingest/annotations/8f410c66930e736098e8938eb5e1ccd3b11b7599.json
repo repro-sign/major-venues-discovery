@@ -1,0 +1,34 @@
+{
+ "paper_id": "8f410c66930e736098e8938eb5e1ccd3b11b7599",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our model achieves a decrease in Word Error Rate (WER) of at least 1.4% on PHOENIX14 and PHOENIX14T datasets compared to the state-of-the-art CorrNet.",
+ "notes": "Main experiment = Table 1 (CSLR on PHOENIX-2014 and PHOENIX-2014-T, dev/test WER; also FLOPs and mean CPU time columns, mapped CPU ms to 'Latency'; FLOPs not listed as a metric - add if desired). The newly collected Chinese news sign language dataset (8,976 samples) is described but NOT used in any reported experiment, so not listed. Baseline rows are taken from the respective papers (copied_scores yes). 'hearing-impaired' used repeatedly (abstract/introduction) - not flagged per rules. Paper says 'translation' but the task is gloss-level CSLR (WER) -> Recognition. No code link in paper; one web search found no official repo.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Latency"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, rows MSLR, KD-MSLR, KD-MSLRT and the video-based baselines, Dev/Test WER on PHOENIX14 and PHOENIX14T.",
+  "compute_requirements": "Model train- ing and evaluation were conducted on an Nvidia RTX 3080 graphics card, while CPU speed tests were performed on an Intel 13th generation i7 processor.",
+  "textual_conclusion": "Our model achieves a decrease in Word Error Rate (WER) of at least 1.4% on PHOENIX14 and PHOENIX14T datasets compared to the state-of-the-art CorrNet. Additionally, the TensorFlow Lite (TFLite) quantized model size is reduced to 12.93 MB, mak- ing it the smallest, fastest, and most accurate model to date.",
+  "comments": ""
+ }
+}

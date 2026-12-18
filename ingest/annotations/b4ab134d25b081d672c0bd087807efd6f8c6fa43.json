@@ -1,0 +1,56 @@
+{
+ "paper_id": "b4ab134d25b081d672c0bd087807efd6f8c6fa43",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Table 3 reports the evaluation results using BLEU (1–4) and ROUGE-L scores on the validation (Dev) and test sets across four sign language datasets for the three evaluated models.",
+ "notes": "All four datasets are treated equally in the main tables, so all listed (iSign is a 50K-example subset of the full dataset, selection in Appendix A). Metrics from Tables 3-7 on the same runs: BLEU-1..4, ROUGE-L, BLEURT, the two proposed metrics TSR and PGER, and an LLM-as-a-judge score (GPT-5-mini, 1-5 scale); mapped the latter to existing 'LLM score' (catalogue entry describes a different GPT-4o-mini/CLAIR setup - checker may prefer a separate entry). No human evaluation. Table 3 text extraction is garbled; render page 6 before reading numbers. SOTA numbers are only cited in Section 5 text, not in the table. Pose-free: raw RGB frames into VLM.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/Analroy/vlm4slt"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "How2Sign",
+   "OpenASL",
+   "iSign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE-L",
+   "BLEURT",
+   "Translation Soft Recall (TSR)",
+   "Pseudo-Gloss Entity Recall (PGER)",
+   "LLM score"
+  ],
+  "new_metrics": [
+   {
+    "name": "Translation Soft Recall (TSR)",
+    "url": [],
+    "comments": "Semantic recall of a predicted translation vs. the reference using soft cardinality of token sets (Fränti & Mariescu-Istodor 2023) with embeddings from paraphrase-multilingual-MiniLM-L12-v2; proposed in 'Can Small Vision-Language Models Perform Sign Language Translation?'."
+   },
+   {
+    "name": "Pseudo-Gloss Entity Recall (PGER)",
+    "url": [],
+    "comments": "Fraction of content-word entities (nouns, verbs, adjectives via FLAIR POS tagging) in the reference that also appear in the prediction; proposed in 'Can Small Vision-Language Models Perform Sign Language Translation?'."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (SmolVLM2-2.2B, Qwen2.5-VL-3B, InternVL3-2B on PHOENIX-2014T, How2Sign, OpenASL, iSign; Dev and Test BLEU-1..4, ROUGE-L), plus test-set BLEURT (Table 4), PGER (Table 5), TSR (Table 6) and LLM-as-a-judge (Table 7) for the same models.",
+  "compute_requirements": "We conducted our experiments on a workstation with Intel® Xeon® Processor ICX 6326 @ 2.9 GHz, 16 Cores, 32 Threads, 256.0 GB RAM, NVIDIA A100 GPU, CUDA Version: 12.6, and Ubuntu 22.04 operating system.",
+  "textual_conclusion": "Our findings show that the direct integration of VLM with fine-tuning only the language model (and not the vision encoder), which shows promising results in other domains, fails to produce satisfactory performance in the SLT task.",
+  "comments": ""
+ }
+}

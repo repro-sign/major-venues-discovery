@@ -1,0 +1,44 @@
+{
+ "paper_id": "94be51e6e6acd4c8091a0705e27a360358a17120",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Prediction accuracy was calculated as the percentage of human annotations matched by accepted machine annotations. This figure ranged from 74% to 83% for the four samples.",
+ "notes": "Borderline include: very small evaluation (4 BSL Corpus clips, mean 25 s) of an existing segmentation tool (VIA-SLA, Renz et al. 2021) against one human annotator. Prediction accuracy uses an automatic 100 ms boundary tolerance but a segment also had to be 'judged as recording a single sign' (intelligibility check by a person), so the metric is partly human-judged; set includes_human_evaluation=yes - checker may prefer exclusion under criterion 3 or 'no'. The system is not the authors' own; the web tool is at https://www.robots.ox.ac.uk/~vgg/research/signsegmentation/ (Renz et al.), so code_repos N/A (no web search done for the third-party repo). Videos are BSL Corpus interview clips not used in VIA-SLA training. 'Ranking' set to no: one system compared with a human reference.",
+ "fields": {
+  "area_of_slp": [
+   "Segmentation / tokenization"
+  ],
+  "sub_area_of_slp": [
+   "Sign segmentation"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "BSL Corpus"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Prediction accuracy (segmentation)",
+   "Segmentation time"
+  ],
+  "new_metrics": [
+   {
+    "name": "Prediction accuracy (segmentation)",
+    "url": [],
+    "comments": "Percentage of human-annotated sign segments matched by accepted machine segments (boundaries within 100 ms of the human boundary and judged to contain a single sign)."
+   },
+   {
+    "name": "Segmentation time",
+    "url": [],
+    "comments": "Wall-clock time (seconds) needed to segment a video, manually vs. automatically."
+   }
+  ],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: VIA-SLA vs. manual segmentation on 4 BSL Corpus clips: segmentation time, number of predicted/accepted segments, % prediction accuracy (mean 77.7%).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Although these are preliminary results and on a very small sample of data, it should be noted that use of VIA-SLA for segmentation took 5.3% of the time needed for manual segmentation, and that the mean prediction accuracy of VIA-SLA was around 78%.",
+  "comments": ""
+ }
+}

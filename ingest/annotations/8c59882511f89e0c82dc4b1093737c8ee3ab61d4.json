@@ -1,0 +1,7 @@
+{
+ "paper_id": "8c59882511f89e0c82dc4b1093737c8ee3ab61d4",
+ "decision": "exclude",
+ "reason": "The paper is not in English",
+ "evidence": "Cet article propose de premières réflexions quant à l’élaboration d’une grammaire formelle pour les langues des signes, basée sur l’approche AZee.",
+ "notes": "Main text in French (only title/abstract also given in English). Would also likely fail the quantitative-experiment criterion (statistical corpus study of AZee expressions, no automatic-metric evaluation)."
+}

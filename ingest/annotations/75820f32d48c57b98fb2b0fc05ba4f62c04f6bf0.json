@@ -1,0 +1,53 @@
+{
+ "paper_id": "75820f32d48c57b98fb2b0fc05ba4f62c04f6bf0",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Word-level 3D sign motion reconstruction (video -> SMPL-X) and generation (word text/image -> SMPL-X via CLIP-conditioned CVAE). I used sub-area 'Text-to-pose' (word-level text) although that tag is listed under Translation; 'Word-to-pose' could be an alternative. Main table = Table I (read from rendered page image; text extraction garbled). Table II is a quality-control ablation. Accuracy is recognition accuracy of an ST-GCN classifier trained on raw poses. WLASL listed because ASL3DWord is a filtered subset of WLASL with SMPL-X poses extracted by Hand4Whole (borderline). Code repo URL taken from the project page linked in the paper (page lists https://github.com/dongludeeplearning/SignAvatar); the project page's 'Data' link had no URL, so ASL3DWord URL is just the project page the paper names. No implementation details/compute stated.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/dongludeeplearning/SignAvatar"
+  ],
+  "datasets": [
+   "ASL3DWord",
+   "WLASL"
+  ],
+  "new_datasets": [
+   {
+    "name": "ASL3DWord",
+    "license": "",
+    "url": [
+     "https://dongludeeplearning.github.io/SignAvatar.html"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Dong et al. (University at Buffalo), FG 2024 'SignAvatar'. Word-level 3D ASL motion dataset built from WLASL: words with >=18-20 videos selected, noisy/extra-sign frames and long silences manually removed, SMPL-X joint rotations (body, hands, face) extracted with Hand4Whole. 103 glosses, 1208 train / 339 test samples (8:2 split); 'ASL3DWord Subset' = top 30 words. Paper says code and dataset are available on the project page."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "FID",
+   "Diversity",
+   "MultiModality"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table I: Acc., FID, Div., Multi. for Raw, Rec (reconstruction) and Gen (generation) train/test groups, w/o and w/ curriculum learning, on ASL3DWord Subset (30 words) and ASL3DWord (103 words).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Comprehensive evaluations demonstrate SignAvatar’s superior performance in sign language reconstruction and generation tasks.",
+  "comments": "Also covers reconstruction of 3D SMPL-X sign motion from isolated videos (Rec rows in Table I)."
+ }
+}

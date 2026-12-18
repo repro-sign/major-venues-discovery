@@ -1,0 +1,78 @@
+{
+ "paper_id": "de64966e647156a62e5cd33da1e523dd6df9bf62",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We conduct sign language translation (SLT) experiments by training models on J-Shuwa and evaluating them on the JSL Dialogue Corpus under both zero-shot and fine-tuned settings.",
+ "notes": "Main experiment taken as Table 4 (JSL Dialogue Corpus, zero-shot and fine-tuned, Qwen3-1.7B), as stressed in abstract; Table 3 (J-Shuwa validation set, model/LoRA selection, BLEU-1..4 + BLEURT) treated as secondary - a checker may want to add it. YouTube-SL-25 (JSL part) and YouTube-ASL only appear as training sets of ablation/joint-training rows in Table 4; listed because borderline. Input is MediaPipe Holistic keypoints extracted from video -> Video-to-text. The JSL Dialogue Corpus Japanese translations are internal annotations of the Bono Lab (NII), not in the public release (footnote 3) - reproduction of Table 4 needs them. Repo github.com/SpaJune/J-Shuwa is stated to hold video IDs/timestamps and 'source code for subtitle text extraction'; abstract says 'dataset and code' are available - unclear whether SLT training code is included (not opened). No URLs for JSL Colloquial Corpus or YouTube-SL-25 given in the paper; left empty. No ethical-language issues found. Dataset record named 'JSL Colloquial Corpus' (creators' name); the J-Shuwa paper calls its translated subset 'JSL Dialogue Corpus'.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/SpaJune/J-Shuwa"
+  ],
+  "datasets": [
+   "J-Shuwa",
+   "JSL Colloquial Corpus",
+   "Youtube-ASL",
+   "YouTube-SL-25"
+  ],
+  "new_datasets": [
+   {
+    "name": "J-Shuwa",
+    "license": "",
+    "url": [
+     "https://github.com/SpaJune/J-Shuwa"
+    ],
+    "signed_languages": [
+     "jsl"
+    ],
+    "spoken_languages": [
+     "jpn"
+    ],
+    "comments": "Mo, Vo, Nishida, Satoh, Nakayama (University of Tokyo / NII), ACL Findings 2026: web-collected Japanese Sign Language - Japanese parallel corpus from YouTube videos with closed captions and hard-coded subtitles (OCR / Qwen3-VL subtitle extraction); ~197K sentence pairs, ~300 hours, 6,322 videos, ~31K vocabulary; plus a held-out J-Shuwa validation set of 2,309 sentences from videos published after June 2023. Released as YouTube video IDs and segment timestamps only."
+   },
+   {
+    "name": "JSL Colloquial Corpus",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "jsl"
+    ],
+    "spoken_languages": [
+     "jpn"
+    ],
+    "comments": "A Colloquial Corpus of Sign Languages in Japan (JSL) / JSL Colloquial Corpus, Bono et al. (LREC 2014), Bono and Osugi (2026), NII Informatics Research Data Repository (IDR Dataset Service), NII and Tsukuba University of Technology. The J-Shuwa paper uses a subset it calls the 'JSL Dialogue Corpus': 1,372 dialogue segments (<20 s) recorded from semi-frontal and side views (2,744 segments), topics animation/curry/proud of your country, with Japanese translations that are internal experimental annotations of the Bono Lab (NII), not part of the public release (used with permission). Split 2058/136/550 segments in the J-Shuwa paper."
+   },
+   {
+    "name": "YouTube-SL-25",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "jsl"
+    ],
+    "spoken_languages": [
+     "jpn"
+    ],
+    "comments": "Tanzer and Zhang, ICLR 2025: large-scale open-domain multilingual sign language parallel corpus from YouTube (3,207 hours, >25 sign languages). Signed/spoken languages here list only the JSL-Japanese portion (62 h, 1,075 videos) used in the J-Shuwa paper; full dataset covers many more languages."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (JSL Dialogue Corpus test set, Qwen3-1.7B with ALL LoRA): all rows (JSW, JSW+YASL, ablations YSL25-JSL, JSW-CC, JSW-HardSub, YASL, each zero-shot and -> FT), columns BLEU-1, BLEU-2, BLEURT for Front ∪ Side, Front View and Side View; fine-tuned rows are mean±std over 5 runs.",
+  "compute_requirements": "Most training runs were conducted on a single node equipped with 8 NVIDIA A100 GPUs (80 GB). A small number of runs were conducted on nodes with 8 NVIDIA H200 GPUs. (Table 11: approx. training time Qwen3-1.7B JSW 6h, JSW+YASL 20h4min; Qwen3-4B JSW 9h30min, JSW+YASL 32h.) In the testing stages, the inference is conducted on a single NVIDIA RTX 6000 Ada.",
+  "textual_conclusion": "We further conduct SLT experiments by training models on J-Shuwa and evaluating them on a benchmark derived from the JSL Dialogue Corpus. The experimental results demonstrate the effectiveness of J-Shuwa.",
+  "comments": "Main results on the JSL Dialogue Corpus (Table 4); J-Shuwa validation set results (Table 3) and How2Sign zero-shot (Table 10) are secondary."
+ }
+}

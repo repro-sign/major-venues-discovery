@@ -1,0 +1,51 @@
+{
+ "paper_id": "4aea64a874fe73a116344705b2dccfbd8d2b7fb2",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We train a tokenizer for American Sign Language (ASL) finger- spelling, which discretizes sequences of fingerspelling signs into tokens.",
+ "notes": "Main experiment taken as Table 2 (seq2seq fingerspelling-to-characters from discrete tokens vs continuous Squeezeformer baseline), the paper's quantitative evaluation of how much information the tokenizer keeps. Table 3 (mutual information), Table 5 (probing accuracies) and App. C (LM generation, 0.278) are secondary. Metric: paper calls it 'normalized total Levenshtein distance', defined as (N - D)/N (higher is better), i.e. 1 - normalized edit distance = letter accuracy, so mapped to 'Letter accuracy' per naming conventions (catalogue also has 'Levenshtein Distance', used_by 0; checker may prefer it). Dataset not in catalogue; paper cites it only as 'Ashley Chow et al. 2023, Google - American Sign Language Fingerspelling Recognition' without URL; URL confirmed via the TensorFlow blog post announcing the competition. Train/val/test split is the authors' own (38,000 train, 13,000 val+test), not the official one. Area tagged as representation learning + recognition; could also be seen as Translation (authors call it 'seq2seq translation') but output is character sequences of fingerspelling, metric not BLEU.",
+ "fields": {
+  "area_of_slp": [
+   "Unsupervised / representation learning",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous fingerspelling videos"
+  ],
+  "code_repos": [
+   "https://github.com/MichiganNLP/discrete_asl"
+  ],
+  "datasets": [
+   "Google - American Sign Language Fingerspelling Recognition"
+  ],
+  "new_datasets": [
+   {
+    "name": "Google - American Sign Language Fingerspelling Recognition",
+    "license": "",
+    "url": [
+     "https://www.kaggle.com/competitions/asl-fingerspelling"
+    ],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Kaggle competition dataset by Google (Ashley Chow, Glenn Cameron, Manfred Georg, Mark Sherwood, Phil Culliton, Sam Sepah, Sohier Dane, Thad Starner, 2023), built with the Deaf Professional Arts Network: smartphone-recorded ASL fingerspelling of randomly generated addresses, phone numbers and URLs; over 3 million fingerspelled characters by over 100 deaf signers, ~64,000 videos; released as MediaPipe holistic landmarks (543 keypoints); 63-character vocabulary. Related to the later FSboard release."
+   }
+  ],
+  "metrics": [
+   "Letter accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: all rows (Discrete with/without CTC loss and quantizer dropout, and Continuous baseline), 'Levenshtein distance' column = (N-D)/N on the authors' test split.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We showed that an RVQ quantizer can result in minor loss of information, and proposed a method to improve learned representations. Our results indicate that these tokens can be used as a drop-in replacement for their continuous counterpart, and they can be useful for architectures that assume discrete representations on continuous multimodal signals.",
+  "comments": "Main results in Table 2; mutual information (Table 3), probing (Table 5) and LM generation (App. C) are secondary. Train/test split is the authors' own random split of the Kaggle data.",
+  "notes": ""
+ }
+}

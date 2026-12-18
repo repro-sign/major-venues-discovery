@@ -1,0 +1,51 @@
+{
+ "paper_id": "b27c30875c3f6e6a422accf57c6e09de7f8400da",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our experimental framework performs a comparative analysis between several fine-tuned open-source mod- els and a leading closed-source LLM to eval- uate their performance in low-resource BdSL translation.",
+ "notes": "Human evaluation done by one certified BdSL signer (a hearing professional interpreter per App. G), binary acceptability on 100 test sentences; marked yes, but evaluator is not Deaf - checker decide. Signed language code: catalogue uses 'qac' (Bangla SL generic) for BdSL; used that. Training data includes 4,000 GPT-4o synthetic pairs (part of the released dataset). Dataset name 'bangla-gloss' is how the paper names it ('creating bangla-gloss'); repo URL from paper footnote, not opened. No mention of 'deaf and dumb' etc.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": [
+   "https://github.com/SharifMAbdullah/breaking-the-silence"
+  ],
+  "datasets": [
+   "bangla-gloss"
+  ],
+  "new_datasets": [
+   {
+    "name": "bangla-gloss",
+    "license": "",
+    "url": [
+     "https://github.com/SharifMAbdullah/breaking-the-silence"
+    ],
+    "signed_languages": [
+     "qac"
+    ],
+    "spoken_languages": [
+     "ben"
+    ],
+    "comments": "Bangla text-to-gloss parallel dataset introduced in 'Breaking the Silence: A Dataset and Benchmark for Bangla Text-to-Gloss Translation' (Abdullah et al., AACL-IJCNLP 2026, University of Dhaka): 1,000 Bangla sentences glossed by a BdSL-trained annotator plus 4,000 synthetic sentence-gloss pairs generated with NVIDIA NeMo Data Designer / GPT-4o, and a separate test set of 159 pairs built with a professional BdSL interpreter (Bangladesh National Television). Glosses written in Bangla script. Released via the authors' GitHub repository."
+   }
+  ],
+  "metrics": [
+   "BLEU-4",
+   "chrF"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: all five models (GPT-5.4 few-shot, Qwen-3, Phi-4, mBART-large, MarianMT fine-tuned), BLEU and chrF on the 159-sentence test set (human-evaluation column not reproducible automatically).",
+  "compute_requirements": "The models were trained on a single T4 GPU on Google Colaboratory.",
+  "textual_conclusion": "Our key finding is that a 680M-parameter mBART model, fine-tuned on just 4,000 sentences (80% of our 5,000-sentence training set), achieves performance competitive with GPT-5.4 on automatic metrics, while Qwen-3 surpasses all models in human evaluation. This demonstrates that domain-specific adaptation is the primary driver of quality in low-resource sign language generation.",
+  "comments": "GPT-5.4 is a closed API model (few-shot); its scores may not be exactly reproducible. Ablation on data sources in Table 2 is secondary.",
+  "notes": ""
+ }
+}

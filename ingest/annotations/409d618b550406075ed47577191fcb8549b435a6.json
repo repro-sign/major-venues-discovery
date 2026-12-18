@@ -1,0 +1,45 @@
+{
+ "paper_id": "409d618b550406075ed47577191fcb8549b435a6",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Comparing the automatically generated transla- tions with the manually generated ones (based on exact matching), an accuracy of 90% was obtained, with 135 of the 150 test sentences having been correctly translated.",
+ "notes": "Borderline on several points, checker please look: (1) Rule-based English->BSL gloss system evaluated only by sentence-level exact-match accuracy on 150 sentences; no BLEU. I set area 'Translation' / 'Text-to-gloss' because whole sentences are translated, but the instructions require translation metrics (BLEU etc.) for 'Translation' - exact-match accuracy may not count. Metric mapped to 'Accuracy' (paper's term); 'EXACT MATCH' or 'Sentence Correct Rate' in the catalogue are alternatives. (2) Gold glosses were produced by the first author based on her own BSL proficiency (not stated to be Deaf/native) - quality of reference is questionable but I did not flag as ethics concern. (3) includes_human_evaluation set 'yes': a focus group of six university students with varying BSL proficiency plus a BSL lecturer gave qualitative UX feedback on the web app (target audience = learners); it is qualitative, not scores. (4) The English source sentences are the first 150 sentences <=45 chars from DailyDialog; I did not list DailyDialog separately (it only supplies English text; mentioned in the new dataset's comments). (5) No code repo in paper; one web search found none by the authors (only the web app https://english2bsl.vercel.app/, which is not code). (6) Only one system, no baselines.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "bfi"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "150 English sentences (first 150 sentences of at most 45 characters from the DailyDialog dialogue dataset) manually translated into BSL gloss sequences by the first author (Pinney & Batista-Navarro, University of Manchester). Text-to-gloss test set. Ad-hoc dataset created for 'English2BSL: A Rule-Based System for Translating English into British Sign Language'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 6.1 (no table): sentence-level exact-match accuracy of the rule-based English-to-BSL-gloss translation on the 150 DailyDialog test sentences (90%, 135/150).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Quantitative evaluation of our translation approach showed that it can obtain an accuracy of up to 90%.",
+  "comments": "Result reported only in text (Section 6.1); test set is ad hoc and not released."
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "b98adc41095a90e9c2e47d83d78844e2239e1a2a",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "In this survey, we present a comprehensive index of sign-language datasets, covering 120 resources across 35 sign languages.",
+ "notes": "Survey; its benchmark tables (Tables 7-10) aggregate scores reported in other papers, no own experiments."
+}

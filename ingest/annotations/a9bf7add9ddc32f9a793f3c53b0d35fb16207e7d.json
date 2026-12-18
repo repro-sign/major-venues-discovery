@@ -1,0 +1,8 @@
+{
+ "paper_id": "a9bf7add9ddc32f9a793f3c53b0d35fb16207e7d",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We first discuss approaches that link SL data to wordnets, or integrate such elements with some adaptations into the structure of WordNet. Then, we present requirements for a SignNet, which is built on SL data and then linked to WordNet.",
+ "notes": "Position/requirements paper on lexical semantic networks for VGT; no experiments. 'Paper is not on Sign Language Processing' (no computational method) would also fit.",
+ "fields": {}
+}

@@ -1,0 +1,104 @@
+{
+ "paper_id": "b9bba726584babe18ed249c3ff55e9b851a2876c",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Text-only gloss<->Korean translation (KE-T5 small) trained on original 3,052 GKSL-WKL pairs from four sources +/- augmented data (GKSL13k); BLEU on test set (split not described). Datasets: the four original sources listed as separate new records since the paper names them; KETI-Emergency/NIA-2020 are AI Hub resources and may overlap with catalogue entry 'AI Hub Sign Language Video Dataset for Disaster Safety Information' / 'SSL' - not verified, checker please look. KETI-Airport and KETI-Daily have no URL in paper. GKSL13k repo (github AIRC-KETI/GKSL-dataset) holds only data, no code; no code repo found. The expert review (Table 4) judges augmented data, not translation outputs, so human evaluation set to 'no' (one reviewer is Deaf). 'hearing impaired' used once in intro -> no ethical concern flagged. BLEU reported in 0-1 scale, n unspecified.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text",
+   "Text-to-gloss"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "KETI-Emergency",
+   "NIA-2020",
+   "KETI-Airport",
+   "KETI-Daily",
+   "GKSL13k"
+  ],
+  "new_datasets": [
+   {
+    "name": "KETI-Emergency",
+    "license": "",
+    "url": [
+     "https://aihub.or.kr/opendata/keti-data/recognition-laguage/KETI-02-003"
+    ],
+    "signed_languages": [
+     "kvk"
+    ],
+    "spoken_languages": [
+     "kor"
+    ],
+    "comments": "Korean Sign Language video data for emergency situations by KETI (Korea Electronics Technology Institute), distributed via AI Hub; 105 GKSL-WKL (gloss-Korean) sentence pairs used (text only) in Jang et al. LREC 2022."
+   },
+   {
+    "name": "NIA-2020",
+    "license": "",
+    "url": [
+     "https://aihub.or.kr/aidata/7965"
+    ],
+    "signed_languages": [
+     "kvk"
+    ],
+    "spoken_languages": [
+     "kor"
+    ],
+    "comments": "Korean Sign Language video dataset from NIA (National Information Society Agency) on AI Hub, public transportation domain; 2,000 GKSL-WKL sentence pairs used (text only) in Jang et al. LREC 2022. Possibly overlaps with other AI Hub KSL datasets (unverified)."
+   },
+   {
+    "name": "KETI-Airport",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "kvk"
+    ],
+    "spoken_languages": [
+     "kor"
+    ],
+    "comments": "Korean Sign Language gloss-Korean sentence pairs, airport domain, from KETI; 397 pairs used in Jang et al. LREC 2022. No public URL given; ad-hoc dataset created for Automatic Gloss-level Data Augmentation for Sign Language Translation; data must be requested from the authors."
+   },
+   {
+    "name": "KETI-Daily",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "kvk"
+    ],
+    "spoken_languages": [
+     "kor"
+    ],
+    "comments": "Korean Sign Language gloss-Korean sentence pairs, everyday-situation domain, from KETI; 550 pairs used in Jang et al. LREC 2022. No public URL given; ad-hoc dataset created for Automatic Gloss-level Data Augmentation for Sign Language Translation; data must be requested from the authors."
+   },
+   {
+    "name": "GKSL13k",
+    "license": "",
+    "url": [
+     "https://github.com/AIRC-KETI/GKSL-dataset"
+    ],
+    "signed_languages": [
+     "kvk"
+    ],
+    "spoken_languages": [
+     "kor"
+    ],
+    "comments": "Gloss-level Korean Sign Language 13k: 13,047 automatically augmented GKSL gloss / Korean sentence pairs (blank replacement 10,654, paraphrasing 1,494, synonym replacement 899) created from 3,052 original pairs by Jang et al. (KETI / Seoul National University), LREC 2022; released on GitHub."
+   }
+  ],
+  "metrics": [
+   "BLEU"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: BLEU for GKSL->WKL and WKL->GKSL, rows Original, Original+SP, Original+SR, Original+BR, Original+All.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Translation experiment results using the augmented data showed that when translating from GKSL to WKL and from WKL to GKSL, Bi-Lingual Evaluation Understudy (BLEU) scores improved by 0.204 and 0.170 respectively, compared to when only the original data was used.",
+  "comments": "Text-only gloss translation (no video); augmented data from Korean sign language gloss dictionary + PORORO LM + Google Translate back-translation."
+ }
+}

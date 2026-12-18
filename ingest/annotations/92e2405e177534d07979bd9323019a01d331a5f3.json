@@ -1,0 +1,8 @@
+{
+ "paper_id": "92e2405e177534d07979bd9323019a01d331a5f3",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper reports on the implementation of a software prototype developed to support AZVD editing, and the current extent of AZVD graphics integration.",
+ "notes": "Software editor (system description). 'Evaluation of current progress' section only counts covered AZee production rules; no automatic-metric experiment.",
+ "fields": {}
+}

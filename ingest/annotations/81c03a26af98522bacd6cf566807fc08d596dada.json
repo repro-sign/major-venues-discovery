@@ -1,0 +1,78 @@
+{
+ "paper_id": "81c03a26af98522bacd6cf566807fc08d596dada",
+ "decision": "include",
+ "reason": "",
+ "evidence": "On WMT-SLT 22’s development set, this system achieves 2.03 BLEU score, a 59% increase over the previous best reported performance. On the official test set, our primary submission achieves 1.1 BLEU score and 17.0 chrF score.",
+ "notes": "Main experiment: Table 1 (WMT-SLT 22 dev set, BLEU-1..4, comparison rows copied from WMT-SLT 22 findings / Dey et al.) plus official WMT-SLT 23 test result (Table 6, Diverse Beam Search row, B4 + chrF; abstract calls it 'BLEU'). Tables 2-5 are ablations on dev. Human evaluation: paper only states the system 'achieves the highest human evaluation score among all the participants' - done by shared-task organisers (Müller et al. 2023a), no numbers here, evaluator background not stated; set yes but checker should confirm (could be no since not part of this paper). Datasets: OpenASL (self-supervised video-only BEVT pretraining of VideoSwin) and WLASL (gloss-based WLASL2000 ISLR fine-tuning of the backbone) are part of the main system's training, so listed. Not listed: GC4 (only via pre-trained German T5 checkpoint), Conceptual Captions (only for separately trained dVAE codebook), BSL5K (only I3D ablation in Table 2). WMT-SLT 22 training data = FocusNews + SRF; used existing 'WMT-SLT 2022 SRF' and proposed FocusNews, WMT-SLT 2023 SRF and WMT-SLT 2023 test set records; no dataset URLs in paper (Zenodo not linked), left empty. One web search found no official code. Compute: only GPU count stated, no GPU type/time. Names: 'WMT-SLT FocusNews' is the Zenodo title (Müller et al. 2022a, as cited in the SwissSLi paper); the 437 h WMT-SLT 2023 training data is named after its LaRS release title 'SRF DSGS Daily news broadcast: video and original subtitle data' (Jiang et al. 2023b; SwissSLi lists it as 'Daily News WMT23', 437 h) - this identification is my inference from SwissSLi, not stated in the TTIC paper; WMT-SLT 23 test set has no known own name -> unnamed-needs-pocketbase-id.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WMT-SLT 2022 SRF",
+   "WMT-SLT FocusNews",
+   "SRF DSGS Daily news broadcast: video and original subtitle data",
+   "unnamed-needs-pocketbase-id",
+   "OpenASL",
+   "WLASL"
+  ],
+  "new_datasets": [
+   {
+    "name": "WMT-SLT FocusNews",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "sgg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "FocusNews partition of the training data of the WMT-SLT 2022 shared task on sign language translation (Müller et al., WMT 2022; Zenodo record 'WMT-SLT FocusNews'): Swiss German Sign Language (DSGS) news from the former deaf online channel FocusFive, with manually aligned German subtitles. Together with WMT-SLT 2022 SRF: 17,207 manually aligned DSGS-German pairs, ~35 hours."
+   },
+   {
+    "name": "SRF DSGS Daily news broadcast: video and original subtitle data",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "sgg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Training data of the WMT-SLT 2023 shared task (Müller et al., WMT 2023): 231,834 DSGS-German pairs, ~437 hours, SRF news broadcasts with interpretation into DSGS by (hearing) interpreters; German subtitles not manually aligned to the signing. Superset of the WMT-SLT 2022 SRF data."
+   },
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "sgg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Official test set of the DSGS-to-German track of the WMT-SLT 2023 shared task on sign language translation (Müller et al., WMT 2023 findings). Not described in detail in the TTIC submission paper; see the findings paper for composition."
+   }
+  ],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "chrF"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, row 'Ours' (VideoSwin + T5-efficient-large, WMT-SLT 22+23 training) vs. the WMT-SLT 22 rows, WMT-SLT 22 development set, BLEU-1/2/3/4; and Table 6, row 'Diverse Beam Search' (primary submission), WMT-SLT 23 test set, BLEU (B4) and chrF.",
+  "compute_requirements": "Only GPU counts stated: VideoSwin BEVT pre-training \"with a learning rate of 0.0005 on a cosine schedule with 10 warmup epochs and batch size of 128 across 8 GPUs\"; WLASL2000 fine-tuning \"a batch size of 256 across 8 GPUs\"; T5 translation training \"with a learning rate of 0.001 on a linearly decreasing schedule and a batch size of 64 across 8 GPUs\" (8,500 steps on WMT-SLT 23, then 1,500 steps on WMT-SLT 22).",
+  "textual_conclusion": "Our final model achieves highest BLEU-4 score, highest chrF score, and highest human evaluation score among all participants of the task. However, translation quality remains extremely low.",
+  "comments": "Main results: WMT-SLT 22 dev set (Table 1) and official WMT-SLT 23 test set (Table 6, Diverse Beam Search). Tables 2-5 are ablations with T5-efficient-base on dev."
+ }
+}

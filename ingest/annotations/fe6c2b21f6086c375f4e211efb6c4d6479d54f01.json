@@ -1,0 +1,39 @@
+{
+ "paper_id": "fe6c2b21f6086c375f4e211efb6c4d6479d54f01",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We show that we can use BSL-1K to train strong sign recognition models for co-articulated signs in BSL",
+ "notes": "Main experiment chosen: Table 6 (best I3D model on the manually verified BSL-1K test set: sign recognition per-instance/per-class top-1/top-5 and sign spotting mAP). Title stresses BSL-1K, so ASL transfer (Table 7, MSASL/WLASL, with copied I3D scores from [33],[39]) is treated as secondary although the abstract also claims SOTA there - checker may want to add Table 7 (would make ranking yes, copied_scores yes, and add WLASL / MS-ASL). Ablations (Tables 3-5) also secondary. Sub-area 'Isolated signing videos' chosen because the model classifies short trimmed (16-frame) clips, although they are co-articulated signs cut from continuous signing; 'Continuous signing videos' is an alternative. Kinetics only used as pretraining init, not listed. BSL SignBank / signbsl.com only used to build the vocabulary, not listed. Code: no repo in paper (only project page); web search found https://github.com/gulvarol/bsl1k, opened, README carries the paper title and authors. 'Per-class accuracy' used for the per-class top-1/top-5 columns.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition",
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos",
+   "Sign spotting"
+  ],
+  "code_repos": [
+   "https://github.com/gulvarol/bsl1k"
+  ],
+  "datasets": [
+   "BSL-1K"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "Per-class accuracy",
+   "mAP"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 6: Sign Recognition (per-instance top-1/top-5, per-class top-1/top-5) and Sign Spotting (mAP over 334 classes) on the manually verified BSL-1K test set, I3D trained on BSL-1Km.5 with pose-distillation initialisation.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We have presented BSL-1K, a large-scale dataset of co-articulated signs that, coupled with a 3D CNN training, allows high-performance recognition of signs from a large-vocabulary.",
+  "comments": "Main results on BSL-1K (Table 6); ablations (Tables 3-5) and transfer to MSASL/WLASL (Table 7) are secondary. BSL-1K data was later released as part of BOBSL."
+ }
+}

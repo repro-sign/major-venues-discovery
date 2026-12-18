@@ -1,0 +1,7 @@
+{
+ "paper_id": "0769ad0c05e1b59331c5c2457d92ef835dba4a0a",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "Furthermore, this study demonstrates that computer vision techniques can be applied for sign language linguistic research, specifically research on non-manuals.",
+ "notes": "Uncertain. Linguistic study of KRSL question non-manuals: OpenFace landmarks, an MLP correction model (MSE 0.38 vs baseline), then functional PCA and mixed-effects regression (p-values). Goal is linguistic description, not recognizing/processing SL units; the only automatic metric (MSE) is for an auxiliary bias-correction step. Alternative reason: 'Does not have quantitative experiments' (main results are statistical tests, not automatic metrics). Code: https://github.com/kuzanna2016/non-manuals-2021."
+}

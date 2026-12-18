@@ -1,0 +1,7 @@
+{
+ "paper_id": "10330bb5dc3f8a945d60f76798e50130f3ee8afc",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "A first attempt at connecting two mature systems",
+ "notes": "Document is a 10-page slide deck (SLTAT 2017) describing connecting AZee to the DePaul/Paula animation system; 'Results' slide shows only animation examples, no numbers."
+}

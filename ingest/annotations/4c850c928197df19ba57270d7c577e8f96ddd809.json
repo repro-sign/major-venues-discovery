@@ -1,0 +1,8 @@
+{
+ "paper_id": "4c850c928197df19ba57270d7c577e8f96ddd809",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "Then as a case study, we perform the first human baseline for sign language trans- lation that actually substitutes a human into the machine learning task framing, rather than provide the human with the entire document as context.",
+ "notes": "BORDERLINE, please check. The only experiment is a human baseline: two Deaf author-annotators translate 102 How2Sign test clips (ASL->English) under 4 context settings; outputs scored with SacreBLEU and BLEURT-20 (Table 1), plus human ratings (Table 2). No computational method/system is trained or run, so I excluded under criterion 2 (no computational method). If the survey counts human baselines scored with automatic metrics as in scope, it would be: Translation / Video-to-text, dataset How2Sign, metrics BLEU + BLEURT, what_to_reproduce Table 1 (BLEU/BLEURT per context setting and interpreter, recomputable from the translations listed in Appendix Table 3), code N/A, human evaluation yes.",
+ "fields": {}
+}

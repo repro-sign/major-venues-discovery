@@ -111,6 +111,11 @@
    "comments": "Forward transfer (Lopez-Paz and Ranzato, 2017): average influence of previously learned tasks on a new task before training on it, (1/(N-1)) sum_i (R_{i-1,i} - R_{0,i}); here computed with BLEURT."
   },
   {
+   "name": "Weighted F1",
+   "url": [],
+   "comments": "F1 averaged over classes, weighted by the number of true instances (support) of each class."
+  },
+  {
    "name": "COMET",
    "url": [],
    "comments": "Neural MT evaluation metric (Rei et al. 2020/2022) predicting human judgements of translation quality; here computed on back-translated text."
@@ -147,9 +152,24 @@
    "comments": "Mean F1 of sign segments (Renz et al., ICASSP 2021): predicted segment correct if IoU with a ground-truth segment exceeds a threshold, F1 averaged over IoU thresholds."
   },
   {
+   "name": "Expected accuracy",
+   "url": [],
+   "comments": "Expected handshape accuracy: predicted phonological feature vector mapped to the set of target handshapes at minimum composite phonological distance; sample score = 1/|candidate set| if true class in set, else 0, averaged over samples."
+  },
+  {
    "name": "maxF1",
    "url": [],
    "comments": "Maximum over detection thresholds of the F1 score computed from term-averaged (query-averaged) precision and recall in keyword search."
+  },
+  {
+   "name": "Mean t-statistic",
+   "url": [],
+   "comments": "Mean over minimal pairs of the two-tailed independent t-statistic comparing intra-sign vs inter-sign cosine similarity of penultimate-layer model features (phonological sensitivity)."
+  },
+  {
+   "name": "% wins",
+   "url": [],
+   "comments": "Percentage of minimal pairs where the trained model's t-statistic is significant (p<0.05) and higher than its randomly initialised counterpart (or, head-to-head, than the other trained model)."
   },
   {
    "name": "EXACT MATCH",
@@ -197,6 +217,11 @@
    "comments": "Letter accuracy for continuous fingerspelling recognition: letter-level accuracy of the recognized letter sequence (accounts for substitutions, insertions and deletions, i.e. 1 - letter error rate)."
   },
   {
+   "name": "TR-V2V",
+   "url": [],
+   "comments": "Translation-aligned mean per-vertex error (mm) between reconstructed and ground-truth SMPL-X meshes, after centering each frame's meshes; computed over chosen body regions (upper body, left hand, right hand)."
+  },
+  {
    "name": "AP@IoU",
    "url": [],
    "comments": "Average precision of temporal segment detections, predictions matched to ground-truth segments at an IoU threshold (reported at 0.1/0.3/0.5), as in action detection."
@@ -217,9 +242,34 @@
    "comments": "Normalized area under the learning curve: area under the WER-versus-annotation-budget curve divided by the budget range (lower is better); used to compare active learning strategies."
   },
   {
+   "name": "Prediction accuracy (segmentation)",
+   "url": [],
+   "comments": "Percentage of human-annotated sign segments matched by accepted machine segments (boundaries within 100 ms of the human boundary and judged to contain a single sign)."
+  },
+  {
+   "name": "Segmentation time",
+   "url": [],
+   "comments": "Wall-clock time (seconds) needed to segment a video, manually vs. automatically."
+  },
+  {
    "name": "ΔNLL",
    "url": [],
    "comments": "Change in token-level negative log-likelihood of the reference token (teacher-forced) when a model component/input stream is suppressed, averaged over tokens; higher means the component matters more."
+  },
+  {
+   "name": "top-50 accuracy",
+   "url": [],
+   "comments": "Fraction of queries whose correct item is among the 50 highest-ranked predictions/retrieved items."
+  },
+  {
+   "name": "G-Eval",
+   "url": [],
+   "comments": "LLM-based evaluator (Liu et al. 2023) using chain-of-thought prompting with the reference translation; here rates Adequacy and Fluency each on a 1-5 Likert scale."
+  },
+  {
+   "name": "GEMBA-DA",
+   "url": [],
+   "comments": "GEMBA zero-shot direct assessment (Kocmi and Federmann 2023): LLM prompted to score a translation against the reference on a 0-100 scale."
   },
   {
    "name": "Semantic accuracy",
@@ -242,6 +292,16 @@
    "name": "Wrong-clip sensitivity (Δsw)",
    "url": [],
    "comments": "Accuracy on a forced-choice diagnostic with the target clip minus mean accuracy when the clip is replaced by duration-matched clips from other held-out paragraphs (percentage points)."
+  },
+  {
+   "name": "Translation Soft Recall (TSR)",
+   "url": [],
+   "comments": "Semantic recall of a predicted translation vs. the reference using soft cardinality of token sets (Fränti & Mariescu-Istodor 2023) with embeddings from paraphrase-multilingual-MiniLM-L12-v2; proposed in 'Can Small Vision-Language Models Perform Sign Language Translation?'."
+  },
+  {
+   "name": "Pseudo-Gloss Entity Recall (PGER)",
+   "url": [],
+   "comments": "Fraction of content-word entities (nouns, verbs, adjectives via FLAIR POS tagging) in the reference that also appear in the prediction; proposed in 'Can Small Vision-Language Models Perform Sign Language Translation?'."
   },
   {
    "name": "Segment content overlap",
@@ -274,9 +334,34 @@
    "comments": "Streaming policy BLEU divided by oracle (ground-truth-segmented batch) BLEU, in percent."
   },
   {
+   "name": "chrF++",
+   "url": [],
+   "comments": "Character n-gram F-score extended with word unigrams and bigrams (Popovic, 2017)."
+  },
+  {
    "name": "Coverage",
    "url": [],
    "comments": "Temporal coverage: proportion of frames in a subtitle-aligned clip assigned to predicted signs that occur in the subtitle word sequence (each sign given a fixed 16-frame duration)."
+  },
+  {
+   "name": "Bone orientation error (BOE)",
+   "url": [],
+   "comments": "Per-region mean of 1 - cosine similarity between predicted and reference bone vectors (parent-child joint pairs), averaged over frames, after DTW alignment on bone orientations; reported for right hand, left hand and torso/arms."
+  },
+  {
+   "name": "Latent temporal smoothness (Sv, Sa)",
+   "url": [],
+   "comments": "Mean squared first-order (Sv, velocity) and second-order (Sa, acceleration) temporal differences of a latent pose sequence, normalised by latent dimension and length."
+  },
+  {
+   "name": "Mean absolute latent correlation",
+   "url": [],
+   "comments": "rho: average absolute Pearson correlation between pairs of latent dimensions, computed over a set of latent sequences."
+  },
+  {
+   "name": "Effective dimensionality",
+   "url": [],
+   "comments": "d_eff = (sum of covariance eigenvalues)^2 / sum of squared eigenvalues of the latent covariance matrix (Del Giudice 2021)."
   },
   {
    "name": "Sign Density Ratio (SDR)",

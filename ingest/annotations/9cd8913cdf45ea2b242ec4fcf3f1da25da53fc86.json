@@ -1,0 +1,50 @@
+{
+ "paper_id": "9cd8913cdf45ea2b242ec4fcf3f1da25da53fc86",
+ "decision": "include",
+ "reason": "",
+ "evidence": "our system achieves a BLEU (Papineni et al., 2002) score of 0.1 and a Chrf (Popovic, 2015) score of 7.6 in this shared task",
+ "notes": "WMT-SLT23 submission (DSGS video -> German text). Training data is the WMT-SLT23 SRF release (episodes 2014-2022, 354,901 slices), which is larger than the catalogue's 'WMT-SLT 2022 SRF' (16h, 29 episodes), so proposed as a new record 'SRF DSGS Daily News Broadcast' (title of the Jiang et al. 2023b citation); checker: merge with 'WMT-SLT 2022 SRF' if the catalogue treats both releases as one dataset. No dataset URL in the paper, so url left empty. SignSuisse is used only for zero-shot evaluation, but its scores (SS columns) are in the main table, so it is listed. BSL-1K is not listed: they only use an I3D pre-trained on it. Baseline row: the organisers' baseline, scores apparently taken from the shared-task results platform, not re-run by the authors, hence copied_scores=yes (borderline). Language: 'individuals with hearing difficulties' is fine. Note: the KnowComp system underperforms the baseline on BLEU/chrF.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/HKUST-KnowComp/SLT"
+  ],
+  "datasets": [
+   "SRF DSGS Daily News Broadcast",
+   "SignSuisse"
+  ],
+  "new_datasets": [
+   {
+    "name": "SRF DSGS Daily News Broadcast",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "sgg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Jiang, Müller, Ebling, Moryossef & Ribback (2023), 'SRF DSGS daily news broadcast: video and original subtitle data': training data of the WMT-SLT 2023 shared task (Müller et al. 2023). Swiss German Sign Language (DSGS) interpretation by hearing interpreters of Swiss National TV (SRF) daily news (Tagesschau) and weather (Meteo) episodes, 2014-2022, with German subtitles; 771 videos / 354,901 video slices after segmentation (as counted in the KnowComp paper). Distributed through the WMT-SLT23 shared task."
+   }
+  ],
+  "metrics": [
+   "BLEU",
+   "chrF",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, rows 'Baseline' and 'KnowComp', BLEU / chrF / BLEURT on the WMT-SLT23 test sets (columns all, SS, SRF)",
+  "compute_requirements": "All experiments were conducted on NVIDIA GeForce GTX 1080 Ti with 11G memory.",
+  "textual_conclusion": "Despite undergoing extensive training and validation, our system consistently falls short of meeting the baseline performance. Further analysis shows that our model’s poor projection rate prevents it from learning diverse visual embeddings.",
+  "comments": "Trained only on SRF; SignSuisse (SS) is zero-shot / out-of-domain evaluation."
+ }
+}

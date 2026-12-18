@@ -1,0 +1,7 @@
+{
+ "paper_id": "c237e682b7ce00cb7a12d57d7666c0c631677eed",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "we propose an adapted phonological dependency model that explicitly integrates handedness in the representation of manual articulators.",
+ "notes": "Purely theoretical phonology paper (dependency model of handedness); no computational method, no data experiments, no numbers. Would also fail the quantitative-experiments criterion."
+}

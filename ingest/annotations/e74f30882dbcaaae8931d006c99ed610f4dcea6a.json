@@ -1,0 +1,61 @@
+{
+ "paper_id": "e74f30882dbcaaae8931d006c99ed610f4dcea6a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our experiments on PHOENIX14T dataset show that variations in generative performance, measured through back-translation BLEU scores, can sometimes be better explained by differences in latent space properties than by VAE reconstruction accuracy alone.",
+ "notes": "Borderline on criterion 3: the downstream latent-diffusion BLEU-1/BLEU-4 per VAE variant are shown only as scatter plots (Figures 5/6; the text gives only BLEU-1 30.37 vs 30.43 for FactorVAE vs BaseVAE). Explicit numbers exist for VAE reconstruction (Table 2: MJE, BOE) and latent-space statistics (Table 3), which are a core part of the study, so I included it. Exclude if Figures 5/6 are judged the only main experiment. MJE is computed after DTW alignment -> mapped to existing 'DTW-MJE'. The latent-space metrics (Sv, Sa, rho, d_eff) are analysis quantities rather than quality metrics; added as new metrics because Table 3 reports them; drop if unwanted. Table 4 (Progressive Transformers, Sign-IDD) was re-trained by the authors, so copied_scores=no. Back-translation uses the SLRTP 2025 challenge pipeline (pretrained sign-to-text model). Single seed.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Text-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/GFaure9/SignPoseVAE"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "DTW-MJE",
+   "Bone orientation error (BOE)",
+   "Latent temporal smoothness (Sv, Sa)",
+   "Mean absolute latent correlation",
+   "Effective dimensionality"
+  ],
+  "new_metrics": [
+   {
+    "name": "Bone orientation error (BOE)",
+    "url": [],
+    "comments": "Per-region mean of 1 - cosine similarity between predicted and reference bone vectors (parent-child joint pairs), averaged over frames, after DTW alignment on bone orientations; reported for right hand, left hand and torso/arms."
+   },
+   {
+    "name": "Latent temporal smoothness (Sv, Sa)",
+    "url": [],
+    "comments": "Mean squared first-order (Sv, velocity) and second-order (Sa, acceleration) temporal differences of a latent pose sequence, normalised by latent dimension and length."
+   },
+   {
+    "name": "Mean absolute latent correlation",
+    "url": [],
+    "comments": "rho: average absolute Pearson correlation between pairs of latent dimensions, computed over a set of latent sequences."
+   },
+   {
+    "name": "Effective dimensionality",
+    "url": [],
+    "comments": "d_eff = (sum of covariance eigenvalues)^2 / sum of squared eigenvalues of the latent covariance matrix (Del Giudice 2021)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (VAE reconstruction on test set: BOE_RH, BOE_T-A, MJE for BaseVAE/StructVAE/MultiObjVAE/FactorVAE), Table 3 (latent metrics Sv, Sa, rho, d_eff) and Figures 5/6 (BLEU-1/BLEU-4 of the latent diffusion text-to-pose model per VAE variant, test set); Table 4 gives reference baselines.",
+  "compute_requirements": "Experiments were performed on Nvidia L40S and A40 GPUs (45G).",
+  "textual_conclusion": "Our experiments on PHOENIX14T dataset show that variations in generative performance, measured through back-translation BLEU scores, can sometimes be better explained by differences in latent space properties than by VAE reconstruction accuracy alone.",
+  "comments": "Downstream BLEU scores per VAE variant are given only in Figures 5/6 (scatter plots), not in a table."
+ }
+}

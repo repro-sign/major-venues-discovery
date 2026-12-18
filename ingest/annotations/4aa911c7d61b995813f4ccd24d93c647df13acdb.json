@@ -1,0 +1,37 @@
+{
+ "paper_id": "4aa911c7d61b995813f4ccd24d93c647df13acdb",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "No code link in paper; one web search found no repository -> N/A. Table 2 caption: Sign Stitching and PT baselines 'taken from [29]' -> copied_scores yes. Paper says it reports ROUGE-L (Sec 4.1), tables label it ROUGE -> used ROUGE-L. Ablations add chrF, FID, MPJAE (Tables 4-6) but they are secondary. CorrNet+ pretrained checkpoints used only for dictionary segmentation (no extra dataset). Back-translation model is a Sign Language Transformer trained on real poses. Limitations mentions human evaluation as future work only.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-pose"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L",
+   "MPJPE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (PHOENIX14T dev and test, row 'Ours' vs baselines; WER, BLEU-1, BLEU-4, ROUGE, MPJPE via back-translation) and Table 3 (CSL-Daily dev and test; BLEU-1, BLEU-4, ROUGE, MPJPE)",
+  "compute_requirements": "We trained for 800 epochs on PHOENIX14T and 400 epochs on CSL-Daily on a single NVIDIA A100 GPU.",
+  "textual_conclusion": "Experiments on PHOENIX14T and CSL-Daily show that SignRR achieves state-of-the-art back-translation performance among non-GT methods while maintaining competitive pose quality.",
+  "comments": ""
+ }
+}

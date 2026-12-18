@@ -1,0 +1,35 @@
+{
+ "paper_id": "2587be5932c6a6cfc6b9d202124114cfe1146830",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We perform signer-fold cross-validation on GFSLT-VLP, GASLT, and SignCL, three leading, publicly available, gloss-free SLT models, on CSL-Daily and PHOENIX14T.",
+ "notes": "Evaluation-protocol paper: re-trains three existing gloss-free SLT models (GFSLT-VLP, GASLT, SignCL) with signer-fold cross-validation. Both datasets are stressed in the abstract, so main experiment = Table 1 (PHOENIX14T) + Table 8 (CSL-Daily). Table 1 is garbled in the text extraction (column assignment of GASLT vs SignCL values is hard to read); prose says GASLT 15.74->10.24 and SignCL 22.74->4.18 BLEU-4, but abstract gives different per-fold numbers (3.59/8.26/3.66 are worst folds). copied_scores=yes is uncertain: 'Default Split' row numbers (21.44/42.49, 15.74/39.86, 22.74/49.04) equal the original papers' published results and no re-run is mentioned, but no explicit citation in the table. CSL-Daily SignCL only folds 1-4 (limited compute). No own code release found (one web search); the paper uses the original public implementations of the three models. Metrics: BLEU-4 via nlg-eval (GFSLT-VLP, SignCL) or sacreBLEU (GASLT); ROUGE-L. Statistical tests (Appendix A) secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE-L"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14T signer-fold cross-validation: 9 folds, mean ± std and default split; GFSLT-VLP, GASLT, SignCL; BLEU-4 and ROUGE-L) and Table 8 (CSL-Daily signer-fold cross-validation: GASLT all 10 folds, SignCL folds 1-4, mean and default split; BLEU-4 and ROUGE-L)",
+  "compute_requirements": "For SignCL and GFSLT-VLP, training each signer-based fold on PHOENIX14T took approximately 6–7 days, while on CSL-Daily it took around 14 days, depending on the dataset size for each fold. The models were trained on an NVIDIA Quadro RTX 6000 GPU with 24 GB of dedicated VRAM. [...] For GASLT, training across all folds on PHOENIX14T took 2–3 days using the same type of GPU (NVIDIA Quadro RTX 6000) with 24 GB of dedicated VRAM.",
+  "textual_conclusion": "These findings indicate that signer-dependent evaluation can substantially overestimate SLT capability.",
+  "comments": "Re-evaluation of existing models (GFSLT-VLP, GASLT, SignCL) under signer-independent splits; SignCL on CSL-Daily only for folds 1-4.",
+  "notes": ""
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "0b6a97ece492d303c3991de0f7fd31625328dd80",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "Our objective is to recover accurate, sign language–specific 3D reconstructions from both multi-view and monocular RGB sequences, with a specific focus on hand articulation.",
+ "notes": "Borderline: uses sign language data (How2Sign) and computational methods with quantitative results (landmark error, PVE-PA on SGNify MoCap), but the task is 3D body/hand pose capture and landmark tracking, with no linguistic units (signs, glosses, sentences) recognised/produced/evaluated - judged below the linguistic level. Checker may decide to include (area would be e.g. pose estimation; datasets How2Sign, SGNify MoCap, new How2Sign-Synth3D)."
+}

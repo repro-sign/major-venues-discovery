@@ -1,0 +1,32 @@
+{
+ "paper_id": "329e09dddee7333deb47487e2bde3eb8e449117a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We found that we had achieved a 94% accuracy over the test data set",
+ "notes": "2-page student abstract; results only in running text (94% deep net on wireframe images, 97% RandomForest on joint angles); accuracy/loss curves in Figure 3 are graphs only. Dataset: Kaggle grassknoted/asl-alphabet (footnote) = catalogue 'ASL Alphabet'. Inconsistency: the paper says its curated set covers digits 0-9 and letters except J and Z, but that Kaggle set has A-Z + space/del/nothing and no digits - checker should look. The wireframe dataset derived from it is not released. No code in paper; one web search found no repository. Ethics set to yes (borderline): 'accessibility for the non-verbal' and 'bridging the gap between verbal and non-verbal communications' frame signers/sign languages as non-verbal; 'deaf and hard-of-hearing' itself is fine.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated fingerspelling images"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ASL Alphabet"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Section 'Discussion of Results': test accuracy of the wireframe deep network (94%) and of the joint-angle RandomForest (97%) on the 5% test split",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The curated dataset of wireframe images facilitated the training of a deep neural network, resulting in a robust classifier achieving a 94% accuracy.",
+  "comments": "Results given only in the text, no results table."
+ }
+}

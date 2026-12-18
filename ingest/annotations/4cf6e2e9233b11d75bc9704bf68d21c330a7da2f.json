@@ -1,0 +1,83 @@
+{
+ "paper_id": "4cf6e2e9233b11d75bc9704bf68d21c330a7da2f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "This work evaluates the phonological perception of SLR models trained on American Sign Language (ASL) by probing phonological sensitivity using minimal pairs and evaluating representational alignment with human behavioral data.",
+ "notes": "Analysis/probing paper: ISLR models (I3D, STGCN trained on ASL Citizen) probed with minimal pairs; metrics are mean t-statistics, % wins over random-init baseline, and Pearson correlations (Table 3). Inclusion is somewhat borderline (no recognition accuracy reported), but it uses SL data, computational models and quantitative automatic measures. Area set to Recognition / Isolated signing videos since the probed models are ISLR models; 'Unsupervised / representation learning' could be argued. Main experiments: Table 1 (ASL Citizen) and Table 3 (HCS correlations), both in the abstract; Table 2 (Sem-Lex) is a generalization test - Sem-Lex listed as borderline. Stungis (1981) human handshape confusion matrices used as reference in Table 3 - listed as new dataset (borderline; not sign video data). HCS stimuli are from an unpublished manuscript (Carter, Kocab et al., in prep.); repo README says HCS released with the stimuli paper, no link; minimal-pair lists 'link to come'. Repo README calls it 'Code for the CogSci 2026 paper', while venue here is COLM and PDF says 'Preprint. Under review' - venue mismatch worth checking. Human similarity ratings of ASL Citizen pairs come from one hearing novice signer (not target audience) - used as analysis grouping, not human evaluation of outputs. Kinetics only as pretrained I3D-Kinetics model, not listed.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/kayoyin/sign-phonology"
+  ],
+  "datasets": [
+   "ASL Citizen",
+   "Sem-Lex",
+   "Handshapes in Context Stimuli (HCS)",
+   "Stungis (1981) handshape confusion data"
+  ],
+  "new_datasets": [
+   {
+    "name": "Sem-Lex",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Sem-Lex Benchmark (Kezar, Thomason, Caselli, Sehyr, Pontecorvo; ACM ASSETS 2023, 'The Sem-Lex Benchmark: Modeling ASL Signs and Their Phonemes'): over 84,000 webcam videos of 3,149 isolated ASL signs recorded remotely by 41 Deaf signers, linked to ASL-LEX 2.0 phonological feature annotations (16 feature types). Used for ISLR and phonological feature recognition."
+   },
+   {
+    "name": "Handshapes in Context Stimuli (HCS)",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [],
+    "comments": "Controlled ASL nonce-sign stimuli by Carter, Kocab et al. (manuscript in preparation, 2026): 972 videos covering 36 handshapes in 27 phonological contexts (3 locations x 3 movements x 3 orientations), one Deaf signer, one video per nonce sign, recorded in a lab. Not yet public at time of the paper."
+   },
+   {
+    "name": "Stungis (1981) handshape confusion data",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [],
+    "comments": "Human perceptual confusion matrices of ASL handshapes for signers and non-signers from Stungis (1981), 'Identification and discrimination of handshape in American Sign Language', Perception & Psychophysics 29(3). Used as human perceptual similarity reference; no video data."
+   }
+  ],
+  "metrics": [
+   "Mean t-statistic",
+   "% wins",
+   "correlation"
+  ],
+  "new_metrics": [
+   {
+    "name": "Mean t-statistic",
+    "url": [],
+    "comments": "Mean over minimal pairs of the two-tailed independent t-statistic comparing intra-sign vs inter-sign cosine similarity of penultimate-layer model features (phonological sensitivity)."
+   },
+   {
+    "name": "% wins",
+    "url": [],
+    "comments": "Percentage of minimal pairs where the trained model's t-statistic is significant (p<0.05) and higher than its randomly initialised counterpart (or, head-to-head, than the other trained model)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (ASL Citizen minimal pairs: t-stat and % wins for I3D-Rand, I3D-Kinetics, I3D-ASL, STGCN-Rand, STGCN-ASL, plus head-to-head) and Table 3 (Pearson correlations between human perceptual similarity, handshape distance and model feature cosine similarity on HCS); Table 2 (Sem-Lex) secondary.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our results reveal that SLR models exhibit emergent phonological sensitivity, but with clear architectural trade-offs: pose-based models are sensitive to handshape contrasts, while pixel-based models better capture location changes. Furthermore, pose-based models learn latent representations that correlate with human perceptual similarity judgments (r ≈ 0.49).",
+  "comments": "HCS stimuli and curated minimal-pair lists not yet released."
+ }
+}

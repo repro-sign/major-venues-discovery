@@ -1,0 +1,45 @@
+{
+ "paper_id": "8275109996ed75285a20d5566a590cfc2a264b41",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Short (3-page) workshop abstract. GSLL (Theodorakis et al. 2014, Greek Sign Language Lemmas) is NOT the catalogue 'GSL' (Adaloglou et al. 2020) dataset, so proposed as new; no URL in the paper. Table 1 values read from text (columns garbled but consistent with Table 2: SMPL-X subset 300 = 95.28%). Raw-image row = Conv3D-LSTM; VGG16-LSTM (<10%) only mentioned in text. No code found (one web search; author's slides page only). Train/val/test split not described.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "GSLL"
+  ],
+  "new_datasets": [
+   {
+    "name": "GSLL",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gss"
+    ],
+    "spoken_languages": [
+     "ell"
+    ],
+    "comments": "Greek Sign Language Lemmas Dataset (Theodorakis et al., 'Dynamic-static unsupervised sequentiality, statistical subunits and lexicon for sign language recognition', Image and Vision Computing 2014; NTUA). Isolated GSL lemmas, 2 signers in front of a blue cloth, 1043 sign classes. Kratimenos et al. use subsets of the 50/100/200/300 most frequent classes (500-3000 videos). Not the GSL dataset of Adaloglou et al. 2020. URL not given in the paper."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: classification accuracy of Raw Image (Conv3D-LSTM), OpenPose features and SMPL-X features (Bi-LSTM) on GSLL subsets 50, 100, 200, 300.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The experiments revealed the superiority of SMPL-X key-points due to the detailed and qualitative features extraction in the three aforementioned regions of interest.",
+  "comments": "Table 2 (feature-channel ablation on subset 300) is secondary."
+ }
+}

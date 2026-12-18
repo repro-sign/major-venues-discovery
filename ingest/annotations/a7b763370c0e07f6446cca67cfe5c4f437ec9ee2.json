@@ -1,0 +1,66 @@
+{
+ "paper_id": "a7b763370c0e07f6446cca67cfe5c4f437ec9ee2",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we compare four techniques (PCA, UMAP, DTW and Euclidean distance) as distance metrics between 20 query signs, each performed by eight participants on a 1200 sign lexicon.",
+ "notes": "Training-free sign retrieval (query by signing on webcam) on OpenPose keypoints. Main experiment = Table 1; the 'adding more instances' experiment (Figure 3) is graphs only, secondary. Catalogue 'GSL' is Greek SL, so Ghanaian Sign Language Lexicon added as new dataset (zenodo page opened: CC BY 4.0, OpenPose output of 1,200+ signs; label language not stated, spoken_languages left empty). Query data from Fragkiadakis et al. (2020) (10 participants x 20 signs, 2 discarded) added as unnamed dataset; availability unknown. No code found (one web search). 'top-50 accuracy' proposed as new metric.",
+ "fields": {
+  "area_of_slp": [
+   "Retrieval"
+  ],
+  "sub_area_of_slp": [
+   "Sign retrieval"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Ghanaian Sign Language Lexicon",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "Ghanaian Sign Language Lexicon",
+    "license": "CC BY 4.0",
+    "url": [
+     "https://zenodo.org/record/4533753"
+    ],
+    "signed_languages": [
+     "gse"
+    ],
+    "spoken_languages": [],
+    "comments": "Lexicon of ~1,200 Ghanaian Sign Language signs by one signer (Fragkiadakis, Nyst & Nyarko 2021), compiled for the GSL dictionary mobile app (HANDS!Lab); Zenodo release (GSL_openpose_data.zip, ~1.2 GB) contains per-frame OpenPose keypoints per sign."
+   },
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gse"
+    ],
+    "spoken_languages": [],
+    "comments": "Webcam recordings of 10 participants (many with little or no signing experience) each performing the same 20 signs from the Ghanaian Sign Language lexicon; collected by Fragkiadakis, Nyst & van der Putten (2020, 'Signing as input for a dictionary query', LREC SL workshop); used as query set (8 participants kept) in 'Sign and Search: Sign Search Functionality for Sign Language Lexica'; availability unknown, data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-10 accuracy",
+   "top-20 accuracy",
+   "top-50 accuracy"
+  ],
+  "new_metrics": [
+   {
+    "name": "top-50 accuracy",
+    "url": [],
+    "comments": "Fraction of queries whose correct item is among the 50 highest-ranked predictions/retrieved items."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: retrieval accuracy at top-1/10/20/50 for PCA, UMAP, DTW and Euclidean distance on the three skeletal conditions (upper body, dominant hand arm, dominant hand wrist)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "To sum up, we have obtained satisfactory results demonstrating that UMAP and DTW, in combination with the pre-trained pose estimation framework OpenPose, can be used as an efficient sign ranking and retrieval system. Our method can effectively be applied to any sign language lexicon without any training process involved.",
+  "comments": "Training-free method; each query compared against 1,220 signs (1,200 lexicon + 20 signs of another random participant).",
+  "notes": ""
+ }
+}

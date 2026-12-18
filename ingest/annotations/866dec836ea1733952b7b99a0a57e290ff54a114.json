@@ -1,0 +1,39 @@
+{
+ "paper_id": "866dec836ea1733952b7b99a0a57e290ff54a114",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "All four datasets reported in main comparison tables (abstract lists all four, though highlights PHOENIX14/14-T). 'CSL' = Huang et al. 2018 continuous CSL -> USTC-CSL. Baseline rows cite other papers (likely copied). FLOPs/params reported but no hardware or training time. Text extraction of Table 1 is jumbled; not rendered (no numbers needed for fields).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/hotfinda/TCNet"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "USTC-CSL",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (PHOENIX14 DEV/TEST del/ins/WER, PHOENIX14-T DEV/TEST WER), Table 2 (CSL WER) and Table 3 (CSL-Daily DEV/TEST WER), row 'TCNet (ours)' and baselines.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Based on the aggregation of both modules, we have demonstrated state-of-the-art results on common CSLR datasets. For example, we improve over the previous state-of-the-art (Hu et al. 2023a) by 1.5% and 1.0% word error rate on PHOENIX14 and PHOENIX14-T, respectively.",
+  "comments": "Ablations (Tables 4-7) on PHOENIX14 are secondary."
+ }
+}

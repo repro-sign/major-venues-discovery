@@ -1,0 +1,8 @@
+{
+ "paper_id": "5c5f829c278fac7cf861b1fc1b183c082f91f92f",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We turned to human evaluation for lack of a better opportunity now left for the future.",
+ "notes": "Rule-based Prolog generator from manual LIS glosses of one fable to Italian text; evaluation is a manual comparison against a hand-written version (counts of mismatches: 8 semantic of 63), no automatic metrics. Excluded under criterion 3 (main experiment evaluated only by human judgement).",
+ "fields": {}
+}

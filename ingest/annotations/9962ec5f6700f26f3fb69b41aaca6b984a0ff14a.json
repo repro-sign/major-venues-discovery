@@ -1,0 +1,67 @@
+{
+ "paper_id": "9962ec5f6700f26f3fb69b41aaca6b984a0ff14a",
+ "decision": "include",
+ "reason": "",
+ "evidence": "On average, our model reaches 63.1% balanced accuracy and 63.5% macro-F1.",
+ "notes": "Borderline on criterion 2: sentiment (valence) classification of DGS utterance-level video segments from MediaPipe features; included as utterance-level semantic analysis of sign language, but a checker may consider it not 'meaningful SL units'. No listed area fits, so free-form 'Sentiment analysis'. Labels come from LLM majority voting on the parallel German text (no human labels). Precision/Recall/F1 are reported both macro and weighted; mapped to plain 'Precision','Recall','F1'. Pearson rho mapped to existing 'correlation'. Single system (5-fold CV), the text baseline rho=0.65 is only mentioned in prose -> ranking no, copied no. DGS-Fabeln-1 URL not given in paper (only citation), so empty; DGS-Fabeln-1-SE Zenodo DOI is from the paper. No compute stated.",
+ "fields": {
+  "area_of_slp": [
+   "Sentiment analysis"
+  ],
+  "sub_area_of_slp": [
+   "Sentiment classification"
+  ],
+  "code_repos": [
+   "https://github.com/DFKI-SignLanguage/LREC2026-DGS-Fabeln-1-SE"
+  ],
+  "datasets": [
+   "DGS-Fabeln-1",
+   "DGS-Fabeln-1-SE"
+  ],
+  "new_datasets": [
+   {
+    "name": "DGS-Fabeln-1",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Nunnari, Avramidis, España-Bonet et al. (DFKI), LREC-COLING 2024: 'DGS-Fabeln-1: A Multi-Angle Parallel Corpus of Fairy Tales between German Sign Language and German Text'. Seven fairy tales interpreted into DGS from simplified German text, 574 text segments each aligned with a video clip (~9.6 s average, 92 minutes total), recorded from seven viewpoints."
+   },
+   {
+    "name": "DGS-Fabeln-1-SE",
+    "license": "",
+    "url": [
+     "https://doi.org/10.5281/zenodo.18879038"
+    ],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Sentiment Estimation extension of DGS-Fabeln-1 by Nunnari, Jain & Gebhard (DFKI, LREC 2026): 3-level valence labels (negative/neutral/positive) for the text segments predicted by four LLMs plus majority vote, and MediaPipe face/body motion features (incl. precomputed aggregated features) for 517 usable segments; released on Zenodo."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "Balanced accuracy",
+   "Precision",
+   "Recall",
+   "F1",
+   "correlation"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3, row 'Mean' (and per-fold rows): accuracy, balanced accuracy, macro and weighted precision/recall/F1, per-class recall, Pearson rho, 5-fold cross-validation of the XGBoost model with the top-96 features",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The results show the ability to predict three-level sentiment valence with a mean balanced accuracy of 63.1% and a macro-F1 score of 63.5%. About half of the most important features for the prediction belong to the body, which suggests the importance of joint face and body analysis for the prediction of valence from sign language utterances.",
+  "comments": "Ground-truth sentiment labels are LLM-generated from the German text, not human-annotated."
+ }
+}

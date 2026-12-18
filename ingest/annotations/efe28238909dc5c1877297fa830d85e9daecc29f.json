@@ -1,0 +1,49 @@
+{
+ "paper_id": "efe28238909dc5c1877297fa830d85e9daecc29f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "experimental results demonstrate that our approach significantly outperforms state-of-the-art WSLR methods on the recognition accuracy by a large margin of 12% on WLASL and 6% on MSASL.",
+ "notes": "Main experiment = Table 2 (WLASL100/300 and MSASL100/200; micro = per-instance top-1/top-5, macro = per-class average top-1/top-5). Temporal localization (Table 3, mAP at tIoU) and ablations (Tables 4-5) are secondary. Subtitled sign news videos are used for training (knowledge transfer), but the paper names no source, URL, size or release, so I added them as an unnamed dataset. A checker should confirm whether the authors released them. Copied scores: I set yes. The RCNN[21,14] and I3D[21,14] WLASL rows carry citations, and the WLASL numbers (e.g. VGG-GRU 25.97/55.04, I3D 65.89/84.11 on WLASL100) appear to equal those in the WLASL paper. The I3D WLASL numbers use the WLASL authors' pretrained weights, and the MSASL numbers are stated as reproduced. MSASL is incomplete (about 7% fewer training videos, 1% fewer test videos) because of expired links. Code: one web search found no official repo, so N/A. I3D is initialized from Kinetics, which is not listed.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "WLASL",
+   "MS-ASL",
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Subtitled ASL sign news videos collected from the web by Li, Yu, Xu, Petersson, Li (ANU) for 'Transferring Cross-Domain Knowledge for Video Sign Language Recognition' (CVPR 2020). The videos have English subtitles, about 300 frames per video on average. Sign clips are mined with a sliding-window I3D classifier for the WLASL/MSASL vocabularies. The paper gives no source, size or availability. Ad-hoc dataset created for 'Transferring Cross-Domain Knowledge for Video Sign Language Recognition'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "Per-class accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, rows RCNN, I3D, I3D+n.w. and Ours, columns WLASL100, WLASL300, MSASL100, MSASL200, micro and macro top-1/top-5 accuracy",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Experimental results on standard WSLR datasets show that our method outperforms previous state-of-the-art methods significantly.",
+  "comments": "MSASL results are indicative only: about 7% of training and 1% of test videos were unavailable to the authors. Sign localization (Table 3) is secondary."
+ }
+}

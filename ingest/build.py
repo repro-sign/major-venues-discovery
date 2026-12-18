@@ -92,6 +92,7 @@ def main():
     cands = {p["paper_id"]: p for p in json.load(open(HERE / "candidates.json"))}
     rows, checks, papers, new_datasets, new_metrics = [], [], [], {}, {}
     n_unnamed = 0
+    refs = []
     for f in sorted(ANN.glob("*.json")):
         a = json.load(open(f))
         pid = a["paper_id"]
@@ -129,12 +130,7 @@ def main():
             if m["name"] in known_metrics:
                 problem(f"new metric {m['name']!r} already exists in the catalogue")
             new_metrics.setdefault(m["name"], m)
-        for n in datasets:
-            if n not in known_datasets and n not in new_datasets:
-                problem(f"unknown dataset {n!r}")
-        for n in x["metrics"]:
-            if n not in known_metrics and n not in new_metrics:
-                problem(f"unknown metric {n!r}")
+        refs.append((pid, p["title"], datasets, x["metrics"]))  # checked once every proposal is known
         for v in x["area_of_slp"]:
             if v not in AREAS:
                 problem(f"area not in the UI's list: {v!r}")
@@ -162,6 +158,9 @@ def main():
             compute_requirements=x["compute_requirements"] or "N/A", textual_conclusion=x["textual_conclusion"],
             includes_human_evaluation=x["includes_human_evaluation"], finalized_by="", copied_scores=x["copied_scores"],
             potential_ethical_concerns=x["potential_ethical_concerns"], comments=x.get("comments", "")[:1000]))
+    for pid, title, datasets, metrics in refs:
+        checks += [(pid, title, f"unknown dataset {n!r}") for n in datasets if n not in known_datasets and n not in new_datasets]
+        checks += [(pid, title, f"unknown metric {n!r}") for n in metrics if n not in known_metrics and n not in new_metrics]
     out = HERE / "import"
     out.mkdir(exist_ok=True)
     dataset_fields = ("name", "license", "url", "comments", "signed_languages", "spoken_languages")

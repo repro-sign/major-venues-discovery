@@ -1,0 +1,49 @@
+{
+ "paper_id": "650eb0e1e13677bbec5195f1ae0d9d1b7775eea8",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We then conduct an extensive empirical study to in- vestigate whether data-driven end-to-end and feature-based approaches can be optimised to automatically recognise these properties.",
+ "notes": "Task is phonological property recognition (6 ASL-LEX properties) on isolated sign videos; sub-area 'Isolated signing videos' chosen, a free-form tag like 'Phonological property recognition' could be considered instead. Code: no repo in paper; ACL Anthology page (opened) has a software attachment https://aclanthology.org/attachments/2022.acl-short.49.software.zip (contents not checked). WLASL-LEX dataset: no download URL in paper or found; url left empty. ASL-LEX 1.0 provides the labels (not in catalogue); not listed separately as a dataset, mentioned in the new dataset record -- checker may add it. Precision/recall/MCC in appendix Table 10 are additional and not listed. 'Per-class accuracy' (proposed earlier) used for 'per-class averaged accuracy' (balanced accuracy). Paper says 'Deaf and hearing impaired individuals' (not flagged).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://aclanthology.org/attachments/2022.acl-short.49.software.zip"
+  ],
+  "datasets": [
+   "WLASL-LEX",
+   "WLASL"
+  ],
+  "new_datasets": [
+   {
+    "name": "WLASL-LEX",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "WLASL-Lex2001 (Tavella et al., ACL 2022): WLASL2000 videos cross-referenced with ASL-LEX 1.0 by gloss; 10,017 videos of 800 glosses labelled with six phonological properties (flexion, major location, minor location, movement, selected fingers, sign type), plus FrankMocap 3D and HRNet 2D keypoints. Separate 70/15/15 splits per property, at phoneme level and gloss level (unseen glosses)."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "Per-class accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: all models (Baseline, MLP, RNN, STGCN with HRNet/FrankMocap keypoints, 3DCNN) on the six property test sets, both Phoneme and Gloss splits, accuracy and per-class averaged accuracy",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We find that, despite the inherent challenges of the task, graph-based neural networks that operate over skeleton features extracted from raw videos are able to succeed at the task to a varying degree. Most importantly, we show that this performance pertains even on signs unobserved during training.",
+  "comments": ""
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "paper_id": "f0dac0fb9829dbb9087716093662f69df35f188e",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We describe and release the sign language videos and spoken language subtitles as well as the overall statistics and some derivatives of the raw material.",
+ "notes": "Corpus description paper (SwissSLi); only corpus statistics and an automatic segmentation step with a pre-trained model, no evaluation results of its own."
+}

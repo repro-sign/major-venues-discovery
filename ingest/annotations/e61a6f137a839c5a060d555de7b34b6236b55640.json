@@ -1,0 +1,8 @@
+{
+ "paper_id": "e61a6f137a839c5a060d555de7b34b6236b55640",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This extended abstract shows the potential of extending this methodology to SLs, and intends to begin a discussion towards experimenting in LLMs with long prompt windows and SL data.",
+ "notes": "Position paper / extended abstract, no experiments.",
+ "fields": {}
+}

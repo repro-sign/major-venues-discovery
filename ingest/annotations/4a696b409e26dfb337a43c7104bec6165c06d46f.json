@@ -1,0 +1,39 @@
+{
+ "paper_id": "4a696b409e26dfb337a43c7104bec6165c06d46f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "As shown in Table 1, our proposed Large Sign Language Model (LSLM) consistently outperforms the adapted MotionGPT baseline across all pretraining metrics.",
+ "notes": "Input is SMPL-X 3D motion from SignAvatars (reconstructed from How2Sign video) -> chose Video-to-text per the pose-from-video rule; Pose-to-text is the alternative the paper's framing suggests. Data: ASL subset of SignAvatars; paper says 'How2Sign dataset contains over 30000 samples' split 80/10/10 by the authors (not the official How2Sign split) - both SignAvatars and How2Sign listed. Tables 3/4/6/7 are captioned 'Sign Language Recognition' but it is the same translation task. WER values >100 (114-149) while Insertions/Deletions are ~1-4, i.e. inconsistent scaling - checker should look. Text says ROUGE-L in metrics section, tables say 'Rouge'. Main experiment = Llama backbone Tables 1-4 (Table 1/2 vs MotionGPT, Tables 3/4 add BLEU-4/WER/ins/del for the same LSLM rows); Qwen backbone Tables 5-8 secondary. MotionGPT baseline was retrained by the authors (not copied). One quick web search found no official code repo. Ethics: uses 'hearing-impaired' throughout (e.g. 'hundreds of millions of hearing-impaired individuals') - not enough for yes. Fig. 2 VQ-VAE codebook (FID/MPJPE) is graph-only and secondary.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "SignAvatars",
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-4",
+   "ROUGE-L",
+   "CIDEr",
+   "WER",
+   "Insertion rate",
+   "Deletion rate"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (pretraining stage: MotionGPT vs Ours MLP / MLP+LLM / MLP/LLM; BLEU@1, ROUGE, CIDEr) and Table 2 (instruction-tuning stage: MotionGPT vs four Ours configurations); Tables 3 and 4 give BLEU@4, WER, insertions, deletions for the same Llama-backbone configurations. Test split of ASL (How2Sign) subset of SignAvatars.",
+  "compute_requirements": "Our experiments are conducted on 8 Nvidia A100 GPUs.",
+  "textual_conclusion": "As shown in Table 1, our proposed Large Sign Language Model (LSLM) consistently outperforms the adapted MotionGPT baseline across all pretraining metrics.",
+  "comments": "Main results with Llama-3.2-3B backbone (Tables 1-4); Qwen2.5-3B backbone ablations (Tables 5-8) are secondary. Train/val/test split (80/10/10) is the authors' own."
+ }
+}

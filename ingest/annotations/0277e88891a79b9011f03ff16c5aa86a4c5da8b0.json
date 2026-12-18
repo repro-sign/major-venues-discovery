@@ -1,0 +1,51 @@
+{
+ "paper_id": "0277e88891a79b9011f03ff16c5aa86a4c5da8b0",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Accounting for the named entities enables the automatic detection of 30% to 100% more signs per class and improves the spotting of rare signs.",
+ "notes": "Borderline on criterion 3: true positives (and so precision) come from visual verification of the spotted signs by an LSF expert, and recall uses subtitle tag counts or manually annotated video counts. I read this as a manually built reference, not human judgement of quality, so I included it; please check. includes_human_evaluation=no: the verifier is 'an LSF expert', not stated to be Deaf (the authors say none of them is deaf). Main experiment = Table 1 (NE-based spotting of category signs) plus the token-based spotting numbers in Sec. 5.2 (N=6,372, TP=4,545, P=0.71, Rsub=0.3); Table 2 / Figure 3 are pattern analyses. Datasets: Mediapi-RGB gives the query signary (the 'Mediapi-signary', 445 classes from Lascar et al. 2024); Matignon-LSF is the searched corpus. BOBSL added as borderline: the Video Swin encoder was 'fine-tuned on BOBSL', but it is unclear whether the authors did that fine-tuning or reused a checkpoint; drop it if it was only a pre-trained model. Kinetics-400 not listed (initialisation only). LSF 40 Brèves is used only for qualitative analysis, not listed. Matignon-LSF URL: the sign-lang@LREC data page (opened) lists https://github.com/JulieLascar/Matignon-LSF and notes 'Dataset not yet release as of March 2025'; the GitHub repo exists (checked via the GitHub API). A search snippet said the licence is CC BY-NC 4.0, but I could not confirm it on an opened page, so licence left empty. Starred columns in Table 1 (N*, TP*) come from an alternative MLP detector from Lascar et al. 2024; seemingly re-run on this data, so copied_scores=no. Code: none in the paper, none found -> N/A. compute: only an HPC acknowledgement.",
+ "fields": {
+  "area_of_slp": [
+   "Spotting / glossing"
+  ],
+  "sub_area_of_slp": [
+   "Sign spotting"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Matignon-LSF",
+   "Mediapi-RGB",
+   "BOBSL"
+  ],
+  "new_datasets": [
+   {
+    "name": "Matignon-LSF",
+    "license": "",
+    "url": [
+     "https://github.com/JulieLascar/Matignon-LSF"
+    ],
+    "signed_languages": [
+     "fsl"
+    ],
+    "spoken_languages": [
+     "fra"
+    ],
+    "comments": "Halbout, Fabre, Ouakrim, Lascar, Braffort, Gouiffès, Beautemps (LISN Paris-Saclay / GIPSA-Lab), sign-lang@LREC-COLING 2024: interpreted French Sign Language corpus from the French government's Council of Ministers debriefings (Dec 2020 - Dec 2023), 39 hours of video, 15 interpreters, French audio and subtitles (about 18k sentences, 450k tokens, 10k vocabulary); videos and subtitles not aligned. The sign-lang@LREC data page says the dataset was not yet released as of March 2025 (GitHub link given)."
+   }
+  ],
+  "metrics": [
+   "Precision",
+   "Recall",
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1 (rows pays, région, départment, personne, entreprise, total; columns N, TP, P, Rsub, Rvid, F1vid, plus N*/TP* of the MLP detector) and the token-based signary spotting result in Sec. 5.2 (254 classes, N=6,372, TP=4,545, P=0.71, Rsub=0.3); Figure 2 gives the % increase from NE tags.",
+  "compute_requirements": "This work was performed using HPC resources from GENCI-IDRIS (Grant 2024-AD011015441).",
+  "textual_conclusion": "Accounting for the named entities enables the automatic detection of 30% to 100% more signs per class and improves the spotting of rare signs.",
+  "comments": "True positives were obtained by visual verification by an LSF expert, so reproducing the precision needs manual checking."
+ }
+}

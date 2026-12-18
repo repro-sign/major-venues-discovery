@@ -1,0 +1,8 @@
+{
+ "paper_id": "41d923aef37ddcfd8cbf0395d9ac058a1330c99d",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "It is not possible to determine which smoothing approach performs better for this dataset, as no ground-truth measurements of head movements are available.",
+ "notes": "R workflow (smoothing, peak detection) for kinematics of nonmanual markers; case study on Libras headshakes reported only as plots, no automatic evaluation metric. Could also be argued as below the linguistic level (not recognising sign units).",
+ "fields": {}
+}

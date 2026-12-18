@@ -1,0 +1,8 @@
+{
+ "paper_id": "0ef00305602a56dc0c9dac14727447242f9764a3",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Finally, we have not yet established baseline model performance on this dataset.",
+ "notes": "Dataset description paper (UkrSL-Annot, Ukrainian SL); only dataset statistics, no model experiments.",
+ "fields": {}
+}

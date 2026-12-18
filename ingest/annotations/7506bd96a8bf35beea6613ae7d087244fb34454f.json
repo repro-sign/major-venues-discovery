@@ -1,0 +1,36 @@
+{
+ "paper_id": "7506bd96a8bf35beea6613ae7d087244fb34454f",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our method sets the new state of the art on three widely used large-scale sign language recognition datasets: Phoenix- 2014, Phoenix-2014-T, and CSL-Daily.",
+ "notes": "No code link in paper; one web search found none (PapersWithCode lists 'no code implementations'). Compute: only inference throughput hardware stated (A100); no training hardware/time. Paper uses 'hearing impairments'/'hearing-impaired people' only (not flagged). Text extraction of Tables 1-3 is garbled but numbers were not needed.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Tables 1 (PHOENIX-2014), 2 (PHOENIX-2014-T) and 3 (CSL-Daily): row 'C2ST' vs. baselines, Dev and Test WER (and del/ins where given)",
+  "compute_requirements": "Throughput (videos/s) is measured on a A100 card with batch size 1.",
+  "textual_conclusion": "Extensive experimental results on three large-scale CSLR datasets show that the proposed C2ST outperforms state-of-the-art CSLR methods by a large margin.",
+  "comments": "Baseline rows in Tables 1-3 are taken from the cited papers."
+ }
+}

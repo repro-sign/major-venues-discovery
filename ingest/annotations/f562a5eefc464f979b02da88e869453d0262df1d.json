@@ -1,0 +1,45 @@
+{
+ "paper_id": "f562a5eefc464f979b02da88e869453d0262df1d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Table 3 compares BT2 with reference-free and reference-based baselines using direction-normalised Pearson 𝑟 and Spearman 𝜌 agreement with human labels.",
+ "notes": "This is a metric paper for sign language production. The main experiment is the correlation (Pearson r / Spearman rho) between automatic metric scores and human ratings on a new BSL benchmark (Table 3). I counted that as quantitative, but the targets are human ratings, so check it. I mapped the metric to the generic catalogue entry 'correlation'; split it into Pearson and Spearman if preferred. includes_human_evaluation=yes because the evaluated outputs (signing videos) were rated by 20 deaf and hearing participants, and those ratings are the reference. The BSL benchmark is new and unnamed, and the paper gives no URL (the project page says nothing about release). BSL Corpus is used only for the separate corruption-sensitivity experiment (Sec. 4.4, Table 5), so it is not listed. The component tools (handshape and location classifiers, SignRep spotting, etc.) are trained on data described only in the supplementary material, which I did not see. Code is listed as 'Coming Soon' on the project page. Compute: only an acknowledgement of Isambard-AI, so N/A. Inter-rater agreement measures (Gwet's AC2, ICC, kappa, Krippendorff's alpha) describe the human raters and are not system metrics, so they are not listed.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Evaluation metric for text-to-sign production"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "bfi"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "BSL evaluation benchmark introduced in 'BackTranslation2.0' (Cory et al., Univ. of Surrey, ECCV 2026). Four subsets: Human Sentence Repetition Task recordings (6 signers of differing proficiency x 6 sentences), Known Corruptions (6 sentences x 6 signers x 3 corruption types: missing non-manuals, wrong word order, wrong handshape), Synthetic Productions from 6 systems (SignGAN, SignSplat, SignStream, SignSparK, GUAVA, Wan2.1), and a directionality/topographic spatial-grammar set. Rated by 20 deaf and hearing participants on 5-point Likert scales (understandability, overall quality) plus anomaly flags. ad-hoc dataset created for BackTranslation2.0 - A Linguistically Motivated Metric to Assess Sign Language Production; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "correlation"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: direction-normalised Pearson r / Spearman rho between metric scores and human ratings (Known Corruptions understandability; Synthetics understandability and quality; Human SRT understandability) for BT2 Overall and the baselines (DTW-MPJPE, SiBLEU, SignCLIP p2p/p2t variants, SVAE, BT1 with BLEU-4/BLEURT/chrF/ROUGE).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our method demonstrates strong correlation with human judgements across all dimensions, providing a more comprehensive, interpretable, and linguistically principled evaluation framework for sign language production systems.",
+  "comments": "Metric paper: the systems compared are evaluation metrics, scored by correlation with human ratings. The ablation (Table 4) and corruption sensitivity on BSL Corpus (Table 5) are secondary."
+ }
+}

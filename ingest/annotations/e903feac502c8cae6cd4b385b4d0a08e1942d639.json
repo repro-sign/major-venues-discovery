@@ -1,0 +1,49 @@
+{
+ "paper_id": "e903feac502c8cae6cd4b385b4d0a08e1942d639",
+ "decision": "include",
+ "reason": "",
+ "evidence": "As seen in Table 1, the MLP-based model exhibited better performance compared to other machine learning algorithms, excelling in precision, F1 score, and accuracy.",
+ "notes": "Borderline include: the paper is mainly a game/demo, but Table 1 gives numerical results for five classifiers (MLP, SVM, KNN, RF, NB) on LIBRAS fingerspelling letter classification from MediaPipe hand landmarks of webcam images. Test set is Actor 5; training on Actors 1-4 (normal/augmented) and merged. I read Table 1 from a rendered page. The sub-area could also be 'Isolated fingerspelling videos': the game runs on live video, but the classifier and evaluation work per frame on images. Human evaluation: I set yes. A survey of 41 users (mostly LIBRAS learners, 2 deaf or hard of hearing) rated the game, including whether the recognizer classified their signs correctly (Q7). This is a usability survey, not a rating of model output, so a checker may prefer no. Ethics: uses 'hearing-impaired' ('communicating with the hearing-impaired') and 'a valuable resource for individuals without disabilities interested in acquiring sign language skills'. Not enough for yes under the rules. The dataset has no URL: the paper gives none, and the GitHub README links no dataset and states no license. Output has 25 letter classes plus 2 control signs.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated fingerspelling images"
+  ],
+  "code_repos": [
+   "https://github.com/adilsonmedronha/LERMO"
+  ],
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "bzs"
+    ],
+    "spoken_languages": [
+     "por"
+    ],
+    "comments": "LIBRAS (Brazilian Sign Language) fingerspelling landmark dataset created by Medronha, Lima, Claudio, Kupssinskü, Barros (PUCRS) for LERMO (AAAI-24 student abstract). Five actors performed each alphabet letter (25 classes) plus two control signs (thumbs up/down) for 20 s each. MediaPipe hand landmarks (21 points, x/y) were extracted from the images. Includes flipped images and augmentation (rotation, inclination, resizing), undersampled to 500 samples per class per version. Actor 5 is the test set. Ad-hoc dataset created for 'LERMO: A Novel Web Game for AI-Enhanced Sign Language Recognition'; data must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "F1",
+   "Precision"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, all five models (MLP, SVM, KNN, Random Forest, Naive Bayes), trained on Actor 1-4 and Merged, Normal and Aug. subsets, tested on Actor 5; Accuracy, F1 Score, Precision",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "As seen in Table 1, the MLP-based model exhibited better performance compared to other machine learning algorithms, excelling in precision, F1 score, and accuracy.",
+  "comments": ""
+ }
+}

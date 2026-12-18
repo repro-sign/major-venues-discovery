@@ -1,0 +1,33 @@
+{
+ "paper_id": "50c822c807ba8bc4a9fd72a17010d8b85340f77e",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we achieve a top-1 accuracy of 93.3% and a top-5 accuracy of 97.9%.",
+ "notes": "Results mostly shown as line graphs (Figures 4 and 5); explicit numbers only for the full system on 350 signs (top-1 93.3%, top-5 97.9%) and the 175-vs-350 drop (2.1% top-1, 1.3% top-5). Ablation values (2D pose, 3D pose, +contact) would have to be read off Figure 4. Included since the main system has explicit numbers; a checker could argue 'results only as graphs'. Subset: 350 ASLLVD signs, ~2400 examples, random 2 examples per sign as test (split not released). Handshape CNN (70.1% top-1 / 92.3% top-5) is a component, secondary. No code in paper, none found in one web search. Compute not stated.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "ASLLVD"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-5 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 4.3 / Figure 4: top-1 (93.3%) and top-5 (97.9%) accuracy of the full system (3D pose + handshape + all linguistic parameters, blue line) on the 350-sign ASLLVD subset, with ablation lines (2D pose, 3D pose, +contact) read from the graph; Figure 5 (175 vs 350 signs) secondary.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "From a 350-sign vocabulary of isolated, citation-form lexical signs from the American Sign Language Lexicon Video Dataset (ASLLVD), including both 1- and 2-handed signs, we achieve a top-1 accuracy of 93.3% and a top-5 accuracy of 97.9%.",
+  "comments": "Ablation results only as graphs (Figure 4); explicit numbers given in text for the full model only."
+ }
+}

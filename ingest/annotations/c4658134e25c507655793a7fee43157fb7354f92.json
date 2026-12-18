@@ -1,0 +1,40 @@
+{
+ "paper_id": "c4658134e25c507655793a7fee43157fb7354f92",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Extensive experiments on public SL datasets show that SignDINO achieves highly competitive performance on the GFSLT task without relying on extra cues or additional SL-related datasets pretraining.",
+ "notes": "Main experiment = the four comparison tables (Table 6 PHOENIX14T, Table 9 CSL-Daily, Table 10 OpenASL, Table 11 How2Sign); title/abstract do not stress one dataset, so all four kept. Tables 1-5 are ablations on PHOENIX14T. Tables 10/11 are badly garbled in the text extraction (I did not render them); the How2Sign test numbers ROUGE 36.14 / BLEU-4 15.47 are confirmed in the text. Paper says 'ROUGE-L F1' in Evaluation Metrics, so ROUGE-L used. DINOv3 backbone initialised from LVD-1689M pretraining is not listed (pre-trained init only). Code: no link in the paper; one web search found no official repo -> N/A. Area: added 'Unsupervised / representation learning' because the contribution is text-free SSL pretraining of the visual encoder; the evaluation itself is translation - drop if you want Translation only. No ethically problematic wording found.",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Unsupervised / representation learning"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "How2Sign",
+   "OpenASL"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "ROUGE-L",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Row 'SignDINO' in Table 6 (PHOENIX14T), Table 9 (CSL-Daily), Table 10 (OpenASL) and Table 11 (How2Sign): DEV and TEST, ROUGE and BLEU-1..4. Other rows are copied baselines.",
+  "compute_requirements": "Our model is implemented using PyTorch 2.6 and trained on four NVIDIA RTX 4090 GPUs (each with 24GB memory) in half-precision. ... For pretraining, the model takes approximately 30 minutes per epoch, while fine-tuning requires around 24 minutes per epoch.",
+  "textual_conclusion": "Extensive experiments on multiple benchmark datasets demonstrate the effectiveness of our approach, with our model achieving very competitive performance on the gloss-free SLT task on multiple datasets.",
+  "comments": "Main results cover four datasets (PHOENIX-2014-T, CSL-Daily, OpenASL, How2Sign); Tables 1-5 are PHOENIX-2014-T ablations."
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "paper_id": "802160c1f04aca9526868cd634368b71426e7ece",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Two experiments both stressed in abstract: (1) JSL Corpus classification (lexical sign + sociolinguistic features: signer ID, prefecture, deaf school, age, gender) with sklearn classifiers, Table 2/4; (2) WLASL-100 isolated SLR with a Conformer, Table 3. Both covered. JSL dataset is an ad-hoc selection (27 lexical signs, 674 front + 608 side clips) from the JSL Corpus of Bono et al. 2014/2020; no URL in paper, recorded under the corpus name. Signer-identification result raises privacy concern but the authors flag it themselves in Ethics Statement -> 'no'. 'JSL experts validated the results' is not a human evaluation of system outputs. Table 3 baseline rows cite other papers (copied).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/vskobov/mp2signal"
+  ],
+  "datasets": [
+   "WLASL",
+   "JSL Corpus"
+  ],
+  "new_datasets": [
+   {
+    "name": "JSL Corpus",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "jsl"
+    ],
+    "spoken_languages": [
+     "jpn"
+    ],
+    "comments": "Colloquial dialogue corpus of Japanese Sign Language (Bono et al., LREC 2014; utterance-unit annotation Bono et al. 2020), National Institute of Informatics; conversations between two signers varying in age, region, gender and deaf school, filmed from semi-front and side views, with utterance- and word-level annotation and signer metadata. Skobov & Bono (EMNLP Findings 2023) extracted 27 lexical signs (674 semi-front + 608 side clips) as an ad-hoc subset; subset must be requested from the authors."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "top-1 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (WLASL-100 test, top-1/5/10 accuracy, rows 'Ours (basic norm)' and 'Ours (3D norm)' Avg/Max, plus cited baselines) and Table 2 (JSL feature classification accuracy, Ours vs Basic normalization, best classifier per feature; full per-classifier results in Table 4).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our method outperforms the common 2D normalization on a small, diverse JSL dataset. We demonstrate its benefit for deep-learning approaches by significantly outperforming the pose-based state-of-the-art models on the open sign language recognition benchmark.",
+  "comments": "Two main experiments: JSL Corpus feature classification (Table 2) and WLASL-100 recognition (Table 3)."
+ }
+}

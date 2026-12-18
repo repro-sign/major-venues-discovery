@@ -1,0 +1,59 @@
+{
+ "paper_id": "1d0cc7e6397a7a003de304607f9ec69f72c06d93",
+ "decision": "include",
+ "reason": "",
+ "evidence": "the initial version of the system already achieves an overall accuracy of 76.7%",
+ "notes": "BORDERLINE inclusion: rule-based (hand-written Python) conversion of HamNoSys strings of Public DGS Corpus sign types into SL CatForm phonological coding, evaluated as % of the 42 variables matching a manual SL CatForm coding of 98 randomly selected types (3155/4116 = 76.7%). Included because it uses SL data, an automatic computational method, a linguistic purpose (sign transcription/notation conversion) and a numeric automatic metric; a checker may instead judge it a notation/linguistics tool and exclude as 'Paper is not on Sign Language Processing'. Area 'Transcription' and sub-area 'Notation conversion' (new tag) are my choice. The 'accuracy' counts include cells that cannot match by design (variables #6 and #42, 'xx') and cells the manual coder left blank, in the denominator. KSL Lexical Database (Morgan 2022) is unpublished and only used as reference while designing rules/evaluating; listed because borderline. The DGS->CatForm output dataset is not released. Compute sentence is runtime only, no hardware stated. No ethics issues found.",
+ "fields": {
+  "area_of_slp": [
+   "Transcription"
+  ],
+  "sub_area_of_slp": [
+   "Notation conversion"
+  ],
+  "code_repos": [
+   "https://codeberg.org/lisaloy/HNS2CF.git"
+  ],
+  "datasets": [
+   "DGS Corpus",
+   "unnamed-needs-pocketbase-id",
+   "KSL Lexical Database"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Test set of 100 (98 after removing 2 outliers) sign types randomly selected from the Public DGS Corpus release 3 type list, manually coded in the SL CatForm coding schema (42 variables) from reference videos, independently of HamNoSys, by one annotator (Loy & Morgan, Universität Hamburg). Ad-hoc dataset created for 'HNS2CF: A Mapping Tool from HamNoSys to SL CatForm'; data must be requested from the authors."
+   },
+   {
+    "name": "KSL Lexical Database",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "xki"
+    ],
+    "spoken_languages": [],
+    "comments": "Unpublished lexical database of 1,880 Kenyan Sign Language signs coded in the SL CatForm coding schema (Morgan, 2022, 'A Phonological Grammar of Kenyan Sign Language'; Universität Hamburg). Not public; authors of the HNS2CF paper were granted access to verify mapping decisions."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Section 5.1 / Table 3: overall match rate of HNS2CF output vs. manual SL CatForm coding on the 98-sign DGS test set (76.7% matches, 3155/4116 values), plus per-category breakdown in Table 3.",
+  "compute_requirements": "The total runtime for the HNS2CF mapping system on this dataset of 14,476 types was 1:05 minutes.",
+  "textual_conclusion": "Despite it being only version 1 of this mapping system, we can already report an overall accuracy of 76.7%.",
+  "comments": "Rule-based mapping tool (no learning); evaluation against single-annotator manual coding of 98 DGS sign types."
+ }
+}

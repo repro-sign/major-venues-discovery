@@ -1,0 +1,37 @@
+{
+ "paper_id": "7cc9d291d947c3321e74a909a0984cb233a9f6e2",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Using a pretrained BERT model, we outperform a baseline trained from scratch by 1 to 2 BLEU-4.",
+ "notes": "Main experiment = Table 2 (Sign2(Gloss+Text) on PHOENIX-2014-T: WER for CSLR and BLEU-4 for SLT, dev/test). Recognition added because the joint model's WER is reported in the main table; the paper's focus/model selection is BLEU-4, so Recognition could be dropped. Input is pre-extracted CNN features from Koller et al. (2019) (video). First row 'Transformer (Camgoz et al., 2020)' is copied from the original paper -> copied_scores yes. Table 1 (trainable params, dev BLEU-4) and Fig. 2 are secondary. No compute stated (only 'VRAM constraints'). No problematic language (uses 'Deaf and Hard of Hearing (DHH)').",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/m-decoster/fpt4slt"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-4",
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2, all rows (reproduced Transformer baseline, BERT2RND, BERT2BERT, mBART-50; Camgoz et al. row is copied), development and test WER and BLEU-4 on RWTH-PHOENIX-Weather 2014T.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Using a pretrained BERT model, we outperform a baseline trained from scratch by 1 to 2 BLEU-4. Our results show that pretrained language models can be used to improve sign language translation performance and that the self-attention patterns in BERT transfer in zero-shot to the encoder and decoder of sign language translation models.",
+  "comments": ""
+ }
+}

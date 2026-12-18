@@ -1,0 +1,7 @@
+{
+ "paper_id": "ccdedf5f4fd06b7b247a07ed75c456bd12450c91",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "Out of these, a total of 6 teams submitted their systems on COVID while none of them submitted a system for sign language.",
+ "notes": "Shared-task findings paper; the Taiwanese Sign Language-Traditional Chinese track received no submissions, so all results (BLEU/chrF/TER) are for English-Irish and English-Marathi text MT. Sign language only appears as released data. Alternative reason: 'Does not have quantitative experiments' (no SL results)."
+}

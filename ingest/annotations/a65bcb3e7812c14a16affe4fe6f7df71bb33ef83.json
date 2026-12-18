@@ -1,0 +1,8 @@
+{
+ "paper_id": "a65bcb3e7812c14a16affe4fe6f7df71bb33ef83",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This paper presents an online Bulgarian sign language dictionary covering terminology related to crisis management.",
+ "notes": "Resource/dictionary description (BGSL crisis terminology linked to WordNet); computation only on the Bulgarian text side (keyword extraction), no evaluation.",
+ "fields": {}
+}

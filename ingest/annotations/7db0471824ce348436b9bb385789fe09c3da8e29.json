@@ -1,0 +1,56 @@
+{
+ "paper_id": "7db0471824ce348436b9bb385789fe09c3da8e29",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We run SGNify on the RGB video and compute 3D vertex-to-vertex (V2V) error between our resulting avatars and the ground-truth meshes.",
+ "notes": "Borderline on criterion 2: task is 3D reconstruction (pose/shape capture) of isolated signs from monocular video, using linguistic sign classes as priors; included as sign-level capture for signing avatars. Mocap (Vicon) only used to collect the released evaluation dataset, method itself uses monocular RGB, so not excluded for hardware. Area tag 'Avatar systems' and sub-area 'Video-to-pose' are my choice; 'Generation / production' would be an alternative. Main experiment = Table 3 (TR-V2V on own DGS mocap dataset); Tables 4-5 are constraint ablations on the same data. includes_human_evaluation=yes: perceptual study with 20 expert ASL signers (15 Deaf) on SGNify outputs, but on different input videos (ASL Handshape Dictionary), so not literally the Table 3 outputs. The ASL Handshape Dictionary (perceptual study) and Real SASL (qualitative) are not listed. CDPSL is listed because it trains the sign-group classifier that is part of SGNify. The new dataset has no name in the paper. Code repo from GitHub API (MPForte/SGNify), the paper only gives the project page sgnify.is.tue.mpg.de. Compute not stated.",
+ "fields": {
+  "area_of_slp": [
+   "Avatar systems"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-pose"
+  ],
+  "code_repos": [
+   "https://github.com/MPForte/SGNify"
+  ],
+  "datasets": [
+   "unnamed-needs-pocketbase-id",
+   "Corpus-based Dictionary of Polish Sign Language"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [
+     "https://sgnify.is.tue.mpg.de"
+    ],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Motion-capture dataset of 57 isolated German Sign Language (DGS) signs by one native right-handed DGS signer, from Forte et al. (MPI for Intelligent Systems, CVPR 2023, 'Reconstructing Signing Avatars From Video Using Linguistic Priors'). Signs chosen with a Deaf DGS teacher and an interpreter, covering 8 linguistic sign classes. Captured with a 54-camera Vicon system at 120 fps synchronized with a frontal RGB camera at 60 fps; ground-truth SMPL-X meshes obtained with MoSh++; 16,608 mocap frames and 8,304 RGB frames. Released for research purposes via sgnify.is.tue.mpg.de."
+   }
+  ],
+  "metrics": [
+   "TR-V2V"
+  ],
+  "new_metrics": [
+   {
+    "name": "TR-V2V",
+    "url": [],
+    "comments": "Translation-aligned mean per-vertex error (mm) between reconstructed and ground-truth SMPL-X meshes, after centering each frame's meshes; computed over chosen body regions (upper body, left hand, right hand)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "yes",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: mean TR-V2V error (mm) for FrankMocap, PIXIE, PyMAF-X, SMPLify-SL and SGNify, columns Upper Body, Left Hand, Right Hand, on the authors' DGS mocap dataset (central frames of 57 signs).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We evaluate SGNify quantitatively by using a commercial motion-capture system to compute 3D avatars synchronized with monocular video. SGNify outperforms state-of-the-art 3D body-pose- and shape-estimation methods on SL videos.",
+  "comments": "Main quantitative results on the authors' own DGS mocap dataset (Table 3); the perceptual study (Fig. 4) uses ASL videos from The American Sign Language Handshape Dictionary."
+ }
+}

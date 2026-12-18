@@ -1,0 +1,43 @@
+{
+ "paper_id": "3d0beff6504a29f76dd448589cf1ef7dcbc30987",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Borderline on criterion 2: rule-based (non-learned) MediaPipe wrist-distance/height heuristics classifying main signer per 5-s segment and signer handedness; I judged main-signer classification as signing detection with automatic accuracy against gloss-based ground truth, so included. Two equally weighted tasks -> both main (Tables 2 and 3, plus the two-step 100% result in text/Fig. 6). 'balanced F-score' mapped to F1 (likely macro-averaged; paper does not define it); 'weighted F-score' proposed as new metric 'Weighted F1'. OSF link holds data and code per the paper ('Data and code for this study'); I did not open it. Dataset: 80 videos / 40 signers sampled from STS Corpus (~10%).",
+ "fields": {
+  "area_of_slp": [
+   "Signing detection"
+  ],
+  "sub_area_of_slp": [
+   "Active signer detection",
+   "Handedness classification"
+  ],
+  "code_repos": [
+   "https://osf.io/3da27"
+  ],
+  "datasets": [
+   "Swedish Sign Language Corpus"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "Accuracy",
+   "F1",
+   "Weighted F1"
+  ],
+  "new_metrics": [
+   {
+    "name": "Weighted F1",
+    "url": [],
+    "comments": "F1 averaged over classes, weighted by the number of true instances (support) of each class."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (main-signer classification accuracy per method: distance, height max, height mean, combined; 5-s segments) and Table 3 (handedness classification, balanced and weighted F-scores per method), plus the two-step handedness result (100% accuracy, Section 3.2 / Figure 6)",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "The results show that while both distance and height approaches can reliably classify – individually or combined – the main signer in any segment of a conversation, the height approach is better at determining the overall handedness (right- or left-dominant) of signers. For the handedness classification, the optimal method turns out to be a two-step approach, first classifying the main signer per segment, then using only signer-relevant segments to classify handedness.",
+  "comments": ""
+ }
+}

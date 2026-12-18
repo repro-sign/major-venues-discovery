@@ -1,0 +1,34 @@
+{
+ "paper_id": "12009f0ad6a8bdb01ed14765d32df9c5d36c89ab",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We report the experimental results in Table 1, including accuracies with a confidence interval of 95% and F1-scores for both CSN and MViT.",
+ "notes": "Data: 12-gloss isolated-sign subset (glosses with >=500 occurrences, 8:1:1 split) cut from the Public DGS Corpus by the authors; listed as 'DGS Corpus' rather than a new dataset since it is derived ad hoc and not released separately - checker may prefer a new unnamed record. Kinetics-400 only for pretraining, not listed. F1 presumably macro, not stated. No code found in paper or quick web search (face_recognition GitHub link is a third-party library). Venue listed as SLTAT (IVA Adjunct '25).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "DGS Corpus"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "top-1 accuracy",
+   "top-3 accuracy",
+   "F1"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: top-1 accuracy, top-3 accuracy and F1 on the test split for CSN and MViT on all 7 ROI configurations (Eyes, Mouth, Face, Body, Body + Eyes, Body + Mouth, Body + Face).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Through quantitative performance and qualitative saliency map evaluation, we reveal that the mouth is the most important non-manual facial feature, significantly improving accuracy.",
+  "comments": "Dataset is a 12-gloss isolated subset extracted by the authors from the Public DGS Corpus (release 3) using gloss timestamps."
+ }
+}

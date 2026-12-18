@@ -1,0 +1,41 @@
+{
+ "paper_id": "a10cd29fec9dca66250dbde19db5e831f7ce6406",
+ "decision": "include",
+ "reason": "",
+ "evidence": "",
+ "notes": "Two experiments are stressed (title + abstract): continuous SLR on RWTH-PHOENIX-Weather-2014 (Tables 5-10, final comparison Table 10) and hand-shape recognition on One-Million Hands evaluated on 3361 manually annotated PHOENIX-2014 dev frames (Table 3). I covered both. Table 3 Koller et al. row and Table 10 rows [26],[27] are copied from prior work. Hand-shape recognition is sub-sign level; kept under Recognition / Continuous signing videos since input is continuous hand-patch sequences. Code URL is from the paper footnote, not opened.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/neccam/SubUNets"
+  ],
+  "datasets": [
+   "PHOENIX-2014",
+   "1 Million Hands"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate",
+   "top-1 accuracy",
+   "top-3 accuracy",
+   "top-5 accuracy",
+   "top-10 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 10 (rows CTC, LM, HMM-LM; dev and test del/ins/WER on RWTH-PHOENIX-Weather-2014) and Table 3 (Hand SubUNet row, top-1/3/5/10 hand-shape accuracy on the One-Million Hands annotated PHOENIX dev frames)",
+  "compute_requirements": "Training was done on a single Titan X GPU with Maxwell chip architecture and 12 GB VRAM.",
+  "textual_conclusion": "Our experiments on Continuous Sign Language recognition show that having SubUNets that learn intermediate representations helps the network generalize better. Moreover we have thoroughly evaluated the effects of different decoding schemes and have seen the benefits of extra post processing, reporting competitive results to the state-of-the-art, without the need for an explicit segmentation of the signs.",
+  "comments": "Main CSLR results on PHOENIX-2014 (Table 10; ablations in Tables 5-9); hand-shape recognition results in Table 3."
+ }
+}

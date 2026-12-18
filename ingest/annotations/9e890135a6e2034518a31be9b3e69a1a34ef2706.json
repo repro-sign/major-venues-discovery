@@ -1,0 +1,36 @@
+{
+ "paper_id": "9e890135a6e2034518a31be9b3e69a1a34ef2706",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We demonstrate that our approach can reach the currently best reported BLEU-4 score on the PHOENIX 2014T benchmark, but without making use of glosses for model training",
+ "notes": "Main experiment: Table 2 (depths, BLEU-1..4) compared against Table 1 (copied SOTA BLEU-4), plus Table 4 ensembles (headline 25.59). Table 2 read from rendered page image. Input features are frame-wise features from a pretrained Inception network following Camgoz et al. 2020 (likely the released Sign Language Transformers features) - not stated explicitly. One web search found no official code (arXiv 2109.13318, Papers with Code entry showed none). No compute stated.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2 (depths 1-1, 2-2, 3-3; dev and test BLEU-1..4) and Table 4 (ensemble decoding L=4/8, 32 bit and reduced, dev/test BLEU-4); Table 1 baselines are copied from prior work.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We demonstrate that our approach can reach the currently best reported BLEU-4 score on the PHOENIX 2014T benchmark, but without making use of glosses for model training, and with a memory footprint reduced by more than 70%.",
+  "comments": "Compression (Table 3) and ablations (Tables 5, 6) are secondary.",
+  "notes": ""
+ }
+}

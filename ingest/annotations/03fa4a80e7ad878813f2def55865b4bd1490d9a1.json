@@ -1,0 +1,7 @@
+{
+ "paper_id": "03fa4a80e7ad878813f2def55865b4bd1490d9a1",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "Since this feedback is optional, annotated samples remain a minority (at the time of writing, only 172 labelled queries have been logged), which limits statistically significant conclusions.",
+ "notes": "Two-page system/deployment description of video-based search in the VGT dictionary. The only figure is weekly usage counts. No retrieval accuracy is reported."
+}

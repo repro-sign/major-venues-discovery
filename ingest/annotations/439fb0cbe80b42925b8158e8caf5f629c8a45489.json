@@ -1,0 +1,8 @@
+{
+ "paper_id": "439fb0cbe80b42925b8158e8caf5f629c8a45489",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "23 production rules for non-manual gestures in LSF have thus been determined. We took advantage of this study to directly insert these new rules in the first corpus of AZee discourses expressions",
+ "notes": "Manual linguistic study extending AZee production set and corpus (40 brèves v3); only rule frequency counts, no automatic metric evaluation. Could also be 'Paper is not on Sign Language Processing' (no computational method applied).",
+ "fields": {}
+}

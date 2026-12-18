@@ -1,0 +1,7 @@
+{
+ "paper_id": "81292097d38b5d6622d606f4965806313e296d0d",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "The paper provides statistics on the collection and an overview of the methods used to collect the data.",
+ "notes": "Corpus description paper (TUB Sign Language Corpus Collection, 12 SLs, 1,391 h); no models or metric-based experiments."
+}

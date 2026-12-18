@@ -1,0 +1,35 @@
+{
+ "paper_id": "d632eb0c41033c360d0db05c567f33a8231d5699",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our method achieves a WER of 19.7 and 20.7 on the validation and test sets of PHOENIX14-T, as well as 30.8 and 29.6 on the val- idation and test sets of CSL-Daily.",
+ "notes": "Main experiment = Table 2 (both datasets). Prior-method rows are not re-run (several marked as not open-sourced), so copied_scores=yes. Code link is from the PDF hyperlink behind '§ GTM' (text says data/annotations are open-sourced there); GitHub API confirms it is the official repo of this paper. The paper says 'PHOENIX14-T' for gloss recognition; catalogue name PHOENIX-2014-T used. Table 6 is a blind rating of segmentation intervals by 7 undergraduate annotators (not signers, not of recognition output), so includes_human_evaluation=no. Error-analysis deletion/insertion counts are given in text only, not listed as metrics.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/ycfang-lab/GTM-Rethinking-CTC-Alignment"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 2: WER (%) on Dev and Test of PHOENIX14-T and CSL-Daily, rows 'Baseline' and 'GTM + Baseline' (other rows are prior SOTA methods).",
+  "compute_requirements": "All of our experiments are conducted on a single NVIDIA GeForce RTX 4090 GPU. (Appendix F: for CSL-Daily, generating frame-level descriptions takes approximately 40 days, LLM-based integration and reasoning approximately 20 days, training one recognition epoch about 30 minutes; for PHOENIX14-T, descriptions approximately 25 days, LLM reasoning approximately 10 days, one epoch about 10 minutes.)",
+  "textual_conclusion": "The results show that dense temporal supervision substantially alleviates alignment collapse and enables even simple RGB-only baseline models to achieve competitive performance among state-of-the-art methods without extra cues, while the recognizer converges significantly faster.",
+  "comments": "GTM annotation uses external MLLM (Qwen3-VL-8B) and online LLM (DeepSeek-V3) API calls during preprocessing."
+ }
+}

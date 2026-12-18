@@ -1,0 +1,45 @@
+{
+ "paper_id": "86df4971e7ce79dee84b14a03f6600bf0ea4e4bc",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Approach described in this paper achieves 99.57% accuracy on the dynamic gesture dataset of ISL.",
+ "notes": "Isolated ISL word recognition (10 dynamic classes) with MobileNetV2+LSTM and augmentation. Dataset: Nandy et al. 2010 IIIT-Allahabad ISL gesture repository, no URL given in the paper and no catalogue match found; created as new unnamed record. Ethics: abstract and intro use 'deaf and dumb people' repeatedly; also 'people without hearing and speech impairment'. Table 4 row for Nandy et al. 2010 (81.94%) appears copied from that paper (on 11 classes, not 10) -> copied_scores yes. Also says 'converts it into text' but this is isolated-sign classification, so Recognition. No code found (one web search). Compute not stated.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ins"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Repository of static and dynamic hand gestures of 21 ISL words (11 dynamic, 10 static) under various illumination, 320x240 resolution, created July 2009 at the Robotics and AI Lab, IIIT-Allahabad (Nandy et al., 2010, 'Recognition of isolated Indian sign language gesture in real time'). Mistree et al. (ICON 2020) use 10 dynamic classes: 79 train / 15 val / 27 test videos. No URL given in the paper."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "yes",
+  "what_to_reproduce": "Table 3, 'Testing accuracy' row for the three MobileNetV2+RNN configurations (6/9/12 trainable layers; best 99.57% with 9), and Table 4 (Our method vs. Nandy et al. 2010).",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "It is demonstrated that using simple image manipulation techniques and batch of shifted frames of videos, performance of sign language recognition can be significantly improved. Approach described in this paper achieves 99.57% accuracy on the dynamic gesture dataset of ISL.",
+  "comments": ""
+ }
+}

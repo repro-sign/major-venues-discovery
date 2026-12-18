@@ -1,0 +1,45 @@
+{
+ "paper_id": "89ffee0b2d83c72307ae090fcaafaa1e75cb1e54",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our experiments on three different datasets, namely, German sign language DGS dataset, Turkish sign language HospiSign dataset and Chalearn14 dataset show that the proposed approach achieves better sign language or gesture recognition systems",
+ "notes": "Main experiment = Table 1 (all six systems on three datasets); Tables 2/3 compare with copied literature results (secondary), so copied_scores=no for the main table. Data were recorded with Kinect (standard depth sensor, not specialized); input = Kinect skeleton joints. ChaLearn14 is Italian gestures (catalogue entry 'ChaLearn14', ise) but is in the main table, so listed. HospiSign: reused the existing '[proposed in this ingest]' entry 'HospiSign' (Boğaziçi TSL hospital-domain set); here it is the 33-phrase subset of BosphorusSign from Camgöz et al. 2016b, and the catalogue entry describes Siyli's frame-annotated version - check that both are the same record. DGS dataset (40 signs, 14 signers, Kinect, from DictaSign, Ong et al. 2012): not the DGS Corpus or the Dicta-Sign lexicon; added as new with name 'DGS Kinect 40' as I recall it from the Surrey papers (the paper itself only says 'DGS dataset') - verify the name; no URL in the paper; skeletons were obtained from the Surrey authors. Code: none in the paper, none found -> N/A. Wording: 'deaf members of our society' - fine.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "DGS Kinect 40",
+   "HospiSign",
+   "ChaLearn14"
+  ],
+  "new_datasets": [
+   {
+    "name": "DGS Kinect 40",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [],
+    "comments": "Isolated German Sign Language dataset recorded with a Kinect within the EU DictaSign project (Ong, Cooper, Pugeault, Bowden, University of Surrey; CVPR 2012 'Sign language recognition using sequential pattern trees'): 40 signs, 14 non-native right-handed signers (one extra signer in Cooper et al. 2012), about 5 repetitions each, 3,186 sign instances; 3D skeleton tracked with OpenNI. Not publicly linked; skeleton data shared by the Surrey authors on request."
+   }
+  ],
+  "metrics": [
+   "Accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1: recognition accuracy (signer-independent leave-one-signer-out for DGS and HospiSign; challenge split for Chalearn14) of msHMM, sdHMM, kmHMM, tr-msHMM, tr-sdHMM, tr-kmHMM on Chalearn14, DGS and HospiSign.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Our experiments on three different datasets, namely, German sign language DGS dataset, Turkish sign language HospiSign dataset and Chalearn14 dataset show that the proposed approach achieves better sign language or gesture recognition systems in comparison to the approach of selecting or presetting the number of HMM states based on k-means, and yields systems that perform competitive to the case where the number of states are determined based on the test set performance.",
+  "comments": "Tables 2 and 3 compare with results copied from the literature (secondary)."
+ }
+}

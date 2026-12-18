@@ -1,0 +1,8 @@
+{
+ "paper_id": "3f3a6ca6311f660a5e67a6461b175f9f174f9dee",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "We present here an exploratory analysis of the learner subcorpus using Bayesian mixed-effects modeling.",
+ "notes": "Corpus description (SMILE Continuous DSGS Corpus) plus a linguistic interlanguage study with statistical models on human annotations; no computational SLP system or automatic metric. 'Paper is not on Sign Language Processing' would also fit (purely sign-linguistic analysis); chose criterion 3 as corpus reports are listed there.",
+ "fields": {}
+}

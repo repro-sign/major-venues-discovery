@@ -1,0 +1,91 @@
+{
+ "paper_id": "44042dd696c27795dc039a06a4911c3e16e51597",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We evaluate three architectures (MLP, SL-GCN, SHuBERT) trained on two ASL corpora (Pop- Sign, Sem-Lex) against a 37-handshape, single- signer LSC benchmark.",
+ "notes": "Main experiment = zero-shot ASL->LSC handshape recognition: Table 4 (uncropped, plus in-domain ASL test columns) and the corpus-matched shaded cells of Table 5 (headline 80.0% Ph. / 54.5% Hs.). Ph. is mean accuracy over five phonological features; I mapped it to 'Accuracy' (could alternatively be a new metric 'phonological feature accuracy'). 'Expected accuracy' (Hs.) is the paper's own metric, proposed as new. ASL-LEX 2.0 is only used as lexical/phonological mapping reference (its videos not used) - listed because borderline. PopSign: the paper uses the raw-video release, NOT the Kaggle landmark release, so I did not map it to 'Google ASL Signs (GISLR)'. Dataset URLs not given in the paper and not verified, left empty. Code: paper footnote points to project page https://marcelgranero.github.io/cross-lingual-handshapes, which (opened) links to GitHub repo MarcelGranero/asl2lsc-phonology and a HF model repo. Sub-area 'Isolated signing videos' chosen since inputs are videos/poses of isolated signs/handshape demos; task is handshape (phonological) recognition rather than sign classification. Compute only mentions access to MareNostrum5/Leonardo in acknowledgments, no concrete hardware/time -> N/A.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/MarcelGranero/asl2lsc-phonology"
+  ],
+  "datasets": [
+   "Sem-Lex",
+   "PopSign ASL v1.0",
+   "LSC Benchmark",
+   "ASL-LEX 2.0"
+  ],
+  "new_datasets": [
+   {
+    "name": "Sem-Lex",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "Sem-Lex Benchmark (Kezar, Thomason, Caselli, Sehyr, Pontecorvo; ACM ASSETS 2023, 'The Sem-Lex Benchmark: Modeling ASL Signs and Their Phonemes'): over 84,000 webcam videos of 3,149 isolated ASL signs recorded remotely by 41 Deaf signers, linked to ASL-LEX 2.0 phonological feature annotations (16 feature types). Used for ISLR and phonological feature recognition."
+   },
+   {
+    "name": "PopSign ASL v1.0",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "PopSign ASL v1.0 (Starner et al., NeurIPS 2023 Datasets & Benchmarks): ~175k smartphone videos of 250 isolated ASL signs by 47 ASL learners, collected via a mobile game. Raw RGB video release (game split) used here; a landmark-only version was released as the Kaggle 'Google - Isolated Sign Language Recognition' competition data (catalogue: 'Google ASL Signs (GISLR)')."
+   },
+   {
+    "name": "LSC Benchmark",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "csc"
+    ],
+    "spoken_languages": [],
+    "comments": "Catalan Sign Language (LSC) handshape benchmark, accessed as a pre-release subset by Granero-Moya et al. (WSLP 2026): 37 handshapes (SignHub LSC finger configuration inventory) performed by one native Deaf LSC signer, 2 studio videos (1080p, 50 fps) per handshape (handshape demonstration + example sign), 74 clips. Redistribution restricted by the dataset creators; not yet publicly released at time of the paper. Creator/URL not named in the paper (footnote only says pre-release shared prior to publication)."
+   },
+   {
+    "name": "ASL-LEX 2.0",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "ASL-LEX 2.0 (Sehyr, Caselli, Cohen-Goldberg, Emmorey 2021, J. Deaf Stud. Deaf Educ.): lexical database of 2,723 ASL signs with lexical and phonological properties (16 phonological features, 58 handshapes)."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "Expected accuracy"
+  ],
+  "new_metrics": [
+   {
+    "name": "Expected accuracy",
+    "url": [],
+    "comments": "Expected handshape accuracy: predicted phonological feature vector mapped to the set of target handshapes at minimum composite phonological distance; sample score = 1/|candidate set| if true class in set, else 0, averaged over samples."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (all six model/training-corpus rows; LSC zero-shot Ph. and Hs. columns, plus ASL test columns) and Table 5 corpus-matched shaded cells (Sem-Lex models: webcam crop, 25 fps; PopSign models: phone crop, 25 fps), Ph. (%) and Hs. (%), mean over 3 seeds.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Evaluated across three distinct model architectures (MLP, SL-GCN, and SHuBERT) and two source corpora (PopSign and Sem-Lex), our experiments on a single-signer LSC benchmark show that zero-shot transfer is viable—achieving up to 80.0% phonological feature accuracy and 54.5% expected handshape accuracy. Crucially, we show that isolating true cross-lingual transfer requires first harmonizing recording-format disparities such as spatial cropping.",
+  "comments": "LSC benchmark is a pre-release subset with restricted redistribution. Source-task reproductions (Table 3, Tables 10-11) and ablations (Tables 6, 13-15) are secondary."
+ }
+}

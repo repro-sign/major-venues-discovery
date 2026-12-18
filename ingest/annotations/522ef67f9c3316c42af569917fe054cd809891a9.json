@@ -1,0 +1,34 @@
+{
+ "paper_id": "522ef67f9c3316c42af569917fe054cd809891a9",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Word Error Rate (WER) is adopted as the evaluation metric for all experiments",
+ "notes": "Main experiment = Table 1 (three datasets, equally stressed in the abstract). Table 3 (PHOENIX14 signer-independent) and ablations Tables 4-7 are secondary. No code link in paper; one web search found no official repository -> N/A. Rows with citations in Table 1 are copied from prior work. Compute: Table 2 gives training time (~2.0h CoSign-1s, ~4.5h CoSign-2s), memory 6.5/18.0 GB on an RTX 3090.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014",
+   "PHOENIX-2014-T",
+   "CSL-Daily"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, rows 'Baseline', 'CoSign-1s', 'CoSign-2s' (and cited comparison rows), WER on Dev/Test of PHOENIX14, PHOENIX14-T and CSL-Daily",
+  "compute_requirements": "Moreover, we also report both the training and inference efficiency on a NVIDIA GeForce RTX 3090 GPU with data cached. (Table 2: training time ~2.0 h for CoSign-1s and ~4.5 h for CoSign-2s on PHOENIX14, training memory 6.5 GB / 18.0 GB, batch size 8)",
+  "textual_conclusion": "Experimental results on three public CSLR datasets (PHOENIX14, PHOENIX14-T and CSL-Daily) show that the proposed CoSign achieves competitive performance with recent video-based approaches while reducing the computation cost during training.",
+  "comments": "Skeleton keypoints are extracted with MMPose from the videos. Signer-independent PHOENIX14-SI results (Table 3) and ablations are secondary."
+ }
+}

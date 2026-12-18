@@ -1,0 +1,48 @@
+{
+ "paper_id": "964502ea316fe9049c464a0925e3dc4246023a0d",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We apply the approach to the domain of sign language recognition exploiting the sequential parallelism to learn sign language, mouth shape and hand shape classifiers.",
+ "notes": "Main experiment taken as Task 1 continuous SLR (Table 3 on PHOENIX-2014-T, Table 4 on PHOENIX-2014, the headline 26.0% WER). Abstract gives equal weight to mouth-shape (Table 5, precision/recall) and hand-shape (Table 6, accuracy on '1 Million Hands' eval set) tasks; I treated them as secondary since gloss recognition is the stated application and headline result. If the checker wants all three, add datasets '1 Million Hands' (catalogue, proposed) and the RWTH-PHOENIX-Weather mouthing set (not in catalogue), metrics Precision, Recall, Accuracy. The 3-stream training uses a hand-shape lexicon parsed from the German SignWriting online dictionary (weak labels) -> added as new dataset 'SignWriting DGS dictionary' (name is mine; paper gives no URL/name beyond 'SignWriting'; probably SignPuddle - not verified). Mouth labels derive from PHOENIX-2014-T German translations plus Sequitur G2P lexicon (not listed). GoogLeNet ImageNet pretraining not listed. No official code found in one web search (www.hltpr.rwth-aachen.de/~koller/ only hosts the SignWriting parser). Table 4 has 'Tracked'/'External alignment' columns.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "PHOENIX-2014",
+   "SignWriting DGS dictionary"
+  ],
+  "new_datasets": [
+   {
+    "name": "SignWriting DGS dictionary",
+    "license": "Creative Commons (per paper; exact variant not stated)",
+    "url": [],
+    "signed_languages": [
+     "gsg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "User-edited online SignWriting dictionary for German Sign Language (Valerie Sutton's SignWriting, downloadable in XML; 24,293 entries at time of processing), parsed by Koller et al. to map PHOENIX glosses to possible hand-shape sequences (weak hand-shape labels). Used in 'Weakly Supervised Learning with Multi-Stream CNN-LSTM-HMMs to Discover Sequential Parallelism in Sign Language Videos' (TPAMI 2019) and earlier 'Deep Hand' (CVPR 2016). Parser at www.hltpr.rwth-aachen.de/~koller/."
+   }
+  ],
+  "metrics": [
+   "WER"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3 (1-, 2-, 3-stream CNN-LSTM-HMM, PHOENIX 2014 T dev/test WER) and Table 4 rows 'CNN-LSTM-HMM 1-stream' and 'CNN-LSTM-HMM 2-stream' without citation (PHOENIX 2014 dev/test WER); other Table 4 rows are copied from prior work.",
+  "compute_requirements": "In terms of run time, the CNN-LSTM trains with over 170 frames per second (fps) on a NVIDIA Titan X with batch sizes of 32 images. The multi-stream alignment with minor pruning takes roughly 2 seconds in the 2-stream case and 248 seconds in the 3-stream case per sentence on a single core AMD Opteron 6176 Processor, where each sentence contains on average 10 sign-glosses.",
+  "textual_conclusion": "We clearly outperform the state-of-the-art on all data sets, improving the best published WER on RWTH-PHOENIX-Weather 2014 to 26.0% and observe significantly faster convergence.",
+  "comments": "Main results: continuous SLR (Tables 3 and 4). Mouth-shape (Table 5) and hand-shape (Table 6) evaluations are secondary. Uses RASR toolkit for HMM alignment.",
+  "notes": ""
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "paper_id": "d48f3d288e9642ab4d206a0b2f8386dd7b62d321",
+ "decision": "include",
+ "reason": "",
+ "evidence": "In our work, we focus on Gloss2Text translation stage and propose several advances by leveraging pre-trained large language mod- els (LLMs), data augmentation, and a novel label-smoothing loss function",
+ "notes": "Table 1 read from rendered page image. 'ROUGE' is not specified further in the paper (likely ROUGE-L), so listed as 'ROUGE'. chrF++ is not in the catalogue -> new metric. Augmented data (paraphrases via NLLB, back-translated glosses) is derived from PHOENIX-2014-T training set, no extra dataset. FastText embeddings used for similarity are pretrained, not listed. chrF++ URL left empty (paper gives none).",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Gloss-to-text"
+  ],
+  "code_repos": [
+   "https://github.com/pooyafayyaz/Gloss2Text"
+  ],
+  "datasets": [
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4",
+   "ROUGE",
+   "chrF++"
+  ],
+  "new_metrics": [
+   {
+    "name": "chrF++",
+    "url": [],
+    "comments": "Character n-gram F-score extended with word unigrams and bigrams (Popovic, 2017)."
+   }
+  ],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 1, rows 6-10 (NLLB-Zero Shot, NLLB-FineTuned, NLLB-Aug, NLLB-SALSloss, NLLB-all), dev and test, BLEU-1..4, ROUGE, CHRF++; rows 1-5 are baselines copied from prior work.",
+  "compute_requirements": "We train the network on two NVIDIA V100 for 60 epochs.",
+  "textual_conclusion": "We evaluated different model architectures, data augmentations, and loss functions. Our experiments showed that our Semantically Aware Label Smoothing technique significantly improves translation quality over state-of-the-art models.",
+  "comments": "Model-size (Table 2) and architecture comparisons (Table 4) are secondary.",
+  "notes": ""
+ }
+}

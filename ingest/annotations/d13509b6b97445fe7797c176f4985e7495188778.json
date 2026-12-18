@@ -1,0 +1,59 @@
+{
+ "paper_id": "d13509b6b97445fe7797c176f4985e7495188778",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Leveraging an SE(2) equivariant model improves MV-ISR performance by 8%-22% over the baseline.",
+ "notes": "Main experiment = Table 5 (SL-GCN with combinations of views) together with Table 7 (temporal-PONITA on the same settings; its gains are relative to Table 5). Tables 4 (single-view train) and 6 (synthetic data, novel-signer test) are supporting experiments; a checker may want to add them. Datasets: NGT200 (new; includes synthetic avatar poses rendered from 3D-LEX mocap). Specialized hardware (StretchSense gloves, Vicon) was used only for the existing 3D-LEX dataset, and NGT200 is released, so not excluded. I did not list 3D-LEX separately because its data enters only through NGT200's avatar signer. I listed the NGT dataset in Global Signbank (name taken from its citation, Crasborn et al. 2020a) (the 'Sb' front-view video) as borderline: Table 3 says it is added in some settings, but Table 5/7 train-view labels (LF123A etc.) do not show Sb. The paper does not say which spoken language NGT200 glosses are in, so spoken_languages is empty. No hardware is named; compute_requirements quotes the training-time statement (Table 10: SL-GCN 8.0 s/epoch, 357 epochs, 47 min; temporal-PONITA 11.5 s/epoch, 145 epochs, 28 min).",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Isolated signing videos"
+  ],
+  "code_repos": [
+   "https://github.com/OlineRanum/GMVISR"
+  ],
+  "datasets": [
+   "NGT200",
+   "NGT dataset in Global Signbank"
+  ],
+  "new_datasets": [
+   {
+    "name": "NGT200",
+    "license": "",
+    "url": [
+     "https://osf.io/5zuyd/"
+    ],
+    "signed_languages": [
+     "dse"
+    ],
+    "spoken_languages": [],
+    "comments": "NGT200 (Ranum, Wessels, Otterspeer, Bekkers, Roelofsen, Andersen; SignLab Amsterdam / AMLab UvA; GRaM workshop at ICML 2024): multi-view isolated sign dataset of 200 common Sign Language of the Netherlands (NGT) signs. Recorded from three views (left, front, right, -25/0/25 degrees) with the signCollect platform by three native NGT signers, plus a synthetic avatar signer rendered from 3D-LEX motion capture. Released as MediaPipe Holistic landmarks (2,400 pose sequences) and videos for two signers (1,800). Vocabulary aligned with NGT Global SignBank and 3D-LEX. Available on OSF."
+   },
+   {
+    "name": "NGT dataset in Global Signbank",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "dse"
+    ],
+    "spoken_languages": [],
+    "comments": "NGT dataset in Global SignBank (Crasborn et al. 2020), a lexical database of Sign Language of the Netherlands with phonological annotations (handshape, handedness) and one frontal-view example video per sign. Ranum et al. (2024, NGT200) use these videos as an extra front-view training example ('Sb'). The paper gives no URL."
+   }
+  ],
+  "metrics": [
+   "top-1 accuracy",
+   "top-3 accuracy"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 5 (SL-GCN, train views LF123A/LR123A/LFR combinations, test views L123/F123/R123, top-1 and top-3 accuracy) and Table 7 (temporal-PONITA on the same train/test view combinations, top-1 accuracy and absolute gain over Table 5)",
+  "compute_requirements": "Training times were recorded across 10 runs for both the SL-GCN and temporal-PONITA models trained on all three views. The average time-cost calculations are provided in Table 10. (Table 10: SL-GCN 8.0 s/epoch, 357 epochs, 47 min total; temporal-PONITA 11.5 s/epoch, 145 epochs, 28 min total; hardware not stated)",
+  "textual_conclusion": "Temporal-PONITA achieves higher performance across all combinations of views compared to SL-GCN.",
+  "comments": "Dataset paper with baselines. The main comparison is SL-GCN (Table 5) vs temporal-PONITA (Table 7) on NGT200 with k-fold splits (18 folds averaged). Tables 4 and 6 (view generalization, synthetic data) are secondary."
+ }
+}

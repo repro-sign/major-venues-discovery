@@ -1,0 +1,7 @@
+{
+ "paper_id": "857862dae497a68c55373e24f30078518c08541b",
+ "decision": "exclude",
+ "reason": "Paper is not on Sign Language Processing",
+ "evidence": "we analyze correlations between com- municative effort and usage statistics in ASL or English. Our findings reveal that frequent ASL handshapes are easier to produce",
+ "notes": "Sign-linguistic study of communicative efficiency: computes effort measures from MediaPipe landmarks and reports Pearson correlations with usage statistics. No recognition/translation/segmentation etc. system; purpose is linguistic analysis, not processing. Borderline only because MediaPipe keypoints are used; code at https://github.com/kayoyin/asl-efficiency."
+}

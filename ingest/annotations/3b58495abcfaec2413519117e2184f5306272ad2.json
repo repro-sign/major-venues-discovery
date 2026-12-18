@@ -1,0 +1,8 @@
+{
+ "paper_id": "3b58495abcfaec2413519117e2184f5306272ad2",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This presentation describes ongoing work to represent non-manual emotional signals and identifies challenges to portraying emotion through a signing avatar.",
+ "notes": "Avatar (Paula) emotion-representation position/system paper; artist-created 3x3 PA expression grid; EASIER user evaluations mentioned without any numbers. No automatic metrics.",
+ "fields": {}
+}

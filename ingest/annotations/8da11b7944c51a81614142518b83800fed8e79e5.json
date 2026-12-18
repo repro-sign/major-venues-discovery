@@ -1,0 +1,8 @@
+{
+ "paper_id": "8da11b7944c51a81614142518b83800fed8e79e5",
+ "decision": "exclude",
+ "reason": "Does not have quantitative experiments",
+ "evidence": "This position paper examines the challenges of displaying a signed language as a target in automatic translation, analyses the underlying causes and suggests strategies to develop display technologies that are ac- ceptable to sign language communities.",
+ "notes": "Position paper about signing avatars; no experiments, no computational method. 'Paper is not on Sign Language Processing' would also be defensible.",
+ "fields": {}
+}

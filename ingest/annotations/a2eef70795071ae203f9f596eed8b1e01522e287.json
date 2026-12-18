@@ -1,0 +1,63 @@
+{
+ "paper_id": "a2eef70795071ae203f9f596eed8b1e01522e287",
+ "decision": "include",
+ "reason": "",
+ "evidence": "we trained state-of-the-art transformer based translation models [9] using the pose features and report baseline results.",
+ "notes": "Primarily a dataset paper, but it has a baseline translation experiment with BLEU-4/ROUGE (Table IV), so included. Input is 2D OpenPose features extracted from video; per instructions pose from video counts as video -> Video-to-text (Pose-to-text is the alternative). Paper writes 'ROGUE' and does not say which ROUGE variant -> 'ROUGE'. Spoken language of SWISSTXT subtitles given as 'Swiss-German' (written, so coded deu; checker may prefer gsw); VRT subtitles 'Flemish' coded nld. SWISSTXT-WEATHER and the RAW datasets are released but not used in the experiment. No code for the translation baseline in the paper; one web search found none (only the annotation tool https://gitlab.com/content4all-public/data-annotation, which is not the experiment code). Dataset access per search result requires contacting Surrey for credentials. Table IV extraction partly garbled; render page 4 before reading numbers.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "SWISSTXT-NEWS",
+   "VRT-NEWS"
+  ],
+  "new_datasets": [
+   {
+    "name": "SWISSTXT-NEWS",
+    "license": "CC BY-NC-SA 4.0",
+    "url": [
+     "https://www.cvssp.org/data/c4a-news-corpus"
+    ],
+    "signed_languages": [
+     "sgg"
+    ],
+    "spoken_languages": [
+     "deu"
+    ],
+    "comments": "Content4All dataset (Camgoz et al., FG 2021; University of Surrey with SWISSTXT): ~9.4 h subset of SWISSTXT broadcast news (March-August 2020, COVID-focused) with picture-in-picture DSGS interpretation, 6,031 sentence pairs manually aligned to Swiss-German subtitles by Deaf experts/interpreters; anonymized videos plus 2D OpenPose and 3D uplifted pose; train/dev/test 5,126/442/463."
+   },
+   {
+    "name": "VRT-NEWS",
+    "license": "CC BY-NC-SA 4.0",
+    "url": [
+     "https://www.cvssp.org/data/c4a-news-corpus"
+    ],
+    "signed_languages": [
+     "vgt"
+    ],
+    "spoken_languages": [
+     "nld"
+    ],
+    "comments": "Content4All dataset (Camgoz et al., FG 2021; University of Surrey with VRT): ~9 h subset of VRT broadcast news (March-July 2020) with VGT (Flemish Sign Language) interpretation, 7,174 sentence pairs manually aligned to Flemish (Dutch) subtitles; anonymized videos plus 2D/3D pose; train/dev/test 6,098/542/534."
+   }
+  ],
+  "metrics": [
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "no",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table IV: transformer baseline (2D pose input) on SWISSTXT-NEWS and VRT-NEWS, Dev and Test, ROUGE and BLEU-4.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "We achieve similar baseline translation performances on both datasets (See Table IV). These results not only display the challenge of moving to larger domains of discourse, but also encourage the development of more specialized sign language translation approaches to realize real-life computational sign language applications.",
+  "comments": ""
+ }
+}

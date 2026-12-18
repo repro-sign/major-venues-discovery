@@ -1,4 +1,6 @@
 paper_id	title	problem
+0277e88891a79b9011f03ff16c5aa86a4c5da8b0	Learning to Spot Signs from Named Entities. A study on French Sign Language.	dataset 'Matignon-LSF': URL not in the paper, verify: https://github.com/JulieLascar/Matignon-LSF
+0277e88891a79b9011f03ff16c5aa86a4c5da8b0	Learning to Spot Signs from Named Entities. A study on French Sign Language.	sub-area not in the UI's list: 'Sign spotting'
 05ef97e8b355ba5d65358099d4878c3e1eeadd64	HandReader: Advanced Techniques for Efficient Fingerspelling Recognition	dataset 'ChicagoFSWild': URL not in the paper, verify: https://home.ttic.edu/~klivescu/ChicagoFSWild.htm
 05ef97e8b355ba5d65358099d4878c3e1eeadd64	HandReader: Advanced Techniques for Efficient Fingerspelling Recognition	dataset 'ChicagoFSWild+': URL not in the paper, verify: https://home.ttic.edu/~klivescu/ChicagoFSWild.htm
 0d402253c15241944026c3d36017725109dd262b	Analysis of Torso Movement for Signing Avatar Using Deep Learning	dataset 'MOCAP1': URL not in the paper, verify: https://www.sign-lang.uni-hamburg.de/lrec/pub/16010.pdf
@@ -8,33 +10,31 @@ paper_id	title	problem
 100af4a2171420ebd6b2d60d189e4115b9b4f1cf	Signing Outside the Studio: Benchmarking Background Robustness for Continuous Sign Language Recognition	dataset 'LSUN': URL not in the paper, verify: https://github.com/fyu/lsun
 100af4a2171420ebd6b2d60d189e4115b9b4f1cf	Signing Outside the Studio: Benchmarking Background Robustness for Continuous Sign Language Recognition	dataset 'SUN397': URL not in the paper, verify: https://vision.princeton.edu/projects/2010/SUN/
 100af4a2171420ebd6b2d60d189e4115b9b4f1cf	Signing Outside the Studio: Benchmarking Background Robustness for Continuous Sign Language Recognition	code repo not in the paper (found by search?), verify: https://github.com/art-jang/Signing-Outside-the-Studio
-104651357c7d7e4f673e862b591b134d1d1786bf	SIGNER: Temporally Grounded Sign Language Generation via Time-Resolved Conditioning	unknown metric 'DTW-JPE'
 14c2f57f26c32eb7f9dc0df831adedb3dc7fc778	IlluSign: Illustrating Sign Language Videos by Leveraging the Attention Mechanism	sub-area not in the UI's list: 'Video-to-illustration (sign dictionary illustrations)'
+16da253965c595945938a0ba63e50a2b012801d9	M3T: Discrete Multi-Modal Motion Tokens for Sign Language Production	code repo not in the paper (found by search?), verify: https://github.com/ASH-FortyFive/M3T
+179fc2cd2b992354710ebc533d72d9f7de063c56	Anonysign: Novel Human Appearance Synthesis for Sign Language Video Anonymisation	sub-area not in the UI's list: 'Anonymization'
 1950ef81f3f01f1bc043615232e4688b6cc08cf8	MS2SL: Multimodal Spoken Data-Driven Continuous Sign Language Production	sub-area not in the UI's list: 'Audio-to-pose'
+1d0cc7e6397a7a003de304607f9ec69f72c06d93	HNS2CF: A Mapping Tool from HamNoSys to SL CatForm	sub-area not in the UI's list: 'Notation conversion'
 1ffb51c115fd904f8ca2a080c8247711fe0780a8	Signs as Tokens: A Retrieval-Enhanced Multilingual Sign Language Generator	dataset 'DW-DGS': URL not in the paper, verify: https://www.sign-lang.uni-hamburg.de/dw-dgs/
 1ffb51c115fd904f8ca2a080c8247711fe0780a8	Signs as Tokens: A Retrieval-Enhanced Multilingual Sign Language Generator	code repo not in the paper (found by search?), verify: https://github.com/2000ZRL/SOKE
 206d500b038d6827fd95b428ce586b88ce1901d0	Action-Concentrated Embedding Framework: This Is Your Captain Sign-tokening	dataset 'AI Hub Sign Language Video Dataset for Disaster Safety Information': URL not in the paper, verify: https://www.aihub.or.kr/
 212d7af298a4bd9090b834293067d2f091a95cfc	Sign Language Production using Neural Machine Translation and Generative Adversarial Networks	code repo not in the paper (found by search?), verify: https://github.com/neccam/text2gloss
 2915318dad3f971b5ac728b285aa54ad0b188a98	The Visual Iconicity Challenge: Evaluating Vision-Language Models on Sign Language Form–Meaning Mapping	sub-area not in the UI's list: 'iconicity rating'
-3139d3b150201816c4f747978469a2946291d910	SignaFusion@WSLP 2026: Gated Vision–Language Adjudication and Multi-Expert Fusion for Isolated Sign Language Recognition	unknown dataset 'WSLP 2026 ISLR shared task'
-3139d3b150201816c4f747978469a2946291d910	SignaFusion@WSLP 2026: Gated Vision–Language Adjudication and Multi-Expert Fusion for Isolated Sign Language Recognition	unknown dataset 'CISLR'
-33aa057a8268a5965e1682904f4148fbd16cf1ee	SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark	unknown dataset 'SignAvatars'
-33aa057a8268a5965e1682904f4148fbd16cf1ee	SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark	unknown dataset 'Corpus-based Dictionary of Polish Sign Language'
-33aa057a8268a5965e1682904f4148fbd16cf1ee	SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark	unknown dataset 'Dicta-Sign'
 33aa057a8268a5965e1682904f4148fbd16cf1ee	SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark	sub-area not in the UI's list: 'HamNoSys-to-pose (3D SMPL-X mesh motion)'
 33aa057a8268a5965e1682904f4148fbd16cf1ee	SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark	sub-area not in the UI's list: 'Word-to-pose'
 33aa057a8268a5965e1682904f4148fbd16cf1ee	SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark	code repo not in the paper (found by search?), verify: https://github.com/ZhengdiYu/SignAvatars
-38966c520e960fd25058ed792b46eaa5320e6821	Querying a sign language dictionary with videos using dense vector search	unknown dataset 'Corpus VGT'
 38966c520e960fd25058ed792b46eaa5320e6821	Querying a sign language dictionary with videos using dense vector search	sub-area not in the UI's list: 'Video-based sign language dictionary search'
 38966c520e960fd25058ed792b46eaa5320e6821	Querying a sign language dictionary with videos using dense vector search	code repo not in the paper (found by search?), verify: https://github.com/m-decoster/VGT-SL-Dictionary
 399594d2b5bf0dd2e06b435eb6c0a251b8e826d7	Assisting Corpus Annotation: Automatic BIO-Tagging of Clause-Like Units in Polish Sign Language. A Pilot Study on Corpus Data	sub-area not in the UI's list: 'Clause-like unit (sentence) segmentation, BIO tagging of continuous signing video'
+3d0beff6504a29f76dd448589cf1ef7dcbc30987	Seeing Who Is Signing and With Which Hand	sub-area not in the UI's list: 'Active signer detection'
+3d0beff6504a29f76dd448589cf1ef7dcbc30987	Seeing Who Is Signing and With Which Hand	sub-area not in the UI's list: 'Handedness classification'
 43835024c9a957ce96abc3ad9720943fcc465a5d	Translating Spanish into Spanish Sign Language: Combining Rules and Data-driven Approaches	dataset 'AnCora': URL not in the paper, verify: https://clic.ub.edu/corpus/en/ancora
 43ed968a75b7490e94aa3f0e6e80ec7c00b769a9	Continuous Sign Language Recognition using Multimodal Input and Handshape-aware Boundary Detection	sub-area not in the UI's list: 'Sign boundary detection in continuous signing videos'
+44042dd696c27795dc039a06a4911c3e16e51597	Zero-Shot Cross-Lingual Recognition of Sign Language Handshapes	code repo not in the paper (found by search?), verify: https://github.com/MarcelGranero/asl2lsc-phonology
 46809a0a48e848d1b955b3a39c77b95b1ae8d050	Cross-Lingual Keyword Search for Sign Language	sub-area not in the UI's list: 'Cross-lingual keyword search (written-language queries in continuous signing videos)'
+4aa911c7d61b995813f4ccd24d93c647df13acdb	SignRR: Retrieve and Refine Real Motion for Sign Language Production	sub-area not in the UI's list: 'Gloss-to-pose'
+4aea64a874fe73a116344705b2dccfbd8d2b7fb2	Unsupervised Discrete Representations of American Sign Language	dataset 'Google - American Sign Language Fingerspelling Recognition': URL not in the paper, verify: https://www.kaggle.com/competitions/asl-fingerspelling
 4e39e59f41a480f68c934cc38eb874a25ceb5073	Neural Sign Language Translation by Learning Tokenization	dataset '1 Million Hands': URL not in the paper, verify: https://www-i6.informatik.rwth-aachen.de/~koller/1miohands-data/
-4fe29c38a52bf6fa7057c8043ae76bda45c0f713	A Machine Learning-based Segmentation Approach for Measuring Similarity between Sign Languages	unknown dataset 'BSL Corpus'
-5171a33d1b066318e47540ea0290a8fe24946f93	Uni-Sign: Toward Unified Sign Language Understanding at Scale	unknown dataset 'CSL-News'
-5171a33d1b066318e47540ea0290a8fe24946f93	Uni-Sign: Toward Unified Sign Language Understanding at Scale	unknown metric 'Per-class accuracy'
 54699062c5bf7eb598f41edf5a7fc1630c663d30	SiLVERScore: Semantically-Aware Embeddings for Sign Language Generation Evaluation	sub-area not in the UI's list: 'evaluation metric'
 55f0584a1dc28eae66e4cb1e701781a0f12c93e1	ISLiM: A Compact End-to-End Sign Language Translation Framework	dataset 'iSign': URL not in the paper, verify: https://huggingface.co/datasets/Exploration-Lab/iSign
 55f0584a1dc28eae66e4cb1e701781a0f12c93e1	ISLiM: A Compact End-to-End Sign Language Translation Framework	dataset 'iSign': URL not in the paper, verify: https://aclanthology.org/2024.findings-acl.643/
@@ -44,6 +44,7 @@ paper_id	title	problem
 631bbcce16387e76e4780d7c84b07b2a37d6bfc4	Watch, read and lookup: learning to spot signs from multiple supervisors	dataset 'BSL-1K': URL not in the paper, verify: https://www.robots.ox.ac.uk/~vgg/research/bsl1k/
 631bbcce16387e76e4780d7c84b07b2a37d6bfc4	Watch, read and lookup: learning to spot signs from multiple supervisors	sub-area not in the UI's list: 'Sign spotting in continuous signing videos using isolated dictionary sign videos as queries'
 631bbcce16387e76e4780d7c84b07b2a37d6bfc4	Watch, read and lookup: learning to spot signs from multiple supervisors	code repo not in the paper (found by search?), verify: https://github.com/gulvarol/bsldict
+650eb0e1e13677bbec5195f1ae0d9d1b7775eea8	WLASL-LEX: a Dataset for Recognising Phonological Properties in American Sign Language	code repo not in the paper (found by search?), verify: https://aclanthology.org/attachments/2022.acl-short.49.software.zip
 6648bbbb7ad41397d315d1c83ac02a39ac875b19	Natural Language-Assisted Sign Language Recognition	dataset 'NMFs-CSL': URL not in the paper, verify: https://ustc-slr.github.io/datasets/2020_nmfs_csl/
 6ae80b2ae981994c981cb641612334f1a92665d1	Fingerspelling PoseNet: Enhancing Fingerspelling Translation With Pose-Based Transformer Models	dataset 'ChicagoFSWild': URL not in the paper, verify: https://home.ttic.edu/~klivescu/ChicagoFSWild.htm
 6ae80b2ae981994c981cb641612334f1a92665d1	Fingerspelling PoseNet: Enhancing Fingerspelling Translation With Pose-Based Transformer Models	dataset 'ChicagoFSWild+': URL not in the paper, verify: https://home.ttic.edu/~klivescu/ChicagoFSWild.htm
@@ -51,21 +52,30 @@ paper_id	title	problem
 747a09d3075e056148137fba32e035b2699c56f5	Eye Blink Detection in Sign Language Data Using CNNs and Rule-Based Methods	area not in the UI's list: 'Non-manual feature detection'
 747a09d3075e056148137fba32e035b2699c56f5	Eye Blink Detection in Sign Language Data Using CNNs and Rule-Based Methods	sub-area not in the UI's list: 'Eye blink detection'
 747a09d3075e056148137fba32e035b2699c56f5	Eye Blink Detection in Sign Language Data Using CNNs and Rule-Based Methods	textual_conclusion not found verbatim in the PDF text
+75820f32d48c57b98fb2b0fc05ba4f62c04f6bf0	SignAvatar: Sign Language 3D Motion Reconstruction and Generation	code repo not in the paper (found by search?), verify: https://github.com/dongludeeplearning/SignAvatar
 771274ba52488acc75eec34923516e25690f9482	Annotation of LSF subtitled videos without a pre-existing dictionary	dataset 'Mediapi-RGB': URL not in the paper, verify: https://www.ortolang.fr/market/corpora/mediapi-rgb/
 771274ba52488acc75eec34923516e25690f9482	Annotation of LSF subtitled videos without a pre-existing dictionary	sub-area not in the UI's list: 'Automatic annotation of lexical signs (frame-level classification) in continuous signing videos'
 771274ba52488acc75eec34923516e25690f9482	Annotation of LSF subtitled videos without a pre-existing dictionary	code repo not in the paper (found by search?), verify: https://github.com/JulieLascar/Annotation-of-LSF-subtitled-videos
-7811df11a75f58646d04b3132d35f0656e50a109	Improving Sign Language Translation With Monolingual Data by Sign Back-Translation	unknown dataset 'Wikipedia'
+7db0471824ce348436b9bb385789fe09c3da8e29	Reconstructing Signing Avatars From Video Using Linguistic Priors	sub-area not in the UI's list: 'Video-to-pose'
+7db0471824ce348436b9bb385789fe09c3da8e29	Reconstructing Signing Avatars From Video Using Linguistic Priors	code repo not in the paper (found by search?), verify: https://github.com/MPForte/SGNify
 7f6231aae6e5eb5b62f85429f3ad8eaa96fee11e	Text2Sign: Towards Sign Language Production Using Neural Machine Translation and Generative Adversarial Networks	sub-area not in the UI's list: 'Pose-to-video'
 7f6231aae6e5eb5b62f85429f3ad8eaa96fee11e	Text2Sign: Towards Sign Language Production Using Neural Machine Translation and Generative Adversarial Networks	code repo not in the paper (found by search?), verify: https://github.com/neccam/text2gloss
+8247c7a67e4e3e526cee10ca9499b1936204e79c	Scaling up Multimodal Pre-Training for Sign Language Understanding	sub-area not in the UI's list: 'Sign-text retrieval'
 8662341e6e124cf7b207b9c7d7fdbe73fabbf530	Fingerspelling Detection in American Sign Language	sub-area not in the UI's list: 'Fingerspelling detection in continuous signing videos'
-8946a0ad10fb0a97b85c449365fd1860f8adc1a6	A Comparative Analysis of Traditional and Contemporary Visual Features for Computational Annotation of Irish Sign Language	unknown dataset 'Signs of Ireland'
+870d9a166172e82e57099b5031f2454bad7cad83	Text-Driven 3D Hand Motion Generation from Sign Language Data	sub-area not in the UI's list: 'Description-to-pose'
+874063b6c71aef8382eb66a66d8a1c1188e78a9a	Word-level Deep Sign Language Recognition from Video: A New Large-scale Dataset and Methods Comparison	code repo not in the paper (found by search?), verify: https://github.com/dxli94/WLASL
 8966869996d04deb8a62e72496f28cb4b4199384	Analyzing Well-Formedness of Syllables in Japanese Sign Language	area not in the UI's list: 'Phonological well-formedness classification'
 8966869996d04deb8a62e72496f28cb4b4199384	Analyzing Well-Formedness of Syllables in Japanese Sign Language	sub-area not in the UI's list: 'Syllable well-formedness classification from hand-coded phonological features'
 89a8762ee05ce83d206fd41b1fb3f3398f1fb76b	Sign Language Translation with Sentence Embedding Supervision	dataset 'Wikipedia': URL not in the paper, verify: https://dumps.wikimedia.org/
 928ea1d8f7cbffcaf4d819bf77999e9dfcbe6df5	Decoding Sign Languages: The SL-FE Framework for Phonological Analysis and Automated Annotation	dataset 'TID Sözlük': URL not in the paper, verify: https://tidsozluk.aile.gov.tr/
 928ea1d8f7cbffcaf4d819bf77999e9dfcbe6df5	Decoding Sign Languages: The SL-FE Framework for Phonological Analysis and Automated Annotation	sub-area not in the UI's list: 'Phonological feature extraction and retrieval of two-handed signs'
 94272b4b82df42004d095391ec8f34047bd915dc	Modeling Intensification for Sign Language Generation: A Computational Approach	sub-area not in the UI's list: 'Gloss-to-pose'
+94be51e6e6acd4c8091a0705e27a360358a17120	Segmentation of Signs for Research Purposes: Comparing Humans and Machines	sub-area not in the UI's list: 'Sign segmentation'
+9962ec5f6700f26f3fb69b41aaca6b984a0ff14a	Sentiment Analysis of German Sign Language Fairy Tales	area not in the UI's list: 'Sentiment analysis'
+9962ec5f6700f26f3fb69b41aaca6b984a0ff14a	Sentiment Analysis of German Sign Language Fairy Tales	sub-area not in the UI's list: 'Sentiment classification'
 9ffa3ed01a471be3dac9476ea52891a2add37592	Focal-General Diffusion Model with Semantic Consistent Guidance for Sign Language Production	sub-area not in the UI's list: 'Gloss-to-pose'
+a7b763370c0e07f6446cca67cfe5c4f437ec9ee2	Sign and Search: Sign Search Functionality for Sign Language Lexica	sub-area not in the UI's list: 'Sign retrieval'
+aa4b9e13c72574b72b43f1226bcdc674c0241bf8	A Critical Study of Automatic Evaluation in Sign Language Translation	sub-area not in the UI's list: 'Evaluation metric'
 aa7ad26452f98caa8b500d8ff338668724a5bb40	Ham2Pose: Animating Sign Language Notation Into Pose Sequences	dataset 'Dicta-Sign': URL not in the paper, verify: https://www.sign-lang.uni-hamburg.de/dicta-sign/portal/
 aa7ad26452f98caa8b500d8ff338668724a5bb40	Ham2Pose: Animating Sign Language Notation Into Pose Sequences	dataset 'Corpus-based Dictionary of Polish Sign Language': URL not in the paper, verify: https://www.slownikpjm.uw.edu.pl/
 aa7ad26452f98caa8b500d8ff338668724a5bb40	Ham2Pose: Animating Sign Language Notation Into Pose Sequences	sub-area not in the UI's list: 'HamNoSys-to-pose'
@@ -76,15 +86,19 @@ bc69e8d87c5ce2b52edbe3badfbe933a29918a8c	SignaMed: a Cooperative Bilingual LSE-S
 bc69e8d87c5ce2b52edbe3badfbe933a29918a8c	SignaMed: a Cooperative Bilingual LSE-Spanish Dictionary in the Healthcare Domain	code repo not in the paper (found by search?), verify: https://github.com/mvazquezgts/SWL-LSE
 bef9e313222d49138f1e360d2765b83fce47e29d	Evaluating the Alignment of Utterances in the Swedish Sign Language Corpus	sub-area not in the UI's list: 'Utterance segmentation evaluation (prosodic vs syntactic vs translation units)'
 c2bbf8bb1b77ed2c8752e186e6e50e726d706562	Including Facial Expressions in Contextual Embeddings for Sign Language Generation	textual_conclusion not found verbatim in the PDF text
+c4658134e25c507655793a7fee43157fb7354f92	Learning Effective Sign Features without Text for Gloss-free Sign Language Translation	evidence quote not found verbatim in the PDF text
 c63cb30c90b2695c9405982ea5f5f2b365f8cfbe	Modelling the Distribution of Human Motion for Sign Language Assessment	area not in the UI's list: 'Assessment'
 c63cb30c90b2695c9405982ea5f5f2b365f8cfbe	Modelling the Distribution of Human Motion for Sign Language Assessment	sub-area not in the UI's list: 'Sign language assessment of continuous sentences'
+c7667df4193ad5be9656c42b50e525ad53c44957	SignON – a Co-creative Machine Translation for Sign and Spoken Languages (end-of-project results, contributions and lessons learned)	evidence quote not found verbatim in the PDF text
 caae215b45c6863a5de73882ea546f4138ac9917	Whitening and Fine-Tuning Are Substitutes: One-Shot Indian Sign Language Recognition	dataset 'CISLR': URL not in the paper, verify: https://aclanthology.org/2022.emnlp-main.707/
 caae215b45c6863a5de73882ea546f4138ac9917	Whitening and Fine-Tuning Are Substitutes: One-Shot Indian Sign Language Recognition	dataset 'FDMSE-ISL': URL not in the paper, verify: https://arxiv.org/abs/2407.14224
 cdf1e054087c308d3ffe1a0c90252856939aa12b	Understanding Motion in Sign Language: A New Structured Translation Dataset	dataset 'CoL-SLTD': URL not in the paper, verify: https://bivl2ab.gitlab.io/research/2020-juan-colombiansld/lscd/
 d12e1bd43c0b56363faa86ac33a45531ecc6aa57	Spontaneous Catalan Sign Language Recognition: Data Acquisition and Classification	dataset 'SWL-LSE': URL not in the paper, verify: https://zenodo.org/records/13691887
+d632eb0c41033c360d0db05c567f33a8231d5699	Beyond CTC Spikes: LLM-Driven Gloss-Temporal Supervision for Continuous Sign Language Recognition	code repo not in the paper (found by search?), verify: https://github.com/ycfang-lab/GTM-Rethinking-CTC-Alignment
 d7223ec827f2a2792e69898cc544d80cd45081de	Metric-Learning Retrieval for Cross-Signer Isolated Sign Language Recognition	dataset 'CISLR': URL not in the paper, verify: https://aclanthology.org/2022.emnlp-main.707/
 d7223ec827f2a2792e69898cc544d80cd45081de	Metric-Learning Retrieval for Cross-Signer Isolated Sign Language Recognition	dataset 'Google ASL Signs (GISLR)': URL not in the paper, verify: https://www.kaggle.com/competitions/asl-signs
 f39aa9a556e00f5ff62f81e58241bf37bad1a2c6	SignDiff: Diffusion Model for American Sign Language Production	sub-area not in the UI's list: 'Pose-to-video'
+f562a5eefc464f979b02da88e869453d0262df1d	BackTranslation2.0 - A Linguistically Motivated Metric to Assess Sign Language Production	sub-area not in the UI's list: 'Evaluation metric for text-to-sign production'
 f6f3266e92f508b84bd0e81585215c95bc4c3da9	Sign Segmentation With Changepoint-Modulated Pseudo-Labelling	dataset 'BSL Corpus': URL not in the paper, verify: https://bslcorpusproject.org/
 f6f3266e92f508b84bd0e81585215c95bc4c3da9	Sign Segmentation With Changepoint-Modulated Pseudo-Labelling	dataset 'BSL-1K': URL not in the paper, verify: https://www.robots.ox.ac.uk/~vgg/research/bsl1k/
 f6f3266e92f508b84bd0e81585215c95bc4c3da9	Sign Segmentation With Changepoint-Modulated Pseudo-Labelling	sub-area not in the UI's list: 'Sign segmentation (category-agnostic, source-free domain adaptation)'
@@ -93,3 +107,5 @@ f792c1c84b189c78a5fe5f1f0c169dc63dd20021	Diffusion-Based 3D Sign Language Motion
 f792c1c84b189c78a5fe5f1f0c169dc63dd20021	Diffusion-Based 3D Sign Language Motion Anonymization: A Feasibility Study on Balancing Identity Confusion and Semantic Preservation	sub-area not in the UI's list: 'Anonymization (pose-to-pose)'
 fc70ce5adfdd9602a1866cd329684277042b9dff	Gloss Attention for Gloss-Free Sign Language Translation	dataset 'SP-10': URL not in the paper, verify: https://github.com/MLSLT/SP-10
 fc70ce5adfdd9602a1866cd329684277042b9dff	Gloss Attention for Gloss-Free Sign Language Translation	dataset 'SP-10': URL not in the paper, verify: https://mlslt.github.io
+fe6c2b21f6086c375f4e211efb6c4d6479d54f01	BSL-1K: Scaling up co-articulated sign language recognition using mouthing cues	sub-area not in the UI's list: 'Sign spotting'
+fe6c2b21f6086c375f4e211efb6c4d6479d54f01	BSL-1K: Scaling up co-articulated sign language recognition using mouthing cues	code repo not in the paper (found by search?), verify: https://github.com/gulvarol/bsl1k

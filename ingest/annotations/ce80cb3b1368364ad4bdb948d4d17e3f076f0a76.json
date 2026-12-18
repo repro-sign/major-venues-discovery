@@ -1,0 +1,37 @@
+{
+ "paper_id": "ce80cb3b1368364ad4bdb948d4d17e3f076f0a76",
+ "decision": "include",
+ "reason": "",
+ "evidence": "We train baseline models for ASL to English translation on YouTube-ASL and evaluate them on How2Sign, where we achieve a new finetuned state of the art of 12.39 BLEU",
+ "notes": "Dataset paper with a baseline translation experiment (Table 3), which is the main quantitative experiment. Input is MediaPipe Holistic landmarks from video, so Video-to-text. Rows Alvarez et al., GloFE-VN and Tarres et al. carry citations and are prior work, so copied_scores=yes. 'BLEU' column is SacreBLEU corpus BLEU; BLEU-1/2/3 also reported. The GitHub link in the paper (google-research/youtube_asl) holds only the README/video IDs (checked via the GitHub API), so it is data, not code: code_repos N/A. The catalogue's Youtube-ASL record URL is the same repo.",
+ "fields": {
+  "area_of_slp": [
+   "Translation"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "Youtube-ASL",
+   "How2Sign"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU",
+   "BLEURT"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: ASL-to-English translation on How2Sign test set, rows 'Ours (no pretraining)' and 'Ours (pretrained)' for all four training schedules (H2S, YT-ASL, YT-ASL + H2S, YT-ASL -> H2S); BLEU-1, BLEU-2, BLEU-3, BLEU, BLEURT. Rows of prior work are copied.",
+  "compute_requirements": "Each 1,000 steps takes approximately 0.25 TPUv4-hours.",
+  "textual_conclusion": "We demonstrated the value of this data with a simple baseline built from off-the-shelf components (MediaPipe Holistic and T5) that achieves a new finetuned state of the art in ASL to English translation on How2Sign, 12.39 BLEU. We also reported a zero-shot score of 3.95 BLEU, a first for sign language translation.",
+  "comments": "YouTube-ASL has no official splits; all evaluation is on How2Sign."
+ }
+}

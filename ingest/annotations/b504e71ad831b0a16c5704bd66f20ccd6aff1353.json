@@ -1,0 +1,43 @@
+{
+ "paper_id": "b504e71ad831b0a16c5704bd66f20ccd6aff1353",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Extensive experimental results on current sign language datasets demonstrate the effectiveness of our approach, which achieves state-of-the-art performance.",
+ "notes": "Joint CSLR+SLT paper; no single dataset stressed, so all comparison tables (4-8) covered. Proposed metrics Blank Rate and Consecutive Wrong Word Rate appear only in ablation Tables 2-3 (PHOENIX-2014-T dev), not in the comparison tables, so not listed; add them if the checker considers the ablation part of the main experiment. Authors' CSL-Daily copy differs from official release (Table 1: frames resized to 512x512). No code found in paper or via one web search. Uses ROUGE-L F1 (paper column header 'ROUGE'; text says 'ROUGE-L F1-Score').",
+ "fields": {
+  "area_of_slp": [
+   "Translation",
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Video-to-text",
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "PHOENIX-2014-T",
+   "CSL-Daily",
+   "PHOENIX-2014"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "WER",
+   "Deletion rate",
+   "Insertion rate",
+   "ROUGE-L",
+   "BLEU-1",
+   "BLEU-2",
+   "BLEU-3",
+   "BLEU-4"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "yes",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 4 (SLT, PHOENIX-2014-T, ROUGE/BLEU-1..4, dev+test), Table 6 (CSLR, PHOENIX-2014-T, WER dev+test), Tables 5 and 7 (CSL-Daily SLT and CSLR), Table 8 (PHOENIX-2014 CSLR WER); rows 'Ours' and 'Ours (Masking 5%+Padding 10%)' vs. baselines",
+  "compute_requirements": "We adopt Adam optimizer with a weight decay of 0.0001 to train our model for 70 epochs on 2 GeForce RTX 3090 GPUs.",
+  "textual_conclusion": "Besides, we propose two new metrics i.e., Blank Rate and Consecutive Wrong Word Rate to directly reflect our improvement on two problems. The experimental results on public sign language datasets demonstrate the effectiveness of our method.",
+  "comments": "Main results cover both SLT and CSLR on PHOENIX-2014-T, CSL-Daily and PHOENIX-2014; baseline rows are cited from other papers."
+ }
+}

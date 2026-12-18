@@ -1,0 +1,46 @@
+{
+ "paper_id": "6c40304a277c5f3f9e81f533b55c26bd449c5503",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Our proposed method achieves 69.2% accuracy on the Sequence videos for 27 ASL words, which demonstrates its effectiveness of detecting ASL gestures from continuous videos.",
+ "notes": "Metric naming is inconsistent in the paper: Tables 1-2 headers say 'mAP', but the text calls the same numbers 'accuracy' (e.g. 69.2%); Table 3 has no metric label. Listed both Accuracy and mAP; checker should decide. Area could also be 'Spotting / glossing' (recognise and temporally localise 27 target words in continuous videos); chose Recognition / Continuous signing videos. Only the Sequence videos appear to be used in experiments (abstract: 69.2% on Sequence videos); unclear whether Sentence videos are used. Dataset recorded with Kinect 2.0 (RGB+depth, not specialized hardware). Dataset 'will be released at the conclusion of our project' - no URL in paper; possibly later released as ASL-100-RGBD by the same group, not verified. 'Our code will be released upon the acceptance' - no repo found by one web search. Baselines (LRCN, Two-stream, C3D) were re-run by the authors with the same channels, so copied_scores=no.",
+ "fields": {
+  "area_of_slp": [
+   "Recognition"
+  ],
+  "sub_area_of_slp": [
+   "Continuous signing videos"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "unnamed-needs-pocketbase-id"
+  ],
+  "new_datasets": [
+   {
+    "name": "unnamed-needs-pocketbase-id",
+    "license": "",
+    "url": [],
+    "signed_languages": [
+     "ase"
+    ],
+    "spoken_languages": [
+     "eng"
+    ],
+    "comments": "ASL RGB-D dataset recorded with Kinect 2.0 (RGB, depth, skeleton, HD face) at CUNY/RIT (Ye, Tian, Huenerfauth, Liu) with ASL linguists. Sequence videos: 27 videos from 15 fluent signers each performing a sequence of 99 isolated ASL signs; Sentence videos: 100 videos from 14 people (6 ASL students, 8 fluent signers) answering prompts in 1-5 sentences. Annotated by ASL linguists with time spans of each sign (English ID-gloss labels); 27 words used in experiments, 7:3 train/test. Ad-hoc dataset created for 'Recognizing American Sign Language Gestures From Within Continuous Videos' (CVPRW 2018); data must be requested from the authors (release announced 'at the conclusion of our project')."
+   }
+  ],
+  "metrics": [
+   "Accuracy",
+   "mAP"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table 3: 3DRCNN vs LRCN, Two-stream, C3D (RGB+motion+depth), person-dependent and person-independent columns, accuracy on the 27-word Sequence videos; channel ablations in Tables 1 (person-dependent) and 2 (person-independent).",
+  "compute_requirements": "Our proposed model is trained in Theano with cuDNN3 on two Titan X GPUs.",
+  "textual_conclusion": "The experimental results demonstrate that by fusing multiple sources in our proposed framework, the ASL gestures and their temporal boundaries in continuous videos can be recognized.",
+  "comments": ""
+ }
+}

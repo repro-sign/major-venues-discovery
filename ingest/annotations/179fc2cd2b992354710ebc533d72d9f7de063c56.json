@@ -1,0 +1,36 @@
+{
+ "paper_id": "179fc2cd2b992354710ebc533d72d9f7de063c56",
+ "decision": "include",
+ "reason": "",
+ "evidence": "Table I shows that ANONYSIGN significantly outperforms all baselines in terms of both diversity and realism.",
+ "notes": "Anonymisation of signing video: included because the paper evaluates retention of sign language content with a downstream SLT task (Table III), which addresses the 'below linguistic level' concern. Main experiment taken as Table I (LPIPS/FID on SMILE) plus Table III (BLEU-4/ROUGE on PHOENIX-2014-T, original vs anonymised data); one could argue Table III is secondary. 'ROUGE' as the paper does not say which variant. Perceptual studies (24 participants for realism; anonymity study) - not stated that participants were Deaf/signers, so includes_human_evaluation=no; checker may revise. Table I rows VUNet and Pix2PixHD+Noise are baselines trained by the authors (no 'reported in'), so copied_scores=no. No code found in paper or quick web search. No compute stated.",
+ "fields": {
+  "area_of_slp": [
+   "Generation / production"
+  ],
+  "sub_area_of_slp": [
+   "Anonymization"
+  ],
+  "code_repos": "N/A",
+  "datasets": [
+   "SMILE",
+   "PHOENIX-2014-T"
+  ],
+  "new_datasets": [],
+  "metrics": [
+   "LPIPS",
+   "FID",
+   "BLEU-4",
+   "ROUGE"
+  ],
+  "new_metrics": [],
+  "main_experiment_has_ranking": "yes",
+  "copied_scores": "no",
+  "includes_human_evaluation": "no",
+  "potential_ethical_concerns": "no",
+  "what_to_reproduce": "Table I: LPIPS (diversity) and FID (realism) for VUNet, Pix2PixHD + Noise, DAE, Decoder Concat. and ANONYSIGN on SMILE validation poses (100 poses x 50 styles); Table III: BLEU-4 and ROUGE on PHOENIX14T dev/test for SLT on original vs. anonymised video.",
+  "compute_requirements": "N/A",
+  "textual_conclusion": "Table III shows that sign language data anonymised by ANONYSIGN achieves comparable SLT BLEU-4 scores to the original data for both the development (13.75 vs. 13.58) and test (13.52 vs. 13.09) sets. This suggests that visual anonymisation using ANONYSIGN retains the original sign language content.",
+  "comments": "Downstream SLT in Table III uses the Sign Language Transformers model (Camgoz et al. 2020) on EfficientNet-B7 features."
+ }
+}
